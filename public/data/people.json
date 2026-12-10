@@ -32578,5 +32578,367 @@
     "Birth date and place not yet taken from a source"
    ]
   }
+ },
+ {
+  "id": "vito-genovese",
+  "name": "Vito Genovese",
+  "category": "mafia",
+  "image": null,
+  "born": {
+   "date": "1897-11-21",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wp-genovese",
+     "note": "Born in Risigliano, Tufino, province of Naples (cites refs [2] and [3])."
+    }
+   ]
+  },
+  "died": {
+   "date": "1969-02-14",
+   "place": "springfield-missouri",
+   "evidence": [
+    {
+     "source": "wp-genovese"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1931",
+    "text": "Became underboss when Luciano took over the family.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-genovese",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1937-01-10",
+    "text": "Fled to Italy, fearing prosecution for the 1934 Boccia murder.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-genovese",
+      "note": "Cites refs [15] and [31] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1957-05-02",
+    "text": "Frank Costello was shot and wounded by Vincent Gigante; Genovese then became boss.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-genovese",
+      "note": "Cites ref [58] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1957-11-14",
+    "text": "Stopped at a police roadblock after the Apalachin meeting and released.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-genovese",
+      "note": "Cites refs [67]–[71] of the article."
+     }
+    ],
+    "event": "apalachin-meeting"
+   },
+   {
+    "date": "1959-04-17",
+    "text": "Sentenced to 15 years after his conviction on 4 April 1959 for conspiracy to violate federal narcotics laws.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-genovese",
+      "note": "Cites refs [74]–[76] of the article."
+     }
+    ],
+    "finding": "Convicted 4 April 1959 (New York); 15 years' imprisonment."
+   },
+   {
+    "date": "1969-02-14",
+    "text": "Died of a heart attack at the US Medical Center for Federal Prisoners, Springfield, Missouri.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-genovese",
+      "note": "Cites refs [88] and [4] of the article."
+     }
+    ]
+   }
+  ],
+  "role": "Boss of the Genovese family (1957–1969)",
+  "orgs": [
+   "american-mafia",
+   "genovese-family",
+   "american-commission"
+  ],
+  "summary": "Born near Naples, he emigrated in 1913 and became Luciano's underboss in 1931. He fled to Italy in 1937 to avoid prosecution for the 1934 Boccia murder and returned in 1945. He became boss in 1957 after Frank Costello was shot and wounded, was stopped at Apalachin, and in 1959 was convicted of narcotics conspiracy and sentenced to 15 years. He died in a federal prison hospital in 1969; the family is named after him.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": []
+  }
+ },
+ {
+  "id": "paul-castellano",
+  "name": "Paul Castellano",
+  "category": "mafia",
+  "image": null,
+  "born": {
+   "date": "1915-06-26",
+   "place": "new-york",
+   "evidence": [
+    {
+     "source": "wp-castellano",
+     "note": "No footnote in the article."
+    }
+   ]
+  },
+  "died": {
+   "date": "1985-12-16",
+   "place": "new-york",
+   "evidence": [
+    {
+     "source": "wp-castellano"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1976-10",
+    "text": "Succeeded Carlo Gambino as boss.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-castellano",
+      "note": "Cites The New York Times, 16 October 1976; O'Brien & Kurins, Boss of Bosses, pp. 104–105."
+     }
+    ]
+   },
+   {
+    "date": "1985-02",
+    "text": "Arrested in the case that became the Mafia Commission Trial; released on $3 million bail.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-castellano",
+      "note": "Cites The New York Times, 27 February 1985; Daily News, 26 February 1985."
+     }
+    ]
+   },
+   {
+    "date": "1985-12-16",
+    "text": "Shot dead outside Sparks Steak House, Manhattan.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-castellano",
+      "note": "Cites The Day (AP) and Eugene Register-Guard (AP), 17 December 1985."
+     }
+    ],
+    "event": "murder-castellano"
+   }
+  ],
+  "role": "Boss of the Gambino family (1976–1985)",
+  "orgs": [
+   "american-mafia",
+   "gambino-family",
+   "american-commission"
+  ],
+  "summary": "Brooklyn-born cousin and brother-in-law of Carlo Gambino, who chose him as successor over underboss Aniello Dellacroce. He ran the Gambino family from 1976 until he was indicted in the Commission case in 1985 and shot dead outside Sparks Steak House that December, in an ambush ordered by John Gotti.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": []
+  }
+ },
+ {
+  "id": "john-gotti",
+  "name": "John Gotti",
+  "category": "mafia",
+  "image": null,
+  "born": {
+   "date": "1940-10-27",
+   "place": "new-york",
+   "evidence": [
+    {
+     "source": "wp-gotti",
+     "note": "No footnote in the article."
+    }
+   ]
+  },
+  "died": {
+   "date": "2002-06-10",
+   "place": "springfield-missouri",
+   "evidence": [
+    {
+     "source": "wp-gotti"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1986-01-15",
+    "text": "Named boss of the Gambino family at a meeting of twenty captains.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-gotti",
+      "note": "Cites ref [70] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1992-04-02",
+    "text": "Convicted on all counts, including the murder of Paul Castellano.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-gotti",
+      "note": "Cites refs [163] and [164] of the article."
+     }
+    ],
+    "finding": "Guilty on all counts (US District Court, E.D.N.Y.).",
+    "event": "gotti-verdict"
+   },
+   {
+    "date": "1992-06-23",
+    "text": "Sentenced to life imprisonment without parole and a $250,000 fine.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-gotti",
+      "note": "Cites refs [132], [164] and [165] of the article."
+     }
+    ],
+    "finding": "Life imprisonment without parole.",
+    "event": "gotti-verdict"
+   },
+   {
+    "date": "2002-06-10",
+    "text": "Died of throat cancer at the US Medical Center for Federal Prisoners, Springfield, Missouri.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-gotti",
+      "note": "Cites refs [6] and [181] of the article."
+     }
+    ]
+   }
+  ],
+  "role": "Boss of the Gambino family (1986–1992)",
+  "orgs": [
+   "american-mafia",
+   "gambino-family"
+  ],
+  "summary": "Bronx-born Gambino capo who ordered the murder of Paul Castellano in December 1985 and was named boss in January 1986. His underboss Sammy Gravano testified against him, and in April 1992 he was convicted on all counts, including five murders, and sentenced to life without parole. He died in a federal prison hospital in 2002. His family came from the province of Naples, not Sicily.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": []
+  }
+ },
+ {
+  "id": "stefano-magaddino",
+  "name": "Stefano Magaddino",
+  "category": "mafia",
+  "image": null,
+  "born": {
+   "date": "1891-10-10",
+   "place": "castellammare-del-golfo",
+   "evidence": [
+    {
+     "source": "wp-magaddino"
+    }
+   ]
+  },
+  "died": {
+   "date": "1974-07-19",
+   "place": "lewiston-ny",
+   "evidence": [
+    {
+     "source": "wp-magaddino"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1902",
+    "text": "Arrived in New York.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-magaddino",
+      "note": "Cites ref [3] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1922",
+    "text": "Succeeded Joseph DiCarlo as boss in Buffalo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-magaddino",
+      "note": "Cites ref [3] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1957-11-14",
+    "text": "Attended the Apalachin meeting.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-magaddino",
+      "note": "Cites refs [19] and [20] of the article."
+     }
+    ],
+    "event": "apalachin-meeting"
+   },
+   {
+    "date": "1964-10-20",
+    "text": "His men allegedly seized Joseph Bonanno outside a Park Avenue building.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-magaddino",
+      "note": "Cites ref [29] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1974-07-19",
+    "text": "Died of a heart attack in Lewiston, New York, aged 82.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-magaddino",
+      "note": "Cites ref [1] of the article."
+     }
+    ]
+   }
+  ],
+  "role": "Boss of the Buffalo family (1922–1974); Bonanno's relative",
+  "orgs": [
+   "american-mafia",
+   "buffalo-family",
+   "american-commission"
+  ],
+  "summary": "Castellammare del Golfo-born mafioso who arrived in New York in 1902 and led the Buffalo family from 1922 until his death in 1974, the longest tenure in American Mafia history. A charter member of the Commission and an attendee at Apalachin, he was related to Joseph Bonanno, whose 1964 disappearance was allegedly carried out by Magaddino's men.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Exact kinship with Bonanno differs between the infobox and the text"
+   ]
+  }
  }
 ]

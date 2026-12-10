@@ -3717,6 +3717,16 @@
     "person": "joseph-bonanno",
     "role": "reported present; he denied it",
     "classification": "alleged"
+   },
+   {
+    "person": "vito-genovese",
+    "role": "stopped at a roadblock and released",
+    "classification": "corroborated"
+   },
+   {
+    "person": "stefano-magaddino",
+    "role": "attended",
+    "classification": "corroborated"
    }
   ],
   "orgs": [
@@ -3889,5 +3899,66 @@
    "cosa-nostra"
   ],
   "finding": "Sentences imposed by Judge Pierre N. Leval, US District Court, Southern District of New York, 22 June 1987."
+ },
+ {
+  "id": "murder-castellano",
+  "title": "Murder of Paul Castellano",
+  "date": "1985-12-16",
+  "location": "new-york",
+  "type": "murder",
+  "summary": "Paul Castellano, boss of the Gambino family and a defendant in the Commission case, was shot dead outside Sparks Steak House in Manhattan. John Gotti, who watched from a car across the street, was elected boss two weeks later; his 1992 conviction included the murder.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-castellano",
+    "note": "Cites The Day (AP), 17 December 1985; The New York Times, 4 March 1992."
+   },
+   {
+    "source": "wp-gotti",
+    "note": "Cites refs [67], [68] and [163]–[165] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "paul-castellano",
+    "role": "killed",
+    "classification": "corroborated"
+   },
+   {
+    "person": "john-gotti",
+    "role": "ordered the ambush; convicted 1992",
+    "classification": "judicial"
+   }
+  ],
+  "orgs": [
+   "gambino-family"
+  ],
+  "finding": "John Gotti was convicted on all counts of an indictment that included this murder (US District Court, E.D.N.Y., 2 April 1992)."
+ },
+ {
+  "id": "gotti-verdict",
+  "title": "John Gotti convicted",
+  "date": "1992-04-02",
+  "location": "new-york",
+  "type": "verdict",
+  "summary": "A jury in the Eastern District of New York (Judge I. Leo Glasser) convicted John Gotti on all counts, including five murders, racketeering, loansharking, gambling, obstruction of justice and tax evasion, after testimony by his underboss Sammy Gravano. He was sentenced on 23 June 1992 to life without parole.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-gotti",
+    "note": "Cites refs [131], [132], [148]–[150] and [163]–[165] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "john-gotti",
+    "role": "convicted; life without parole",
+    "classification": "judicial"
+   }
+  ],
+  "orgs": [
+   "gambino-family"
+  ],
+  "finding": "Guilty on all counts (US District Court, E.D.N.Y., 2 April 1992); life imprisonment without parole and a $250,000 fine (23 June 1992)."
  }
 ]

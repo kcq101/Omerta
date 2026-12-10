@@ -2565,5 +2565,38 @@
   "region": "international",
   "kind": "city",
   "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "buffalo",
+  "name": "Buffalo",
+  "coords": [
+   -78.8784,
+   42.8864
+  ],
+  "region": "international",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "springfield-missouri",
+  "name": "Springfield, Missouri",
+  "coords": [
+   -93.2923,
+   37.209
+  ],
+  "region": "international",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "lewiston-ny",
+  "name": "Lewiston, New York",
+  "coords": [
+   -79.0434,
+   43.1726
+  ],
+  "region": "international",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
  }
 ]

@@ -999,5 +999,22 @@
   ],
   "research": "in-progress",
   "parent": "american-mafia"
+ },
+ {
+  "id": "buffalo-family",
+  "name": "Buffalo family",
+  "nativeName": "Buffalo crime family",
+  "kind": "family",
+  "parent": "american-mafia",
+  "region": "international",
+  "seat": "buffalo",
+  "summary": "Mafia family of Buffalo, New York, led from 1922 until 1974 by Stefano Magaddino of Castellammare del Golfo, a charter member of the Commission and the longest-serving boss in American Mafia history.",
+  "evidence": [
+   {
+    "source": "wp-magaddino",
+    "note": "Cites refs [3], [19] and [20] of the article."
+   }
+  ],
+  "research": "in-progress"
  }
 ]

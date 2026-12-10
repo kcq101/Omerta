@@ -8987,5 +8987,277 @@
   },
   "end": null,
   "notes": "Arrested together in Madrid; co-defendants."
+ },
+ {
+  "id": "deputy--vito-genovese--genovese-family",
+  "category": "hierarchy",
+  "type": "deputy",
+  "from": "vito-genovese",
+  "to": "genovese-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-genovese",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1931",
+   "approx": false
+  },
+  "end": {
+   "date": "1937-01-10",
+   "approx": false
+  },
+  "role": "Underboss to Luciano",
+  "rank": "underboss"
+ },
+ {
+  "id": "boss--vito-genovese--genovese-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "vito-genovese",
+  "to": "genovese-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-genovese",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1957",
+   "approx": false
+  },
+  "end": {
+   "date": "1969-02-14",
+   "approx": false
+  },
+  "role": "Boss",
+  "rank": "boss"
+ },
+ {
+  "id": "associate--lucky-luciano--vito-genovese",
+  "category": "association",
+  "type": "associate",
+  "from": "lucky-luciano",
+  "to": "vito-genovese",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-luciano",
+    "note": "Cites Sifakis (2005), p. 277."
+   }
+  ],
+  "start": {
+   "date": "1931",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "boss--paul-castellano--gambino-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "paul-castellano",
+  "to": "gambino-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-castellano",
+    "note": "Cites The New York Times, 16 October 1976."
+   }
+  ],
+  "start": {
+   "date": "1976-10",
+   "approx": false
+  },
+  "end": {
+   "date": "1985-12-16",
+   "approx": false
+  },
+  "role": "Boss",
+  "rank": "boss"
+ },
+ {
+  "id": "succeeded--carlo-gambino--paul-castellano",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "carlo-gambino",
+  "to": "paul-castellano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-castellano",
+    "note": "Cites O'Brien & Kurins, pp. 104–105."
+   }
+  ],
+  "start": {
+   "date": "1976-10",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "in-law--carlo-gambino--paul-castellano",
+  "category": "family",
+  "type": "in-law",
+  "from": "carlo-gambino",
+  "to": "paul-castellano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-castellano",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Cousins; Gambino married Castellano's sister Catherine in 1932."
+ },
+ {
+  "id": "boss--john-gotti--gambino-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "john-gotti",
+  "to": "gambino-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-gotti",
+    "note": "Cites ref [70] of the article."
+   }
+  ],
+  "start": {
+   "date": "1986-01-15",
+   "approx": false
+  },
+  "end": {
+   "date": "1992-04-02",
+   "approx": false
+  },
+  "role": "Boss",
+  "rank": "boss"
+ },
+ {
+  "id": "succeeded--paul-castellano--john-gotti",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "paul-castellano",
+  "to": "john-gotti",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-gotti",
+    "note": "Cites ref [70] of the article."
+   }
+  ],
+  "start": {
+   "date": "1986-01-15",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "betrayal--john-gotti--paul-castellano",
+  "category": "association",
+  "type": "betrayal",
+  "from": "john-gotti",
+  "to": "paul-castellano",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-gotti",
+    "note": "Cites refs [163]–[165] of the article."
+   }
+  ],
+  "start": {
+   "date": "1985-12-16",
+   "approx": false
+  },
+  "end": null,
+  "finding": "Murder among the counts on which Gotti was convicted (E.D.N.Y., 1992)."
+ },
+ {
+  "id": "boss--stefano-magaddino--buffalo-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "stefano-magaddino",
+  "to": "buffalo-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-magaddino",
+    "note": "Cites ref [3] of the article."
+   }
+  ],
+  "start": {
+   "date": "1922",
+   "approx": false
+  },
+  "end": {
+   "date": "1974-07-19",
+   "approx": false
+  },
+  "role": "Boss",
+  "rank": "boss"
+ },
+ {
+  "id": "member--stefano-magaddino--american-commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "stefano-magaddino",
+  "to": "american-commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-magaddino",
+    "note": "Cites refs [19] and [20] of the article."
+   }
+  ],
+  "start": {
+   "date": "1931",
+   "approx": false
+  },
+  "end": null,
+  "role": "Charter member",
+  "rank": "member"
+ },
+ {
+  "id": "relative--stefano-magaddino--joseph-bonanno",
+  "category": "family",
+  "type": "relative",
+  "from": "stefano-magaddino",
+  "to": "joseph-bonanno",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-magaddino",
+    "note": "Cites ref [2] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Magaddino's father was the brother of Bonanno's maternal grandmother."
+ },
+ {
+  "id": "rival--stefano-magaddino--joseph-bonanno",
+  "category": "association",
+  "type": "rival",
+  "from": "stefano-magaddino",
+  "to": "joseph-bonanno",
+  "classification": "alleged",
+  "evidence": [
+   {
+    "source": "wp-magaddino",
+    "note": "Cites ref [29] of the article."
+   }
+  ],
+  "start": {
+   "date": "1964-10-20",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Bonanno's 1964 disappearance was allegedly carried out by Magaddino's men."
  }
 ]
