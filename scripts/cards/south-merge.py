@@ -1,5 +1,5 @@
 # Adds birth/death from the Italian Wikipedia leads (cross-checked with Wikidata) to the southern dossiers written from clan articles.
-import sys,json; sys.path.insert(0,'/tmp/seed')
+import sys,json; sys.path.insert(0,'/home/user/omerta/scripts/cards')
 from lib import *
 ds=DS(); P={p['id']:p for p in ds.d['people']}
 T={p['slug']:p for p in json.load(open('/tmp/hs/todo.json'))}

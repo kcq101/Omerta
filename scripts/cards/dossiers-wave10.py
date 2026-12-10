@@ -1,4 +1,4 @@
-import sys,json; sys.path.insert(0,'/tmp/seed')
+import sys,json; sys.path.insert(0,'/home/user/omerta/scripts/cards')
 from lib import *
 exec(open('/home/user/omerta/scripts/cards/_common.py').read())
 for sid,t,pg in [('wp-raccuglia','Domenico Raccuglia','Domenico_Raccuglia'),('wp-nicchi','Gianni Nicchi','Gianni_Nicchi'),('wp-mandala','Antonino Mandalà','Antonino_Mandal%C3%A0'),('wp-lo-piccolo','Salvatore Lo Piccolo','Salvatore_Lo_Piccolo')]: src(sid,t,pg,'en')

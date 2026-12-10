@@ -1,3 +1,4 @@
+import { OrgProfile } from '../components/Profile';
 import { Link, useParams } from 'react-router-dom';
 import { useGraph } from '../data/store';
 import { Badge } from '../components/Evidence';
@@ -66,6 +67,8 @@ export function OrgPage() {
       {o.structureNote && <div className="notice">{o.structureNote}</div>}
       {o.evidence.length > 0 && <p style={{ marginTop: '.8rem' }}><Badge c="corroborated" short rec={{ title: o.name, evidence: o.evidence }} /> <span className="small muted">Sources for this description</span></p>}
       {o.seat && <p className="small">Associated place: <Link className="link" to={`/explore/place/${o.seat}`}>{g.loc.get(o.seat)?.name}</Link></p>}
+
+      {g.profile.get(o.id) && <OrgProfile profile={g.profile.get(o.id)!} name={o.name} />}
 
       {o.id === 'cosa-nostra' && <CosaNostraStructure />}
       {o.id === 'camorra' && <CamorraStructure />}

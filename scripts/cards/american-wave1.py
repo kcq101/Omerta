@@ -1,6 +1,6 @@
 # American Connection, wave 1: the American Mafia, its Commission, the Five Families, and the
 # Sicilian links (Castellammare, Gambino–Inzerillo, Sindona's fake kidnapping, Frank Cali).
-import sys,json; sys.path.insert(0,'/tmp/seed')
+import sys,json; sys.path.insert(0,'/home/user/omerta/scripts/cards')
 from lib import *
 exec(open('/home/user/omerta/scripts/cards/_common.py').read())
 def L(id,name,lon,lat):

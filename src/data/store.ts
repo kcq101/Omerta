@@ -1,15 +1,15 @@
 import { createContext, useContext } from 'react';
-import type { Dataset, Person, Organization, Location, HistEvent, Relationship, Source, CaseFile, Media } from './types';
+import type { Dataset, Person, Organization, Location, HistEvent, Relationship, Source, CaseFile, Media, Profile } from './types';
 
 export interface Graph extends Dataset {
   person: Map<string, Person>; org: Map<string, Organization>; loc: Map<string, Location>; event: Map<string, HistEvent>;
-  source: Map<string, Source>; casefile: Map<string, CaseFile>; media: Media[]; mediaById: Map<string, Media>;
+  source: Map<string, Source>; casefile: Map<string, CaseFile>; profile: Map<string, Profile>; media: Media[]; mediaById: Map<string, Media>;
   relsOf: Map<string, Relationship[]>; eventsOf: Map<string, HistEvent[]>; eventsAt: Map<string, HistEvent[]>;
   peopleOfOrg: Map<string, Set<string>>; citedBy: Map<string, { kind: string; id: string; label: string }[]>;
   name: (id: string) => string;
 }
 
-const FILES = ['sources', 'people', 'organizations', 'locations', 'events', 'relationships', 'casefiles', 'glossary', 'media'] as const;
+const FILES = ['sources', 'people', 'organizations', 'locations', 'events', 'relationships', 'casefiles', 'glossary', 'media', 'profiles'] as const;
 
 export async function loadDataset(base = `${import.meta.env.BASE_URL}data/`): Promise<Dataset> {
   // Data is fetched at runtime (not bundled) so corrections can be published without rebuilding the app.
@@ -51,9 +51,11 @@ export function buildGraph(d: Dataset): Graph {
   for (const e of d.events) cite(e.evidence, 'event', e.id, e.title);
   for (const o of d.organizations) cite(o.evidence, 'org', o.id, o.name);
   for (const c of d.casefiles) c.sections.forEach((s) => cite(s.evidence, 'casefile', c.id, c.title));
+  const profile = new Map((d.profiles || []).map((p) => [p.org, p]));
   const name = (id: string) => person.get(id)?.name ?? org.get(id)?.name ?? loc.get(id)?.name ?? id;
   for (const r of d.relationships) cite(r.evidence, 'relationship', r.id, `${name(r.from)} — ${name(r.to)}`);
-  return { ...d, person, org, loc, event, source, casefile, mediaById, relsOf, eventsOf, eventsAt, peopleOfOrg, citedBy, name };
+  for (const p of d.profiles || []) p.sections.forEach((s) => s.paragraphs.forEach((x) => cite(x.evidence, 'org', p.org, `${name(p.org)} — profile`)));
+  return { ...d, person, org, loc, event, source, casefile, profile, mediaById, relsOf, eventsOf, eventsAt, peopleOfOrg, citedBy, name };
 }
 
 export const GraphContext = createContext<Graph | null>(null);

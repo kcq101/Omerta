@@ -1,4 +1,4 @@
-import sys,json; sys.path.insert(0,'/tmp/seed')
+import sys,json; sys.path.insert(0,'/home/user/omerta/scripts/cards')
 from lib import *
 exec(open('/home/user/omerta/scripts/cards/_common.py').read())
 src('wp-di-maggio','Baldassare Di Maggio','Baldassare_Di_Maggio'); src('wp-falsone','Giuseppe Falsone','Giuseppe_Falsone'); src('wp-caruana','Alfonso Caruana','Alfonso_Caruana')

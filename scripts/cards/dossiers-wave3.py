@@ -1,4 +1,4 @@
-import sys,json; sys.path.insert(0,'/tmp/seed')
+import sys,json; sys.path.insert(0,'/home/user/omerta/scripts/cards')
 from lib import *
 ds=DS()
 P={p['id']:p for p in ds.d['people']}

@@ -1,4 +1,4 @@
-import sys,json; sys.path.insert(0,'/tmp/seed')
+import sys,json; sys.path.insert(0,'/home/user/omerta/scripts/cards')
 from lib import *
 exec(open('/home/user/omerta/scripts/cards/_common.py').read())
 for sid,t,pg in [('wp-gg-gambino','Giuseppe Giacomo Gambino','Giuseppe_Giacomo_Gambino'),('wp-giovanni-inzerillo','Giovanni Inzerillo','Giovanni_Inzerillo'),

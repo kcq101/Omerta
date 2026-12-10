@@ -1,5 +1,5 @@
 # American Connection, wave 2: Pizza Connection defendants and sentences.
-import sys,json; sys.path.insert(0,'/tmp/seed')
+import sys,json; sys.path.insert(0,'/home/user/omerta/scripts/cards')
 from lib import *
 exec(open('/home/user/omerta/scripts/cards/_common.py').read())
 def person(id,name,role,orgs,summary,facts,gaps=None):

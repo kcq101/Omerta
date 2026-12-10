@@ -1,5 +1,5 @@
 # Camorra and 'Ndrangheta, first pass: structure, clans, leaders and key events, from the Wikipedia articles on each clan.
-import sys,json; sys.path.insert(0,'/tmp/seed')
+import sys,json; sys.path.insert(0,'/home/user/omerta/scripts/cards')
 from lib import *
 exec(open('/home/user/omerta/scripts/cards/_common.py').read())
 def L(id,name,lon,lat,region,kind='town',within=None):

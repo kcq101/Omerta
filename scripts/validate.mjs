@@ -7,8 +7,8 @@ import { fileURLToPath } from 'node:url';
 
 const dir = join(dirname(fileURLToPath(import.meta.url)), '..', 'public', 'data');
 const load = (n) => JSON.parse(readFileSync(join(dir, `${n}.json`), 'utf8'));
-const D = Object.fromEntries(['sources', 'people', 'organizations', 'locations', 'events', 'relationships', 'casefiles', 'glossary', 'media']
-  .map((n) => { try { return [n, load(n)]; } catch (e) { if (n === 'media') return [n, []]; throw e; } }));
+const D = Object.fromEntries(['sources', 'people', 'organizations', 'locations', 'events', 'relationships', 'casefiles', 'glossary', 'media', 'profiles']
+  .map((n) => { try { return [n, load(n)]; } catch (e) { if (n === 'media' || n === 'profiles') return [n, []]; throw e; } }));
 
 const errors = []; const warnings = [];
 const err = (m) => errors.push(m); const warn = (m) => warnings.push(m);
@@ -21,7 +21,7 @@ const DATE_RE = /^\d{4}(-\d{2}(-\d{2})?)?$/;
 
 const idx = {};
 for (const [k, arr] of Object.entries(D)) {
-  if (k === 'glossary') continue;
+  if (k === 'glossary' || k === 'profiles') continue;
   idx[k] = new Map();
   for (const r of arr) {
     if (!r.id) { err(`${k}: record without id`); continue; }
@@ -141,6 +141,23 @@ for (const r of D.relationships) {
   if (r.dispute && !['alleged', 'corroborated', 'official', 'testimony'].includes(r.classification)) warn(`${w}: disputed record with classification ${r.classification}`);
 }
 // Case files
+for (const pr of D.profiles) {
+  const w = `profile ${pr.org}`;
+  if (!isOrg(pr.org)) err(`${w}: unknown org`);
+  const ids = new Set();
+  for (const s of pr.sections) {
+    if (ids.has(s.id)) err(`${w}: duplicate section ${s.id}`); ids.add(s.id);
+    s.paragraphs.forEach((p, i) => {
+      const pw = `${w} §${s.id} ¶${i + 1}`;
+      checkEvidence(pw, p.evidence);
+      if (p.classification) checkClass(pw, p.classification, 'n/a');
+      for (const m of p.text.matchAll(/\{\{([^|}]+)\|[^}]+\}\}/g)) {
+        const id = m[1];
+        if (!(isPerson(id) || isOrg(id) || idx.events.has(id) || idx.locations.has(id))) err(`${pw}: unknown link target ${id}`);
+      }
+    });
+  }
+}
 for (const c of D.casefiles) {
   const w = `casefile ${c.id}`;
   for (const p of c.people || []) if (!isPerson(p)) err(`${w}: unknown person ${p}`);

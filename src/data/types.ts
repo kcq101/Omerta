@@ -38,7 +38,12 @@ export interface CaseFile { id: string; title: string; dek: string; people: stri
 export interface GlossaryEntry { term: string; def: string; evidence: EvidenceRef[] }
 export interface Media { id: string; person?: string; url: string; source: string; license: string; licenseUrl?: string | null; credit: string; caption?: string; commonsPage?: string; focus?: string; original?: string; rights?: 'free' | 'pd-italy' | 'fair-use' }
 
+/** Long-form, cited prose about an organization. Each paragraph carries its own evidence and classification. Inline links: {{id|label}} to a person, organization, event or place. */
+export interface ProfileParagraph { text: string; evidence: EvidenceRef[]; classification?: Classification; note?: string }
+export interface ProfileSection { id: string; heading: string; paragraphs: ProfileParagraph[] }
+export interface Profile { org: string; dek?: string; updated: string; sections: ProfileSection[]; furtherReading?: string[] }
+
 export interface Dataset {
   sources: Source[]; people: Person[]; organizations: Organization[]; locations: Location[]; events: HistEvent[];
-  relationships: Relationship[]; casefiles: CaseFile[]; glossary: GlossaryEntry[]; media: Media[];
+  relationships: Relationship[]; casefiles: CaseFile[]; glossary: GlossaryEntry[]; media: Media[]; profiles: Profile[];
 }

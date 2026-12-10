@@ -1,5 +1,5 @@
 # Posts stated in the Italian/English Wikipedia leads of southern index cards.
-import sys,json; sys.path.insert(0,'/tmp/seed')
+import sys,json; sys.path.insert(0,'/home/user/omerta/scripts/cards')
 from lib import *
 exec(open('/home/user/omerta/scripts/cards/_common.py').read())
 W=lambda pid: [ev(next(s['id'] for s in ds.d['sources'] if s['id'] in (f'wpit-{pid}',f'wpen-{pid}')))]

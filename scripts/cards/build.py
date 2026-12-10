@@ -1,5 +1,5 @@
 import sys, json, re, unicodedata
-sys.path.insert(0,'/tmp/seed')
+sys.path.insert(0,'/home/user/omerta/scripts/cards')
 from lib import *
 ds=DS()
 todo={p['slug']:p for p in json.load(open('/tmp/harv/todo.json'))}

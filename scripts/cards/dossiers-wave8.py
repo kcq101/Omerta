@@ -1,4 +1,4 @@
-import sys,json; sys.path.insert(0,'/tmp/seed')
+import sys,json; sys.path.insert(0,'/home/user/omerta/scripts/cards')
 from lib import *
 exec(open('/home/user/omerta/scripts/cards/_common.py').read())
 # NB: leonardo-vitale in the dataset is the 1941-born pentito, NOT Vito Vitale's brother Leonardo (b. 1955); never link them.
