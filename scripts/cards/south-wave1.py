@@ -17,9 +17,9 @@ def person(id,name,role,orgs,summary,born=None,died=None,aliases=None,facts=None
     if id in P: p=P[id]
     else:
         p={'id':id,'name':name,'category':category,'image':None,'born':born,'died':died,'aliases':[],'facts':[]}; ds.d['people'].append(p); P[id]=p
-    p.update(name=name,role=role,orgs=orgs,summary=summary,facts=facts or [],research={'status':'tertiary-index','gaps':gaps or ['Birth date and place not yet taken from a source' ] if not born else gaps or []})
-    if born: p['born']=born
-    if died: p['died']=died
+    p.update(name=name,role=role,orgs=orgs,summary=summary,facts=facts or [],research={'status':'tertiary-index','gaps':(gaps or []) + ([] if (born or p.get('born')) else ['Birth date and place not yet taken from a source'])})
+    if born and not p.get('born'): p['born']=born
+    if died and not p.get('died'): p['died']=died
     if aliases: p['aliases']=aliases
     if conflicts: p['conflicts']=conflicts
 for sid,t,pg in [('wp-camorra','Camorra','Camorra'),('wp-ndrangheta',"'Ndrangheta",'%27Ndrangheta'),('wp-casalesi','Casalesi clan','Casalesi_clan'),('wp-cutolo','Raffaele Cutolo','Raffaele_Cutolo'),
@@ -187,7 +187,7 @@ person('francesco-mallardo','Francesco Mallardo','Co-founder of the Secondiglian
  'Head of the Mallardo clan of Giugliano and a co-founder of the alliance. He was serving a 30-year sentence when he died in 2025.',
  died=life('2025-05-29',None,[ev(s,note='Cites NapoliToday, retrieved 2 July 2025.')]),aliases=[{'name':"Ciccio 'e Carlantonio",'evidence':[ev(s)]}],
  facts=[fact('2025-05-29','Died while serving a 30-year sentence, after transfer to a rehabilitation facility for health reasons.','corroborated',[ev(s,note='Cites NapoliToday, retrieved 2 July 2025.')])])
-hr('founder','francesco-mallardo','secondigliano-alliance','corroborated',[ev(s,note=NF)],end='2025-05-29',role='Co-founder',rank='boss')
+hr('founder','francesco-mallardo','secondigliano-alliance','corroborated',[ev(s,note=NF)],role='Co-founder',rank='boss')
 s='wp-di-lauro-clan'
 person('paolo-di-lauro','Paolo Di Lauro','Founder of the Di Lauro clan ("Ciruzzo \'o milionario")',['camorra','di-lauro-clan'],
  'Founded the Di Lauro clan in Secondigliano in 1982 and built the largest open-air drug market in Europe. He went on the run in 2002, leaving his sons in charge; former allies then broke away and fought the Scampia feud.',

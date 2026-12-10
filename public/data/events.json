@@ -2875,6 +2875,21 @@
     "person": "paolo-di-lauro",
     "role": "clan founder, on the run",
     "classification": "corroborated"
+   },
+   {
+    "person": "raffaele-amato",
+    "role": "led the Scissionisti",
+    "classification": "corroborated"
+   },
+   {
+    "person": "antonio-landieri",
+    "role": "innocent victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "gelsomina-verde",
+    "role": "victim",
+    "classification": "corroborated"
    }
   ],
   "orgs": [
@@ -2919,6 +2934,11 @@
     "person": "domenico-tripodo",
     "role": "opposing leader; killed",
     "classification": "corroborated"
+   },
+   {
+    "person": "antonio-macri",
+    "role": "killed in January 1975",
+    "classification": "corroborated"
    }
   ],
   "orgs": [
@@ -2949,6 +2969,16 @@
    {
     "person": "paolo-de-stefano",
     "role": "killed at the outset",
+    "classification": "corroborated"
+   },
+   {
+    "person": "antonio-imerti",
+    "role": "target of the opening attack; leader of the opposing side",
+    "classification": "corroborated"
+   },
+   {
+    "person": "antonio-rosmini",
+    "role": "protagonist",
     "classification": "corroborated"
    }
   ],
@@ -3005,6 +3035,24 @@
     "role": "convicted gunman",
     "classification": "judicial",
     "note": "Life sentence, Locri, 12 July 2011."
+   },
+   {
+    "person": "francesco-nirta",
+    "role": "sentenced to life",
+    "classification": "judicial",
+    "note": "Locri, 12 July 2011."
+   },
+   {
+    "person": "francesco-pelle",
+    "role": "sentenced to life",
+    "classification": "judicial",
+    "note": "Locri, 12 July 2011."
+   },
+   {
+    "person": "francesco-vottari",
+    "role": "sentenced to life",
+    "classification": "judicial",
+    "note": "Locri, 12 July 2011."
    }
   ],
   "orgs": [
@@ -3041,5 +3089,111 @@
    "ndrangheta-provincia"
   ],
   "approx": true
+ },
+ {
+  "id": "murder-giancarlo-siani",
+  "title": "Murder of Giancarlo Siani",
+  "date": "1985-09-23",
+  "location": "naples",
+  "type": "murder",
+  "summary": "Journalist Giancarlo Siani was shot dead in Naples. The killing was ordered by the boss Angelo Nuvoletta after an article Siani published on 10 June 1985.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-giancarlo-siani"
+   }
+  ],
+  "participants": [
+   {
+    "person": "giancarlo-siani",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "angelo-nuvoletta",
+    "role": "ordered the killing",
+    "classification": "corroborated",
+    "note": "Per the Italian Wikipedia lead; the judgment has not yet been consulted."
+   }
+  ],
+  "orgs": [
+   "camorra"
+  ]
+ },
+ {
+  "id": "murder-peppe-diana",
+  "title": "Murder of Don Peppe Diana",
+  "date": "1994-03-19",
+  "location": "casal-di-principe",
+  "type": "murder",
+  "summary": "The priest Giuseppe Diana was killed in Casal di Principe for his anti-Mafia work.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-giuseppe-diana"
+   }
+  ],
+  "participants": [
+   {
+    "person": "giuseppe-diana",
+    "role": "victim",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "camorra",
+   "casalesi"
+  ]
+ },
+ {
+  "id": "murder-scopelliti",
+  "title": "Murder of Antonino Scopelliti",
+  "date": "1991-08-09",
+  "location": null,
+  "type": "murder",
+  "summary": "Magistrate Antonino Scopelliti was killed by the 'Ndrangheta at Villa San Giovanni.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-antonino-scopelliti"
+   }
+  ],
+  "participants": [
+   {
+    "person": "antonino-scopelliti",
+    "role": "victim",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "ndrangheta"
+  ]
+ },
+ {
+  "id": "murder-fortugno",
+  "title": "Murder of Francesco Fortugno",
+  "date": "2005-10-16",
+  "location": "locri",
+  "type": "murder",
+  "summary": "Francesco Fortugno, vice-president of the Calabria regional council, was shot dead in Locri.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-francesco-fortugno"
+   },
+   {
+    "source": "wp-ndrangheta"
+   }
+  ],
+  "participants": [
+   {
+    "person": "francesco-fortugno",
+    "role": "victim",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "ndrangheta"
+  ]
  }
 ]

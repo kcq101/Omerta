@@ -5357,10 +5357,7 @@
    }
   ],
   "start": null,
-  "end": {
-   "date": "2025-05-29",
-   "approx": false
-  },
+  "end": null,
   "role": "Co-founder",
   "rank": "boss"
  },
@@ -5741,5 +5738,706 @@
    "approx": false
   },
   "notes": "Triumvirate with Antonio Macrì."
+ },
+ {
+  "id": "boss--orazio-de-stefano--de-stefano-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "orazio-de-stefano",
+  "to": "de-stefano-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-de-stefano",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1985-10",
+   "approx": false
+  },
+  "end": {
+   "date": "2004-02-22",
+   "approx": false
+  },
+  "role": "Joint head with his cousin Giorgio, after Paolo's death",
+  "rank": "boss"
+ },
+ {
+  "id": "sibling--paolo-de-stefano--orazio-de-stefano",
+  "category": "family",
+  "type": "sibling",
+  "from": "paolo-de-stefano",
+  "to": "orazio-de-stefano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-de-stefano"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "succeeded--paolo-de-stefano--orazio-de-stefano",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "paolo-de-stefano",
+  "to": "orazio-de-stefano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-de-stefano",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1985-10",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "boss--giuseppe-de-stefano--de-stefano-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-de-stefano",
+  "to": "de-stefano-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-de-stefano",
+    "note": "Cites La Repubblica, 10 December 2008."
+   }
+  ],
+  "start": {
+   "date": "2004",
+   "approx": false
+  },
+  "end": {
+   "date": "2008-12",
+   "approx": false
+  },
+  "role": "Boss after Orazio's arrest",
+  "rank": "boss"
+ },
+ {
+  "id": "parent--paolo-de-stefano--giuseppe-de-stefano",
+  "category": "family",
+  "type": "parent",
+  "from": "paolo-de-stefano",
+  "to": "giuseppe-de-stefano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-de-stefano"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "ally--giovanni-tegano--paolo-de-stefano",
+  "category": "association",
+  "type": "ally",
+  "from": "giovanni-tegano",
+  "to": "paolo-de-stefano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-de-stefano"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "The family is also called De Stefano-Tegano."
+ },
+ {
+  "id": "boss--giuseppe-piromalli-junior--piromalli-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-piromalli-junior",
+  "to": "piromalli-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-giuseppe-piromalli-junior"
+   }
+  ],
+  "start": {
+   "date": "2005",
+   "approx": false
+  },
+  "end": null,
+  "role": "Capobastone, succeeding his uncle Giuseppe",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--antonio-piromalli--piromalli-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "antonio-piromalli",
+  "to": "piromalli-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-antonio-piromalli"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Capobastone, succeeding his father Giuseppe",
+  "rank": "boss"
+ },
+ {
+  "id": "member--carmelo-barbaro--de-stefano-ndrina",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "carmelo-barbaro",
+  "to": "de-stefano-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-carmelo-barbaro"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Capo-decina, close to Orazio De Stefano",
+  "rank": "capodecina"
+ },
+ {
+  "id": "member--giorgio-de-stefano-1948--de-stefano-ndrina",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giorgio-de-stefano-1948",
+  "to": "de-stefano-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpen-giorgio-de-stefano-1948"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member",
+  "rank": "member"
+ },
+ {
+  "id": "consigliere--carmine-schiavone--casalesi",
+  "category": "hierarchy",
+  "type": "consigliere",
+  "from": "carmine-schiavone",
+  "to": "casalesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-carmine-schiavone"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Administrator and consigliere",
+  "rank": "consigliere"
+ },
+ {
+  "id": "member--alberto-beneduce--casalesi",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "alberto-beneduce",
+  "to": "casalesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-alberto-beneduce"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1990-08-01",
+   "approx": false
+  },
+  "role": "Boss within the clan; drug trafficker",
+  "rank": "member"
+ },
+ {
+  "id": "member--mario-caterino--casalesi",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "mario-caterino",
+  "to": "casalesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-mario-caterino"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Boss within the clan",
+  "rank": "capodecina"
+ },
+ {
+  "id": "member--raffaele-diana--casalesi",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "raffaele-diana",
+  "to": "casalesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpen-raffaele-diana"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Senior boss",
+  "rank": "capodecina"
+ },
+ {
+  "id": "member--giuseppe-setola--casalesi",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giuseppe-setola",
+  "to": "casalesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-giuseppe-setola"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Led the clan's most violent wing",
+  "rank": "capodecina"
+ },
+ {
+  "id": "member--nicola-panaro--casalesi",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "nicola-panaro",
+  "to": "casalesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpen-nicola-panaro"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member",
+  "rank": "member"
+ },
+ {
+  "id": "member--domenico-bidognetti--casalesi",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "domenico-bidognetti",
+  "to": "casalesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-domenico-bidognetti"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Former member; cooperating witness",
+  "rank": "member"
+ },
+ {
+  "id": "member--alfonso-rosanova--nco",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "alfonso-rosanova",
+  "to": "nco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-alfonso-rosanova"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1982-04-19",
+   "approx": false
+  },
+  "role": "Santista (senior rank)",
+  "rank": "capodecina"
+ },
+ {
+  "id": "member--giuseppe-puca--nco",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giuseppe-puca",
+  "to": "nco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-giuseppe-puca"
+   },
+   {
+    "source": "wp-cutolo",
+    "note": "Cites Behan (1996), p. 55."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1989-02-07",
+   "approx": false
+  },
+  "role": "Leading figure; one of Cutolo's original core group",
+  "rank": "capodecina"
+ },
+ {
+  "id": "member--salvatore-di-maio--nco",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "salvatore-di-maio",
+  "to": "nco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-salvatore-di-maio"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Leading member",
+  "rank": "member"
+ },
+ {
+  "id": "member--pasquale-scotti--nco",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "pasquale-scotti",
+  "to": "nco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-pasquale-scotti"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member",
+  "rank": "member"
+ },
+ {
+  "id": "member--pasquale-d-amico--nco",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "pasquale-d-amico",
+  "to": "nco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpen-pasquale-d-amico"
+   },
+   {
+    "source": "wp-cutolo",
+    "note": "Cites Behan (1996), p. 55."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Senior member; one of Cutolo's original core group",
+  "rank": "capodecina"
+ },
+ {
+  "id": "member--mario-cuomo--nco",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "mario-cuomo",
+  "to": "nco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-mario-cuomo"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Protégé of Cutolo; right-hand man of Casillo",
+  "rank": "member"
+ },
+ {
+  "id": "member--luigi-riccio--nco",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "luigi-riccio",
+  "to": "nco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpen-luigi-riccio"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member before switching to the Nuova Famiglia",
+  "rank": "member"
+ },
+ {
+  "id": "member--giuseppe-olivieri--nuova-famiglia",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giuseppe-olivieri",
+  "to": "nuova-famiglia",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-giuseppe-olivieri"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1990-06-25",
+   "approx": false
+  },
+  "role": "Boss linked to the Nuova Famiglia",
+  "rank": "member"
+ },
+ {
+  "id": "boss--vincenzo-licciardi--secondigliano-alliance",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "vincenzo-licciardi",
+  "to": "secondigliano-alliance",
+  "classification": "alleged",
+  "evidence": [
+   {
+    "source": "wpit-vincenzo-licciardi"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Accused of leading the alliance; head of the Licciardi family",
+  "rank": "boss"
+ },
+ {
+  "id": "member--giuseppe-dell-aquila--secondigliano-alliance",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giuseppe-dell-aquila",
+  "to": "secondigliano-alliance",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-giuseppe-dell-aquila"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "One of the alliance's leaders",
+  "rank": "underboss"
+ },
+ {
+  "id": "succeeded--giuseppe-piromalli-1921--giuseppe-piromalli-junior",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "giuseppe-piromalli-1921",
+  "to": "giuseppe-piromalli-junior",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-giuseppe-piromalli-junior"
+   }
+  ],
+  "start": {
+   "date": "2005",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Nephew who succeeded him as capobastone."
+ },
+ {
+  "id": "succeeded--giuseppe-piromalli-junior--antonio-piromalli",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "giuseppe-piromalli-junior",
+  "to": "antonio-piromalli",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-antonio-piromalli"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Son who succeeded him as capobastone."
+ },
+ {
+  "id": "parent--giuseppe-piromalli-junior--antonio-piromalli",
+  "category": "family",
+  "type": "parent",
+  "from": "giuseppe-piromalli-junior",
+  "to": "antonio-piromalli",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-antonio-piromalli"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "cousin--francesco-schiavone--carmine-schiavone",
+  "category": "family",
+  "type": "cousin",
+  "from": "francesco-schiavone",
+  "to": "carmine-schiavone",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-carmine-schiavone"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "betrayal--raffaele-amato--paolo-di-lauro",
+  "category": "association",
+  "type": "betrayal",
+  "from": "raffaele-amato",
+  "to": "paolo-di-lauro",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-raffaele-amato"
+   }
+  ],
+  "start": {
+   "date": "2004",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Amato's clan broke away from the Di Lauros and started the Scampia feud."
+ },
+ {
+  "id": "parent--antonio-pelle--salvatore-pelle",
+  "category": "family",
+  "type": "parent",
+  "from": "antonio-pelle",
+  "to": "salvatore-pelle",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-salvatore-pelle"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "parent--antonio-macri--vincenzo-macri",
+  "category": "family",
+  "type": "parent",
+  "from": "antonio-macri",
+  "to": "vincenzo-macri",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpen-vincenzo-macri"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "cousin--domenico-condello--pasquale-condello",
+  "category": "family",
+  "type": "cousin",
+  "from": "domenico-condello",
+  "to": "pasquale-condello",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-domenico-condello"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "parent--giuseppe-morabito--rocco-morabito-1960",
+  "category": "family",
+  "type": "parent",
+  "from": "giuseppe-morabito",
+  "to": "rocco-morabito-1960",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpen-rocco-morabito-1960"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "parent--giuseppe-nirta--francesco-nirta",
+  "category": "family",
+  "type": "parent",
+  "from": "giuseppe-nirta",
+  "to": "francesco-nirta",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-francesco-nirta"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "parent--francesco-barbaro--giuseppe-barbaro",
+  "category": "family",
+  "type": "parent",
+  "from": "francesco-barbaro",
+  "to": "giuseppe-barbaro",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpen-giuseppe-barbaro"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "spouse--pasquale-simonetti--assunta-maresca",
+  "category": "family",
+  "type": "spouse",
+  "from": "pasquale-simonetti",
+  "to": "assunta-maresca",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-assunta-maresca"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1955-07-16",
+   "approx": false
+  }
+ },
+ {
+  "id": "in-law--sebastiano-gianfranco-romeo--giuseppe-giorgi",
+  "category": "family",
+  "type": "in-law",
+  "from": "sebastiano-gianfranco-romeo",
+  "to": "giuseppe-giorgi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-giuseppe-giorgi"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Giorgi is Romeo's son-in-law."
  }
 ]
