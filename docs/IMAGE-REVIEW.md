@@ -45,3 +45,14 @@ Rejected: Calogero Bagarella (sole source is a 2025 "own work" upload; identity 
 ## Review 4 (2026-12-10): wave-1 figures
 
 Accepted: Cavataio (L'Ora 1963, PD-Italy), Impastato (1977, PD-Italy, Centro Impastato), Terranova (Camera dei deputati, CC BY-SA 4.0), La Torre (Camera dei deputati, PD-Italy), Giuliano (1940s, PD-Italy), Riccobono (before 1982, PD-Italy), Marino Mannoia (1986, in custody, PD-Italy), Santapaola (police photo, PD-Italy), Lo Piccolo (police photo, PD-Italy), Graviano (fair use), Giuffrè (fair use; 2025 "own work" upload not relied on). Mutolo: nothing found.
+
+## Review 5 (2026-12-10): wave-1 dossiers
+
+| Person | File | Rights | Reason |
+|---|---|---|---|
+| Calogero Vizzini | Calogero Vizzini in 1935.jpg | PD-Italy | 1935 police ID photo; pre-1976 Italian simple photograph |
+| Giuseppe Genco Russo | Giuseppe Genco Russo 1964.jpg | CC0 (Commons) | Dated 24 February 1964 |
+| Luigi Impastato | Peppino Impastato - child.jpg | PD-Italy | Family photo, about 1950 |
+| Salvo Lima | Salvo Lima 1968.jpg | PD-Italy | 1968; the uploader's CC licence is not relied on |
+| Leonardo Vitale, Libero Grassi, Piersanti Mattarella, Vito Ciancimino, Gaspare Spatuzza | (see media.json) | Fair use | Undated or post-1976 press photos |
+| Filippo Graviano | none | — | The only candidate was an unrelated stock image of a pistol |
