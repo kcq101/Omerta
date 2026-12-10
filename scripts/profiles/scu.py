@@ -2,6 +2,7 @@
 import sys; sys.path.insert(0, '/home/user/omerta/scripts/profiles')
 from _prof import *
 src('wp-scu', 'Sacra Corona Unita', 'Sacra_Corona_Unita')
+for sid, ti, pg in [('wp-nco','Nuova Camorra Organizzata','Nuova_Camorra_Organizzata'),('wp-bellocco',"Bellocco 'ndrina",'Bellocco_%27ndrina'),('wp-di-lauro-clan','Di Lauro clan','Di_Lauro_clan'),('wp-societa-foggiana','Società foggiana','Societ%C3%A0_foggiana')]: src(sid, ti, pg)
 U = 'wp-scu'
 def u(note): return ev(U, note=note)
 sections = [
@@ -20,6 +21,19 @@ S('money', 'How it makes money',
    u('Cites refs [12] (FBI), [13], [15] and [21] (Interpol testimony to the US House Judiciary Subcommittee, 13 December 2000). The wine and olive oil sentence and landing fees have no footnote.')),
  P("More recently Apulian clans have moved into online gambling and cybercrime. Operation Galassia in November 2018 found clans illegally inserted into online betting networks, with their own foreign-licensed bookmaker; more than a billion euros in assets were seized. Proceeds of online scams are reported to be laundered in Britain, Spain and Germany, where SCU money is believed to be invested in hotels and tourism.",
    u('Cites refs [3], [16] and [19] (la Repubblica, 14 November 2018).')),
+),
+S('godfathers', 'Calabrian godparents, Neapolitan rivals',
+ P("The SCU was born between two older mafias. {{raffaele-cutolo|Raffaele Cutolo}} had founded a Nuova Grande Camorra Pugliese in 1981 to extend his {{nco|NCO}} into Apulia, but the relationship was unstable and dissolved into a working link with the 'Ndrangheta. The 'Ndrangheta sponsored the new organisation: {{umberto-bellocco|Umberto Bellocco}} of the {{bellocco-ndrina|Bellocco}} clan of Rosarno helped set it up in the early 1980s to counter the Camorra, and at his urging {{giuseppe-rogoli|Giuseppe Rogoli}} took the 'Ndrangheta's codes, structure and initiation rites for the Apulians.",
+   ev('wp-nco', note='Cites refs [15], [17] of the NCO article.'),
+   ev('wp-bellocco', note='Cites refs [8]–[10] of the Bellocco article.')),
+ P("Even after the Camorra wars the Apulians stayed tied to Naples' drug markets: according to a pentito, the {{di-lauro-clan|Di Lauro clan}} of Secondigliano traded drugs with the Sacra Corona Unita.",
+   ev('wp-di-lauro-clan', note='Cites refs [8], [9] of the Di Lauro article.'), c='testimony'),
+),
+S('foggia', 'Foggia: the fifth mafia',
+ P("The clans of the province of Foggia are often lumped in with the SCU, but prosecutors treat them as a separate organisation, the Società foggiana, which one called a \"fifth mafia\". Its roots go back to 1979, when Cutolo met Apulian criminals at a hotel in Foggia and founded a Nuova Camorra Pugliese; after the 1989 murder of an SCU lieutenant in Foggia, Rocco Moretti became the head of the new group. Its strongest clans are the Trisciuoglio, Sinesi–Francavilla and Moretti–Pellegrino–Lanza; the Cerignola clan is known for armoured-van robberies and cocaine, and a Gargano group smuggles marijuana from the Balkans and has been linked to about 360 killings, 80 per cent of them unsolved.",
+   ev('wp-societa-foggiana', note='Cites refs [1], [4]–[6], [12] of the Società foggiana article.')),
+ P("In 2017 and 2018 the province saw about one murder a week, one robbery a day and an extortion attempt every 48 hours. In 2020 car bombs and arson hit people who refused to pay protection, and about 40 alleged members were arrested, accused of charging funeral homes 50 euros per coffin, using a bribed official to learn of deaths, and lending at more than 400 per cent a year. Roberto Saviano called it in 2013 \"the most ignored mafia group by the media\", yet \"very powerful and brutal\".",
+   ev('wp-societa-foggiana', note='Cites refs [1], [4], [10] of the Società foggiana article.')),
 ),
 S('decline', 'Rise and decline',
  P("The SCU reached the peak of its power in the mid-1990s, when smuggling across the Adriatic was at its height. As conditions in the Balkans normalised and the Italian police and judiciary pressed in, the trade shrank. In July 1999 Albanian police, with Italian help, arrested an SCU godfather in Durrës. After its leaders turned state's evidence and most members were arrested in the early 2000s, the SCU no longer existed as a single organisation, though clans bearing its traditions persist and splinter groups such as the Nuova Famiglia Salentina and the Rosa dei Venti fought it in Lecce.",
