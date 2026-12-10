@@ -2962,5 +2962,70 @@
   "commonsPage": "https://commons.wikimedia.org/wiki/File:Vincenzo_Caruso,_carabiniere.jpg",
   "focus": "50% 30%",
   "rights": "fair-use"
+ },
+ {
+  "id": "img-raffaele-ganci",
+  "person": "raffaele-ganci",
+  "url": "media/raffaele-ganci.jpg",
+  "source": "photo-raffaele-ganci",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "L'Unione Sarda English",
+  "caption": "Press photograph (undated)",
+  "commonsPage": "https://www.unionesarda.it/en/italy/the-boss-raffaele-ganci-died-a-man-from-riina-he-killed-the-general-dalla-chiesa-and-ninni-cassara-p3wpvjlm",
+  "focus": "50% 30%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-cosimo-di-lauro",
+  "person": "cosimo-di-lauro",
+  "url": "media/cosimo-di-lauro.jpg",
+  "source": "photo-cosimo-di-lauro",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "tg24.sky.it",
+  "caption": "Press photograph, in police custody (undated)",
+  "commonsPage": "https://tg24.sky.it/milano/2022/06/13/cosimo-di-lauro-morto",
+  "focus": "70% 35%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-giuseppe-madonia-1946",
+  "person": "giuseppe-madonia-1946",
+  "url": "media/giuseppe-madonia-1946.jpg",
+  "source": "photo-giuseppe-madonia-1946",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "lasicilia.it",
+  "caption": "Press photograph (undated)",
+  "commonsPage": "https://www.lasicilia.it/news/cronaca/1104822/caltanissetta-piddu-madonia-io-ero-furioso-per-le-stragi.html",
+  "focus": "50% 30%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-leonardo-messina",
+  "person": "leonardo-messina",
+  "url": "media/leonardo-messina.jpg",
+  "source": "photo-leonardo-messina",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "italyonthisday.com",
+  "caption": "Press photograph (undated)",
+  "commonsPage": "https://www.italyonthisday.com/2020/09/leonardo-messina-mafia-pentito.html",
+  "focus": "50% 30%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-salvatore-montalto",
+  "person": "salvatore-montalto",
+  "url": "media/salvatore-montalto.jpg",
+  "source": "photo-salvatore-montalto",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "LiveSicilia.it",
+  "caption": "Press photograph (undated)",
+  "commonsPage": "https://livesicilia.it/?p=124335",
+  "focus": "50% 30%",
+  "rights": "fair-use"
  }
 ]

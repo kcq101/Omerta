@@ -12577,7 +12577,7 @@
     "finding": "Life imprisonment (Ilardo murder), Corte d'Assise di Catania."
    }
   ],
-  "image": null,
+  "image": "img-giuseppe-madonia-1946",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -13538,7 +13538,7 @@
     ]
    }
   ],
-  "image": null,
+  "image": "img-leonardo-messina",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -16929,7 +16929,7 @@
     ]
    }
   ],
-  "image": null,
+  "image": "img-raffaele-ganci",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -18409,7 +18409,7 @@
     ]
    }
   ],
-  "image": null,
+  "image": "img-salvatore-montalto",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -21751,7 +21751,7 @@
   "id": "cosimo-di-lauro",
   "name": "Cosimo Di Lauro",
   "category": "mafia",
-  "image": null,
+  "image": "img-cosimo-di-lauro",
   "born": {
    "date": "1973-12-08",
    "place": "naples",
