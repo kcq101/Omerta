@@ -82,5 +82,168 @@
  "gaetano-costa-1916": {},
  "francesco-la-rocca-1938": {
   "id": "francesco-la-rocca"
+ },
+ "giuseppe-pulvirenti": {
+  "born": "1933-07-30",
+  "conflicts": [
+   "Wikidata gives a birth date of 1930; the Wikipedia article gives 30 July 1933. The article's date is used."
+  ]
+ },
+ "giuseppe-di-lavore": {
+  "born": "1955-11-07",
+  "died": "1982-06-16"
+ },
+ "giuseppe-rumore": {
+  "born": "1887",
+  "died": "1919-09-22",
+  "conflicts": [
+   "Wikidata gives birth year 1894; the Wikipedia article gives 1887. The article's date is used.",
+   "Wikidata gives date of death 20 September 1919; the Wikipedia article gives 22 September 1919. The article's date is used."
+  ]
+ },
+ "gregorio-agrigento": {
+  "born": "1935-02-08"
+ },
+ "luigi-ilardo": {
+  "born": "1951-03-13",
+  "died": "1996-05-10"
+ },
+ "luigi-impastato": {
+  "born": "1904-10-12",
+  "died": "1977-09-19",
+  "conflicts": [
+   "Wikidata gives birth and death dates of 6 October 1905 and 1 September 1977; the Wikipedia article gives 12 October 1904 and 19 September 1977. The article's date is used."
+  ]
+ },
+ "giuseppe-letizia": {
+  "born": "1935-11-04",
+  "conflicts": [
+   "Wikidata gives a birth date of 9 December 1935; the Wikipedia article gives 4 November 1935. The article's date is used."
+  ]
+ },
+ "giuseppe-guttadauro": {
+  "born": "1948-06-18",
+  "conflicts": [
+   "Wikidata gives a birth date of 18 August 1948; the Wikipedia article gives 18 June 1948. The article's date is used."
+  ]
+ },
+ "mauro-de-mauro": {
+  "diedNote": "Kidnapped on 16 September 1970; never found."
+ },
+ "graziella-campagna": {},
+ "melchiorre-allegra": {
+  "born": "1881-07-27",
+  "conflicts": [
+   "Wikidata gives a birth date of 21 July 1881; the Wikipedia article gives 27 July 1881. The article's date is used."
+  ]
+ },
+ "michelangelo-alfano": {
+  "born": "1940-11-09"
+ },
+ "paolo-ficalora": {
+  "born": "1933-08-20"
+ },
+ "pierantonio-sandri": {
+  "born": "1976-12-13",
+  "conflicts": [
+   "Wikidata gives a birth date of 13 December 1977; the Wikipedia article gives 13 December 1976. The article's date is used."
+  ]
+ },
+ "pietro-aglieri": {
+  "born": "1959-06-09",
+  "conflicts": [
+   "Wikidata gives a birth date of 6 June 1959; the Wikipedia article gives 9 June 1959. The article's date is used."
+  ]
+ },
+ "pietro-torretta": {
+  "born": "1912-11-14"
+ },
+ "pietro-vernengo": {
+  "died": "2023-04-26"
+ },
+ "procopio-di-maggio": {
+  "born": "1916-01-06",
+  "died": "2016-06-02"
+ },
+ "rosario-pio-cattafi": {
+  "born": "1952-01-06"
+ },
+ "rosario-spatola-1940": {
+  "born": "1938-09-01",
+  "conflicts": [
+   "Wikidata gives a birth year of 1940; the Wikipedia article gives 1 September 1938. The article's date is used."
+  ]
+ },
+ "salvatore-biondo": {
+  "born": "1956",
+  "conflicts": [
+   "Wikidata gives a birth date of 28 February 1955; the Wikipedia article gives 1956. The article's date is used."
+  ]
+ },
+ "salvatore-cappello": {},
+ "pasquale-nuccio": {
+  "born": "1916-07-24",
+  "died": "1963-06-30",
+  "bornPlace": "palermo",
+  "diedPlace": "ciaculli"
+ },
+ "rosario-naimo": {
+  "bornPlace": "palermo"
+ },
+ "salvatore-minore": {
+  "born": "1927-11-16",
+  "died": "1982-11-20",
+  "bornText": "Born in San Vito lo Capo.",
+  "conflicts": [
+   "Wikidata gives birth 1923 in Castellammare del Golfo; the Wikipedia article gives 16 November 1927 in San Vito lo Capo. The article's version is used."
+  ]
+ },
+ "salvatore-scaglione": {
+  "noDied": true
+ },
+ "santo-sfameni": {
+  "born": "1928-08-01",
+  "died": "2012-01-22"
+ },
+ "silvio-corrao": {
+  "diedPlace": "ciaculli",
+  "conflicts": [
+   "The Wikipedia article gives his birth year as 1917 or 1918."
+  ]
+ },
+ "stefano-calzetta": {
+  "died": "1992-02-15",
+  "conflicts": [
+   "Wikidata gives a date of death of 24 February 1992; the Wikipedia article gives 15 February 1992. The article's version is used."
+  ]
+ },
+ "stefano-pompeo": {
+  "died": "1999-04-21",
+  "conflicts": [
+   "Wikidata gives a date of death of 22 April 1999; the Wikipedia article gives 21 April 1999. The article's version is used."
+  ]
+ },
+ "vito-cascio-ferro": {
+  "died": "1943-09-20",
+  "diedNote": "Died in Pozzuoli.",
+  "conflicts": [
+   "Wikidata gives a death year of 1942 in Palermo; the Wikipedia article gives 20 September 1943 in Pozzuoli. The article's version is used."
+  ],
+  "diedPlace": null
+ },
+ "vincenzo-virga": {
+  "bornText": "Born in Erice.",
+  "conflicts": [
+   "Wikidata gives birthplace Trapani; the Wikipedia article gives Erice. The article's version is used."
+  ]
+ },
+ "vito-lipari": {
+  "bornText": "Born in Gibellina.",
+  "conflicts": [
+   "Wikidata gives birthplace Castelvetrano; the Wikipedia article gives Gibellina. The article's version is used."
+  ]
+ },
+ "umberto-di-fazio": {
+  "born": "1962-11-02"
  }
 }

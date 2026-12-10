@@ -9830,5 +9830,6618 @@
   "conflicts": [
    "Wikidata gives 8 September 1978 as date of death; the Italian Wikipedia article gives 13 September 1978. The article's date is used."
   ]
+ },
+ {
+  "id": "giuseppe-di-cristina",
+  "name": "Giuseppe Di Cristina",
+  "category": "mafia",
+  "role": "Riesi boss (\"la tigre\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Riesi mafioso nicknamed \"the tiger\", born into a family of long Mafia tradition; son of Francesco Di Cristina. Killed in Palermo in May 1978.",
+  "born": {
+   "date": "1923-04-22",
+   "place": "riesi",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-di-cristina"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q371257"
+    }
+   ]
+  },
+  "died": {
+   "date": "1978-05-30",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-di-cristina"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q371257"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q371257"
+ },
+ {
+  "id": "giuseppe-di-lavore",
+  "name": "Giuseppe Di Lavore",
+  "category": "victim",
+  "role": "Prison-van driver",
+  "orgs": [],
+  "summary": "Driver of a prisoner-transport van killed in a Mafia attack in Palermo in June 1982; posthumous Gold Medal for Civil Valour.",
+  "born": {
+   "date": "1955-11-07",
+   "place": "enna",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-di-lavore"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q126362036"
+    }
+   ]
+  },
+  "died": {
+   "date": "1982-06-16",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-di-lavore"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q126362036"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q126362036"
+ },
+ {
+  "id": "giuseppe-falsone",
+  "name": "Giuseppe Falsone",
+  "category": "mafia",
+  "role": "Agrigento boss",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Considered one of the heads of Cosa Nostra in the province of Agrigento; listed among Italy's thirty most dangerous fugitives.",
+  "born": {
+   "date": "1970-08-28",
+   "place": "campobello-di-licata",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-falsone"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q568079"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q568079"
+ },
+ {
+  "id": "giuseppe-farinella",
+  "name": "Giuseppe Farinella",
+  "category": "mafia",
+  "role": "Madonie mafioso (\"Don Peppino\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Cosa Nostra mafioso from San Mauro Castelverde; died in Parma in September 2017.",
+  "born": {
+   "date": "1925-12-24",
+   "place": "san-mauro-castelverde",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-farinella"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q5565406"
+    }
+   ]
+  },
+  "died": {
+   "date": "2017-09-05",
+   "place": "parma",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-farinella"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q5565406"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q5565406"
+ },
+ {
+  "id": "giuseppe-fava",
+  "name": "Giuseppe Fava",
+  "category": "victim",
+  "role": "Writer and journalist, Catania",
+  "orgs": [],
+  "summary": "Writer, journalist and playwright known as \"Pippo\", killed in Catania in January 1984. Wikipedia lists him among victims of Cosa Nostra.",
+  "born": {
+   "date": "1925-09-15",
+   "place": "palazzolo-acreide",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-fava"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1396100"
+    }
+   ]
+  },
+  "died": {
+   "date": "1984-01-05",
+   "place": "catania",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-fava"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1396100"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q1396100"
+ },
+ {
+  "id": "giuseppe-genco-russo",
+  "name": "Giuseppe Genco Russo",
+  "category": "mafia",
+  "role": "Mussomeli boss and politician",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Mafioso and politician from Mussomeli, linked to Cosa Nostra.",
+  "born": {
+   "date": "1893-01-26",
+   "place": "mussomeli",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-genco-russo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1131317"
+    }
+   ]
+  },
+  "died": {
+   "date": "1976-03-18",
+   "place": "mussomeli",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-genco-russo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1131317"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q1131317"
+ },
+ {
+  "id": "giuseppe-giacomo-gambino",
+  "name": "Giuseppe Giacomo Gambino",
+  "category": "mafia",
+  "role": "Palermo mafioso (\"'u tignusu\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Cosa Nostra member who rose through his friendship with Luciano Leggio and then Salvatore Riina; died in Milan in 1996.",
+  "born": {
+   "date": "1941-05-21",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-giacomo-gambino"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3770674"
+    }
+   ]
+  },
+  "died": {
+   "date": "1996-11-30",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-giacomo-gambino"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3770674"
+    }
+   ],
+   "circumstances": "Died in Milano."
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3770674"
+ },
+ {
+  "id": "giuseppe-gullotti",
+  "name": "Giuseppe Gullotti",
+  "category": "mafia",
+  "role": "Boss of Barcellona Pozzo di Gotto",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Considered the Mafia boss of Barcellona Pozzo di Gotto and close to Nitto Santapaola, Pietro Rampulla and Giuseppe Farinella.",
+  "born": {
+   "date": "1960-10-10",
+   "place": "barcellona-pozzo-di-gotto",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-gullotti"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q138501221"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q138501221"
+ },
+ {
+  "id": "giuseppe-guttadauro",
+  "name": "Giuseppe Guttadauro",
+  "category": "mafia",
+  "role": "Surgeon; Roccella family",
+  "orgs": [
+   "cosa-nostra",
+   "brancaccio-family"
+  ],
+  "summary": "Surgeon and member of the Roccella family, within the Brancaccio-Ciaculli mandamento of Palermo.",
+  "born": {
+   "date": "1948-06-18",
+   "place": "bagheria",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-guttadauro"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3770742"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3770742",
+  "conflicts": [
+   "Wikidata gives a birth date of 18 August 1948; the Wikipedia article gives 18 June 1948. The article's date is used."
+  ]
+ },
+ {
+  "id": "giuseppe-insalaco",
+  "name": "Giuseppe Insalaco",
+  "category": "victim",
+  "role": "Former mayor of Palermo",
+  "orgs": [],
+  "summary": "Politician who briefly served as mayor of Palermo; killed in January 1988, a victim of the Mafia.",
+  "born": {
+   "date": "1941-10-12",
+   "place": "san-giuseppe-jato",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-insalaco"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1528386"
+    }
+   ]
+  },
+  "died": {
+   "date": "1988-01-12",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-insalaco"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1528386"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q1528386"
+ },
+ {
+  "id": "giuseppe-la-franca",
+  "name": "Giuseppe La Franca",
+  "category": "victim",
+  "role": "Lawyer, Banco di Sicilia official",
+  "orgs": [],
+  "summary": "Lawyer and Banco di Sicilia official who died at Monreale in January 1997. Wikipedia lists him among victims of Cosa Nostra.",
+  "born": {
+   "date": "1926-01-09",
+   "place": "partinico",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-la-franca"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3770763"
+    }
+   ]
+  },
+  "died": {
+   "date": "1997-01-04",
+   "place": "monreale",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-la-franca"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3770763"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3770763"
+ },
+ {
+  "id": "giuseppe-letizia",
+  "name": "Giuseppe Letizia",
+  "category": "victim",
+  "role": "Shepherd boy, Corleone",
+  "orgs": [],
+  "summary": "Young shepherd from Corleone, a victim of the Mafia, who died in March 1948.",
+  "born": {
+   "date": "1935-11-04",
+   "place": "corleone",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-letizia"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q2265916"
+    }
+   ]
+  },
+  "died": {
+   "date": "1948-03-11",
+   "place": "corleone",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-letizia"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q2265916"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q2265916",
+  "conflicts": [
+   "Wikidata gives a birth date of 9 December 1935; the Wikipedia article gives 4 November 1935. The article's date is used."
+  ]
+ },
+ {
+  "id": "giuseppe-lucchese",
+  "name": "Giuseppe Lucchese",
+  "category": "mafia",
+  "role": "Palermo mafioso (\"Lucchiseddu\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Palermo mafioso.",
+  "born": {
+   "date": "1958-09-02",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-lucchese"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q373363"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q373363"
+ },
+ {
+  "id": "giuseppe-madonia-1946",
+  "name": "Giuseppe Madonia",
+  "category": "mafia",
+  "role": "Caltanissetta boss (\"Piddu\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Considered one of Cosa Nostra's most powerful and violent bosses.",
+  "born": {
+   "date": "1946-12-18",
+   "place": "vallelunga-pratameno",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-madonia-1946"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q106610674"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q106610674"
+ },
+ {
+  "id": "giuseppe-madonia-1954",
+  "name": "Giuseppe Madonia",
+  "category": "mafia",
+  "role": "Resuttana mafioso",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Member of the Resuttana family; second son of boss Francesco Madonia.",
+  "born": {
+   "date": "1954-04-25",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-madonia-1954"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q108532354"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q108532354"
+ },
+ {
+  "id": "giuseppe-mangion",
+  "name": "Giuseppe Mangion",
+  "category": "mafia",
+  "role": "Catania mafioso",
+  "orgs": [
+   "cosa-nostra",
+   "catania-family"
+  ],
+  "summary": "Senior member of the Catania Mafia family.",
+  "born": {
+   "date": "1959",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpen-giuseppe-mangion"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q134506458"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q134506458"
+ },
+ {
+  "id": "giuseppe-marchese",
+  "name": "Giuseppe Marchese",
+  "category": "cooperator",
+  "role": "Corleonesi mafioso turned state witness",
+  "orgs": [
+   "cosa-nostra",
+   "corleonesi"
+  ],
+  "summary": "The first mafioso of the Corleonesi wing to become a collaborator of justice.",
+  "born": {
+   "date": "1963-12-12",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-marchese"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q633748"
+    }
+   ]
+  },
+  "died": {
+   "date": null,
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-marchese"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q633748"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q633748"
+ },
+ {
+  "id": "giuseppe-montalto",
+  "name": "Giuseppe Montalto",
+  "category": "law-enforcement",
+  "role": "Prison officer, Trapani",
+  "orgs": [],
+  "summary": "Prison officer killed by Cosa Nostra in Trapani in December 1995.",
+  "born": {
+   "date": "1965-05-14",
+   "place": "trapani",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-montalto"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3771034"
+    }
+   ]
+  },
+  "died": {
+   "date": "1995-12-23",
+   "place": "palma",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-montalto"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3771034"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3771034"
+ },
+ {
+  "id": "giuseppe-monticciolo",
+  "name": "Giuseppe Monticciolo",
+  "category": "cooperator",
+  "role": "San Giuseppe Jato mafioso turned state witness",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Mafioso known as \"u Tedesco\" who became a collaborator of justice.",
+  "born": {
+   "date": "1969-06-23",
+   "place": "san-giuseppe-jato",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-monticciolo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16560922"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q16560922"
+ },
+ {
+  "id": "giuseppe-pulvirenti",
+  "name": "Giuseppe Pulvirenti",
+  "category": "cooperator",
+  "role": "Catania mafioso (\"u' Malpassotu\")",
+  "orgs": [
+   "cosa-nostra",
+   "catania-family"
+  ],
+  "summary": "Catania-family mafioso from Belpasso who became a collaborator of justice.",
+  "born": {
+   "date": "1933-07-30",
+   "place": "belpasso",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-pulvirenti"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q134383869"
+    }
+   ]
+  },
+  "died": {
+   "date": "2009-02-02",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-pulvirenti"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q134383869"
+    }
+   ],
+   "circumstances": "Died in Cerveteri."
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q134383869",
+  "conflicts": [
+   "Wikidata gives a birth date of 1930; the Wikipedia article gives 30 July 1933. The article's date is used."
+  ]
+ },
+ {
+  "id": "giuseppe-rumore",
+  "name": "Giuseppe Rumore",
+  "category": "victim",
+  "role": "Trade unionist, Prizzi",
+  "orgs": [],
+  "summary": "Trade unionist and Socialist Party secretary in Prizzi, a victim of the Mafia in September 1919.",
+  "born": {
+   "date": "1887",
+   "place": "prizzi",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-rumore"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q7001061"
+    }
+   ]
+  },
+  "died": {
+   "date": "1919-09-22",
+   "place": "prizzi",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-rumore"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q7001061"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q7001061",
+  "conflicts": [
+   "Wikidata gives birth year 1894; the Wikipedia article gives 1887. The article's date is used.",
+   "Wikidata gives date of death 20 September 1919; the Wikipedia article gives 22 September 1919. The article's date is used."
+  ]
+ },
+ {
+  "id": "giuseppe-russo",
+  "name": "Giuseppe Russo",
+  "category": "law-enforcement",
+  "role": "Carabinieri officer",
+  "orgs": [],
+  "summary": "Carabinieri officer killed by Cosa Nostra at Ficuzza in August 1977; posthumous Gold Medal for Civil Valour.",
+  "born": {
+   "date": "1928-01-06",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-russo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3771370"
+    }
+   ],
+   "circumstances": "Born in Cosenza."
+  },
+  "died": {
+   "date": "1977-08-20",
+   "place": "ficuzza",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-russo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3771370"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3771370"
+ },
+ {
+  "id": "giuseppe-salvo",
+  "name": "Giuseppe Salvo",
+  "category": "mafia",
+  "role": "Catania boss (\"Pippo 'u carruzzeri\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Considered one of the most important Catania mafiosi and co-founder of several Catania clans; died in Opera prison in September 2025.",
+  "born": {
+   "date": "1949-03-18",
+   "place": "catania",
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-salvo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16561028"
+    }
+   ]
+  },
+  "died": {
+   "date": "2025-09-08",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-giuseppe-salvo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16561028"
+    }
+   ],
+   "circumstances": "Died in Opera."
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q16561028"
+ },
+ {
+  "id": "giusy-vitale",
+  "name": "Giusy Vitale",
+  "category": "mafia",
+  "role": "Partinico clan leader",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Sister of the Vitale brothers of Partinico; she took command of the clan while her brothers were in prison or fugitives.",
+  "born": {
+   "date": "1972",
+   "place": "partinico",
+   "evidence": [
+    {
+     "source": "wpen-giusy-vitale"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q5565563"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q5565563"
+ },
+ {
+  "id": "graziella-campagna",
+  "name": "Graziella Campagna",
+  "category": "victim",
+  "role": "Murder victim, Villafranca Tirrena",
+  "orgs": [],
+  "summary": "Young woman murdered by the Mafia at Villafranca Tirrena in December 1985.",
+  "born": {
+   "date": "1968-07-03",
+   "place": "saponara",
+   "evidence": [
+    {
+     "source": "wpit-graziella-campagna"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3776070"
+    }
+   ]
+  },
+  "died": {
+   "date": "1985-12-12",
+   "place": "villafranca-tirrena",
+   "evidence": [
+    {
+     "source": "wpit-graziella-campagna"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3776070"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3776070"
+ },
+ {
+  "id": "gregorio-agrigento",
+  "name": "Gregorio Agrigento",
+  "category": "mafia",
+  "role": "Boss in San Giuseppe Jato",
+  "orgs": [
+   "cosa-nostra",
+   "san-giuseppe-jato"
+  ],
+  "summary": "Boss of the San Giuseppe Jato group; died at Partinico in October 2020.",
+  "born": {
+   "date": "1935-02-08",
+   "place": "san-cipirello",
+   "evidence": [
+    {
+     "source": "wpit-gregorio-agrigento"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q105945304"
+    }
+   ]
+  },
+  "died": {
+   "date": "2020-10-01",
+   "place": "partinico",
+   "evidence": [
+    {
+     "source": "wpit-gregorio-agrigento"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q105945304"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q105945304"
+ },
+ {
+  "id": "ignazio-aloisi",
+  "name": "Ignazio Aloisi",
+  "category": "victim",
+  "role": "Security guard, Messina",
+  "orgs": [],
+  "summary": "Security guard murdered in a Mafia-style killing in Messina in January 1991.",
+  "born": {
+   "date": "1946-02-02",
+   "place": "messina",
+   "evidence": [
+    {
+     "source": "wpit-ignazio-aloisi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q105152795"
+    }
+   ]
+  },
+  "died": {
+   "date": "1991-01-27",
+   "place": "messina",
+   "evidence": [
+    {
+     "source": "wpit-ignazio-aloisi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q105152795"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q105152795"
+ },
+ {
+  "id": "ignazio-lo-presti",
+  "name": "Ignazio Lo Presti",
+  "category": "victim",
+  "role": "Engineer and builder",
+  "orgs": [],
+  "summary": "Engineer and building contractor who died in Palermo in July 1982. Wikipedia lists him among victims of Cosa Nostra.",
+  "born": {
+   "date": "1944-03-12",
+   "place": "alcamo",
+   "evidence": [
+    {
+     "source": "wpit-ignazio-lo-presti"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q141108267"
+    }
+   ]
+  },
+  "died": {
+   "date": "1982-07-28",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-ignazio-lo-presti"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q141108267"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q141108267"
+ },
+ {
+  "id": "ignazio-mineo",
+  "name": "Ignazio Mineo",
+  "category": "victim",
+  "role": "Politician, Bagheria",
+  "orgs": [],
+  "summary": "Bagheria politician who died in September 1984. Wikipedia lists him among victims of Cosa Nostra.",
+  "born": {
+   "date": "1924-06-01",
+   "place": "bagheria",
+   "evidence": [
+    {
+     "source": "wpit-ignazio-mineo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q18812144"
+    }
+   ]
+  },
+  "died": {
+   "date": "1984-09-18",
+   "place": "bagheria",
+   "evidence": [
+    {
+     "source": "wpit-ignazio-mineo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q18812144"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q18812144"
+ },
+ {
+  "id": "joe-petrosino",
+  "name": "Joe Petrosino",
+  "category": "law-enforcement",
+  "role": "Police officer, New York",
+  "orgs": [],
+  "summary": "Italian-American police officer and pioneer of the fight against organized crime; killed in Palermo in March 1909.",
+  "born": {
+   "date": "1860-08-30",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-joe-petrosino"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1361956"
+    }
+   ],
+   "circumstances": "Born in Padula."
+  },
+  "died": {
+   "date": "1909-03-12",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-joe-petrosino"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1361956"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q1361956"
+ },
+ {
+  "id": "lenin-mancuso",
+  "name": "Lenin Mancuso",
+  "category": "law-enforcement",
+  "role": "Police officer",
+  "orgs": [],
+  "summary": "Police officer killed in Palermo in September 1979. Wikipedia lists him among victims of Cosa Nostra.",
+  "born": {
+   "date": "1922-11-06",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-lenin-mancuso"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3830174"
+    }
+   ],
+   "circumstances": "Born in Rota Greca."
+  },
+  "died": {
+   "date": "1979-09-25",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-lenin-mancuso"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3830174"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3830174"
+ },
+ {
+  "id": "leonardo-messina",
+  "name": "Leonardo Messina",
+  "category": "cooperator",
+  "role": "San Cataldo mafioso turned state witness",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "San Cataldo mafioso whose cooperation with prosecutor Paolo Borsellino contributed to the arrest of 200 mafiosi.",
+  "born": {
+   "date": "1955-09-22",
+   "place": "san-cataldo",
+   "evidence": [
+    {
+     "source": "wpit-leonardo-messina"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3830407"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3830407"
+ },
+ {
+  "id": "leonardo-vitale",
+  "name": "Leonardo Vitale",
+  "category": "cooperator",
+  "role": "The first post-war pentito",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Considered the first collaborator of justice after Melchiorre Allegra; killed in Palermo in December 1984.",
+  "born": {
+   "date": "1941-06-27",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-leonardo-vitale"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1083607"
+    }
+   ]
+  },
+  "died": {
+   "date": "1984-12-02",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-leonardo-vitale"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1083607"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q1083607"
+ },
+ {
+  "id": "libero-grassi",
+  "name": "Libero Grassi",
+  "category": "victim",
+  "role": "Businessman who refused the pizzo",
+  "orgs": [],
+  "summary": "Businessman killed by Cosa Nostra in August 1991 after refusing to pay protection money; a symbol of the fight against crime.",
+  "born": {
+   "date": "1924-07-19",
+   "place": "catania",
+   "evidence": [
+    {
+     "source": "wpit-libero-grassi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q371570"
+    }
+   ]
+  },
+  "died": {
+   "date": "1991-08-29",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-libero-grassi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q371570"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q371570"
+ },
+ {
+  "id": "lorenzo-panepinto",
+  "name": "Lorenzo Panepinto",
+  "category": "victim",
+  "role": "Socialist leader, Santo Stefano Quisquina",
+  "orgs": [],
+  "summary": "Founder of the Sicilian Fascio of Santo Stefano Quisquina; killed there in May 1911. Wikipedia lists him among victims of the Mafia.",
+  "born": {
+   "date": "1865-01-04",
+   "place": "santo-stefano-quisquina",
+   "evidence": [
+    {
+     "source": "wpit-lorenzo-panepinto"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3837034"
+    }
+   ]
+  },
+  "died": {
+   "date": "1911-05-16",
+   "place": "santo-stefano-quisquina",
+   "evidence": [
+    {
+     "source": "wpit-lorenzo-panepinto"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3837034"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3837034"
+ },
+ {
+  "id": "luciano-nicoletti",
+  "name": "Luciano Nicoletti",
+  "category": "victim",
+  "role": "Peasant leader, Corleone",
+  "orgs": [],
+  "summary": "Socialist peasant activist of the Sicilian Fasci; died in Corleone in October 1905. Wikipedia lists him among victims of the Mafia.",
+  "born": {
+   "date": "1851",
+   "place": "prizzi",
+   "evidence": [
+    {
+     "source": "wpit-luciano-nicoletti"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3838668"
+    }
+   ]
+  },
+  "died": {
+   "date": "1905-10-14",
+   "place": "corleone",
+   "evidence": [
+    {
+     "source": "wpit-luciano-nicoletti"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3838668"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3838668"
+ },
+ {
+  "id": "luigi-bodenza",
+  "name": "Luigi Bodenza",
+  "category": "law-enforcement",
+  "role": "Police officer",
+  "orgs": [],
+  "summary": "Officer killed at Gravina di Catania in March 1994, a victim of the Mafia; posthumous Gold Medal for Civil Valour.",
+  "born": {
+   "date": "1944-09-26",
+   "place": "enna",
+   "evidence": [
+    {
+     "source": "wpit-luigi-bodenza"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q17279889"
+    }
+   ]
+  },
+  "died": {
+   "date": "1994-03-25",
+   "place": "catania",
+   "evidence": [
+    {
+     "source": "wpit-luigi-bodenza"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q17279889"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q17279889"
+ },
+ {
+  "id": "luigi-di-barca",
+  "name": "Luigi Di Barca",
+  "category": "law-enforcement",
+  "role": "Carabiniere",
+  "orgs": [],
+  "summary": "Carabiniere killed in the Circonvallazione massacre in Palermo in June 1982.",
+  "born": {
+   "date": "1957-04-10",
+   "place": "valguarnera-caropepe",
+   "evidence": [
+    {
+     "source": "wpit-luigi-di-barca"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q23309361"
+    }
+   ]
+  },
+  "died": {
+   "date": "1982-06-16",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-luigi-di-barca"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q23309361"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q23309361"
+ },
+ {
+  "id": "luigi-ilardo",
+  "name": "Luigi Ilardo",
+  "category": "mafia",
+  "role": "Catania mafioso and informant",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Cosa Nostra member killed in Catania in May 1996 for passing information to law enforcement before he could formally become a collaborator.",
+  "born": {
+   "date": "1951-03-13",
+   "place": "catania",
+   "evidence": [
+    {
+     "source": "wpit-luigi-ilardo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q125703087"
+    }
+   ]
+  },
+  "died": {
+   "date": "1996-05-10",
+   "place": "catania",
+   "evidence": [
+    {
+     "source": "wpit-luigi-ilardo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q125703087"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q125703087"
+ },
+ {
+  "id": "luigi-impastato",
+  "name": "Luigi Impastato",
+  "category": "mafia",
+  "role": "Cinisi mafioso; Peppino's father",
+  "orgs": [
+   "cosa-nostra",
+   "cinisi"
+  ],
+  "summary": "Cinisi mafioso, father of anti-Mafia activist Peppino Impastato and friend of boss Gaetano Badalamenti.",
+  "born": {
+   "date": "1904-10-12",
+   "place": "cinisi",
+   "evidence": [
+    {
+     "source": "wpit-luigi-impastato"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3839753"
+    }
+   ]
+  },
+  "died": {
+   "date": "1977-09-19",
+   "place": "cinisi",
+   "evidence": [
+    {
+     "source": "wpit-luigi-impastato"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3839753"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3839753",
+  "conflicts": [
+   "Wikidata gives birth and death dates of 6 October 1905 and 1 September 1977; the Wikipedia article gives 12 October 1904 and 19 September 1977. The article's date is used."
+  ]
+ },
+ {
+  "id": "luigi-putrone",
+  "name": "Luigi Putrone",
+  "category": "mafia",
+  "role": "Porto Empedocle boss",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Former mafioso considered head of a powerful clan based in Porto Empedocle.",
+  "born": {
+   "date": "1960-09-08",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpen-luigi-putrone"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q6700114"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q6700114"
+ },
+ {
+  "id": "luigi-sparacio",
+  "name": "Luigi Sparacio",
+  "category": "cooperator",
+  "role": "Messina boss turned state witness",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Considered the most influential Messina mafioso from the late 1980s through the 1990s; later a collaborator of justice.",
+  "born": {
+   "date": "1961-02-13",
+   "place": "messina",
+   "evidence": [
+    {
+     "source": "wpit-luigi-sparacio"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q134390625"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q134390625"
+ },
+ {
+  "id": "mariano-agate",
+  "name": "Mariano Agate",
+  "category": "mafia",
+  "role": "Mazara del Vallo boss",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Leading Cosa Nostra figure from Mazara del Vallo.",
+  "born": {
+   "date": "1939-05-19",
+   "place": "mazara-del-vallo",
+   "evidence": [
+    {
+     "source": "wpit-mariano-agate"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q363880"
+    }
+   ]
+  },
+  "died": {
+   "date": "2013-04-03",
+   "place": "mazara-del-vallo",
+   "evidence": [
+    {
+     "source": "wpit-mariano-agate"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q363880"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q363880"
+ },
+ {
+  "id": "mariano-asaro",
+  "name": "Mariano Asaro",
+  "category": "mafia",
+  "role": "Castellammare mafioso (\"l'americano\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "On the list of Italy's thirty most dangerous fugitives until his arrest in April 1997.",
+  "born": {
+   "date": "1950-05-11",
+   "place": "castellammare-del-golfo",
+   "evidence": [
+    {
+     "source": "wpit-mariano-asaro"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3847747"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3847747"
+ },
+ {
+  "id": "mariano-tullio-troia",
+  "name": "Mariano Tullio Troia",
+  "category": "mafia",
+  "role": "Palermo mafioso",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Cosa Nostra mafioso on the list of Italy's thirty most dangerous fugitives from 1992 until his arrest in Palermo in September 1998.",
+  "born": {
+   "date": "1933-09-03",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-mariano-tullio-troia"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q6762410"
+    }
+   ]
+  },
+  "died": {
+   "date": "2010-03-27",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-mariano-tullio-troia"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q6762410"
+    }
+   ],
+   "circumstances": "Died in Viterbo."
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q6762410"
+ },
+ {
+  "id": "mario-francese",
+  "name": "Mario Francese",
+  "category": "victim",
+  "role": "Journalist, Palermo",
+  "orgs": [],
+  "summary": "Journalist killed in Palermo in January 1979, a victim of the Mafia.",
+  "born": {
+   "date": "1925-02-06",
+   "place": "siracusa",
+   "evidence": [
+    {
+     "source": "wpit-mario-francese"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3848597"
+    }
+   ]
+  },
+  "died": {
+   "date": "1979-01-26",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-mario-francese"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3848597"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3848597"
+ },
+ {
+  "id": "mario-malausa",
+  "name": "Mario Malausa",
+  "category": "law-enforcement",
+  "role": "Carabinieri officer",
+  "orgs": [],
+  "summary": "Carabiniere killed by Cosa Nostra in Palermo in June 1963.",
+  "born": {
+   "date": "1938-01-27",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-mario-malausa"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q42759550"
+    }
+   ],
+   "circumstances": "Born in Tripoli."
+  },
+  "died": {
+   "date": "1963-06-30",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-mario-malausa"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q42759550"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q42759550"
+ },
+ {
+  "id": "mario-marchese",
+  "name": "Mario Marchese",
+  "category": "cooperator",
+  "role": "Messina mafioso turned state witness",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Messina mafioso who became a collaborator of justice.",
+  "born": {
+   "date": "1950-11-08",
+   "place": "messina",
+   "evidence": [
+    {
+     "source": "wpit-mario-marchese"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q136937124"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q136937124"
+ },
+ {
+  "id": "mario-prestifilippo",
+  "name": "Mario Prestifilippo",
+  "category": "mafia",
+  "role": "Palermo mafioso",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Cosa Nostra member killed at Bagheria in September 1987.",
+  "born": {
+   "date": "1958-12-07",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-mario-prestifilippo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3849005"
+    }
+   ]
+  },
+  "died": {
+   "date": "1987-09-29",
+   "place": "bagheria",
+   "evidence": [
+    {
+     "source": "wpit-mario-prestifilippo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3849005"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3849005"
+ },
+ {
+  "id": "mario-trapassi",
+  "name": "Mario Trapassi",
+  "category": "law-enforcement",
+  "role": "Carabiniere",
+  "orgs": [],
+  "summary": "Carabiniere murdered by the Mafia in Palermo in July 1983.",
+  "born": {
+   "date": "1950-12-08",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-mario-trapassi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3849170"
+    }
+   ]
+  },
+  "died": {
+   "date": "1983-07-29",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-mario-trapassi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3849170"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3849170"
+ },
+ {
+  "id": "maurizio-di-gati",
+  "name": "Maurizio Di Gati",
+  "category": "cooperator",
+  "role": "Agrigento boss turned state witness",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Considered the head of Cosa Nostra in Agrigento province until his arrest in November 2006; later a collaborator of justice.",
+  "born": {
+   "date": "1966-10-07",
+   "place": "racalmuto",
+   "evidence": [
+    {
+     "source": "wpit-maurizio-di-gati"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3852580"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3852580"
+ },
+ {
+  "id": "maurizio-zuccaro",
+  "name": "Maurizio Zuccaro",
+  "category": "mafia",
+  "role": "Catania mafioso",
+  "orgs": [
+   "cosa-nostra",
+   "catania-family"
+  ],
+  "summary": "Figure within the Catania Mafia family.",
+  "born": {
+   "date": "1961",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpen-maurizio-zuccaro"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q134617164"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q134617164"
+ },
+ {
+  "id": "mauro-de-mauro",
+  "name": "Mauro De Mauro",
+  "category": "victim",
+  "role": "Journalist, Palermo",
+  "orgs": [],
+  "summary": "Journalist kidnapped by Cosa Nostra in Palermo in September 1970 and never found.",
+  "born": {
+   "date": "1921-09-06",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-mauro-de-mauro"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1772252"
+    }
+   ],
+   "circumstances": "Born in Foggia."
+  },
+  "died": {
+   "date": "1970-09-16",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-mauro-de-mauro"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1772252"
+    }
+   ],
+   "circumstances": "Kidnapped on 16 September 1970; never found."
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q1772252"
+ },
+ {
+  "id": "mauro-rostagno",
+  "name": "Mauro Rostagno",
+  "category": "victim",
+  "role": "Sociologist and journalist",
+  "orgs": [],
+  "summary": "Sociologist, journalist and activist, co-founder of Lotta Continua and of the Saman community; killed at Valderice in September 1988. Wikipedia lists him among victims of Cosa Nostra.",
+  "born": {
+   "date": "1942-03-06",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-mauro-rostagno"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3852922"
+    }
+   ],
+   "circumstances": "Born in Torino."
+  },
+  "died": {
+   "date": "1988-09-26",
+   "place": "valderice",
+   "evidence": [
+    {
+     "source": "wpit-mauro-rostagno"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3852922"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3852922"
+ },
+ {
+  "id": "melchiorre-allegra",
+  "name": "Melchiorre Allegra",
+  "category": "cooperator",
+  "role": "Physician; early Mafia informant",
+  "orgs": [
+   "cosa-nostra",
+   "castelvetrano"
+  ],
+  "summary": "Physician and mafioso who in 1937 gave the first systematic insider description of the organization's structure.",
+  "born": {
+   "date": "1881-07-27",
+   "place": "gibellina",
+   "evidence": [
+    {
+     "source": "wpit-melchiorre-allegra"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3854165"
+    }
+   ]
+  },
+  "died": {
+   "date": "1951-05-18",
+   "place": "castelvetrano",
+   "evidence": [
+    {
+     "source": "wpit-melchiorre-allegra"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3854165"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3854165",
+  "conflicts": [
+   "Wikidata gives a birth date of 21 July 1881; the Wikipedia article gives 27 July 1881. The article's date is used."
+  ]
+ },
+ {
+  "id": "michelangelo-alfano",
+  "name": "Michelangelo Alfano",
+  "category": "mafia",
+  "role": "Bagheria businessman and mafioso",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Businessman and Cosa Nostra member; died in Messina in November 2005.",
+  "born": {
+   "date": "1940-11-09",
+   "place": "bagheria",
+   "evidence": [
+    {
+     "source": "wpit-michelangelo-alfano"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3856425"
+    }
+   ]
+  },
+  "died": {
+   "date": "2005-11-17",
+   "place": "messina",
+   "evidence": [
+    {
+     "source": "wpit-michelangelo-alfano"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3856425"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3856425"
+ },
+ {
+  "id": "michelangelo-la-barbera",
+  "name": "Michelangelo La Barbera",
+  "category": "mafia",
+  "role": "Commission member",
+  "orgs": [
+   "cosa-nostra",
+   "commission"
+  ],
+  "summary": "Palermo mafioso, member of Cosa Nostra's provincial Commission.",
+  "born": {
+   "date": "1943-09-10",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-michelangelo-la-barbera"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q116687563"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q116687563"
+ },
+ {
+  "id": "michele-aiello",
+  "name": "Michele Aiello",
+  "category": "mafia",
+  "role": "Palermo businessman",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Palermo mafioso. Wikipedia reports a sentence of 15 years and 6 months in the \"Talpe alla DDA\" trial; the judgment has not yet been consulted.",
+  "born": {
+   "date": "1953-09-02",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-michele-aiello"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3856476"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3856476"
+ },
+ {
+  "id": "michele-reina",
+  "name": "Michele Reina",
+  "category": "victim",
+  "role": "Christian Democrat secretary, Palermo",
+  "orgs": [],
+  "summary": "Palermo city councillor and provincial secretary of the Christian Democrats, murdered by Cosa Nostra in March 1979.",
+  "born": {
+   "date": "1930-08-15",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-michele-reina"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3856770"
+    }
+   ]
+  },
+  "died": {
+   "date": "1979-03-09",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-michele-reina"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3856770"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3856770"
+ },
+ {
+  "id": "michele-sindona",
+  "name": "Michele Sindona",
+  "category": "other",
+  "role": "Banker",
+  "orgs": [],
+  "summary": "Lawyer and banker from Patti who took over the Banca Privata Finanziaria in 1961; died in Voghera in March 1986.",
+  "born": {
+   "date": "1920-05-08",
+   "place": "patti",
+   "evidence": [
+    {
+     "source": "wpit-michele-sindona"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q920324"
+    }
+   ]
+  },
+  "died": {
+   "date": "1986-03-22",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-michele-sindona"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q920324"
+    }
+   ],
+   "circumstances": "Died in Voghera."
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q920324"
+ },
+ {
+  "id": "natale-mondo",
+  "name": "Natale Mondo",
+  "category": "law-enforcement",
+  "role": "Police officer",
+  "orgs": [],
+  "summary": "Police officer killed in Palermo in January 1988, a victim of the Mafia.",
+  "born": {
+   "date": "1952-10-21",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-natale-mondo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3870615"
+    }
+   ]
+  },
+  "died": {
+   "date": "1988-01-14",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-natale-mondo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3870615"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3870615"
+ },
+ {
+  "id": "nene-geraci",
+  "name": "Nenè Geraci",
+  "category": "mafia",
+  "role": "Historic boss of Partinico (\"Nenè\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "The historic Mafia boss of Partinico, also known as \"the old man\".",
+  "born": {
+   "date": "1917-01-02",
+   "place": "partinico",
+   "evidence": [
+    {
+     "source": "wpit-nene-geraci"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q541885"
+    }
+   ]
+  },
+  "died": {
+   "date": "2007-02-06",
+   "place": "partinico",
+   "evidence": [
+    {
+     "source": "wpit-nene-geraci"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q541885"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q541885"
+ },
+ {
+  "id": "nicola-alongi",
+  "name": "Nicola Alongi",
+  "category": "victim",
+  "role": "Trade unionist, Prizzi",
+  "orgs": [],
+  "summary": "Trade unionist killed in Prizzi in February 1920. Wikipedia lists him among victims of Cosa Nostra.",
+  "born": {
+   "date": "1863-01-22",
+   "place": "prizzi",
+   "evidence": [
+    {
+     "source": "wpit-nicola-alongi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3876116"
+    }
+   ]
+  },
+  "died": {
+   "date": "1920-02-29",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-nicola-alongi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3876116"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3876116"
+ },
+ {
+  "id": "nicola-gioitta",
+  "name": "Nicola Gioitta",
+  "category": "victim",
+  "role": "Jeweller, Niscemi",
+  "orgs": [],
+  "summary": "Jeweller killed by the Mafia in Niscemi in March 1990 for refusing to pay protection money.",
+  "born": {
+   "date": "1961-05-14",
+   "place": "alcara-li-fusi",
+   "evidence": [
+    {
+     "source": "wpit-nicola-gioitta"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16582394"
+    }
+   ]
+  },
+  "died": {
+   "date": "1990-03-21",
+   "place": "niscemi",
+   "evidence": [
+    {
+     "source": "wpit-nicola-gioitta"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16582394"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q16582394"
+ },
+ {
+  "id": "nicola-mandala",
+  "name": "Nicola Mandalà",
+  "category": "mafia",
+  "role": "Villabate mafioso",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Son of Nino Mandalà; from 2001 to 2005 he personally managed Bernardo Provenzano's time in hiding.",
+  "born": {
+   "date": "1968-03-08",
+   "place": "villabate",
+   "evidence": [
+    {
+     "source": "wpit-nicola-mandala"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16582403"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q16582403"
+ },
+ {
+  "id": "paolo-bongiorno",
+  "name": "Paolo Bongiorno",
+  "category": "victim",
+  "role": "Trade unionist, Lucca Sicula",
+  "orgs": [],
+  "summary": "Trade unionist and politician murdered by the Mafia at Lucca Sicula in September 1960.",
+  "born": {
+   "date": "1922-07-30",
+   "place": "cattolica-eraclea",
+   "evidence": [
+    {
+     "source": "wpit-paolo-bongiorno"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16586809"
+    }
+   ]
+  },
+  "died": {
+   "date": "1960-09-27",
+   "place": "lucca-sicula",
+   "evidence": [
+    {
+     "source": "wpit-paolo-bongiorno"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16586809"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q16586809"
+ },
+ {
+  "id": "paolo-ficalora",
+  "name": "Paolo Ficalora",
+  "category": "victim",
+  "role": "Entrepreneur, Castellammare del Golfo",
+  "orgs": [],
+  "summary": "Entrepreneur killed by the Mafia in Castellammare del Golfo in September 1992.",
+  "born": {
+   "date": "1933-08-20",
+   "place": "castellammare-del-golfo",
+   "evidence": [
+    {
+     "source": "wpit-paolo-ficalora"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3894041"
+    }
+   ]
+  },
+  "died": {
+   "date": "1992-09-28",
+   "place": "castellammare-del-golfo",
+   "evidence": [
+    {
+     "source": "wpit-paolo-ficalora"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3894041"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3894041"
+ },
+ {
+  "id": "paolo-giaccone",
+  "name": "Paolo Giaccone",
+  "category": "victim",
+  "role": "Forensic pathologist",
+  "orgs": [],
+  "summary": "Forensic doctor killed in Palermo in August 1982, a victim of the Mafia.",
+  "born": {
+   "date": "1929-03-21",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-paolo-giaccone"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3894105"
+    }
+   ]
+  },
+  "died": {
+   "date": "1982-08-11",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-paolo-giaccone"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3894105"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3894105"
+ },
+ {
+  "id": "pasquale-almerico",
+  "name": "Pasquale Almerico",
+  "category": "victim",
+  "role": "Politician, Camporeale",
+  "orgs": [],
+  "summary": "Politician murdered by the Mafia in March 1957.",
+  "born": {
+   "date": "1914-07-12",
+   "place": "camporeale",
+   "evidence": [
+    {
+     "source": "wpit-pasquale-almerico"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3896984"
+    }
+   ]
+  },
+  "died": {
+   "date": "1957-03-25",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-pasquale-almerico"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3896984"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3896984"
+ },
+ {
+  "id": "pasquale-di-filippo",
+  "name": "Pasquale Di Filippo",
+  "category": "cooperator",
+  "role": "Palermo mafioso turned state witness",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Palermo mafioso known as \"'a Dama\" who became a collaborator of justice.",
+  "born": {
+   "date": "1963-08-19",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-pasquale-di-filippo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q106407916"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q106407916"
+ },
+ {
+  "id": "pasquale-nuccio",
+  "name": "Pasquale Nuccio",
+  "category": "law-enforcement",
+  "role": "Army bomb-disposal NCO",
+  "orgs": [],
+  "summary": "Army bomb-disposal non-commissioned officer killed in the Ciaculli massacre in June 1963.",
+  "born": {
+   "date": "1916-07-24",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-pasquale-nuccio"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q142391820"
+    }
+   ]
+  },
+  "died": {
+   "date": "1963-06-30",
+   "place": "ciaculli",
+   "evidence": [
+    {
+     "source": "wpit-pasquale-nuccio"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q142391820"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q142391820"
+ },
+ {
+  "id": "pierantonio-sandri",
+  "name": "Pierantonio Sandri",
+  "category": "victim",
+  "role": "Young man, Niscemi",
+  "orgs": [],
+  "summary": "Young man killed in Niscemi in September 1995, a victim of the Mafia.",
+  "born": {
+   "date": "1976-12-13",
+   "place": "niscemi",
+   "evidence": [
+    {
+     "source": "wpit-pierantonio-sandri"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q2288322"
+    }
+   ]
+  },
+  "died": {
+   "date": "1995-09-03",
+   "place": "niscemi",
+   "evidence": [
+    {
+     "source": "wpit-pierantonio-sandri"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q2288322"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q2288322",
+  "conflicts": [
+   "Wikidata gives a birth date of 13 December 1977; the Wikipedia article gives 13 December 1976. The article's date is used."
+  ]
+ },
+ {
+  "id": "piersanti-mattarella",
+  "name": "Piersanti Mattarella",
+  "category": "victim",
+  "role": "President of the Sicilian Region",
+  "orgs": [],
+  "summary": "President of the Sicilian Region from 1978, assassinated in Palermo in January 1980 while in office.",
+  "born": {
+   "date": "1935-05-24",
+   "place": "castellammare-del-golfo",
+   "evidence": [
+    {
+     "source": "wpit-piersanti-mattarella"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q2063147"
+    }
+   ]
+  },
+  "died": {
+   "date": "1980-01-06",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-piersanti-mattarella"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q2063147"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q2063147"
+ },
+ {
+  "id": "pietro-aglieri",
+  "name": "Pietro Aglieri",
+  "category": "mafia",
+  "role": "Palermo mafioso",
+  "orgs": [
+   "cosa-nostra",
+   "corleonesi"
+  ],
+  "summary": "Considered one of the most ruthless members of the Corleonese faction.",
+  "born": {
+   "date": "1959-06-09",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-pietro-aglieri"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3903625"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3903625",
+  "conflicts": [
+   "Wikidata gives a birth date of 6 June 1959; the Wikipedia article gives 9 June 1959. The article's date is used."
+  ]
+ },
+ {
+  "id": "pietro-ponzo",
+  "name": "Pietro Ponzo",
+  "category": "victim",
+  "role": "Farmer, Vita",
+  "orgs": [],
+  "summary": "Farmer killed by the Mafia at Salemi in February 1921.",
+  "born": {
+   "date": "1851-10-18",
+   "place": "vita",
+   "evidence": [
+    {
+     "source": "wpit-pietro-ponzo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q7001288"
+    }
+   ]
+  },
+  "died": {
+   "date": "1921-02-19",
+   "place": "salemi",
+   "evidence": [
+    {
+     "source": "wpit-pietro-ponzo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q7001288"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q7001288"
+ },
+ {
+  "id": "pietro-rampulla",
+  "name": "Pietro Rampulla",
+  "category": "mafia",
+  "role": "Head of the Mistretta family (\"l'artificiere\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Head of the Mistretta family, nicknamed \"the bomb-maker\" for his skill with explosives; linked to Nitto Santapaola, Francesco La Rocca and Giuseppe Farinella.",
+  "born": {
+   "date": "1952-06-03",
+   "place": "mistretta",
+   "evidence": [
+    {
+     "source": "wpit-pietro-rampulla"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3904198"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3904198"
+ },
+ {
+  "id": "pietro-ribisi",
+  "name": "Pietro Ribisi",
+  "category": "mafia",
+  "role": "Palma di Montechiaro mafioso",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Cosa Nostra mafioso from Palma di Montechiaro; died in October 2012. Wikipedia links him to the 1988 murder of judge Antonino Saetta and his son.",
+  "born": {
+   "date": "1951-04-29",
+   "place": "palma-di-montechiaro",
+   "evidence": [
+    {
+     "source": "wpit-pietro-ribisi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q17651303"
+    }
+   ]
+  },
+  "died": {
+   "date": "2012-10-11",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-pietro-ribisi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q17651303"
+    }
+   ],
+   "circumstances": "Died in Carinola."
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q17651303"
+ },
+ {
+  "id": "pietro-scaglione",
+  "name": "Pietro Scaglione",
+  "category": "magistrate",
+  "role": "Magistrate, Palermo",
+  "orgs": [],
+  "summary": "Magistrate assassinated by Cosa Nostra in Palermo in May 1971.",
+  "born": {
+   "date": "1906-03-02",
+   "place": "lercara-friddi",
+   "evidence": [
+    {
+     "source": "wpit-pietro-scaglione"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3904243"
+    }
+   ]
+  },
+  "died": {
+   "date": "1971-05-05",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-pietro-scaglione"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3904243"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3904243"
+ },
+ {
+  "id": "pietro-tagliavia",
+  "name": "Pietro Tagliavia",
+  "category": "mafia",
+  "role": "Palermo mafioso",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Considered one of the up-and-coming leaders of Cosa Nostra in Palermo.",
+  "born": {
+   "date": "1978",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpen-pietro-tagliavia"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q7193042"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q7193042"
+ },
+ {
+  "id": "pietro-torretta",
+  "name": "Pietro Torretta",
+  "category": "mafia",
+  "role": "Palermo mafioso",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Mafioso who was a protagonist of the First Mafia War; died on Asinara in October 1975.",
+  "born": {
+   "date": "1912-11-14",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-pietro-torretta"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q2916717"
+    }
+   ]
+  },
+  "died": {
+   "date": "1975-10-03",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-pietro-torretta"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q2916717"
+    }
+   ],
+   "circumstances": "Died in Asinara."
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q2916717"
+ },
+ {
+  "id": "pietro-vasta",
+  "name": "Pietro Vasta",
+  "category": "victim",
+  "role": "Physician and politician, Favara",
+  "orgs": [],
+  "summary": "Physician and politician murdered by the Mafia in Favara in August 1909.",
+  "born": {
+   "date": "1872-11-16",
+   "place": "favara",
+   "evidence": [
+    {
+     "source": "wpit-pietro-vasta"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3904320"
+    }
+   ]
+  },
+  "died": {
+   "date": "1909-08-05",
+   "place": "favara",
+   "evidence": [
+    {
+     "source": "wpit-pietro-vasta"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3904320"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3904320"
+ },
+ {
+  "id": "pietro-vernengo",
+  "name": "Pietro Vernengo",
+  "category": "mafia",
+  "role": "Palermo mafioso (\"u' Tistuni\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Cosa Nostra mafioso; died in Palermo in April 2023.",
+  "born": {
+   "date": "1943-01-08",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-pietro-vernengo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q118745208"
+    }
+   ]
+  },
+  "died": {
+   "date": "2023-04-26",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-pietro-vernengo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q118745208"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q118745208"
+ },
+ {
+  "id": "pino-camilleri",
+  "name": "Pino Camilleri",
+  "category": "victim",
+  "role": "Socialist mayor of Naro",
+  "orgs": [],
+  "summary": "Socialist mayor of Naro, killed by the Mafia in June 1946.",
+  "born": {
+   "date": "1918-09-20",
+   "place": "naro",
+   "evidence": [
+    {
+     "source": "wpit-pino-camilleri"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3388778"
+    }
+   ]
+  },
+  "died": {
+   "date": "1946-06-28",
+   "place": "naro",
+   "evidence": [
+    {
+     "source": "wpit-pino-camilleri"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3388778"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3388778"
+ },
+ {
+  "id": "pino-puglisi",
+  "name": "Pino Puglisi",
+  "category": "victim",
+  "role": "Priest, Palermo",
+  "orgs": [],
+  "summary": "Priest and educator killed by Cosa Nostra on his 56th birthday, in September 1993, for his religious and social work.",
+  "born": {
+   "date": "1937-09-15",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-pino-puglisi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q772434"
+    }
+   ]
+  },
+  "died": {
+   "date": "1993-09-15",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-pino-puglisi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q772434"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q772434"
+ },
+ {
+  "id": "procopio-di-maggio",
+  "name": "Procopio Di Maggio",
+  "category": "mafia",
+  "role": "Head of the Cinisi mandamento",
+  "orgs": [
+   "cosa-nostra",
+   "cinisi"
+  ],
+  "summary": "Head of the Cinisi mandamento from 1981, after the expulsion of Gaetano Badalamenti.",
+  "born": {
+   "date": "1916-01-06",
+   "place": "cinisi",
+   "evidence": [
+    {
+     "source": "wpit-procopio-di-maggio"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q131348018"
+    }
+   ]
+  },
+  "died": {
+   "date": "2016-06-02",
+   "place": "cinisi",
+   "evidence": [
+    {
+     "source": "wpit-procopio-di-maggio"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q131348018"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q131348018"
+ },
+ {
+  "id": "raffaele-ganci",
+  "name": "Raffaele Ganci",
+  "category": "mafia",
+  "role": "Commission member; Riina loyalist",
+  "orgs": [
+   "cosa-nostra",
+   "commission"
+  ],
+  "summary": "Considered a trusted man of Totò Riina and a member of the provincial Commission.",
+  "born": {
+   "date": "1932-01-04",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-raffaele-ganci"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3929093"
+    }
+   ]
+  },
+  "died": {
+   "date": "2022-06-03",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-raffaele-ganci"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3929093"
+    }
+   ],
+   "circumstances": "Died in Milano."
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3929093"
+ },
+ {
+  "id": "rita-atria",
+  "name": "Rita Atria",
+  "category": "victim",
+  "role": "Witness of justice",
+  "orgs": [],
+  "summary": "Witness of justice who took her own life at 17, a week after the Via D'Amelio bombing killed Paolo Borsellino.",
+  "born": {
+   "date": "1974-09-04",
+   "place": "partanna",
+   "evidence": [
+    {
+     "source": "wpit-rita-atria"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q466724"
+    }
+   ]
+  },
+  "died": {
+   "date": "1992-07-26",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-rita-atria"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q466724"
+    }
+   ],
+   "circumstances": "Died in Roma."
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q466724"
+ },
+ {
+  "id": "roberto-antiochia",
+  "name": "Roberto Antiochia",
+  "category": "law-enforcement",
+  "role": "Police officer",
+  "orgs": [],
+  "summary": "Police officer assassinated by Cosa Nostra in Palermo in August 1985.",
+  "born": {
+   "date": "1962-06-07",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-roberto-antiochia"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3938573"
+    }
+   ],
+   "circumstances": "Born in Terni."
+  },
+  "died": {
+   "date": "1985-08-06",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-roberto-antiochia"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3938573"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3938573"
+ },
+ {
+  "id": "roberto-parisi",
+  "name": "Roberto Parisi",
+  "category": "victim",
+  "role": "Entrepreneur",
+  "orgs": [],
+  "summary": "Entrepreneur killed in Palermo in February 1985, a victim of the Mafia.",
+  "born": {
+   "date": "1931-09-04",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-roberto-parisi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3939037"
+    }
+   ],
+   "circumstances": "Born in Torino."
+  },
+  "died": {
+   "date": "1985-02-23",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-roberto-parisi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3939037"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3939037"
+ },
+ {
+  "id": "roberto-vacante",
+  "name": "Roberto Vacante",
+  "category": "mafia",
+  "role": "Catania mafioso; financial strategist",
+  "orgs": [
+   "cosa-nostra",
+   "catania-family"
+  ],
+  "summary": "Member of the Catania family, widely considered its chief financial architect.",
+  "born": {
+   "date": "1963",
+   "place": "catania",
+   "evidence": [
+    {
+     "source": "wpit-roberto-vacante"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q134484543"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q134484543"
+ },
+ {
+  "id": "rocco-dicillo",
+  "name": "Rocco Dicillo",
+  "category": "law-enforcement",
+  "role": "Police officer, Falcone's escort",
+  "orgs": [],
+  "summary": "Police escort officer killed with Giovanni Falcone in the Capaci bombing, May 1992.",
+  "born": {
+   "date": "1962-04-13",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-rocco-dicillo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3939573"
+    }
+   ],
+   "circumstances": "Born in Triggiano."
+  },
+  "died": {
+   "date": "1992-05-23",
+   "place": "capaci",
+   "evidence": [
+    {
+     "source": "wpit-rocco-dicillo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3939573"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3939573"
+ },
+ {
+  "id": "rosario-di-salvo",
+  "name": "Rosario Di Salvo",
+  "category": "victim",
+  "role": "Activist",
+  "orgs": [],
+  "summary": "Activist killed in Palermo on 30 April 1982. Wikipedia lists him among victims of Cosa Nostra.",
+  "born": {
+   "date": "1946-08-16",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-rosario-di-salvo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3941352"
+    }
+   ],
+   "circumstances": "Born in Bari."
+  },
+  "died": {
+   "date": "1982-04-30",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-rosario-di-salvo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3941352"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3941352"
+ },
+ {
+  "id": "rosario-livatino",
+  "name": "Rosario Livatino",
+  "category": "magistrate",
+  "role": "Magistrate, Agrigento",
+  "orgs": [],
+  "summary": "Magistrate known for rigorous anti-Mafia investigations, murdered near Favara in September 1990 by the Stidda.",
+  "born": {
+   "date": "1952-10-03",
+   "place": "canicatti",
+   "evidence": [
+    {
+     "source": "wpit-rosario-livatino"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1059936"
+    }
+   ]
+  },
+  "died": {
+   "date": "1990-09-21",
+   "place": "agrigento",
+   "evidence": [
+    {
+     "source": "wpit-rosario-livatino"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1059936"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q1059936"
+ },
+ {
+  "id": "rosario-lo-bue",
+  "name": "Rosario Lo Bue",
+  "category": "mafia",
+  "role": "Corleone mafioso",
+  "orgs": [
+   "cosa-nostra",
+   "corleonesi"
+  ],
+  "summary": "Considered head of the Corleonesi clan; arrested in 2015.",
+  "born": {
+   "date": "1943-04-09",
+   "place": "corleone",
+   "evidence": [
+    {
+     "source": "wpit-rosario-lo-bue"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q105945282"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q105945282"
+ },
+ {
+  "id": "rosario-mancino",
+  "name": "Rosario Mancino",
+  "category": "mafia",
+  "role": "Brancaccio mafioso; heroin trafficker",
+  "orgs": [
+   "cosa-nostra",
+   "brancaccio-family"
+  ],
+  "summary": "Member of the Brancaccio family, considered a leading figure in Mafia heroin trafficking from the 1950s to the 1960s.",
+  "born": {
+   "date": "1915-01-14",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpen-rosario-mancino"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q139700029"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q139700029"
+ },
+ {
+  "id": "rosario-naimo",
+  "name": "Rosario Naimo",
+  "category": "mafia",
+  "role": "Sicilian–American go-between",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Palermo mafioso known as \"Saro\", seen as an important go-between for the Sicilian and American Mafia.",
+  "born": {
+   "date": "1945-08-18",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpen-rosario-naimo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q7367406"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q7367406"
+ },
+ {
+  "id": "rosario-pio-cattafi",
+  "name": "Rosario Pio Cattafi",
+  "category": "mafia",
+  "role": "Lawyer, Barcellona Pozzo di Gotto",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Lawyer from Barcellona Pozzo di Gotto accused of murder, extortion and Mafia association.",
+  "born": {
+   "date": "1952-01-06",
+   "place": "barcellona-pozzo-di-gotto",
+   "evidence": [
+    {
+     "source": "wpit-rosario-pio-cattafi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3941375"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3941375"
+ },
+ {
+  "id": "rosario-spatola-1949",
+  "name": "Rosario Spatola",
+  "category": "cooperator",
+  "role": "Campobello di Mazara mafioso turned state witness",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Man of honour of the Campobello di Mazara family from 1972, later a collaborator of justice.",
+  "born": {
+   "date": "1949-08-14",
+   "place": "campobello-di-mazara",
+   "evidence": [
+    {
+     "source": "wpit-rosario-spatola-1949"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3941392"
+    }
+   ]
+  },
+  "died": {
+   "date": "2008-08-10",
+   "place": "barcellona-pozzo-di-gotto",
+   "evidence": [
+    {
+     "source": "wpit-rosario-spatola-1949"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3941392"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3941392"
+ },
+ {
+  "id": "rosario-spatola-1940",
+  "name": "Rosario Spatola",
+  "category": "mafia",
+  "role": "Palermo builder",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Builder suspected of ties to Cosa Nostra, accused of drug trafficking by Gaetano Costa and Giovanni Falcone.",
+  "born": {
+   "date": "1938-09-01",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-rosario-spatola-1940"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3941391"
+    }
+   ]
+  },
+  "died": {
+   "date": "2012-01-11",
+   "place": "trapani",
+   "evidence": [
+    {
+     "source": "wpit-rosario-spatola-1940"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3941391"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3941391",
+  "conflicts": [
+   "Wikidata gives a birth year of 1940; the Wikipedia article gives 1 September 1938. The article's date is used."
+  ]
+ },
+ {
+  "id": "salvatore-adelfio",
+  "name": "Salvatore Adelfio",
+  "category": "mafia",
+  "role": "Villagrazia–Santa Maria di Gesù mafioso",
+  "orgs": [
+   "cosa-nostra",
+   "santa-maria-di-gesu"
+  ],
+  "summary": "Considered a man of honour of the Villagrazia-Santa Maria di Gesù family; arrested in France in 2009.",
+  "born": {
+   "date": "1966-01-18",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-adelfio"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3945935"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3945935"
+ },
+ {
+  "id": "salvatore-bartolotta",
+  "name": "Salvatore Bartolotta",
+  "category": "law-enforcement",
+  "role": "Carabiniere",
+  "orgs": [],
+  "summary": "Carabiniere murdered by the Mafia in Palermo in July 1983.",
+  "born": {
+   "date": "1935-03-03",
+   "place": "castrofilippo",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-bartolotta"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3945951"
+    }
+   ]
+  },
+  "died": {
+   "date": "1983-07-29",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-bartolotta"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3945951"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3945951"
+ },
+ {
+  "id": "salvatore-biondino",
+  "name": "Salvatore Biondino",
+  "category": "mafia",
+  "role": "Palermo mafioso",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Palermo mafioso arrested with Totò Riina on 15 January 1993.",
+  "born": {
+   "date": "1953-01-10",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-biondino"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3945965"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3945965"
+ },
+ {
+  "id": "salvatore-biondo",
+  "name": "Salvatore Biondo",
+  "category": "mafia",
+  "role": "San Lorenzo mafioso (\"il lungo\")",
+  "orgs": [
+   "cosa-nostra",
+   "san-lorenzo-family"
+  ],
+  "summary": "Member of the San Lorenzo mandamento run by Salvatore Biondino.",
+  "born": {
+   "date": "1956",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-biondo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q104218062"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q104218062",
+  "conflicts": [
+   "Wikidata gives a birth date of 28 February 1955; the Wikipedia article gives 1956. The article's date is used."
+  ]
+ },
+ {
+  "id": "salvatore-bologna",
+  "name": "Salvatore Bologna",
+  "category": "law-enforcement",
+  "role": "Carabiniere",
+  "orgs": [],
+  "summary": "Carabiniere who died at San Gregorio di Catania in November 1979; posthumous Gold Medal for Civil Valour.",
+  "born": {
+   "date": "1938-04-13",
+   "place": "palazzolo-acreide",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-bologna"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q23309308"
+    }
+   ]
+  },
+  "died": {
+   "date": "1979-11-10",
+   "place": "san-gregorio-di-catania",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-bologna"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q23309308"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q23309308"
+ },
+ {
+  "id": "salvatore-cancemi",
+  "name": "Salvatore Cancemi",
+  "category": "cooperator",
+  "role": "Palermo mafioso turned state witness",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Palermo mafioso who became a collaborator of justice.",
+  "born": {
+   "date": "1942-03-19",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-cancemi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3945990"
+    }
+   ]
+  },
+  "died": {
+   "date": "2011-01-14",
+   "place": "trapani",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-cancemi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3945990"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3945990"
+ },
+ {
+  "id": "salvatore-carnevale",
+  "name": "Salvatore Carnevale",
+  "category": "victim",
+  "role": "Socialist trade unionist, Sciara",
+  "orgs": [],
+  "summary": "Socialist farm worker and trade unionist from Sciara, murdered by Cosa Nostra in May 1955.",
+  "born": {
+   "date": "1923-09-23",
+   "place": "galati-mamertino",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-carnevale"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3945997"
+    }
+   ]
+  },
+  "died": {
+   "date": "1955-05-16",
+   "place": "sciara",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-carnevale"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3945997"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3945997"
+ },
+ {
+  "id": "salvatore-cuffaro",
+  "name": "Salvatore Cuffaro",
+  "category": "other",
+  "role": "President of the Sicilian Region, 2001–2008",
+  "orgs": [],
+  "summary": "President of the Sicilian Region and senator. Wikipedia reports a final sentence of seven years; the judgment has not yet been consulted.",
+  "born": {
+   "date": "1958-02-21",
+   "place": "raffadali",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-cuffaro"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q787816"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q787816"
+ },
+ {
+  "id": "salvatore-greco-the-engineer",
+  "name": "Salvatore Greco \"The Engineer\"",
+  "category": "mafia",
+  "role": "Palermo mafioso (\"l'ingegnere\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Sicilian Mafia member known as \"the Engineer\" or \"Totò the tall\".",
+  "born": {
+   "date": "1924-05-12",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpen-salvatore-greco-the-engineer"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q7406659"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q7406659"
+ },
+ {
+  "id": "salvatore-grigoli",
+  "name": "Salvatore Grigoli",
+  "category": "cooperator",
+  "role": "Palermo mafioso turned state witness",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Palermo mafioso known as \"'u Cacciaturi\" who became a collaborator of justice.",
+  "born": {
+   "date": "1963-07-05",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-grigoli"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q24335344"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q24335344"
+ },
+ {
+  "id": "salvatore-la-barbera",
+  "name": "Salvatore La Barbera",
+  "category": "mafia",
+  "role": "Palermo mafioso",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Cosa Nostra member; died in Palermo in January 1963.",
+  "born": {
+   "date": "1922-04-20",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-la-barbera"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q967183"
+    }
+   ]
+  },
+  "died": {
+   "date": "1963-01-17",
+   "place": "sicilia",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-la-barbera"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q967183"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q967183"
+ },
+ {
+  "id": "salvatore-miceli",
+  "name": "Salvatore Miceli",
+  "category": "mafia",
+  "role": "Salemi mafioso",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Salemi mafioso wanted from 2001 for Mafia association aimed at international drug trafficking; listed among Italy's thirty most dangerous fugitives.",
+  "born": {
+   "date": "1946-04-12",
+   "place": "salemi",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-miceli"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3946142"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3946142"
+ },
+ {
+  "id": "salvatore-minore",
+  "name": "Salvatore Minore",
+  "category": "mafia",
+  "role": "Mafioso (\"Totò\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Cosa Nostra mafioso; died in Palermo in November 1982.",
+  "born": {
+   "date": "1927-11-16",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-salvatore-minore"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3946141"
+    }
+   ],
+   "circumstances": "Born in San Vito lo Capo."
+  },
+  "died": {
+   "date": "1982-11-20",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-minore"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3946141"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3946141",
+  "conflicts": [
+   "Wikidata gives birth 1923 in Castellammare del Golfo; the Wikipedia article gives 16 November 1927 in San Vito lo Capo. The article's version is used."
+  ]
+ },
+ {
+  "id": "salvatore-montalto",
+  "name": "Salvatore Montalto",
+  "category": "mafia",
+  "role": "Head of the Villabate mandamento",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Head of the Villabate mandamento after the Mafia war of the early 1980s.",
+  "born": {
+   "date": "1936-04-03",
+   "place": "villabate",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-montalto"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3946145"
+    }
+   ]
+  },
+  "died": {
+   "date": "2012-04-04",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-salvatore-montalto"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3946145"
+    }
+   ],
+   "circumstances": "Died in Milano."
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3946145"
+ },
+ {
+  "id": "salvatore-pillera",
+  "name": "Salvatore Pillera",
+  "category": "mafia",
+  "role": "Catania mafioso (\"Turi cachiti\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Catania mafioso first linked to Cosa Nostra, who later founded an autonomous clan.",
+  "born": {
+   "date": "1954-04-24",
+   "place": "catania",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-pillera"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q7000783"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q7000783"
+ },
+ {
+  "id": "salvatore-raiti",
+  "name": "Salvatore Raiti",
+  "category": "law-enforcement",
+  "role": "Carabiniere",
+  "orgs": [],
+  "summary": "Carabiniere killed in the Circonvallazione massacre in Palermo in June 1982; posthumous Gold Medal for Civil Valour.",
+  "born": {
+   "date": "1962-08-06",
+   "place": "siracusa",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-raiti"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q23309464"
+    }
+   ]
+  },
+  "died": {
+   "date": "1982-06-16",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-raiti"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q23309464"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q23309464"
+ },
+ {
+  "id": "salvatore-scaglione",
+  "name": "Salvatore Scaglione",
+  "category": "mafia",
+  "role": "Boss of the Noce family (\"u pugile\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Boss of the Noce family of Palermo, nicknamed \"the boxer\"; disappeared at San Giuseppe Jato on 30 November 1982.",
+  "born": {
+   "date": "1940-04-06",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-salvatore-scaglione"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q21209029"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q21209029"
+ },
+ {
+  "id": "salvatore-seminara",
+  "name": "Salvatore Seminara",
+  "category": "mafia",
+  "role": "Head of the Caltagirone family (\"zio Turiddu\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Caltagirone mafioso who served as head of the Caltagirone Mafia family.",
+  "born": {
+   "date": "1946",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpen-salvatore-seminara"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q135410439"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q135410439"
+ },
+ {
+  "id": "salvo-lima",
+  "name": "Salvo Lima",
+  "category": "victim",
+  "role": "Christian Democrat politician",
+  "orgs": [],
+  "summary": "Politician killed by Cosa Nostra in Palermo in March 1992.",
+  "born": {
+   "date": "1928-01-23",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-salvo-lima"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1970552"
+    }
+   ]
+  },
+  "died": {
+   "date": "1992-03-12",
+   "place": "mondello",
+   "evidence": [
+    {
+     "source": "wpit-salvo-lima"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1970552"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q1970552"
+ },
+ {
+  "id": "sandro-lo-piccolo",
+  "name": "Sandro Lo Piccolo",
+  "category": "mafia",
+  "role": "Son of Salvatore Lo Piccolo",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Palermo mafioso, son of boss Salvatore Lo Piccolo.",
+  "born": {
+   "date": "1975-02-16",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-sandro-lo-piccolo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3948245"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3948245"
+ },
+ {
+  "id": "santo-la-causa",
+  "name": "Santo La Causa",
+  "category": "cooperator",
+  "role": "Catania mafioso turned state witness",
+  "orgs": [
+   "cosa-nostra",
+   "catania-family"
+  ],
+  "summary": "Former high-ranking member of the Catania family who became a pentito in 2012 after his arrest in 2009.",
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q134376852"
+ },
+ {
+  "id": "santo-mazzei",
+  "name": "Santo Mazzei",
+  "category": "mafia",
+  "role": "Catania mafioso (\"'u carcagnusu\")",
+  "orgs": [
+   "cosa-nostra",
+   "catania-family"
+  ],
+  "summary": "Catania mafioso known for a failed attempt in the early 1990s to overthrow Nitto Santapaola's leadership of the Catania family.",
+  "born": {
+   "date": "1953",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpen-santo-mazzei"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q134527237"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q134527237"
+ },
+ {
+  "id": "santo-sfameni",
+  "name": "Santo Sfameni",
+  "category": "mafia",
+  "role": "Messina-area boss (\"il patriarca\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Businessman and mafioso considered one of Cosa Nostra's main points of contact in the Messina and Villafranca Tirrena area.",
+  "born": {
+   "date": "1928-08-01",
+   "place": "saponara",
+   "evidence": [
+    {
+     "source": "wpit-santo-sfameni"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q135410457"
+    }
+   ]
+  },
+  "died": {
+   "date": "2012-01-22",
+   "place": "villafranca-tirrena",
+   "evidence": [
+    {
+     "source": "wpit-santo-sfameni"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q135410457"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q135410457"
+ },
+ {
+  "id": "sebastiano-bonfiglio",
+  "name": "Sebastiano Bonfiglio",
+  "category": "victim",
+  "role": "Trade unionist, Erice",
+  "orgs": [],
+  "summary": "Trade unionist and politician killed in Erice in June 1922. Wikipedia lists him among victims of the Mafia.",
+  "born": {
+   "date": "1879-09-23",
+   "place": "erice",
+   "evidence": [
+    {
+     "source": "wpit-sebastiano-bonfiglio"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q7001432"
+    }
+   ]
+  },
+  "died": {
+   "date": "1922-06-10",
+   "place": "erice",
+   "evidence": [
+    {
+     "source": "wpit-sebastiano-bonfiglio"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q7001432"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q7001432"
+ },
+ {
+  "id": "sebastiano-bosio",
+  "name": "Sebastiano Bosio",
+  "category": "victim",
+  "role": "Surgeon, Palermo",
+  "orgs": [],
+  "summary": "Surgeon killed by the Mafia in Palermo in November 1981.",
+  "born": {
+   "date": "1929-08-18",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-sebastiano-bosio"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16601211"
+    }
+   ]
+  },
+  "died": {
+   "date": "1981-11-06",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-sebastiano-bosio"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16601211"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q16601211"
+ },
+ {
+  "id": "sebastiano-cannizzaro",
+  "name": "Sebastiano Cannizzaro",
+  "category": "mafia",
+  "role": "Catania mafioso",
+  "orgs": [
+   "cosa-nostra",
+   "catania-family"
+  ],
+  "summary": "Leading figure of the Catania family, which he came to head during a turbulent period in the mid-1990s.",
+  "born": {
+   "date": "1954",
+   "place": "catania",
+   "evidence": [
+    {
+     "source": "wpit-sebastiano-cannizzaro"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q134404552"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q134404552"
+ },
+ {
+  "id": "sebastiano-rampulla",
+  "name": "Sebastiano Rampulla",
+  "category": "mafia",
+  "role": "Boss of the Mistretta family (\"Zu Vastianu\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Considered one of the main Cosa Nostra bosses of the Messina area and head of the Mistretta family.",
+  "born": {
+   "date": "1946-05-12",
+   "place": "mistretta",
+   "evidence": [
+    {
+     "source": "wpit-sebastiano-rampulla"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3953784"
+    }
+   ]
+  },
+  "died": {
+   "date": "2010-11-25",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-sebastiano-rampulla"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3953784"
+    }
+   ],
+   "circumstances": "Died in Milano."
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3953784"
+ },
+ {
+  "id": "serafino-fama",
+  "name": "Serafino Famà",
+  "category": "victim",
+  "role": "Lawyer, Catania",
+  "orgs": [],
+  "summary": "Lawyer killed in Catania in November 1995, a victim of the Mafia.",
+  "born": {
+   "date": "1938-04-03",
+   "place": "misterbianco",
+   "evidence": [
+    {
+     "source": "wpit-serafino-fama"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3955737"
+    }
+   ]
+  },
+  "died": {
+   "date": "1995-11-09",
+   "place": "catania",
+   "evidence": [
+    {
+     "source": "wpit-serafino-fama"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3955737"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3955737"
+ },
+ {
+  "id": "serafino-ogliastro",
+  "name": "Serafino Ogliastro",
+  "category": "law-enforcement",
+  "role": "Police officer",
+  "orgs": [],
+  "summary": "Police officer killed in Palermo in October 1991, a victim of the Mafia.",
+  "born": {
+   "date": "1960",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-serafino-ogliastro"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3955747"
+    }
+   ]
+  },
+  "died": {
+   "date": "1991-10-12",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-serafino-ogliastro"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3955747"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3955747"
+ },
+ {
+  "id": "settimo-mineo",
+  "name": "Settimo Mineo",
+  "category": "mafia",
+  "role": "Palermo mafioso (\"Tonton Settimo\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Palermo mafioso.",
+  "born": {
+   "date": "1938-11-28",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-settimo-mineo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q60840621"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q60840621"
+ },
+ {
+  "id": "silvano-franzolin",
+  "name": "Silvano Franzolin",
+  "category": "law-enforcement",
+  "role": "Carabiniere",
+  "orgs": [],
+  "summary": "Carabiniere killed in the Circonvallazione massacre in Palermo in June 1982.",
+  "born": {
+   "date": "1941-04-03",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-silvano-franzolin"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q23309382"
+    }
+   ],
+   "circumstances": "Born in Pettorazza Grimani."
+  },
+  "died": {
+   "date": "1982-06-16",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-silvano-franzolin"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q23309382"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q23309382"
+ },
+ {
+  "id": "silvio-corrao",
+  "name": "Silvio Corrao",
+  "category": "law-enforcement",
+  "role": "Public security guard",
+  "orgs": [],
+  "summary": "Public security guard killed by Cosa Nostra at Ciaculli in June 1963.",
+  "born": {
+   "date": "1917",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-silvio-corrao"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q42671492"
+    }
+   ]
+  },
+  "died": {
+   "date": "1963-06-30",
+   "place": "ciaculli",
+   "evidence": [
+    {
+     "source": "wpit-silvio-corrao"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q42671492"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q42671492",
+  "conflicts": [
+   "The Wikipedia article gives his birth year as 1917 or 1918."
+  ]
+ },
+ {
+  "id": "stefano-calzetta",
+  "name": "Stefano Calzetta",
+  "category": "cooperator",
+  "role": "Maxi Trial witness",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Mafioso and one of the collaborators of justice at the heart of the first Maxi Trial.",
+  "born": {
+   "date": "1939-06-01",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-stefano-calzetta"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3972411"
+    }
+   ]
+  },
+  "died": {
+   "date": "1992-02-15",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-stefano-calzetta"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3972411"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3972411",
+  "conflicts": [
+   "Wikidata gives a date of death of 24 February 1992; the Wikipedia article gives 15 February 1992. The article's version is used."
+  ]
+ },
+ {
+  "id": "stefano-caronia",
+  "name": "Stefano Caronia",
+  "category": "victim",
+  "role": "Priest, Gibellina",
+  "orgs": [],
+  "summary": "Priest murdered by the Mafia at Gibellina in November 1920.",
+  "born": {
+   "date": "1876-08-11",
+   "place": "partanna",
+   "evidence": [
+    {
+     "source": "wpit-stefano-caronia"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3972412"
+    }
+   ]
+  },
+  "died": {
+   "date": "1920-11-17",
+   "place": "gibellina",
+   "evidence": [
+    {
+     "source": "wpit-stefano-caronia"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3972412"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3972412"
+ },
+ {
+  "id": "stefano-pompeo",
+  "name": "Stefano Pompeo",
+  "category": "victim",
+  "role": "Child, Favara",
+  "orgs": [],
+  "summary": "Child killed at Favara in April 1999, an innocent victim of the Mafia.",
+  "born": {
+   "date": "1987-05-07",
+   "place": "agrigento",
+   "evidence": [
+    {
+     "source": "wpit-stefano-pompeo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3972657"
+    }
+   ]
+  },
+  "died": {
+   "date": "1999-04-21",
+   "place": "favara",
+   "evidence": [
+    {
+     "source": "wpit-stefano-pompeo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3972657"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3972657",
+  "conflicts": [
+   "Wikidata gives a date of death of 22 April 1999; the Wikipedia article gives 21 April 1999. The article's version is used."
+  ]
+ },
+ {
+  "id": "tommaso-cannella",
+  "name": "Tommaso Cannella",
+  "category": "mafia",
+  "role": "Historic boss of Prizzi",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Considered the historic Mafia boss of Prizzi.",
+  "born": {
+   "date": "1940-05-18",
+   "place": "corleone",
+   "evidence": [
+    {
+     "source": "wpit-tommaso-cannella"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q137159037"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q137159037"
+ },
+ {
+  "id": "umberto-di-fazio",
+  "name": "Umberto Di Fazio",
+  "category": "mafia",
+  "role": "Catania mafioso",
+  "orgs": [
+   "cosa-nostra",
+   "catania-family"
+  ],
+  "summary": "High-ranking member of the Catania family, considered by the early 2000s one of the most influential Mafia figures in Catania.",
+  "born": {
+   "date": "1962-11-02",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpen-umberto-di-fazio"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q134386971"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q134386971"
+ },
+ {
+  "id": "vanni-sacco",
+  "name": "Vanni Sacco",
+  "category": "mafia",
+  "role": "Boss of Camporeale",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Boss of the Camporeale mandamento.",
+  "born": {
+   "date": "1869",
+   "place": "camporeale",
+   "evidence": [
+    {
+     "source": "wpit-vanni-sacco"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q116215223"
+    }
+   ]
+  },
+  "died": {
+   "date": "1960-04-04",
+   "place": "camporeale",
+   "evidence": [
+    {
+     "source": "wpit-vanni-sacco"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q116215223"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q116215223"
+ },
+ {
+  "id": "vincenzo-aiello",
+  "name": "Vincenzo Aiello",
+  "category": "mafia",
+  "role": "Catania mafioso; Santapaola confidant",
+  "orgs": [
+   "cosa-nostra",
+   "catania-family"
+  ],
+  "summary": "Long considered a trusted collaborator and loyal confidant of Nitto Santapaola.",
+  "born": {
+   "date": "1953",
+   "place": "catania",
+   "evidence": [
+    {
+     "source": "wpit-vincenzo-aiello"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q134376214"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q134376214"
+ },
+ {
+  "id": "vincenzo-calcara",
+  "name": "Vincenzo Calcara",
+  "category": "cooperator",
+  "role": "Castelvetrano mafioso turned state witness",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Alleged Cosa Nostra member from Castelvetrano who became a collaborator of justice.",
+  "born": {
+   "date": "1956-12-03",
+   "place": "castelvetrano",
+   "evidence": [
+    {
+     "source": "wpit-vincenzo-calcara"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q17399542"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q17399542"
+ },
+ {
+  "id": "vincenzo-chiodo",
+  "name": "Vincenzo Chiodo",
+  "category": "cooperator",
+  "role": "San Giuseppe Jato mafioso turned state witness",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Mafioso from San Giuseppe Jato who became a collaborator of justice.",
+  "born": {
+   "date": "1963-02-12",
+   "place": "san-giuseppe-jato",
+   "evidence": [
+    {
+     "source": "wpit-vincenzo-chiodo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16621769"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q16621769"
+ },
+ {
+  "id": "vincenzo-collura",
+  "name": "Vincenzo Collura",
+  "category": "mafia",
+  "role": "Corleone mafioso (\"Mr. Vincent\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Corleone mafioso; died in Corleone in February 1957.",
+  "born": {
+   "date": "1898-05-20",
+   "place": "corleone",
+   "evidence": [
+    {
+     "source": "wpit-vincenzo-collura"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q43476830"
+    }
+   ]
+  },
+  "died": {
+   "date": "1957-02-24",
+   "place": "corleone",
+   "evidence": [
+    {
+     "source": "wpit-vincenzo-collura"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q43476830"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q43476830"
+ },
+ {
+  "id": "vincenzo-curcio",
+  "name": "Vincenzo Curcio",
+  "category": "mafia",
+  "role": "Escaped prisoner",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Sicilian Mafia member who escaped from Turin's Lorusso e Cutugno prison on 17 March 2000 by sawing through his cell bars with dental floss.",
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q7932223"
+ },
+ {
+  "id": "vincenzo-li-muli",
+  "name": "Vincenzo Li Muli",
+  "category": "law-enforcement",
+  "role": "Police officer, Borsellino's escort",
+  "orgs": [],
+  "summary": "Police officer killed in the Via D'Amelio bombing in July 1992.",
+  "born": {
+   "date": "1970-03-19",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-vincenzo-li-muli"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q104902552"
+    }
+   ]
+  },
+  "died": {
+   "date": "1992-07-19",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-vincenzo-li-muli"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q104902552"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q104902552"
+ },
+ {
+  "id": "vincenzo-puccio",
+  "name": "Vincenzo Puccio",
+  "category": "mafia",
+  "role": "Palermo mafioso",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Palermo mafioso; died in Palermo in May 1989.",
+  "born": {
+   "date": "1945-11-27",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-vincenzo-puccio"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q4013474"
+    }
+   ]
+  },
+  "died": {
+   "date": "1989-05-11",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-vincenzo-puccio"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q4013474"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q4013474"
+ },
+ {
+  "id": "vincenzo-rimi",
+  "name": "Vincenzo Rimi",
+  "category": "mafia",
+  "role": "Alcamo mafioso",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Cosa Nostra mafioso from Alcamo.",
+  "born": {
+   "date": "1902-05-06",
+   "place": "alcamo",
+   "evidence": [
+    {
+     "source": "wpit-vincenzo-rimi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q4013485"
+    }
+   ]
+  },
+  "died": {
+   "date": "1975-03-28",
+   "place": "alcamo",
+   "evidence": [
+    {
+     "source": "wpit-vincenzo-rimi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q4013485"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q4013485"
+ },
+ {
+  "id": "vincenzo-santapaola",
+  "name": "Vincenzo Santapaola",
+  "category": "mafia",
+  "role": "Catania boss",
+  "orgs": [
+   "cosa-nostra",
+   "catania-family"
+  ],
+  "summary": "Considered by the authorities the current official head of the Catania family; died in Parma in May 2026.",
+  "born": {
+   "date": "1969-06-02",
+   "place": "catania",
+   "evidence": [
+    {
+     "source": "wpit-vincenzo-santapaola"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q134390061"
+    }
+   ]
+  },
+  "died": {
+   "date": "2026-05-21",
+   "place": "parma",
+   "evidence": [
+    {
+     "source": "wpit-vincenzo-santapaola"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q134390061"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q134390061"
+ },
+ {
+  "id": "vincenzo-sinagra",
+  "name": "Vincenzo Sinagra",
+  "category": "cooperator",
+  "role": "Maxi Trial witness",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Mafioso and one of the collaborators of justice at the heart of the first Maxi Trial.",
+  "born": {
+   "date": "1956-01-01",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-vincenzo-sinagra"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q7932266"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q7932266"
+ },
+ {
+  "id": "vincenzo-virga",
+  "name": "Vincenzo Virga",
+  "category": "mafia",
+  "role": "Trapani mafioso",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Cosa Nostra mafioso from the Trapani area.",
+  "born": {
+   "date": "1936-09-11",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-vincenzo-virga"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1421788"
+    }
+   ],
+   "circumstances": "Born in Erice."
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q1421788",
+  "conflicts": [
+   "Wikidata gives birthplace Trapani; the Wikipedia article gives Erice. The article's version is used."
+  ]
+ },
+ {
+  "id": "vito-badalamenti",
+  "name": "Vito Badalamenti",
+  "category": "mafia",
+  "role": "Cinisi mafioso",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Mafioso from Cinisi.",
+  "born": {
+   "date": "1957-04-29",
+   "place": "cinisi",
+   "evidence": [
+    {
+     "source": "wpit-vito-badalamenti"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q1403408"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q1403408"
+ },
+ {
+  "id": "vito-cascio-ferro",
+  "name": "Vito Cascio Ferro",
+  "category": "mafia",
+  "role": "\"Don Vito\"",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Mafioso linked to Cosa Nostra and to the Black Hand in New York.",
+  "born": {
+   "date": "1862-01-22",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-vito-cascio-ferro"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q733367"
+    }
+   ]
+  },
+  "died": {
+   "date": "1943-09-20",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-vito-cascio-ferro"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q733367"
+    }
+   ],
+   "circumstances": "Died in Pozzuoli."
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q733367",
+  "conflicts": [
+   "Wikidata gives a death year of 1942 in Palermo; the Wikipedia article gives 20 September 1943 in Pozzuoli. The article's version is used."
+  ]
+ },
+ {
+  "id": "vito-ciancimino",
+  "name": "Vito Ciancimino",
+  "category": "mafia",
+  "role": "Christian Democrat politician, Corleone",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Mafioso and Christian Democrat politician. Wikipedia reports a final conviction for Mafia association; the judgment has not yet been consulted.",
+  "born": {
+   "date": "1924-04-02",
+   "place": "corleone",
+   "evidence": [
+    {
+     "source": "wpit-vito-ciancimino"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3561279"
+    }
+   ]
+  },
+  "died": {
+   "date": "2002-11-19",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-vito-ciancimino"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q3561279"
+    }
+   ],
+   "circumstances": "Died in Roma."
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q3561279"
+ },
+ {
+  "id": "vito-ievolella",
+  "name": "Vito Ievolella",
+  "category": "law-enforcement",
+  "role": "Carabiniere",
+  "orgs": [],
+  "summary": "Carabiniere killed in Palermo in September 1981, a victim of the Mafia.",
+  "born": {
+   "date": "1929-12-04",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-vito-ievolella"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q4015081"
+    }
+   ],
+   "circumstances": "Born in Benevento."
+  },
+  "died": {
+   "date": "1981-09-10",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-vito-ievolella"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q4015081"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q4015081"
+ },
+ {
+  "id": "vito-lipari",
+  "name": "Vito Lipari",
+  "category": "victim",
+  "role": "Politician, Castelvetrano",
+  "orgs": [],
+  "summary": "Politician killed by the Mafia at Castelvetrano in August 1980.",
+  "born": {
+   "date": "1938-06-19",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-vito-lipari"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q4015085"
+    }
+   ],
+   "circumstances": "Born in Gibellina."
+  },
+  "died": {
+   "date": "1980-08-13",
+   "place": "castelvetrano",
+   "evidence": [
+    {
+     "source": "wpit-vito-lipari"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q4015085"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q4015085",
+  "conflicts": [
+   "Wikidata gives birthplace Castelvetrano; the Wikipedia article gives Gibellina. The article's version is used."
+  ]
+ },
+ {
+  "id": "vito-roberto-palazzolo",
+  "name": "Vito Roberto Palazzolo",
+  "category": "mafia",
+  "role": "Alleged Cosa Nostra financier",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Believed to be a Sicilian Mafia member and its money launderer, though he denies any connection.",
+  "born": {
+   "date": "1947-07-31",
+   "place": "terrasini",
+   "evidence": [
+    {
+     "source": "wpit-vito-roberto-palazzolo"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q4015132"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q4015132"
+ },
+ {
+  "id": "vito-schifani",
+  "name": "Vito Schifani",
+  "category": "law-enforcement",
+  "role": "Police officer, Falcone's escort",
+  "orgs": [],
+  "summary": "Police escort officer killed with Giovanni Falcone in the Capaci bombing, May 1992.",
+  "born": {
+   "date": "1965-02-23",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-vito-schifani"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q4015138"
+    }
+   ]
+  },
+  "died": {
+   "date": "1992-05-23",
+   "place": "capaci",
+   "evidence": [
+    {
+     "source": "wpit-vito-schifani"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q4015138"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q4015138"
+ },
+ {
+  "id": "vito-stassi",
+  "name": "Vito Stassi",
+  "category": "victim",
+  "role": "Socialist trade unionist, Piana degli Albanesi",
+  "orgs": [],
+  "summary": "Socialist trade unionist and politician of Sicily's Albanian minority; assassinated in April 1921.",
+  "born": {
+   "date": "1876",
+   "place": "piana-degli-albanesi",
+   "evidence": [
+    {
+     "source": "wpit-vito-stassi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16622414"
+    }
+   ]
+  },
+  "died": {
+   "date": "1921-04-28",
+   "place": "piana-degli-albanesi",
+   "evidence": [
+    {
+     "source": "wpit-vito-stassi"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16622414"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q16622414"
+ },
+ {
+  "id": "vito-vitale",
+  "name": "Vito Vitale",
+  "category": "mafia",
+  "role": "Partinico boss (\"Fardazza\")",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Cosa Nostra mafioso from Partinico.",
+  "born": {
+   "date": "1959-06-20",
+   "place": "partinico",
+   "evidence": [
+    {
+     "source": "wpit-vito-vitale"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16193424"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q16193424"
+ },
+ {
+  "id": "vittorio-mangano",
+  "name": "Vittorio Mangano",
+  "category": "mafia",
+  "role": "\"The stable-keeper of Arcore\"",
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "summary": "Cosa Nostra mafioso known as \"the stable-keeper of Arcore\" for his work at Silvio Berlusconi's villa there.",
+  "born": {
+   "date": "1940-08-18",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-vittorio-mangano"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q2528920"
+    }
+   ]
+  },
+  "died": {
+   "date": "2000-07-23",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-vittorio-mangano"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q2528920"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q2528920"
+ },
+ {
+  "id": "walter-eddie-cosina",
+  "name": "Walter Eddie Cosina",
+  "category": "law-enforcement",
+  "role": "Police officer",
+  "orgs": [],
+  "summary": "Police officer who died in Palermo on 19 July 1992. Wikipedia lists him among victims of Cosa Nostra.",
+  "born": {
+   "date": "1961-07-25",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wpit-walter-eddie-cosina"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16622977"
+    }
+   ],
+   "circumstances": "Born in Norwood."
+  },
+  "died": {
+   "date": "1992-07-19",
+   "place": "palermo",
+   "evidence": [
+    {
+     "source": "wpit-walter-eddie-cosina"
+    },
+    {
+     "source": "wikidata",
+     "locator": "Q16622977"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [],
+  "image": null,
+  "research": {
+   "status": "index-card",
+   "gaps": [
+    "Index card: only the essentials are recorded so far"
+   ]
+  },
+  "wikidata": "Q16622977"
  }
 ]
