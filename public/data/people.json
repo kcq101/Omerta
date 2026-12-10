@@ -2775,7 +2775,7 @@
     "event": "kidnapping-di-matteo"
    }
   ],
-  "image": null,
+  "image": "img-giuseppe-di-matteo",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -9115,7 +9115,7 @@
     "finding": "Life imprisonment (ergastolo). The source does not name every judgment behind it."
    }
   ],
-  "image": null,
+  "image": "img-filippo-graviano",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -22414,7 +22414,7 @@
   "id": "rosetta-cutolo",
   "name": "Rosetta Cutolo",
   "category": "mafia",
-  "image": null,
+  "image": "img-rosetta-cutolo",
   "born": {
    "date": "1937-01-01",
    "place": "ottaviano",
@@ -22747,7 +22747,7 @@
   "id": "francesco-schiavone",
   "name": "Francesco Schiavone",
   "category": "mafia",
-  "image": null,
+  "image": "img-francesco-schiavone",
   "born": {
    "date": "1954-03-03",
    "place": "casal-di-principe",
@@ -29229,7 +29229,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-luigi-giuliano",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -31165,7 +31165,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-rocco-morabito",
   "research": {
    "status": "index-card",
    "gaps": [

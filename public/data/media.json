@@ -3248,5 +3248,83 @@
   "commonsPage": "https://commons.wikimedia.org/wiki/File:Josephcolombo.jpg",
   "focus": "50% 25%",
   "rights": "free"
+ },
+ {
+  "id": "img-francesco-schiavone",
+  "person": "francesco-schiavone",
+  "url": "media/francesco-schiavone.jpg",
+  "source": "photo-francesco-schiavone",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "Il Post",
+  "caption": "Police identification photograph (undated)",
+  "commonsPage": "https://www.ilpost.it/2024/03/29/francesco-schiavone-sandokan-collaboratore-di-giustizia/",
+  "focus": "50% 30%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-giuseppe-di-matteo",
+  "person": "giuseppe-di-matteo",
+  "url": "media/giuseppe-di-matteo.jpg",
+  "source": "photo-giuseppe-di-matteo",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "Open",
+  "caption": "Giuseppe Di Matteo riding in a show-jumping event, before his kidnapping in 1993",
+  "commonsPage": "https://www.open.online/2021/06/01/cosa-nostra-storia-giuseppe-di-matteo/",
+  "focus": "55% 25%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-luigi-giuliano",
+  "person": "luigi-giuliano",
+  "url": "media/luigi-giuliano.jpg",
+  "source": "photo-luigi-giuliano",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "Cronache della Campania",
+  "caption": "Press photograph (undated)",
+  "commonsPage": "https://en.cronachedellacampania.it/2025/08/Luigi-Giuliano--the-return-of-the-king-to-Forcella-who-changed-the-Camorra/",
+  "focus": "50% 30%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-rocco-morabito",
+  "person": "rocco-morabito",
+  "url": "media/rocco-morabito.jpg",
+  "source": "photo-rocco-morabito",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "The Irish Times",
+  "caption": "Press photograph used in 2022 coverage of his extradition",
+  "commonsPage": "https://www.irishtimes.com/world/europe/2022/07/06/italian-drug-lord-extradited-from-brazil-after-28-years-on-the-run",
+  "focus": "50% 30%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-rosetta-cutolo",
+  "person": "rosetta-cutolo",
+  "url": "media/rosetta-cutolo.jpg",
+  "source": "photo-rosetta-cutolo",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "QN",
+  "caption": "Press photograph (undated)",
+  "commonsPage": "https://www.quotidiano.net/napoli/morta-rosetta-cutolo-camorra-ottaviano-eg96luc6",
+  "focus": "50% 30%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-filippo-graviano",
+  "person": "filippo-graviano",
+  "url": "media/filippo-graviano.jpg",
+  "source": "photo-filippo-graviano",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "lespresso.it",
+  "caption": "In court, escorted by Carabinieri (undated)",
+  "commonsPage": "https://lespresso.it/c/attualita/2021/2/18/lo-stragista-filippo-graviano-si-dissocia-da-cosa-nostra-perche-vuole-uscire-dal-carcere/11960",
+  "focus": "50% 20%",
+  "rights": "fair-use"
  }
 ]
