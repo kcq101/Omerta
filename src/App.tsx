@@ -1,0 +1,77 @@
+import { useEffect, useState, lazy, Suspense } from 'react';
+import { HashRouter, NavLink, Route, Routes, Link, useLocation } from 'react-router-dom';
+import { buildGraph, GraphContext, loadDataset, type Graph } from './data/store';
+import { EvidenceProvider } from './components/Evidence';
+import { SearchOverlay } from './components/Search';
+import { ExploreItaly } from './pages/ExploreItaly';
+import { People, PersonPage } from './pages/People';
+import { Organizations, OrgPage } from './pages/Organizations';
+import { Cases, CasePage } from './pages/Cases';
+import { Timeline, EventPage } from './pages/Timeline';
+import { American } from './pages/American';
+import { EvidenceRoom, SourcePage } from './pages/EvidenceRoom';
+const Network = lazy(() => import('./pages/Network')); // Cytoscape is loaded only when the graph is opened
+
+const NAV = [
+  ['/', 'Explore Italy'], ['/organizations', 'Organizations'], ['/people', 'People'], ['/network', 'Family Trees'],
+  ['/cases', 'Case Files'], ['/timeline', 'Timeline'], ['/american-connection', 'American Connection'], ['/evidence', 'Evidence Room'],
+] as const;
+
+function ScrollTop() { const { pathname } = useLocation(); useEffect(() => { window.scrollTo(0, 0); }, [pathname]); return null; }
+
+function Shell() {
+  const [search, setSearch] = useState(false);
+  useEffect(() => {
+    const k = (e: KeyboardEvent) => { if ((e.key === 'k' && (e.metaKey || e.ctrlKey)) || (e.key === '/' && !(e.target as HTMLElement).closest('input'))) { e.preventDefault(); setSearch(true); } };
+    window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k);
+  }, []);
+  return (
+    <div className="shell">
+      <ScrollTop />
+      <header className="topbar">
+        <Link to="/" className="brand"><b>OMERT<span>À</span></b><i>The Italian Underworld · an evidence-based atlas</i></Link>
+        <nav className="nav">{NAV.map(([to, l]) => <NavLink key={to} to={to} end={to === '/'}>{l}</NavLink>)}</nav>
+        <button className="search-btn" onClick={() => setSearch(true)}>Search /</button>
+      </header>
+      <main>
+        <Suspense fallback={<div className="loading">LOADING…</div>}>
+          <Routes>
+            <Route path="/" element={<ExploreItaly />} />
+            <Route path="/explore/region/:region" element={<ExploreItaly />} />
+            <Route path="/explore/place/:place" element={<ExploreItaly />} />
+            <Route path="/organizations" element={<Organizations />} />
+            <Route path="/organizations/:id" element={<OrgPage />} />
+            <Route path="/people" element={<People />} />
+            <Route path="/people/:id" element={<PersonPage />} />
+            <Route path="/network" element={<Network />} />
+            <Route path="/cases" element={<Cases />} />
+            <Route path="/cases/:id" element={<CasePage />} />
+            <Route path="/timeline" element={<Timeline />} />
+            <Route path="/timeline/:id" element={<EventPage />} />
+            <Route path="/american-connection" element={<American />} />
+            <Route path="/evidence" element={<EvidenceRoom />} />
+            <Route path="/evidence/source/:id" element={<SourcePage />} />
+            <Route path="*" element={<div className="page"><h1>Not in the record</h1><p><Link className="link" to="/">Return to the map</Link></p></div>} />
+          </Routes>
+        </Suspense>
+      </main>
+      <footer className="footer">
+        <span>OMERTÀ is a nonfiction research project. Unknowns are left unknown; allegations are labelled as allegations.</span>
+        <span>Boundaries © ISTAT, CC-BY 4.0 (via openpolis). <Link className="link" to="/evidence">How evidence is classified</Link></span>
+      </footer>
+      {search && <SearchOverlay onClose={() => setSearch(false)} />}
+    </div>
+  );
+}
+
+export function App() {
+  const [g, setG] = useState<Graph | null>(null); const [err, setErr] = useState<string | null>(null);
+  useEffect(() => { loadDataset().then((d) => setG(buildGraph(d))).catch((e) => setErr(String(e))); }, []);
+  if (err) return <div className="loading">Could not load the archive: {err}</div>;
+  if (!g) return <div className="loading">OPENING THE ARCHIVE…</div>;
+  return (
+    <GraphContext.Provider value={g}>
+      <HashRouter><EvidenceProvider><Shell /></EvidenceProvider></HashRouter>
+    </GraphContext.Provider>
+  );
+}
