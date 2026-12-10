@@ -1101,5 +1101,73 @@
    }
   ],
   "research": "in-progress"
+ },
+ {
+  "id": "giuliano-clan",
+  "name": "Giuliano clan",
+  "nativeName": "Clan Giuliano",
+  "kind": "clan",
+  "parent": "camorra",
+  "region": "campania",
+  "seat": "forcella",
+  "summary": "Camorra clan of the Giuliano family, based in the Forcella district of Naples, with interests in drugs, counterfeit banknotes and illegal football betting. Its male leaders were all arrested by 2000; Erminia Giuliano then ran it until her own arrest that December, and her brother Luigi turned state witness in 2002.",
+  "evidence": [
+   {
+    "source": "wp-erminia-giuliano",
+    "note": "Cites refs [1], [3] and [5] of the article; clan membership and interests partly uncited."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "lo-russo-clan",
+  "name": "Lo Russo clan",
+  "nativeName": "Clan Lo Russo",
+  "kind": "clan",
+  "parent": "camorra",
+  "region": "campania",
+  "seat": "miano",
+  "summary": "Camorra clan of the Lo Russo family, based in Miano in northern Naples and active for over thirty years. Its leaders Salvatore and later his son Antonio became collaborators; the clan is considered to have ended with the arrest of its last leader, Vincenzo Lo Russo, around 2016.",
+  "evidence": [
+   {
+    "source": "wp-lo-russo",
+    "note": "Cites refs [3]–[5]; the clan's reach and duration are uncited."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "barbaro-ndrina",
+  "name": "Barbaro 'ndrina",
+  "nativeName": "'Ndrina Barbaro",
+  "kind": "family",
+  "parent": "ndrangheta",
+  "region": "calabria",
+  "seat": "plati",
+  "summary": "'Ndrina of the Barbaro family of Platì, to which seventeen high-profile kidnappings are attributed. Kidnapping ransoms were invested in cocaine trafficking (in a cartel with the Mafia family of Mariano Agate) and in construction around Buccinasco near Milan. Platì is honeycombed with bunkers and tunnels used to hide fugitives.",
+  "evidence": [
+   {
+    "source": "wp-g-barbaro",
+    "note": "Cites refs [5], [7], [8], [11] and [12] of the article."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "morabito-ndrina",
+  "name": "Morabito 'ndrina",
+  "nativeName": "'Ndrina Morabito",
+  "kind": "family",
+  "parent": "ndrangheta",
+  "region": "calabria",
+  "seat": "africo",
+  "summary": "'Ndrina of the Morabito family of Africo, led by Giuseppe Morabito (\"Tiradrittu\") until his arrest in February 2004 and then, according to the article, by his son Rocco.",
+  "evidence": [
+   {
+    "source": "wp-rocco-morabito-1960",
+    "note": "Leadership succession has no footnote in the article."
+   }
+  ],
+  "research": "in-progress"
  }
 ]

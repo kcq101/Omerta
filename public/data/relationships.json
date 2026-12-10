@@ -6388,7 +6388,8 @@
   "classification": "corroborated",
   "evidence": [
    {
-    "source": "wpen-rocco-morabito-1960"
+    "source": "wp-rocco-morabito-1960",
+    "note": "No footnote in the article."
    }
   ],
   "start": null,
@@ -6418,7 +6419,8 @@
   "classification": "corroborated",
   "evidence": [
    {
-    "source": "wpen-giuseppe-barbaro"
+    "source": "wp-g-barbaro",
+    "note": "No footnote in the article."
    }
   ],
   "start": null,
@@ -10403,5 +10405,285 @@
   },
   "end": null,
   "notes": "Genovese took over after Costello was shot."
+ },
+ {
+  "id": "boss--erminia-giuliano--giuliano-clan",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "erminia-giuliano",
+  "to": "giuliano-clan",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-erminia-giuliano",
+    "note": "Cites refs [1], [4] and [6] of the article."
+   }
+  ],
+  "start": {
+   "date": "2000",
+   "approx": false
+  },
+  "end": {
+   "date": "2000-12-23",
+   "approx": false
+  },
+  "role": "Ran the clan after her brothers' arrests",
+  "rank": "regent"
+ },
+ {
+  "id": "sibling--luigi-giuliano--erminia-giuliano",
+  "category": "family",
+  "type": "sibling",
+  "from": "luigi-giuliano",
+  "to": "erminia-giuliano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-erminia-giuliano",
+    "note": "Cites ref [3] of the article."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "boss--luigi-giuliano--giuliano-clan",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "luigi-giuliano",
+  "to": "giuliano-clan",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-erminia-giuliano",
+    "note": "Cites ref [3] of the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2000",
+   "approx": false
+  },
+  "role": "Leader of the clan until his arrest",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--salvatore-lo-russo--lo-russo-clan",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "salvatore-lo-russo",
+  "to": "lo-russo-clan",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-lo-russo",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2007-08-30",
+   "approx": false
+  },
+  "role": "Head of the clan",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--nicola-panaro--casalesi",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "nicola-panaro",
+  "to": "casalesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-panaro",
+    "note": "Cites ref [2] of the article."
+   }
+  ],
+  "start": {
+   "date": "2008",
+   "approx": true
+  },
+  "end": {
+   "date": "2010-04-14",
+   "approx": false
+  },
+  "role": "Considered the effective leader",
+  "rank": "regent"
+ },
+ {
+  "id": "member--sebastiano-pelle--pelle-vottari-ndrina",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "sebastiano-pelle",
+  "to": "pelle-vottari-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-seb-pelle",
+    "note": "Cites ref [1] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Cocaine broker; said to have taken over after 2009",
+  "rank": "member"
+ },
+ {
+  "id": "relative--antonio-pelle--sebastiano-pelle",
+  "category": "family",
+  "type": "relative",
+  "from": "antonio-pelle",
+  "to": "sebastiano-pelle",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-seb-pelle",
+    "note": "Cites ref [1] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Uncle and nephew."
+ },
+ {
+  "id": "boss--giuseppe-barbaro--barbaro-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-barbaro",
+  "to": "barbaro-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-g-barbaro",
+    "note": "Cites refs [4] and [10] of the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2001-12-10",
+   "approx": false
+  },
+  "role": "Took over gradually from his father while on the run",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--francesco-barbaro--barbaro-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "francesco-barbaro",
+  "to": "barbaro-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-g-barbaro",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1989-01-05",
+   "approx": false
+  },
+  "role": "One of the leaders of the 'ndrina",
+  "rank": "boss"
+ },
+ {
+  "id": "succeeded--francesco-barbaro--giuseppe-barbaro",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "francesco-barbaro",
+  "to": "giuseppe-barbaro",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-g-barbaro",
+    "note": "Cites ref [4] of the article."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "boss--rocco-morabito-1960--morabito-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "rocco-morabito-1960",
+  "to": "morabito-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-rocco-morabito-1960",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "2004-02",
+   "approx": false
+  },
+  "end": {
+   "date": "2010-04-26",
+   "approx": false
+  },
+  "role": "Head of the clan",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--giuseppe-morabito--morabito-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-morabito",
+  "to": "morabito-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-rocco-morabito-1960",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2004-02",
+   "approx": false
+  },
+  "role": "Head of the clan (\"Tiradrittu\")",
+  "rank": "boss"
+ },
+ {
+  "id": "succeeded--giuseppe-morabito--rocco-morabito-1960",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "giuseppe-morabito",
+  "to": "rocco-morabito-1960",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-rocco-morabito-1960",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "2004-02",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "associate--rocco-morabito-1960--giuseppe-pelle",
+  "category": "association",
+  "type": "associate",
+  "from": "rocco-morabito-1960",
+  "to": "giuseppe-pelle",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-rocco-morabito-1960",
+    "note": "Cites refs [2] and [3] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Both described as having succeeded their fathers at the head of Ionic-side clans."
  }
 ]

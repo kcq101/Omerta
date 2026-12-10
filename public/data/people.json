@@ -26415,11 +26415,12 @@
   "id": "erminia-giuliano",
   "name": "Erminia Giuliano",
   "category": "mafia",
-  "role": "Giuliano clan, Forcella (\"Celeste\")",
+  "role": "Head of the Giuliano clan of Forcella (\"Celeste\")",
   "orgs": [
-   "camorra"
+   "camorra",
+   "giuliano-clan"
   ],
-  "summary": "Former member of the Giuliano clan of Forcella, Naples.",
+  "summary": "Sister of the Giuliano brothers of Forcella, nicknamed \"Celeste\" for her blue eyes. After her brother Luigi's arrest in 2000 she ran the clan's business, specialising in counterfeit banknotes, and was ranked among Italy's 30 most dangerous criminals. She was found in a hidden room in Forcella in December 2000; police chief Carlo Gualdi called her \"a true leader\". Later released, she lived in Formia; in 2019 the state seized her assets over a past conviction for mafia-type association.",
   "born": {
    "date": "1955-12-31",
    "place": "napoli",
@@ -26434,13 +26435,70 @@
    ]
   },
   "died": null,
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "Celeste",
+    "evidence": [
+     {
+      "source": "wp-erminia-giuliano"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "2000",
+    "text": "Took over the clan's business after her brother Luigi's arrest; her nephew Pio Vittorio was considered inept.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-erminia-giuliano",
+      "note": "Cites ref [4] (New York Times) for the nephew; the takeover sentence has no footnote of its own."
+     }
+    ]
+   },
+   {
+    "date": "2000-12-23",
+    "text": "Arrested after more than ten months on the run, in a secret room at her daughter's house in Forcella.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-erminia-giuliano",
+      "note": "Cites refs [3] and [5] of the article."
+     }
+    ],
+    "event": "arrest-erminia-giuliano"
+   },
+   {
+    "date": "2002-09",
+    "text": "Her brother Luigi became a state witness and testified against Camorra figures, including members of his own clan.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-erminia-giuliano",
+      "note": "Cites ref [3] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2019-01",
+    "text": "The state seized her assets on the basis of a past conviction for mafia-type association.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-erminia-giuliano",
+      "note": "Cites ref [8] of the article (InterNapoli, 22 January 2019)."
+     }
+    ],
+    "finding": "Past conviction for mafia-type association (court and date not given)."
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth date has no footnote",
+    "The 1997 stabbing and 1999 car attack are uncited allegations"
    ]
   },
   "wikidata": "Q5392483"
@@ -26655,7 +26713,8 @@
   "category": "mafia",
   "role": "Barbaro family, Platì (\"Ciccio u castanu\")",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "barbaro-ndrina"
   ],
   "summary": "'Ndrangheta figure of the Barbaro family of Platì, known in the 1980s as \"the king of kidnappings\"; died in 2018.",
   "born": {
@@ -27670,11 +27729,12 @@
   "id": "giuseppe-barbaro",
   "name": "Giuseppe Barbaro",
   "category": "mafia",
-  "role": "Boss, Platì (\"'u Sparitu\")",
+  "role": "Platì boss, \"'u Sparitu\"; fourteen years on the run",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "barbaro-ndrina"
   ],
-  "summary": "'Ndrangheta boss from Platì, son of Francesco Barbaro.",
+  "summary": "Son of Francesco Barbaro of Platì, nicknamed \"'u Sparitu\" (the Disappeared). On the run from 1987 and listed among Italy's 30 most wanted from 1992 for murder, kidnapping and mafia association, he gradually took over the 'ndrina from his ageing father. He is described as a key figure in the ransom talks for Alessandra Sgarella (1997–98). He was arrested with his wife in an underground bunker in Platì in December 2001.",
   "born": {
    "date": "1956-05-24",
    "place": "plati",
@@ -27689,13 +27749,70 @@
    ]
   },
   "died": null,
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "'u Sparitu",
+    "evidence": [
+     {
+      "source": "wp-g-barbaro"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1989-01-05",
+    "text": "His father Francesco was arrested; he died in prison in 2018 aged 91.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-g-barbaro",
+      "note": "Cites ref [3] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1992",
+    "text": "Listed among the 30 most wanted fugitives in Italy, wanted for murder, kidnapping and mafia association.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-g-barbaro",
+      "note": "Cites ref [9] of the article (dead link)."
+     }
+    ]
+   },
+   {
+    "date": "1997-12-11",
+    "text": "Described as a key figure in the negotiations over the kidnapping of Alessandra Sgarella, released after 266 days.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-g-barbaro",
+      "note": "Cites ref [6] of the article."
+     }
+    ],
+    "event": "kidnapping-sgarella"
+   },
+   {
+    "date": "2001-12-10",
+    "text": "Arrested with his wife in an underground bunker in Platì.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-g-barbaro",
+      "note": "Cites ref [2] of the article."
+     }
+    ],
+    "event": "arrest-giuseppe-barbaro"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth date and his description as a boss have no footnote",
+    "The start of his time on the run (1987) has no footnote of its own"
    ]
   },
   "wikidata": "Q5565334"
@@ -28222,7 +28339,8 @@
   "category": "mafia",
   "role": "Boss of the Morabito cosca, Africo (\"u tiradrittu\")",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "morabito-ndrina"
   ],
   "summary": "'Ndrangheta boss and head of the Morabito cosca of Africo, for many years a fugitive.",
   "born": {
@@ -29091,7 +29209,8 @@
   "category": "cooperator",
   "role": "Boss of Forcella; cooperating witness (\"Lovigino\")",
   "orgs": [
-   "camorra"
+   "camorra",
+   "giuliano-clan"
   ],
   "summary": "Leading Camorra boss of the Forcella district of Naples, later a cooperating witness.",
   "born": {
@@ -30007,12 +30126,12 @@
   "id": "nicola-panaro",
   "name": "Nicola Panaro",
   "category": "mafia",
-  "role": "Casalesi member",
+  "role": "Considered the effective leader of the Casalesi clan",
   "orgs": [
    "camorra",
    "casalesi"
   ],
-  "summary": "Member of the Casalesi clan of Casal di Principe.",
+  "summary": "Casalesi clan member from Casal di Principe, considered in 2008 the effective leader of the clan. Convicted of extortion and Camorra membership, he was a fugitive and on the Interior Ministry's most-wanted list until his arrest in Lusciano in April 2010. He was accused of being the clan's intermediary in financial dealings with the politician Nicola Cosentino.",
   "born": {
    "date": "1968-09-12",
    "place": "casal-di-principe",
@@ -30028,12 +30147,70 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": null,
+    "text": "Convicted of extortion and Camorra membership; still had nine years and four months to serve.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-panaro",
+      "note": "Cites ref [1] (Interior Ministry notice)."
+     }
+    ],
+    "finding": "Nine years and four months to serve."
+   },
+   {
+    "date": "2008-09-30",
+    "text": "Considered the effective leader of the clan.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-panaro",
+      "note": "Cites ref [2] (Rai News)."
+     }
+    ]
+   },
+   {
+    "date": "2009-01-08",
+    "text": "An international arrest warrant was issued.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-panaro",
+      "note": "Cites ref [1] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2009-12-03",
+    "text": "Accused of acting as the clan's intermediary in financial transactions with Nicola Cosentino.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-panaro",
+      "note": "Cites ref [5] (La Repubblica Napoli). An accusation, not a verdict."
+     }
+    ]
+   },
+   {
+    "date": "2010-04-14",
+    "text": "Arrested in Lusciano.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-panaro",
+      "note": "Cites ref [4] of the article."
+     }
+    ],
+    "event": "arrest-panaro"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth date, the 1999 arrest and the 1991 Scalzone murder charge rest on uncited or block-level citations"
    ]
   },
   "wikidata": "Q151592"
@@ -31001,11 +31178,12 @@
   "id": "rocco-morabito-1960",
   "name": "Rocco Morabito",
   "category": "mafia",
-  "role": "Son of Giuseppe Morabito (\"Tiradrittu\")",
+  "role": "Africo 'ndrina leader, son of \"Tiradrittu\"",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "morabito-ndrina"
   ],
-  "summary": "'Ndrangheta member from Bova Marina, son of Giuseppe Morabito.",
+  "summary": "Son of Giuseppe Morabito (\"Tiradrittu\"), head of the Morabito 'ndrina of Africo, whom he succeeded after his father's arrest in February 2004. Seen as a peacemaker and broker with ties in Lombardy, he was recorded in the March 2010 bugging of Giuseppe Pelle's home and was arrested in Melito di Porto Salvo on 26 April 2010 while visiting his sister.",
   "born": {
    "date": "1960-11-23",
    "place": null,
@@ -31021,12 +31199,47 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "2004-02",
+    "text": "Succeeded his father as head of the clan after his father's arrest.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-rocco-morabito-1960",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "2010-03",
+    "text": "Police bugged the home of Giuseppe Pelle in San Luca; hundreds of meetings were recorded within about a month.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-rocco-morabito-1960",
+      "note": "Cites ref [2] of the article (La Repubblica, 30 September 2011)."
+     }
+    ]
+   },
+   {
+    "date": "2010-04-26",
+    "text": "Arrested in Melito di Porto Salvo while visiting his sister.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-rocco-morabito-1960",
+      "note": "Cites refs [5] and [6] of the article."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth date, family relationship and succession have no footnote",
+    "No sentences are given"
    ]
   },
   "wikidata": "Q7353734"
@@ -31289,11 +31502,12 @@
   "id": "salvatore-lo-russo",
   "name": "Salvatore Lo Russo",
   "category": "mafia",
-  "role": "Head of the Lo Russo clan",
+  "role": "Head of the Lo Russo clan of Miano; later a collaborator",
   "orgs": [
-   "camorra"
+   "camorra",
+   "lo-russo-clan"
   ],
-  "summary": "Former head of the defunct Lo Russo Camorra clan of Naples.",
+  "summary": "Head of the Lo Russo clan of Miano in northern Naples, officially unemployed. Arrested at home in Miano in August 2007 on charges of conspiring to murder rival Camorristi during the Scampia feud, he later became a collaborator, as did his son Antonio after his own arrest in Nice.",
   "born": {
    "date": "1953-02-18",
    "place": "napoli",
@@ -31309,12 +31523,37 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "2007-08-30",
+    "text": "Arrested by the Carabinieri at his home in Miano; charged with conspiracy to murder rival Camorristi during the Scampia feud.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-lo-russo",
+      "note": "Cites ref [2] of the article (La Repubblica, 30 August 2007)."
+     }
+    ],
+    "event": "scampia-feud"
+   },
+   {
+    "date": null,
+    "text": "Said that his son Antonio joined the clan against his wishes; Antonio, a top member, became a collaborator after his arrest in Nice.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-lo-russo",
+      "note": "Cites refs [4] and [5] of the article."
+     }
+    ]
+   }
+  ],
   "image": "img-salvatore-lo-russo",
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Leadership of the clan, the 2006 arrest and his collaboration from 2010 have no footnote",
+    "No sentences are given"
    ]
   },
   "wikidata": "Q7406666"
@@ -31636,11 +31875,12 @@
   "id": "sebastiano-pelle",
   "name": "Sebastiano Pelle",
   "category": "mafia",
-  "role": "Pelle 'ndrina; fugitive",
+  "role": "San Luca cocaine broker; nephew of the capo crimine",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "pelle-vottari-ndrina"
   ],
-  "summary": "'Ndrangheta member on the Interior Ministry's most-wanted list.",
+  "summary": "Nephew of Antonio Pelle, patriarch of the San Luca locale and titular capo crimine. Wanted from 1995 for drug and weapons trafficking, he managed the San Luca clans' cocaine trade abroad and, according to investigators, returned to San Luca to take over after his uncle died in November 2009. He was arrested in Reggio Calabria in November 2011.",
   "born": {
    "date": "1954-08-07",
    "place": "san-luca",
@@ -31656,12 +31896,69 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "2006",
+    "text": "Investigations to extradite him were extended internationally.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-seb-pelle",
+      "note": "Cites refs [2] and [4] of the article."
+     }
+    ]
+   },
+   {
+    "date": null,
+    "text": "Managed the cocaine trade abroad for the San Luca clans.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-seb-pelle",
+      "note": "Cites ref [1] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2009-11",
+    "text": "According to investigators, returned to San Luca to take over when his uncle Antonio died.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-seb-pelle",
+      "note": "Cites ref [1] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2011-11-09",
+    "text": "Arrested in Reggio Calabria.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-seb-pelle",
+      "note": "Cites ref [1] of the article."
+     }
+    ],
+    "event": "arrest-sebastiano-pelle"
+   },
+   {
+    "date": null,
+    "text": "The article reports a 14-year prison term (no footnote; judgment not consulted).",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-seb-pelle",
+      "note": "No footnote in the article."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth date and the 1995 warrant have no footnote"
    ]
   },
   "wikidata": "Q7442587"

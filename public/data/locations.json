@@ -2633,5 +2633,40 @@
   "region": "international",
   "kind": "city",
   "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "forcella",
+  "name": "Forcella",
+  "coords": [
+   14.262,
+   40.851
+  ],
+  "region": "campania",
+  "kind": "district",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "within": "naples"
+ },
+ {
+  "id": "miano",
+  "name": "Miano",
+  "coords": [
+   14.236,
+   40.884
+  ],
+  "region": "campania",
+  "kind": "district",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "within": "naples"
+ },
+ {
+  "id": "lusciano",
+  "name": "Lusciano",
+  "coords": [
+   14.19,
+   40.97
+  ],
+  "region": "campania",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
  }
 ]

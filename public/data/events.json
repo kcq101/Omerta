@@ -3004,6 +3004,11 @@
     "person": "gelsomina-verde",
     "role": "victim",
     "classification": "corroborated"
+   },
+   {
+    "person": "salvatore-lo-russo",
+    "role": "charged with conspiracy to murder rivals",
+    "classification": "official"
    }
   ],
   "orgs": [
@@ -4244,6 +4249,137 @@
   ],
   "orgs": [
    "gambino-family"
+  ]
+ },
+ {
+  "id": "arrest-erminia-giuliano",
+  "title": "Erminia Giuliano arrested in Forcella",
+  "date": "2000-12-23",
+  "location": "forcella",
+  "type": "arrest",
+  "summary": "After more than ten months on the run, Erminia \"Celeste\" Giuliano, then running the Giuliano clan, was found by police hiding in a secret room behind a kitchen cupboard at her daughter's house in Forcella.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-erminia-giuliano",
+    "note": "Cites refs [3] (Corriere della Sera) and [5] (BBC News, 24 December 2000)."
+   }
+  ],
+  "participants": [
+   {
+    "person": "erminia-giuliano",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "camorra",
+   "giuliano-clan"
+  ]
+ },
+ {
+  "id": "kidnapping-sgarella",
+  "title": "Kidnapping of Alessandra Sgarella",
+  "date": "1997-12-11",
+  "location": null,
+  "type": "kidnapping",
+  "summary": "Alessandra Sgarella was kidnapped and held for 266 days before her release on 4 September 1998 after a ransom of about US$5 million. Giuseppe Barbaro of Platì is described as a key figure in the negotiations.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-g-barbaro",
+    "note": "Cites ref [6] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giuseppe-barbaro",
+    "role": "described as key figure in ransom negotiations",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "ndrangheta",
+   "barbaro-ndrina"
+  ],
+  "endDate": "1998-09-04"
+ },
+ {
+  "id": "arrest-giuseppe-barbaro",
+  "title": "Giuseppe Barbaro arrested in a Platì bunker",
+  "date": "2001-12-10",
+  "location": "plati",
+  "type": "arrest",
+  "summary": "Giuseppe Barbaro, \"'u Sparitu\", on the run since 1987 and on the list of the 30 most wanted fugitives, was arrested with his wife in an underground bunker in Platì.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-g-barbaro",
+    "note": "Cites refs [2] and [9] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giuseppe-barbaro",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "ndrangheta",
+   "barbaro-ndrina"
+  ]
+ },
+ {
+  "id": "arrest-panaro",
+  "title": "Nicola Panaro arrested",
+  "date": "2010-04-14",
+  "location": "lusciano",
+  "type": "arrest",
+  "summary": "Nicola Panaro, considered the effective leader of the Casalesi clan and on the most-wanted list, was arrested in Lusciano.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-panaro",
+    "note": "Cites ref [4] of the article (La Repubblica, 14 April 2010)."
+   }
+  ],
+  "participants": [
+   {
+    "person": "nicola-panaro",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "camorra",
+   "casalesi"
+  ]
+ },
+ {
+  "id": "arrest-sebastiano-pelle",
+  "title": "Sebastiano Pelle arrested",
+  "date": "2011-11-09",
+  "location": "reggio-calabria",
+  "type": "arrest",
+  "summary": "Sebastiano Pelle of San Luca, nephew of the capo crimine Antonio Pelle and on the Interior Ministry's most-wanted list, was arrested in Reggio Calabria.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-seb-pelle",
+    "note": "Cites ref [1] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "sebastiano-pelle",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "ndrangheta",
+   "pelle-vottari-ndrina"
   ]
  }
 ]
