@@ -16,7 +16,7 @@ export const CLASS_HELP: Record<Classification, string> = {
 };
 export const REL_LABEL: Record<string, string> = {
   parent: 'Parent of', sibling: 'Sibling', spouse: 'Spouse', 'in-law': 'In-law', cousin: 'Cousin', relative: 'Relative',
-  boss: 'Head', deputy: 'Deputy', head: 'Head', secretary: 'Secretary', 'leadership-body': 'Triumvir', member: 'Member', founder: 'Founder',
+  boss: 'Head', deputy: 'Deputy', head: 'Head', secretary: 'Secretary', 'leadership-body': 'Triumvir', member: 'Member', founder: 'Founder', consigliere: 'Consigliere',
   associate: 'Associate', ally: 'Ally', rival: 'Rival', mentor: 'Mentor of', betrayal: 'Cooperated against', investigated: 'Investigated',
   'co-conspirator': 'Co-conspirator', colleague: 'Colleague', succeeded: 'Succeeded by',
 };

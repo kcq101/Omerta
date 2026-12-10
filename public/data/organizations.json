@@ -420,5 +420,39 @@
    }
   ],
   "research": "in-progress"
+ },
+ {
+  "id": "palermo-centro-family",
+  "name": "Palermo Centro family",
+  "nativeName": "Famiglia di Palermo Centro",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "palermo",
+  "summary": "Family of central Palermo led in the 1950s and early 1960s by the brothers Salvatore and Angelo La Barbera, who grew rich in the building boom under mayor Salvo Lima. It was broken up after the First Mafia War.",
+  "evidence": [
+   {
+    "source": "wp-angelo-la-barbera",
+    "note": "Cites Servadio, Mafioso (1976), pp. 182–84; Schneider & Schneider (2003), p. 62."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "mazara-family",
+  "name": "Mazara del Vallo family",
+  "nativeName": "Famiglia di Mazara del Vallo",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "mazara-del-vallo",
+  "summary": "Family of the port town of Mazara del Vallo, in Trapani province. Mariano Agate led it from the 1970s and headed the wider Mazara mandamento, which included Marsala, Salemi and Vita; he was a key ally of the Corleonesi.",
+  "evidence": [
+   {
+    "source": "wp-agate",
+    "note": "No footnote in the article."
+   }
+  ],
+  "research": "in-progress"
  }
 ]

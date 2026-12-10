@@ -3567,11 +3567,15 @@
   "classification": "corroborated",
   "evidence": [
    {
+    "source": "wp-giuseppe-calderone",
+    "note": "Cites Distefano, Live Sicilia, 28 November 2021."
+   },
+   {
     "source": "wpit-giuseppe-calderone"
    }
   ],
   "start": {
-   "date": "1960",
+   "date": "1965",
    "approx": true
   },
   "end": {
@@ -4057,5 +4061,501 @@
   "end": null,
   "role": "One of Lo Piccolo's right-hand men",
   "rank": "member"
+ },
+ {
+  "id": "consigliere--giuseppe-calderone--catania-family",
+  "category": "hierarchy",
+  "type": "consigliere",
+  "from": "giuseppe-calderone",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giuseppe-calderone",
+    "note": "Cites Distefano, Live Sicilia, 28 November 2021."
+   }
+  ],
+  "start": {
+   "date": "1962",
+   "approx": true
+  },
+  "end": {
+   "date": "1965",
+   "approx": true
+  },
+  "role": "Consigliere under Orazio Nicotra",
+  "rank": "consigliere"
+ },
+ {
+  "id": "deputy--benedetto-santapaola--catania-family",
+  "category": "hierarchy",
+  "type": "deputy",
+  "from": "benedetto-santapaola",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giuseppe-calderone",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1978-09",
+   "approx": false
+  },
+  "role": "Underboss under Giuseppe Calderone",
+  "rank": "underboss"
+ },
+ {
+  "id": "sibling--giuseppe-calderone--antonino-calderone",
+  "category": "family",
+  "type": "sibling",
+  "from": "giuseppe-calderone",
+  "to": "antonino-calderone",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giuseppe-calderone"
+   },
+   {
+    "source": "wp-antonino-calderone"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "succeeded--giuseppe-calderone--benedetto-santapaola",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "giuseppe-calderone",
+  "to": "benedetto-santapaola",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giuseppe-calderone",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1978-09",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Santapaola took command of the Catania family after Calderone's death."
+ },
+ {
+  "id": "ally--giuseppe-calderone--salvatore-pillera",
+  "category": "association",
+  "type": "ally",
+  "from": "giuseppe-calderone",
+  "to": "salvatore-pillera",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giuseppe-calderone",
+    "note": "Cites Stille (1995), pp. 107–08."
+   }
+  ],
+  "start": {
+   "date": "1978",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "deputy--antonino-calderone--catania-family",
+  "category": "hierarchy",
+  "type": "deputy",
+  "from": "antonino-calderone",
+  "to": "catania-family",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-antonino-calderone",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Underboss, by his own account",
+  "rank": "underboss"
+ },
+ {
+  "id": "investigated--giovanni-falcone--antonino-calderone",
+  "category": "association",
+  "type": "investigated",
+  "from": "giovanni-falcone",
+  "to": "antonino-calderone",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-antonino-calderone",
+    "note": "Cites Stille (1995), p. 229."
+   }
+  ],
+  "start": {
+   "date": "1987-04-09",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Calderone cooperated with Falcone from April 1987."
+ },
+ {
+  "id": "member--vittorio-mangano--porta-nuova",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "vittorio-mangano",
+  "to": "porta-nuova",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-mangano",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Man of honour, per Buscetta and Contorno",
+  "rank": "member"
+ },
+ {
+  "id": "associate--vittorio-mangano--stefano-bontade",
+  "category": "association",
+  "type": "associate",
+  "from": "vittorio-mangano",
+  "to": "stefano-bontade",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-mangano",
+    "note": "Cites BBC News, 8 January 2003 (Antonino Giuffrè)."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Giuffrè called him a go-between for Bontade."
+ },
+ {
+  "id": "deputy--angelo-la-barbera--palermo-centro-family",
+  "category": "hierarchy",
+  "type": "deputy",
+  "from": "angelo-la-barbera",
+  "to": "palermo-centro-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-angelo-la-barbera",
+    "note": "Paragraph cites Schneider & Schneider (2003), p. 62."
+   }
+  ],
+  "start": {
+   "date": "1955",
+   "approx": true
+  },
+  "end": {
+   "date": "1963",
+   "approx": false
+  },
+  "role": "Vice-boss and de facto head",
+  "rank": "underboss"
+ },
+ {
+  "id": "boss--salvatore-la-barbera--palermo-centro-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "salvatore-la-barbera",
+  "to": "palermo-centro-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-angelo-la-barbera",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1958",
+   "approx": true
+  },
+  "end": {
+   "date": "1963-01-17",
+   "approx": false
+  },
+  "role": "Capomandamento for Borgo Vecchio, Porta Nuova and Palermo Centro",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "member--salvatore-la-barbera--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "salvatore-la-barbera",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-angelo-la-barbera",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1958",
+   "approx": true
+  },
+  "end": {
+   "date": "1963-01-17",
+   "approx": false
+  },
+  "role": "Member of the first Commission",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "sibling--salvatore-la-barbera--angelo-la-barbera",
+  "category": "family",
+  "type": "sibling",
+  "from": "salvatore-la-barbera",
+  "to": "angelo-la-barbera",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-angelo-la-barbera"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "rival--angelo-la-barbera--salvatore-greco-ciaschiteddu",
+  "category": "association",
+  "type": "rival",
+  "from": "angelo-la-barbera",
+  "to": "salvatore-greco-ciaschiteddu",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-angelo-la-barbera",
+    "note": "Cites The New York Times, 17 November 1967."
+   }
+  ],
+  "start": {
+   "date": "1962-12",
+   "approx": false
+  },
+  "end": {
+   "date": "1963-06",
+   "approx": false
+  }
+ },
+ {
+  "id": "associate--tommaso-buscetta--angelo-la-barbera",
+  "category": "association",
+  "type": "associate",
+  "from": "tommaso-buscetta",
+  "to": "angelo-la-barbera",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-angelo-la-barbera",
+    "note": "Cites Dickie (2004), pp. 314–15."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Described as La Barbera's hitman; Buscetta said he later accepted a contract on him."
+ },
+ {
+  "id": "member--giovanni-bontate--santa-maria-di-gesu",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giovanni-bontate",
+  "to": "santa-maria-di-gesu",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giovanni-bontade",
+    "note": "Cites UPI, 28 September 1988."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1988-09-28",
+   "approx": false
+  },
+  "role": "Member",
+  "rank": "member"
+ },
+ {
+  "id": "sibling--stefano-bontade--giovanni-bontate",
+  "category": "family",
+  "type": "sibling",
+  "from": "stefano-bontade",
+  "to": "giovanni-bontate",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giovanni-bontade"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "rival--michele-cavataio--calcedonio-di-pisa",
+  "category": "association",
+  "type": "rival",
+  "from": "michele-cavataio",
+  "to": "calcedonio-di-pisa",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-di-pisa",
+    "note": "Cites Stille (1995), p. 103."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1962-12-26",
+   "approx": false
+  },
+  "notes": "Buscetta said Cavataio killed him."
+ },
+ {
+  "id": "boss--mariano-agate--mazara-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "mariano-agate",
+  "to": "mazara-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-agate",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1975",
+   "approx": true
+  },
+  "end": {
+   "date": "2013-04-03",
+   "approx": false
+  },
+  "role": "Boss; head of the Mazara mandamento",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "ally--mariano-agate--salvatore-riina",
+  "category": "association",
+  "type": "ally",
+  "from": "mariano-agate",
+  "to": "salvatore-riina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-agate",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": true
+  },
+  "end": null
+ },
+ {
+  "id": "boss--salvatore-biondino--san-lorenzo-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "salvatore-biondino",
+  "to": "san-lorenzo-family",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-biondino",
+    "note": "Cites the Cassation ruling on the Addaura attack."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1993-01-15",
+   "approx": false
+  },
+  "role": "Capomandamento, replacing Giuseppe Giacomo Gambino",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "boss--giuseppe-giacomo-gambino--san-lorenzo-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-giacomo-gambino",
+  "to": "san-lorenzo-family",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-biondino",
+    "note": "Cites the Cassation ruling on the Addaura attack."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Capomandamento",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "succeeded--giuseppe-giacomo-gambino--salvatore-biondino",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "giuseppe-giacomo-gambino",
+  "to": "salvatore-biondino",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-biondino",
+    "note": "Cites the Cassation ruling on the Addaura attack."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Biondino replaced Gambino at the head of the San Lorenzo mandamento."
+ },
+ {
+  "id": "associate--salvatore-biondino--salvatore-riina",
+  "category": "association",
+  "type": "associate",
+  "from": "salvatore-biondino",
+  "to": "salvatore-riina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-biondino",
+    "note": "Cites Vecchio (2012), p. 30."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1993-01-15",
+   "approx": false
+  },
+  "notes": "Was driving Riina when both were arrested."
+ },
+ {
+  "id": "succeeded--gaetano-badalamenti--procopio-di-maggio",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "gaetano-badalamenti",
+  "to": "procopio-di-maggio",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-procopio-di-maggio",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Took over Cinisi after Badalamenti's expulsion."
  }
 ]

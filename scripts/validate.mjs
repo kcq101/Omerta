@@ -14,7 +14,7 @@ const errors = []; const warnings = [];
 const err = (m) => errors.push(m); const warn = (m) => warnings.push(m);
 const CLASSES = ['judicial', 'official', 'corroborated', 'testimony', 'alleged', 'unknown'];
 const REL_CATS = { family: ['parent', 'sibling', 'spouse', 'in-law', 'cousin', 'relative'],
-  hierarchy: ['boss', 'deputy', 'head', 'secretary', 'leadership-body', 'member', 'founder', 'capo'],
+  hierarchy: ['boss', 'deputy', 'head', 'secretary', 'leadership-body', 'member', 'founder', 'capo', 'consigliere'],
   association: ['associate', 'ally', 'rival', 'mentor', 'betrayal', 'investigated', 'co-conspirator', 'colleague'],
   succession: ['succeeded'] };
 const DATE_RE = /^\d{4}(-\d{2}(-\d{2})?)?$/;

@@ -4730,11 +4730,12 @@
   "id": "angelo-la-barbera",
   "name": "Angelo La Barbera",
   "category": "mafia",
-  "role": "Palermo mafioso",
+  "role": "Co-leader of the Palermo Centro family",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "palermo-centro-family"
   ],
-  "summary": "Palermo mafioso tied to Cosa Nostra; died in Perugia in October 1975.",
+  "summary": "Born in the Partanna-Mondello slums, he and his brother Salvatore rose through the building boom of Salvo Lima's Palermo to lead the Palermo Centro family. The murder of Calcedonio Di Pisa in December 1962 set off the First Mafia War against the Grecos: Salvatore vanished and Angelo was shot in Milan in May 1963. Sentenced at the Catanzaro trial in 1968, he was stabbed to death in Perugia prison in 1975.",
   "born": {
    "date": "1924-07-03",
    "place": "palermo",
@@ -4763,12 +4764,97 @@
    "circumstances": "Died in Perugia."
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1955",
+    "text": "Vice-boss and de facto head of the Palermo Centro family.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-angelo-la-barbera",
+      "note": "Paragraph cites Schneider & Schneider, Reversible Destiny (2003), p. 62."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1957-10-12",
+    "text": "Attended the meetings of American and Sicilian mafiosi in Palermo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-angelo-la-barbera",
+      "note": "Cites Servadio (1976), p. 189; Shawcross & Young (1987), p. 44; Sterling (1990), p. 83."
+     }
+    ],
+    "event": "palermo-meetings-1957"
+   },
+   {
+    "date": "1963-05-25",
+    "text": "Shot and badly wounded in Milan, then arrested in hospital.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-angelo-la-barbera",
+      "note": "Cites Shawcross & Young (1987), pp. 61–64; Dickie (2004), pp. 311–13."
+     }
+    ],
+    "event": "first-mafia-war"
+   },
+   {
+    "date": "1968-12",
+    "text": "Sentenced to 22 years at the trial of 114 defendants in Catanzaro.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-angelo-la-barbera",
+      "note": "Cites The New York Times, 24 December 1968."
+     }
+    ],
+    "finding": "22 years' imprisonment, Catanzaro (first instance)."
+   },
+   {
+    "date": "1970-05",
+    "text": "Released provisionally pending appeal under a new law.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-angelo-la-barbera",
+      "note": "Cites The New York Times, 11 June 1970."
+     }
+    ]
+   },
+   {
+    "date": "1973",
+    "text": "Sentence reduced on appeal to 10 years and 6 months.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-angelo-la-barbera",
+      "note": "Cites La Stampa, 4 April 1975, p. 9."
+     }
+    ],
+    "finding": "10 years 6 months on appeal.",
+    "approx": true
+   },
+   {
+    "date": "1975-10-28",
+    "text": "Stabbed to death in Perugia prison.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-angelo-la-barbera",
+      "note": "Cites La Stampa, 29 October 1975."
+     }
+    ],
+    "event": "murder-angelo-la-barbera"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His ties to Salvo Lima rest on a 1986 newspaper article and Buscetta's statements"
    ]
   },
   "wikidata": "Q472995"
@@ -4912,12 +4998,12 @@
   "id": "antonino-calderone",
   "name": "Antonino Calderone",
   "category": "cooperator",
-  "role": "Catania mafioso; cooperating witness",
+  "role": "Underboss of the Catania family; cooperating witness",
   "orgs": [
    "cosa-nostra",
    "catania-family"
   ],
-  "summary": "Catania mafioso who became a cooperating witness.",
+  "summary": "Younger brother of Giuseppe Calderone and, by his own account, underboss of the Catania family. After his brother's murder he fled to Nice, where he was arrested in 1986. From 1987 he talked to Giovanni Falcone for almost a year; his deposition ran to about 1,000 pages and described Cosa Nostra's rituals, structure and ties to Catania's builders. He wrote the memoir Men of Dishonor with Pino Arlacchi and died abroad, at a secret location, in 2013.",
   "born": {
    "date": "1935-10-24",
    "place": "catania",
@@ -4945,15 +5031,98 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1962",
+    "text": "Initiated into the Catania family; he later described the ritual in detail.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-antonino-calderone",
+      "note": "Cites Arlacchi, Men of Dishonor (1992), p. 191."
+     }
+    ]
+   },
+   {
+    "date": "1983",
+    "text": "Left Catania for Nice with his wife and three children.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-antonino-calderone",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1986-05-09",
+    "text": "Arrested in Nice.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-antonino-calderone",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1987-04-09",
+    "text": "Told Giovanni Falcone, in a Marseille prison, that he was a member of the Mafia, and began cooperating.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-antonino-calderone",
+      "note": "Cites Stille, Excellent Cadavers (1995), p. 229; Gazzetta del Sud, 10 January 2013."
+     }
+    ]
+   },
+   {
+    "date": "1988-03-10",
+    "text": "Falcone issued 160 arrest warrants on the basis of his statements.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-antonino-calderone",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1992-11",
+    "text": "Testified before the parliamentary Antimafia Commission about Catania's construction firms and the Mafia.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-antonino-calderone",
+      "note": "Cites his testimony to the Antimafia Commission, November 1992."
+     }
+    ]
+   },
+   {
+    "date": "2013-01-10",
+    "text": "His death, at a secret location abroad, was reported.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-antonino-calderone",
+      "note": "Cites Gazzetta del Sud and La Repubblica, 10 January 2013."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His underboss post is stated without a footnote and undated",
+    "He also testified in the Maxi Trial appeals and the Andreotti trial (no footnote)"
    ]
   },
-  "wikidata": "Q1986746"
+  "wikidata": "Q1986746",
+  "conflicts": [
+   "The Giuseppe Calderone article names Nitto Santapaola as underboss under Calderone; the Antonino Calderone article names Antonino. Neither gives dates.",
+   "Age at death: infobox says 77, text says 78."
+  ]
  },
  {
   "id": "antonino-cassara",
@@ -5999,13 +6168,13 @@
   "id": "calcedonio-di-pisa",
   "name": "Calcedonio Di Pisa",
   "category": "mafia",
-  "role": "Boss of the Noce family, Palermo",
+  "role": "Boss of the Noce family; member of the first Commission",
   "orgs": [
    "cosa-nostra",
    "commission",
    "noce-family"
   ],
-  "summary": "Head of the Noce family in Palermo and a member of the first Commission; killed in December 1962.",
+  "summary": "Head of the Noce family in Palermo and a member of the first Commission. He took part in the 1957 Palermo meetings with American mafiosi. Suspected of cheating on a heroin shipment co-financed by the La Barberas, he was cleared by most of the Commission but shot dead on 26 December 1962, setting off the First Mafia War. Buscetta later said Michele Cavataio had killed him to set the families against each other.",
   "born": {
    "date": "1931-10-11",
    "place": "palermo",
@@ -6033,13 +6202,48 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1957-10-12",
+    "text": "Attended the Palermo meetings of American and Sicilian mafiosi.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-pisa",
+      "note": "Cites Servadio (1976), p. 189; Sterling (1990), p. 83."
+     }
+    ],
+    "event": "palermo-meetings-1957"
+   },
+   {
+    "date": "1962",
+    "text": "Summoned before the Commission over an underweight heroin shipment; most members believed him innocent.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-pisa",
+      "note": "Cites Shawcross & Young (1987), pp. 57, 62."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1962-12-26",
+    "text": "Shot dead in Piazza Principe di Camporeale.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-pisa",
+      "note": "Cites Lewis, pp. 217–219; Shawcross & Young, p. 62; Dickie, p. 311."
+     }
+    ],
+    "event": "murder-di-pisa"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
-   "gaps": [
-    "Index card: only the essentials are recorded so far"
-   ]
+   "status": "tertiary-index",
+   "gaps": []
   },
   "wikidata": "Q5018714"
  },
@@ -10042,11 +10246,12 @@
   "id": "giovanni-bontate",
   "name": "Giovanni Bontate",
   "category": "mafia",
-  "role": "Palermo mafioso",
+  "role": "Santa Maria di Gesù mafioso; brother of Stefano Bontade",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "santa-maria-di-gesu"
   ],
-  "summary": "Prominent Cosa Nostra figure of the 1980s; killed in Palermo in September 1988.",
+  "summary": "Younger brother of Stefano Bontade, trained as a lawyer. After Stefano's murder in 1981 some suspected he had sided with the Corleonesi. At the Maxi Trial he spoke for the defendants, and on appeal used the word \"we\", which prosecutor Pietro Grasso called the first admission by a non-pentito that Cosa Nostra existed. He and his wife, Francesca Citarda, were shot dead at home in September 1988.",
   "born": {
    "date": "1946-10-06",
    "place": "palermo",
@@ -10074,15 +10279,44 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1986",
+    "text": "At the Maxi Trial, denied Buscetta's accusations and tried to clear Cosa Nostra of the murder of 11-year-old Claudio Domino.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giovanni-bontade",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true,
+    "event": "maxi-trial-opens"
+   },
+   {
+    "date": "1988-09-28",
+    "text": "Shot dead at home in Palermo with his wife, Francesca Citarda.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giovanni-bontade",
+      "note": "Cites UPI, 28 September 1988."
+     }
+    ],
+    "event": "murder-giovanni-bontate"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His Maxi Trial sentence is not given in the article"
    ]
   },
-  "wikidata": "Q3766872"
+  "wikidata": "Q3766872",
+  "conflicts": [
+   "The killer: the English article names his lieutenant Pietro Aglieri, without a footnote."
+  ]
  },
  {
   "id": "giovanni-inzerillo",
@@ -10668,12 +10902,12 @@
   "id": "giuseppe-calderone",
   "name": "Giuseppe Calderone",
   "category": "mafia",
-  "role": "Head of the Catania family (\"Pippo\")",
+  "role": "Boss of the Catania family; founder of the regional Commission",
   "orgs": [
    "cosa-nostra",
    "catania-family"
   ],
-  "summary": "Head of the Catania family from the 1960s until his death in September 1978.",
+  "summary": "Grandson of Antonio Saitta, who by his brother Antonino's account founded the first Mafia family in Catania. Consigliere under Orazio Nicotra in the early 1960s and boss by the mid-1960s, he worked to build ties between the Sicilian provinces and pushed for the interprovincial Commission formed in 1975. Killed in September 1978 as the Corleonesi rose; Nitto Santapaola, his underboss, took over the family.",
   "born": {
    "date": "1925-11-01",
    "place": "catania",
@@ -10700,18 +10934,96 @@
     }
    ]
   },
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "Pippo",
+    "evidence": [
+     {
+      "source": "wpit-giuseppe-calderone"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1962",
+    "text": "Already a man of honour and consigliere of the Catania family under its head, Orazio Nicotra.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giuseppe-calderone",
+      "note": "Cites Distefano, Live Sicilia, 28 November 2021."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1965",
+    "text": "Became head of the Catania family.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giuseppe-calderone",
+      "note": "Cites Distefano, Live Sicilia, 28 November 2021."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1970-06-17",
+    "text": "Stopped by police in Milan in a car with Tommaso Buscetta, Salvatore Greco, Gerlando Alberti and Gaetano Badalamenti; none were arrested.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giuseppe-calderone",
+      "note": "Cites Servadio, Mafioso (1976), p. 232."
+     }
+    ]
+   },
+   {
+    "date": "1975-02",
+    "text": "The interprovincial (regional) Commission was formed at his instigation, and he became its first \"secretary\".",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giuseppe-calderone",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1978-04-08",
+    "text": "Sent Salvatore Pillera to help Giuseppe Di Cristina kill Francesco Madonia of Vallelunga.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giuseppe-calderone",
+      "note": "Cites Stille, Excellent Cadavers (1995), pp. 107–08."
+     }
+    ]
+   },
+   {
+    "date": "1978-09",
+    "text": "Killed, on the orders of Salvatore Riina according to the article.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giuseppe-calderone",
+      "note": "Cites Stille (1995), pp. 107–08 for the paragraph; the date and the order have no separate footnote."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The Francesco Madonia killed in 1978 is the Vallelunga boss, not the Resuttana boss of the same name; he has no record here yet"
    ]
   },
   "wikidata": "Q362979",
   "conflicts": [
-   "Wikidata gives 8 September 1978 as date of death; the Italian Wikipedia article gives 13 September 1978. The article's date is used."
+   "Date of death: the English article and Wikidata give 8 September 1978; the Italian article gives 13 September 1978."
   ]
  },
  {
@@ -11265,7 +11577,8 @@
   "category": "mafia",
   "role": "Palermo mafioso (\"'u tignusu\")",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "san-lorenzo-family"
   ],
   "summary": "Cosa Nostra member who rose through his friendship with Luciano Leggio and then Salvatore Riina; died in Milan in 1996.",
   "born": {
@@ -13238,11 +13551,13 @@
   "id": "mariano-agate",
   "name": "Mariano Agate",
   "category": "mafia",
-  "role": "Mazara del Vallo boss",
+  "role": "Boss of Mazara del Vallo",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "mazara-family",
+   "corleonesi"
   ],
-  "summary": "Leading Cosa Nostra figure from Mazara del Vallo.",
+  "summary": "Head of the Mazara del Vallo family from the 1970s and of the surrounding mandamento, he backed the Corleonesi in the Second Mafia War and became Riina's key ally in Trapani province. He received life sentences, including for the 1992 bombings that killed Falcone and Borsellino. From prison he was accused of directing a cocaine ring with 'Ndrangheta clans through his son. He died at home under house arrest in 2013.",
   "born": {
    "date": "1939-05-19",
    "place": "mazara-del-vallo",
@@ -13270,12 +13585,82 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1975",
+    "text": "Became boss of the Mazara del Vallo family, replacing Mariano Licari.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-agate",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1982",
+    "text": "Arrested for heroin trafficking.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-agate",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1992",
+    "text": "Arrested again, a year after his release.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-agate",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "2006-04-21",
+    "text": "Among thirteen defendants sentenced to life for the 1992 bombings.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-agate",
+      "note": "Cites La Sicilia, \"Stragi del '92, tredici ergastoli\", 21 April 2006."
+     }
+    ],
+    "finding": "Life imprisonment (1992 bombings; court not named in the source).",
+    "event": "capaci-bombing"
+   },
+   {
+    "date": "2003-06",
+    "text": "Accused, while held under 41-bis, of running an international cocaine ring with 'Ndrangheta clans through his son Epifanio.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-agate",
+      "note": "Cites Il Messaggero, 1 June 2003."
+     }
+    ]
+   },
+   {
+    "date": "2013-04-03",
+    "text": "Died at home in Mazara del Vallo; a public funeral was banned.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-agate",
+      "note": "Cites Corriere del Mezzogiorno, 4 April 2013."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His Commission seat and 1985 life sentence (Ciaccio Montalto, Lipari) are not footnoted in the article"
    ]
   },
   "wikidata": "Q363880"
@@ -15356,12 +15741,12 @@
   "id": "procopio-di-maggio",
   "name": "Procopio Di Maggio",
   "category": "mafia",
-  "role": "Head of the Cinisi mandamento",
+  "role": "Capomandamento of Cinisi",
   "orgs": [
    "cosa-nostra",
    "cinisi"
   ],
-  "summary": "Head of the Cinisi mandamento from 1981, after the expulsion of Gaetano Badalamenti.",
+  "summary": "Head of the Cinisi mandamento after Gaetano Badalamenti was expelled from Cosa Nostra. He survived attacks in 1983 and 1986 and died in Cinisi in 2016, aged 100; obituaries called him the world's longest-lived mafioso and the last surviving member of the Commission.",
   "born": {
    "date": "1916-01-06",
    "place": "cinisi",
@@ -15389,12 +15774,57 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1981",
+    "text": "Became head of the Cinisi mandamento after Gaetano Badalamenti's expulsion.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-procopio-di-maggio",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1983",
+    "text": "Survived an attack.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-procopio-di-maggio",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1986",
+    "text": "Survived another attack.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-procopio-di-maggio",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "2016-06-02",
+    "text": "Died in Cinisi, aged 100.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-procopio-di-maggio",
+      "note": "Cites PalermoToday, MeridioNews, Lettera43 and BlogSicilia obituaries."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "No arrests or convictions are given in the article"
    ]
   },
   "wikidata": "Q131348018"
@@ -16236,11 +16666,13 @@
   "id": "salvatore-biondino",
   "name": "Salvatore Biondino",
   "category": "mafia",
-  "role": "Palermo mafioso",
+  "role": "Capomandamento of San Lorenzo; Riina's driver",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "san-lorenzo-family",
+   "corleonesi"
   ],
-  "summary": "Palermo mafioso arrested with Totò Riina on 15 January 1993.",
+  "summary": "San Lorenzo mafioso with no criminal record who replaced Giuseppe Giacomo Gambino at the head of the mandamento. He was driving Totò Riina when both were arrested on 15 January 1993. Courts found he helped organise the Capaci and Via D'Amelio bombings and the failed 1989 Addaura attack on Falcone; he is serving life under 41-bis.",
   "born": {
    "date": "1953-01-10",
    "place": "palermo",
@@ -16256,12 +16688,76 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1992-07-19",
+    "text": "Procured and tested the remote detonator for the Via D'Amelio bomb and helped track Borsellino's car that morning, according to the Cassation ruling.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-biondino",
+      "note": "Cites the Borsellino-bis Cassation ruling (2003)."
+     }
+    ],
+    "finding": "Life imprisonment (Via D'Amelio).",
+    "event": "via-damelio-bombing"
+   },
+   {
+    "date": "1992-05-23",
+    "text": "Organised the killing of Giovanni Falcone.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-biondino",
+      "note": "Cites Fondazione Falcone, \"Le condanne all'ergastolo\"; Vecchio (2012), p. 30."
+     }
+    ],
+    "finding": "Life imprisonment (Capaci).",
+    "event": "capaci-bombing"
+   },
+   {
+    "date": "1993-01-15",
+    "text": "Arrested with Totò Riina, whom he was driving, by the Carabinieri ROS.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-biondino",
+      "note": "Cites Vecchio (2012), p. 30; ANSA, 17 November 2017."
+     }
+    ],
+    "event": "arrest-riina"
+   },
+   {
+    "date": "2004-05-20",
+    "text": "Final conviction for ordering the murder of Emanuele Piazza.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-biondino",
+      "note": "No footnote in the article."
+     }
+    ],
+    "finding": "Final conviction (sentence not given)."
+   },
+   {
+    "date": "1992-03-12",
+    "text": "Sentenced to life for the murder of Salvo Lima.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-biondino",
+      "note": "Cites Vecchio (2012), p. 30."
+     }
+    ],
+    "finding": "Life imprisonment (Lima murder).",
+    "event": "murder-lima"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "He also received life for the murder of Salvo Lima and 26 years for the Addaura attack (Vecchio 2012; Cassation ruling)"
    ]
   },
   "wikidata": "Q3945965"
@@ -16636,9 +17132,10 @@
   "id": "salvatore-la-barbera",
   "name": "Salvatore La Barbera",
   "category": "mafia",
-  "role": "Palermo mafioso",
+  "role": "Capomandamento of Palermo Centro; first Commission",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "palermo-centro-family"
   ],
   "summary": "Cosa Nostra member; died in Palermo in January 1963.",
   "born": {
@@ -18340,11 +18837,11 @@
   "id": "vito-cascio-ferro",
   "name": "Vito Cascio Ferro",
   "category": "mafia",
-  "role": "\"Don Vito\"",
+  "role": "Bisacquino mafioso; suspected of the Petrosino murder",
   "orgs": [
    "cosa-nostra"
   ],
-  "summary": "Mafioso linked to Cosa Nostra and to the Black Hand in New York.",
+  "summary": "Mafioso from Bisacquino, later a figure of legend. He spent 1901–04 in New York and New Orleans and was linked to the Morello gang; he returned to Sicily after NYPD Lieutenant Joe Petrosino sought his arrest. He was widely held to be behind Petrosino's murder in Palermo in 1909 but was discharged in 1911. Caught in Prefect Mori's round-ups, he was sentenced to life in 1930 and died in custody; accounts of how and when differ.",
   "born": {
    "date": "1862-01-22",
    "place": "palermo",
@@ -18373,17 +18870,123 @@
    "circumstances": "Died in Pozzuoli."
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1898",
+    "text": "Sentenced to three years for kidnapping the 19-year-old Baroness Clorinda Peritelli di Valpetrosa.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-cascio-ferro",
+      "note": "Cites Petacco, Joe Petrosino, pp. 101–103; Critchley, pp. 39–41; La Sicilia, 27 February 2005."
+     }
+    ],
+    "finding": "Three years' imprisonment (court not named in the source)."
+   },
+   {
+    "date": "1901-09",
+    "text": "Arrived in New York.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cascio-ferro",
+      "note": "Cites Critchley, The Origin of Organized Crime in America, pp. 39–41."
+     }
+    ]
+   },
+   {
+    "date": "1902-05-21",
+    "text": "Arrested in Hackensack, New Jersey, in a counterfeiting case; he escaped conviction.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cascio-ferro",
+      "note": "Cites Critchley, pp. 39–41."
+     }
+    ]
+   },
+   {
+    "date": "1904-09",
+    "text": "Returned to Sicily after Petrosino sought his arrest over the Barrel Murder.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cascio-ferro",
+      "note": "Cites Critchley, pp. 39–41; NY Press, 19 November 2002."
+     }
+    ]
+   },
+   {
+    "date": "1909-03-12",
+    "text": "Joe Petrosino was shot dead in Palermo; Cascio Ferro is widely considered the mastermind, though he had an alibi.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-cascio-ferro",
+      "note": "Cites Marino, I Padrini; Critchley, pp. 68–69; Dickie, Cosa Nostra, pp. 209–211."
+     }
+    ],
+    "event": "murder-petrosino"
+   },
+   {
+    "date": "1911-07",
+    "text": "The Palermo Court of Appeal discharged him, Carlo Costantino and Antonino Passananti in the Petrosino case.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-cascio-ferro",
+      "note": "Cites Critchley, pp. 68–69."
+     }
+    ],
+    "finding": "Discharged (Palermo Court of Appeal).",
+    "event": "murder-petrosino"
+   },
+   {
+    "date": "1926-05",
+    "text": "Arrested in Prefect Cesare Mori's round-up around Corleone and Bisacquino.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cascio-ferro",
+      "note": "Cites Dickie, Cosa Nostra, pp. 185–186."
+     }
+    ]
+   },
+   {
+    "date": "1930-06-27",
+    "text": "Sentenced to life imprisonment.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-cascio-ferro",
+      "note": "Cites La Sicilia, 27 February 2005; Petacco, Joe Petrosino, p. 206."
+     }
+    ],
+    "finding": "Life imprisonment (court not named in the source)."
+   },
+   {
+    "date": "2014-06-23",
+    "text": "An Italian police wiretap recorded a mafioso naming his relative Paolo Palazzotto as Petrosino's killer.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cascio-ferro",
+      "note": "Cites ANSA, La Repubblica, BBC News and The Guardian, 23 June 2014."
+     }
+    ],
+    "event": "murder-petrosino"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The claim that he admitted the Petrosino killing is attributed in the article to Petacco but footnoted to Arlacchi; not recorded"
    ]
   },
   "wikidata": "Q733367",
   "conflicts": [
-   "Wikidata gives a death year of 1942 in Palermo; the Wikipedia article gives 20 September 1943 in Pozzuoli. The article's version is used."
+   "Death: accounts range from an Allied bombardment at Pozzuoli (1942–43), to dehydration in summer 1943, to natural causes at Ucciardone in 1945; La Stampa (1973) gives 20 September 1943 on Procida."
   ]
  },
  {
@@ -18771,11 +19374,12 @@
   "id": "vittorio-mangano",
   "name": "Vittorio Mangano",
   "category": "mafia",
-  "role": "\"The stable-keeper of Arcore\"",
+  "role": "Porta Nuova man of honour; \"the stable-keeper of Arcore\"",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "porta-nuova"
   ],
-  "summary": "Cosa Nostra mafioso known as \"the stable-keeper of Arcore\" for his work at Silvio Berlusconi's villa there.",
+  "summary": "Palermo mafioso of the Porta Nuova family who in 1973–75 worked at Silvio Berlusconi's villa at Arcore, nominally as stable-keeper. Pentiti later said his Mafia membership was known when he was hired. Paolo Borsellino named him in an interview in May 1992. In July 2000 he was sentenced to life for a double murder and died of cancer in prison days later.",
   "born": {
    "date": "1940-08-18",
    "place": "palermo",
@@ -18803,15 +19407,99 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1973",
+    "text": "Hired at Villa San Martino, Arcore, Silvio Berlusconi's residence, as a stable-keeper.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mangano",
+      "note": "Cites BBC News, 8 January 2003."
+     }
+    ]
+   },
+   {
+    "date": "1974-12-07",
+    "text": "Suspected of involvement in the kidnapping of Luigi D'Angerio after a dinner at the villa.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-mangano",
+      "note": "Cites La Repubblica, July 2000."
+     }
+    ]
+   },
+   {
+    "date": "1975",
+    "text": "Left Arcore.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mangano",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1985",
+    "text": "Named as a man of honour of the Porta Nuova family by Tommaso Buscetta and Salvatore Contorno.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-mangano",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1992-05-19",
+    "text": "Named by Paolo Borsellino in what became his last interview.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mangano",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "2000-07-19",
+    "text": "Sentenced to life for the January 1995 murders of Giuseppe Pecoraro and Giovambattista Romano.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-mangano",
+      "note": "Cites La Repubblica, \"Ergastolo a Vittorio Mangano ex 'stalliere' di Berlusconi\"."
+     }
+    ],
+    "finding": "Life imprisonment (first instance; court not named in the source)."
+   },
+   {
+    "date": "2000-07-23",
+    "text": "Died of cancer in prison.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mangano",
+      "note": "Cites La Repubblica, 23 July 2000."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Statements by Giuffrè and Cancemi on Fininvest payments are testimony and not recorded as fact"
    ]
   },
-  "wikidata": "Q2528920"
+  "wikidata": "Q2528920",
+  "conflicts": [
+   "The sentence date: the text says 19 July 2000; the cited article is listed as 17 July 2000."
+  ]
  },
  {
   "id": "walter-eddie-cosina",

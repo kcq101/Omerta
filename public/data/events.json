@@ -71,6 +71,16 @@
     "person": "giuseppe-genco-russo",
     "role": "attendee",
     "classification": "corroborated"
+   },
+   {
+    "person": "angelo-la-barbera",
+    "role": "attended",
+    "classification": "corroborated"
+   },
+   {
+    "person": "calcedonio-di-pisa",
+    "role": "attended",
+    "classification": "corroborated"
    }
   ],
   "orgs": [
@@ -799,7 +809,13 @@
     "source": "wp-maxi-trial"
    }
   ],
-  "participants": [],
+  "participants": [
+   {
+    "person": "giovanni-bontate",
+    "role": "defendant",
+    "classification": "corroborated"
+   }
+  ],
   "orgs": [
    "cosa-nostra",
    "antimafia-pool"
@@ -1049,6 +1065,18 @@
     "person": "gioacchino-la-barbera",
     "role": "tracked Falcone's car (own confession)",
     "classification": "testimony"
+   },
+   {
+    "person": "mariano-agate",
+    "role": "sentenced to life",
+    "classification": "judicial",
+    "note": "La Sicilia, 21 April 2006."
+   },
+   {
+    "person": "salvatore-biondino",
+    "role": "convicted",
+    "classification": "judicial",
+    "note": "Life sentence."
    }
   ],
   "orgs": [
@@ -1114,6 +1142,12 @@
     "role": "convicted",
     "classification": "judicial",
     "note": "Life sentence; final 2008."
+   },
+   {
+    "person": "salvatore-biondino",
+    "role": "convicted",
+    "classification": "judicial",
+    "note": "Life sentence (Borsellino-bis)."
    }
   ],
   "orgs": [
@@ -1140,6 +1174,11 @@
     "person": "salvatore-riina",
     "role": "arrested",
     "classification": "official"
+   },
+   {
+    "person": "salvatore-biondino",
+    "role": "arrested with Riina",
+    "classification": "corroborated"
    }
   ],
   "orgs": [
@@ -1955,6 +1994,12 @@
     "role": "life sentence annulled",
     "classification": "judicial",
     "note": "Annulled by the Court of Cassation, 13 June 2003."
+   },
+   {
+    "person": "salvatore-biondino",
+    "role": "convicted",
+    "classification": "judicial",
+    "note": "Life sentence."
    }
   ],
   "orgs": [
@@ -2271,7 +2316,7 @@
    },
    {
     "person": "vito-cascio-ferro",
-    "role": "suspect; arrested and released",
+    "role": "suspected mastermind; discharged 1911",
     "classification": "alleged"
    }
   ],
@@ -2394,6 +2439,148 @@
   "orgs": [
    "cosa-nostra",
    "santa-maria-di-gesu"
+  ]
+ },
+ {
+  "id": "murder-di-pisa",
+  "title": "Murder of Calcedonio Di Pisa",
+  "date": "1962-12-26",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "Calcedonio Di Pisa, head of the Noce family and a member of the first Commission, was shot dead in Piazza Principe di Camporeale while walking to a tobacco kiosk. He had been suspected of cheating on a heroin shipment co-financed by the La Barbera brothers. The killing set off the First Mafia War; Tommaso Buscetta later said Michele Cavataio was responsible.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-pisa",
+    "note": "Cites Lewis, The Honoured Society, pp. 217–219; Shawcross & Young, Men of Honour (1987), p. 62; Dickie, Cosa Nostra (2004), p. 311."
+   }
+  ],
+  "participants": [
+   {
+    "person": "calcedonio-di-pisa",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "michele-cavataio",
+    "role": "killer, per Buscetta",
+    "classification": "testimony",
+    "note": "Cites Lupo (2009); Stille (1995), p. 103; Dickie (2004), p. 315."
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "noce-family"
+  ]
+ },
+ {
+  "id": "first-mafia-war",
+  "title": "First Mafia War",
+  "date": "1962-12-26",
+  "location": "palermo",
+  "type": "war",
+  "summary": "Conflict between Palermo families, set off by the murder of Calcedonio Di Pisa, that pitted the La Barbera brothers against the Greco cousins. Salvatore La Barbera disappeared in January 1963 and Angelo La Barbera was shot in Milan in May. It ended after the Ciaculli car bomb of 30 June 1963, which led to the Commission being dissolved and to mass arrests.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-angelo-la-barbera",
+    "note": "Cites The New York Times, 17 November 1967; Servadio, Mafioso (1976), p. 181."
+   },
+   {
+    "source": "wp-di-pisa",
+    "note": "Cites Lupo (2009), pp. 228–29."
+   }
+  ],
+  "participants": [
+   {
+    "person": "angelo-la-barbera",
+    "role": "leader of one faction",
+    "classification": "corroborated"
+   },
+   {
+    "person": "salvatore-la-barbera",
+    "role": "leader of one faction; disappeared",
+    "classification": "corroborated"
+   },
+   {
+    "person": "salvatore-greco-ciaschiteddu",
+    "role": "leader of the opposing faction",
+    "classification": "corroborated"
+   },
+   {
+    "person": "michele-cavataio",
+    "role": "killed Di Pisa, per Buscetta",
+    "classification": "testimony"
+   },
+   {
+    "person": "calcedonio-di-pisa",
+    "role": "first victim",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "palermo-centro-family",
+   "ciaculli-greco",
+   "commission"
+  ],
+  "endDate": "1963-06-30"
+ },
+ {
+  "id": "murder-giovanni-bontate",
+  "title": "Murder of Giovanni Bontate and Francesca Citarda",
+  "date": "1988-09-28",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "Giovanni Bontate, brother of the late Stefano Bontade, was shot dead at home in Palermo together with his wife, Francesca Citarda, who the source says had no part in the Mafia. The killing came while he was on house arrest during the Maxi Trial appeal.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giovanni-bontade",
+    "note": "Cites UPI, \"Gunmen kill Mafia figure and his wife\", 28 September 1988."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giovanni-bontate",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "pietro-aglieri",
+    "role": "killer, per the article",
+    "classification": "alleged",
+    "note": "No footnote in the article."
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "santa-maria-di-gesu"
+  ]
+ },
+ {
+  "id": "murder-angelo-la-barbera",
+  "title": "Murder of Angelo La Barbera",
+  "date": "1975-10-28",
+  "location": null,
+  "type": "murder",
+  "summary": "Angelo La Barbera was stabbed to death by three fellow inmates in Perugia prison. Newspapers of the time said the killing was probably ordered by the Greco cousins.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-angelo-la-barbera",
+    "note": "Cites La Stampa, 29 October 1975."
+   }
+  ],
+  "participants": [
+   {
+    "person": "angelo-la-barbera",
+    "role": "victim",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra"
   ]
  }
 ]
