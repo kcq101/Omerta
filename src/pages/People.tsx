@@ -20,9 +20,9 @@ export function People() {
   const cats = [...new Set(g.people.map((p) => p.category))];
   return (
     <div className="page wide">
-      <div className="kicker">The dossier archive</div>
+      <div className="page-head"><div className="kicker">The dossier archive</div>
       <h1>People</h1>
-      <p className="muted" style={{ maxWidth: '70ch' }}>Mafia figures, cooperating witnesses, and the magistrates, officers and victims whose stories are bound up with them. A photograph appears only when its licence and provenance are recorded: public-domain or openly licensed files from Wikimedia Commons, each credited on the dossier. Where no such image exists, a neutral placeholder is shown.</p>
+      <p className="muted" style={{ maxWidth: '72ch', margin: 0 }}>Mafia figures, cooperating witnesses, and the magistrates, officers and victims whose stories are bound up with them. A photograph appears only when its licence and provenance are recorded: public-domain or openly licensed files from Wikimedia Commons, each credited on the dossier. Where no such image exists, a neutral placeholder is shown.</p></div>
       <div className="toolbar">
         <input className="field" placeholder="Filter by name or alias" value={q} onChange={(e) => setQ(e.target.value)} />
         <select className="field" value={cat} onChange={(e) => setCat(e.target.value)}><option value="all">All roles</option>{cats.map((c) => <option key={c} value={c}>{CATEGORY_LABEL[c] ?? c}</option>)}</select>
@@ -59,8 +59,8 @@ export function PersonPage() {
     if (!e) return <span className="muted">{k === 'died' ? 'No death recorded' : 'Not established'}</span>;
     return <>
       {fmtDate(e.date)}{e.place ? <>, <EntityLink id={e.place} /></> : ''}
-      {' '}<button className="small" style={{ color: '#8e2a2a', textDecoration: 'underline' }} onClick={() => open({ title: `${p.name}: ${k === 'born' ? 'birth' : 'death'}`, evidence: e.evidence, notes: e.circumstances })}>source</button>
-      {e.circumstances && <div className="small" style={{ color: '#5b4c3a' }}>{e.circumstances}</div>}
+      {' '}<button className="inline-src" onClick={() => open({ title: `${p.name}: ${k === 'born' ? 'birth' : 'death'}`, evidence: e.evidence, notes: e.circumstances })}>source</button>
+      {e.circumstances && <div className="circ">{e.circumstances}</div>}
     </>;
   };
   return (
@@ -70,7 +70,7 @@ export function PersonPage() {
         <div>
           <div className="folder">
             <Portrait p={p} caption />
-            <div className="kicker" style={{ marginTop: '.8rem' }}>File no. {p.id.toUpperCase().replace(/-/g, '·')}</div>
+            <div className="record-no" title="OMERTÀ's own record identifier, not an official file number">Archive record · {p.id}</div>
             <dl className="dl">
               <dt>Born</dt><dd>{life('born')}</dd>
               <dt>Died</dt><dd>{life('died')}</dd>
@@ -82,15 +82,17 @@ export function PersonPage() {
           <p style={{ marginTop: '1rem' }}><Link className="link small" to={`/network?focus=${p.id}`}>Open in relationship graph →</Link></p>
         </div>
         <div>
+          <div className="dossier-head">
           <div className="kicker">{p.role}</div>
           <h1>{p.name}</h1>
-          {p.fullName && p.fullName !== p.name && <p className="muted" style={{ marginTop: '-.4rem' }}>{p.fullName}</p>}
+          {p.fullName && p.fullName !== p.name && <p className="fullname">{p.fullName}</p>}
           {p.aliases.length > 0 && (
             <p className="small">Known as {p.aliases.map((a, i) => (
-              <span key={a.name}>{i ? ' · ' : ''}<button style={{ fontFamily: 'var(--serif)', fontStyle: 'italic', fontSize: '1.05rem', color: 'var(--paper-2)' }} onClick={() => open({ title: `Alias: ${a.name}`, subtitle: a.gloss, evidence: a.evidence })}>“{a.name}”</button>{a.gloss && <span className="muted"> ({a.gloss})</span>}</span>
+              <span key={a.name}>{i ? ' · ' : ''}<button className="alias" onClick={() => open({ title: `Alias: ${a.name}`, subtitle: a.gloss, evidence: a.evidence })}>“{a.name}”</button>{a.gloss && <span className="muted"> ({a.gloss})</span>}</span>
             ))}</p>
           )}
-          <p style={{ fontFamily: 'var(--serif)', fontSize: '1.25rem', lineHeight: 1.55, maxWidth: '62ch' }}>{p.summary}</p>
+          </div>
+          <p className="lede">{p.summary}</p>
           <p className="small muted">The summary above is an editorial digest of the sourced entries below. Select any badge to see the evidence for it.</p>
 
           {p.conflicts && p.conflicts.length > 0 && (

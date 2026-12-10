@@ -45,8 +45,8 @@ export function EvidenceList({ evidence }: { evidence: EvidenceRef[] }) {
         {e.quote && <blockquote>“{e.quote}”</blockquote>}
         {e.note && <div className="small" style={{ marginTop: '.3rem' }}>{e.note}</div>}
         {s.url && <div className="small" style={{ marginTop: '.3rem' }}><a href={s.url} target="_blank" rel="noreferrer noopener">{s.url}</a></div>}
-        {s.retrieved && <div className="small" style={{ color: '#7a6a56' }}>Retrieved {s.retrieved}</div>}
-        <div className="small" style={{ marginTop: '.3rem' }}><Link to={`/evidence/source/${s.id}`} style={{ color: '#8e2a2a' }}>Full source record →</Link></div>
+        {s.retrieved && <div className="small" style={{ color: 'var(--ink-3)' }}>Retrieved {s.retrieved}</div>}
+        <div className="small" style={{ marginTop: '.3rem' }}><Link className="link" to={`/evidence/source/${s.id}`}>Full source record →</Link></div>
       </div>
     );
   })}</>;
@@ -61,7 +61,7 @@ function EvidenceDrawer({ rec, onClose }: { rec: EvidenceRecord; onClose: () => 
           <div>
             <div className="kicker">Evidence record</div>
             <h3>{rec.title}</h3>
-            {rec.subtitle && <div className="small" style={{ color: '#5b4c3a' }}>{rec.subtitle}</div>}
+            {rec.subtitle && <div className="small" style={{ color: 'var(--ink-2)' }}>{rec.subtitle}</div>}
           </div>
           <button className="close" onClick={onClose} aria-label="Close">CLOSE ✕</button>
         </header>
@@ -74,7 +74,7 @@ function EvidenceDrawer({ rec, onClose }: { rec: EvidenceRecord; onClose: () => 
           {rec.notes && <p className="small"><b>Research note:</b> {rec.notes}</p>}
           <div className="kicker" style={{ marginTop: '1rem' }}>Sources ({rec.evidence.length})</div>
           <EvidenceList evidence={rec.evidence} />
-          {rec.link && <p><Link to={rec.link.to} style={{ color: '#8e2a2a' }}>{rec.link.label} →</Link></p>}
+          {rec.link && <p><Link className="link" to={rec.link.to}>{rec.link.label} →</Link></p>}
         </div>
       </aside>
     </>

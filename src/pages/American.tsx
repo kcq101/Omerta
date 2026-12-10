@@ -8,8 +8,10 @@ export function American() {
   const transatlantic = g.events.filter((e) => e.location && g.loc.get(e.location)?.region === 'international');
   return (
     <div className="page">
+      <div className="page-head">
       <div className="kicker">International connections</div>
       <h1>The American Connection</h1>
+      </div>
       <div className="notice warn">This section is in an early state. The research phase for Italian-American organized crime (Phase 5) has not started. Below are only the transatlantic links already documented in the Sicilian research. Shared ancestry or origin is never treated as evidence of a criminal relationship.</div>
       <div className="section-title"><h2>Documented so far</h2></div>
       <ul className="small" style={{ lineHeight: 1.8 }}>

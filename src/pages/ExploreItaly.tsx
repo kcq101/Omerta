@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { geoMercator, geoPath, type GeoPermissibleObjects } from 'd3-geo';
+import { geoMercator, geoPath, geoGraticule, type GeoPermissibleObjects } from 'd3-geo';
 import { select } from 'd3-selection';
 import { zoom, zoomIdentity, type ZoomBehavior } from 'd3-zoom';
 import 'd3-transition';
-import { feature } from 'topojson-client';
-import type { FeatureCollection, Feature, Geometry } from 'geojson';
+import { feature, merge } from 'topojson-client';
+import type { FeatureCollection, Feature, Geometry, MultiPolygon } from 'geojson';
 import { useGraph } from '../data/store';
 import { fmtDate, yearOf } from '../data/dates';
 import { EventList } from '../components/bits';
@@ -16,24 +16,33 @@ const W = 800, H = 920;
 const REGION_SLUG: Record<number, string> = { 1: 'piedmont', 2: 'aosta-valley', 3: 'lombardy', 4: 'trentino', 5: 'veneto', 6: 'friuli', 7: 'liguria', 8: 'emilia-romagna', 9: 'tuscany', 10: 'umbria', 11: 'marche', 12: 'lazio', 13: 'abruzzo', 14: 'molise', 15: 'campania', 16: 'apulia', 17: 'basilicata', 18: 'calabria', 19: 'sicily', 20: 'sardinia' };
 const REGION_EN: Record<string, string> = { sicily: 'Sicily', campania: 'Campania', calabria: 'Calabria', apulia: 'Puglia', lazio: 'Lazio', lombardy: 'Lombardy' };
 const EVENT_TYPES = ['murder', 'massacre', 'arrest', 'trial', 'verdict', 'cooperation', 'meeting', 'war', 'organizational', 'kidnapping', 'legal'];
+const REGION_IT: Record<string, string> = { sicily: 'Sicilia', campania: 'Campania', calabria: 'Calabria', apulia: 'Puglia' };
+function useNarrow() {
+  const q = '(max-width: 900px)';
+  const [n, setN] = useState(() => window.matchMedia(q).matches);
+  useEffect(() => { const m = window.matchMedia(q); const f = () => setN(m.matches); m.addEventListener('change', f); return () => m.removeEventListener('change', f); }, []);
+  return n;
+}
 type Props = { reg_name: string; reg_istat_code_num: number };
 
 export function ExploreItaly() {
   const g = useGraph(); const nav = useNavigate();
   const { region, place } = useParams();
-  const [geo, setGeo] = useState<{ regions: Feature<Geometry, Props>[]; provinces: Feature<Geometry>[] } | null>(null);
+  const [geo, setGeo] = useState<{ regions: Feature<Geometry, Props>[]; provinces: Feature<Geometry>[]; land: MultiPolygon } | null>(null);
   const [org, setOrg] = useState<string>('all');
   const [from, setFrom] = useState(1940); const [to, setTo] = useState(2030);
   const [types, setTypes] = useState<Set<string>>(new Set());
   const svgRef = useRef<SVGSVGElement>(null); const gRef = useRef<SVGGElement>(null);
   const zoomRef = useRef<ZoomBehavior<SVGSVGElement, unknown>>();
   const [k, setK] = useState(1); const [filtersOpen, setFiltersOpen] = useState(false);
+  const narrow = useNarrow(); const tf = narrow ? 1.6 : 1; // text factor: the map is drawn smaller on phones
 
   useEffect(() => {
     Promise.all(['regions', 'provinces'].map((n) => fetch(`${import.meta.env.BASE_URL}geo/${n}.topo.json`).then((r) => r.json()))).then(([r, p]) => {
       setGeo({
         regions: (feature(r, r.objects.regions) as unknown as FeatureCollection<Geometry, Props>).features,
         provinces: (feature(p, p.objects.provinces) as unknown as FeatureCollection<Geometry>).features,
+        land: merge(r, r.objects.regions.geometries),
       });
     });
   }, []);
@@ -52,6 +61,8 @@ export function ExploreItaly() {
   }, [geo]);
 
   const selRegionSlug = region ?? (place ? g.loc.get(place)?.region : undefined);
+  const selRegion = geo?.regions.find((r) => REGION_SLUG[r.properties.reg_istat_code_num] === selRegionSlug);
+  const graticule = useMemo(() => path(geoGraticule().extent([[4, 34], [21, 49]]).step([1, 1])()) || '', [path]);
   useEffect(() => {
     if (!geo || !svgRef.current || !zoomRef.current) return;
     const svg = select(svgRef.current);
@@ -79,8 +90,10 @@ export function ExploreItaly() {
   const markers = useMemo(() => g.locations.filter((l) => l.region !== 'international' && !l.within).map((l) => {
     const evs = (g.eventsAt.get(l.id) || []).filter(eventPass);
     const seats = g.organizations.filter((o) => o.seat === l.id && o.research !== 'not-started' && (org === 'all' || o.id === org || o.parent === org));
-    return { l, evs, seats, n: evs.length };
-  }).filter((m) => m.n > 0 || (!types.size && m.seats.length > 0)),
+    const lifeYear = (d?: string | null) => { const y = yearOf(d); return y !== null && y >= from && y <= to; };
+    const people = g.people.filter((p) => (org === 'all' || p.orgs.includes(org)) && ((p.born?.place === l.id && lifeYear(p.born.date)) || (p.died?.place === l.id && lifeYear(p.died.date))));
+    return { l, evs, seats, people, n: evs.length };
+  }).filter((m) => m.n > 0 || (!types.size && (m.seats.length > 0 || m.people.length > 0))),
   // eslint-disable-next-line react-hooks/exhaustive-deps
   [g, org, from, to, types]);
 
@@ -94,36 +107,78 @@ export function ExploreItaly() {
       <div className="map-stage">
         {!geo && <div className="loading" style={{ height: '100%' }}>DRAWING THE MAP…</div>}
         <svg ref={svgRef} viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of Italy">
+          <defs>{geo && <clipPath id="land-clip"><path d={path(geo.land) || ''} /></clipPath>}</defs>
           <g ref={gRef}>
             {geo && <>
-              {[[150, 640, 'MAR TIRRENO'], [600, 430, 'MARE ADRIATICO'], [600, 860, 'MAR IONIO']].map(([x, y, t]) => <text key={t} className="sea-label" x={x} y={y} style={{ fontSize: 13 / Math.sqrt(k) }}>{t}</text>)}
+              <path className="graticule" d={graticule} />
+              {/* Engraved waterlines: concentric rings offset from the coast, as on hand-engraved atlases */}
+              <path id="land-shape" d={path(geo.land) || ''} fill="none" />
+              {(narrow ? [18, 12, 7, 3] : [30, 21, 13, 6]).map((w, i) => <g key={w}>
+                <use href="#land-shape" className="waterline" style={{ strokeWidth: w, strokeOpacity: 0.22 + i * 0.1 }} />
+                <use href="#land-shape" className="waterline" style={{ strokeWidth: w - 1.4, stroke: 'var(--sea)', strokeOpacity: 1 }} />
+              </g>)}
+              {[[395, 625, 'MAR TIRRENO'], [585, 430, 'MARE ADRIATICO'], [610, 860, 'MAR IONIO'], [80, 300, 'MAR LIGURE']].map(([x, y, t]) => <text key={t} className="sea-label" x={x} y={y} style={{ fontSize: tf * 15 / Math.sqrt(k) }}>{t}</text>)}
               {geo.regions.map((f) => {
                 const slug = REGION_SLUG[f.properties.reg_istat_code_num]; const o = orgRegions.get(slug);
-                return <path key={slug} d={path(f) || ''} className={`region ${o ? 'org' : ''} ${slug === selRegionSlug ? 'active' : ''}`}
+                return <path key={slug} d={path(f) || ''} className={`region ${o && o.research !== 'not-started' ? 'org' : ''} ${slug === selRegionSlug ? 'active' : ''}`}
                   onClick={() => nav(`/explore/region/${slug}`)}><title>{f.properties.reg_name}</title></path>;
               })}
+              <use href="#land-shape" className="land-shade" clipPath="url(#land-clip)" style={{ strokeWidth: narrow ? 4 : 6 }} />
               {k > 2.2 && geo.provinces.map((f, i) => <path key={i} d={path(f) || ''} className="province" />)}
+              <use href="#land-shape" className="coast" />
+              {selRegion && <path className="region-outline" d={path(selRegion) || ''} />}
               {geo.regions.map((f) => {
                 const slug = REGION_SLUG[f.properties.reg_istat_code_num]; const o = orgRegions.get(slug);
-                const [x, y] = path.centroid(f);
-                return o ? <text key={slug} className="org-label" x={x} y={y + (slug === 'apulia' ? -30 : slug === 'calabria' ? 10 : 0)} textAnchor="middle" fill={o.research === 'not-started' ? '#6f6a66' : '#d9b6a8'} style={{ fontSize: 15 / Math.sqrt(k) }}>{o.name}</text>
+                const [x, y] = path.centroid(f); const fs = tf * 17 / Math.sqrt(k);
+                const dy = slug === 'apulia' ? -30 : slug === 'calabria' ? 10 : slug === 'sicily' ? 26 : 0;
+                return o ? <g key={slug}>
+                    <text className={`org-label ${o.research === 'not-started' ? 'pending' : ''} ${slug === selRegionSlug ? 'active' : ''}`} x={x} y={y + dy} textAnchor="middle" style={{ opacity: k > 3 ? 0.5 : 1, fontSize: fs, strokeWidth: 3 / Math.sqrt(k) }}>{o.name}</text>
+                    <text className="org-sub" x={x} y={y + dy + fs * 0.85} textAnchor="middle" style={{ fontSize: tf * 7 / Math.sqrt(k), strokeWidth: 2.5 / Math.sqrt(k) }}>{o.research === 'not-started' ? 'not yet researched' : REGION_IT[slug] ?? ''}</text>
+                  </g>
                   : k < 2 ? <text key={slug} className="region-label" x={x} y={y} textAnchor="middle">{f.properties.reg_name.split(/[-/]/)[0]}</text> : null;
               })}
-              {markers.map(({ l, n }) => {
-                const [x, y] = project(l.coords); const r = (2.6 + Math.sqrt(n) * 1.7) / Math.pow(k, 0.8);
+              {markers.map(({ l, n, seats, people }) => {
+                const [x, y] = project(l.coords); const s = Math.pow(k, 0.8);
+                const r = n ? (2.4 + Math.sqrt(n) * 1.6) / s : 2.6 / s; const seat = seats.length > 0;
+                const showLabel = k > 2.5 || n >= 6;
                 return (
-                  <g key={l.id} className={`marker ${place === l.id ? 'sel' : ''}`} transform={`translate(${x},${y})`} onClick={(e) => { e.stopPropagation(); nav(`/explore/place/${l.id}`); }}>
-                    <circle className="halo" r={r * 2.2} /><circle className="dot" r={r} />
-                    {(k > 2.5 || n >= 6) && <text x={r + 3 / k} y={3.5 / k} style={{ fontSize: 11 / k, strokeWidth: 3 / k }}>{l.name}</text>}
-                    <title>{l.name}: {n} event{n === 1 ? '' : 's'}</title>
+                  <g key={l.id} className={`marker ${seat ? 'seat' : ''} ${place === l.id ? 'sel' : ''}`} transform={`translate(${x},${y})`} onClick={(e) => { e.stopPropagation(); nav(`/explore/place/${l.id}`); }}>
+                    <circle className="hit" r={Math.max(r + 4 / s, 9 / k)} />
+                    {seat && <circle className="ring" r={r + 3.2 / s} />}
+                    {n > 0 ? <circle className="dot" r={r} /> : <circle className="person" r={r} />}
+                    {showLabel && <text x={r + (seat ? 6 : 3.5) * tf / k} y={(seat ? 3.6 : 4.5) * tf / k} style={{ fontSize: tf * (seat ? 10.5 : 13) / k, strokeWidth: 3 / k }}>{l.name}</text>}
+                    <title>{l.name}: {n} event{n === 1 ? '' : 's'}{seat ? `; seat of ${seats.map((o) => o.name).join(', ')}` : ''}{people.length ? `; ${people.length} birth or death record${people.length === 1 ? '' : 's'}` : ''}</title>
                   </g>
                 );
               })}
             </>}
           </g>
         </svg>
+        {geo && <svg className="map-overlay" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid meet" aria-hidden>
+          <g className="cartouche" transform={`translate(${narrow ? 40 : 36},${narrow ? 820 : 776})`}>
+            <rect className="frame" width={narrow ? 190 : 232} height={narrow ? 62 : 104} />
+            <rect className="frame-in" x={4} y={4} width={(narrow ? 190 : 232) - 8} height={(narrow ? 62 : 104) - 8} />
+            <text className="title" x={(narrow ? 190 : 232) / 2} y={narrow ? 42 : 44} textAnchor="middle" style={narrow ? { fontSize: 34 } : undefined}>ITALIA</text>
+            {!narrow && <>
+              <line x1={40} x2={192} y1={56} y2={56} stroke="var(--ink)" strokeWidth={0.5} />
+              <text className="sub" x={116} y={74} textAnchor="middle">Atlante delle organizzazioni criminali</text>
+              <text className="key" x={116} y={91} textAnchor="middle">Regioni ISTAT odierne · present-day boundaries</text>
+            </>}
+          </g>
+          {!narrow && <g className="compass" transform="translate(730,150)">
+            <circle r={34} fill="none" stroke="var(--ink)" strokeOpacity={0.5} strokeWidth={0.6} />
+            <circle r={28} fill="none" stroke="var(--ink)" strokeOpacity={0.35} strokeWidth={0.4} strokeDasharray="1 2" />
+            <path d="M0,-40 L5,0 L0,40 L-5,0 Z" fill="var(--ivory)" stroke="var(--ink)" strokeWidth={0.6} />
+            <path d="M0,-40 L5,0 L0,0 Z M0,40 L-5,0 L0,0 Z" fill="var(--ink)" />
+            <path d="M-30,0 L0,-4 L30,0 L0,4 Z" fill="var(--ivory)" stroke="var(--ink)" strokeWidth={0.5} />
+            <path d="M-30,0 L0,-4 L0,0 Z M30,0 L0,4 L0,0 Z" fill="var(--olive)" />
+            <circle r={2} fill="var(--burgundy)" />
+            <text y={-46} textAnchor="middle" style={{ fontFamily: 'var(--display)', fontSize: 13, fontWeight: 700, fill: 'var(--ink)' }}>N</text>
+          </g>}
+        </svg>}
         <div className={`map-controls ${filtersOpen ? 'open' : ''}`}>
           <div className="row">
+            <span className="ctl-label">Filter</span>
             <button className="chip filters-toggle" onClick={() => setFiltersOpen(!filtersOpen)}>{filtersOpen ? 'Hide' : 'Event types'}{types.size ? ` (${types.size})` : ''}</button>
             <select className="field" value={org} onChange={(e) => setOrg(e.target.value)} aria-label="Organization">
               <option value="all">All organizations</option>
@@ -135,10 +190,15 @@ export function ExploreItaly() {
           <div className="row types">{EVENT_TYPES.map((t) => <button key={t} className={`chip ${types.has(t) ? 'on' : ''}`} onClick={() => toggleType(t)}>{t}</button>)}</div>
         </div>
         <div className="zoom-btns"><button onClick={() => zoomBy(1.6)} aria-label="Zoom in">+</button><button onClick={() => zoomBy(1 / 1.6)} aria-label="Zoom out">−</button><button onClick={() => nav('/')} aria-label="Reset">⌂</button></div>
-        <div className="map-legend">Administrative boundaries are present-day ISTAT regions (2026). They are not historical criminal territories. Markers show places tied to documented events; their size reflects the number of events matching your filters.</div>
+        <div className="map-key">
+          <span><svg width="14" height="14" aria-hidden><circle cx="7" cy="7" r="4.5" fill="var(--burgundy)" stroke="var(--ivory)" /></svg>Events, sized by count</span>
+          <span><svg width="14" height="14" aria-hidden><circle cx="7" cy="7" r="6" fill="none" stroke="var(--ink)" /><circle cx="7" cy="7" r="3" fill="var(--burgundy)" /></svg>Organization seat</span>
+          <span><svg width="14" height="14" aria-hidden><circle cx="7" cy="7" r="3.6" fill="var(--ivory)" stroke="var(--olive)" strokeWidth="1.3" /></svg>Birth or death place</span>
+        </div>
       </div>
       <aside className="map-panel">
         {place ? <PlacePanel id={place} pass={eventPass} /> : selRegionSlug ? <RegionPanel slug={selRegionSlug} pass={eventPass} markers={markers.map((m) => m.l.id)} /> : <Intro />}
+        <p className="map-legend">Boundaries are present-day ISTAT regions, not historical criminal territories. Marker size reflects the number of events that match the filters.</p>
       </aside>
     </div>
   );

@@ -8,14 +8,14 @@ export function Cases() {
   const g = useGraph();
   return (
     <div className="page">
-      <div className="kicker">The case files</div>
+      <div className="page-head"><div className="kicker">The case files</div>
       <h1>Stories from the record</h1>
-      <p className="muted" style={{ maxWidth: '68ch' }}>Curated narratives built only from sourced claims. There is no invented dialogue and there are no reconstructed scenes. Every paragraph carries its evidence, and open questions are marked as open.</p>
+      <p className="muted" style={{ maxWidth: '68ch', margin: 0 }}>Curated narratives built only from sourced claims. There is no invented dialogue and there are no reconstructed scenes. Every paragraph carries its evidence, and open questions are marked as open.</p></div>
       <div className="grid cols-3" style={{ marginTop: '1.5rem' }}>
         {g.casefiles.map((c, i) => (
           <Link key={c.id} to={`/cases/${c.id}`} className="casecard">
-            <div><div className="kicker">Case file {String(i + 1).padStart(3, '0')}</div><h3 style={{ marginTop: '.6rem' }}>{c.title}</h3></div>
-            <div><p className="small muted">{c.dek}</p><div className="small mono muted">{c.people.length} people · {c.events.length} events · {c.sections.length} sections</div></div>
+            <div><div className="kicker">Case file {i + 1}</div><h3 style={{ marginTop: '.5rem' }}>{c.title}</h3><p className="dek" style={{ margin: 0 }}>{c.dek}</p></div>
+            <div className="meta">{c.people.length} people · {c.events.length} events · {c.sections.length} sections</div>
           </Link>
         ))}
       </div>
@@ -31,7 +31,7 @@ export function CasePage() {
   return (
     <div className="page wide">
       <div className="case-hero">
-        <div className="kicker"><Link to="/cases">Case files</Link></div>
+        <div className="kicker"><Link to="/cases">The case files</Link><span aria-hidden>·</span><span>{c.sections.length} sections · {c.events.length} events</span></div>
         <h1>{c.title}</h1>
         <p className="dek">{c.dek}</p>
       </div>
@@ -47,12 +47,12 @@ export function CasePage() {
               </div>
             </section>
           ))}
-          <p className="small muted" style={{ fontFamily: 'var(--sans)', fontSize: '.85rem' }}>The section badges open the sources. The classification of each individual claim appears on the linked person and event records.</p>
+          <p className="prose-foot">The section badges open the sources. The classification of each individual claim appears on the linked person and event records.</p>
         </article>
-        <aside>
-          <div className="kicker">People in this file</div>
+        <aside className="case-side">
+          <div className="section-title" style={{ marginTop: 0 }}><h3>People in this file</h3></div>
           <div className="mugs" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(110px, 1fr))', marginTop: '.6rem' }}>
-            {c.people.map((p) => { const P = g.person.get(p)!; return <Link key={p} to={`/people/${p}`} className="mug"><Portrait p={P} /><div className="n" style={{ fontSize: '.92rem' }}>{P.name}</div></Link>; })}
+            {c.people.map((p) => { const P = g.person.get(p)!; return <Link key={p} to={`/people/${p}`} className="mug"><Portrait p={P} /><div className="n" style={{ fontSize: '.95rem' }}>{P.name}</div></Link>; })}
           </div>
           <div className="section-title"><h3>Chronology</h3></div>
           <EventList events={c.events.map((e) => g.event.get(e)!).filter(Boolean)} />

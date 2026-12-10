@@ -25,9 +25,9 @@ export function Timeline() {
   let lastDecade = 0;
   return (
     <div className="page">
-      <div className="kicker">Power timeline</div>
+      <div className="page-head"><div className="kicker">Power timeline</div>
       <h1>Timeline</h1>
-      <p className="muted">{g.events.length} documented events, 1948–2023. Dates are shown only as precisely as the sources allow. A month or a year means the exact day is not established.</p>
+      <p className="muted" style={{ margin: 0 }}>{g.events.length} documented events, 1948–2023. Dates are shown only as precisely as the sources allow. A month or a year means the exact day is not established.</p></div>
       <div className="toolbar">
         {allTypes.map((t) => <button key={t} className={`chip ${types.has(t) ? 'on' : ''}`} onClick={() => setTypes((s) => { const n = new Set(s); if (n.has(t)) n.delete(t); else n.add(t); return n; })}>{t}</button>)}
         <button className={`chip ${life ? 'on' : ''}`} onClick={() => setLife(!life)}>births & deaths</button>
@@ -40,8 +40,8 @@ export function Timeline() {
           return (
             <div key={r.key} className={`tl-item ${r.kind}`}>
               {mark && <div className="yr-mark">{dec}s</div>}
-              <div className="mono small" style={{ color: 'var(--gold)' }}>{fmtDate(r.date, r.approx)}</div>
-              <Link to={r.to} style={{ fontFamily: r.kind === 'event' ? 'var(--serif)' : undefined, fontSize: r.kind === 'event' ? '1.2rem' : '.88rem', color: r.kind === 'life' ? 'var(--muted)' : undefined }}>{r.title}</Link>
+              <div className="tl-date">{fmtDate(r.date, r.approx)}</div>
+              <Link to={r.to} style={{ fontFamily: r.kind === 'event' ? 'var(--display)' : 'var(--serif)', fontStyle: r.kind === 'life' ? 'italic' : undefined, fontSize: r.kind === 'event' ? '1.18rem' : '.95rem', color: r.kind === 'life' ? 'var(--ink-2)' : undefined }}>{r.title}</Link>
               {e && <> <span className="chip" style={{ marginLeft: '.4rem' }}>{e.type}</span> <span className={`badge b-${e.classification}`} style={{ cursor: 'default' }}>{CLASS_SHORT[e.classification]}</span></>}
             </div>
           );
@@ -60,9 +60,9 @@ export function EventPage() {
     <div className="page">
       <div className="kicker"><Link to="/timeline">Timeline</Link> / {e.type}</div>
       <h1>{e.title}</h1>
-      <p className="mono" style={{ color: 'var(--gold)' }}>{fmtDate(e.date, e.approx)}{e.endDate ? ` – ${fmtDate(e.endDate)}` : ''}{e.location ? <> · <EntityLink id={e.location} /></> : ' · place not established'}</p>
+      <p className="mono" style={{ color: 'var(--burgundy)' }}>{fmtDate(e.date, e.approx)}{e.endDate ? ` – ${fmtDate(e.endDate)}` : ''}{e.location ? <> · <EntityLink id={e.location} /></> : ' · place not established'}</p>
       <p><Badge c={e.classification} rec={{ title: e.title, evidence: e.evidence, finding: e.finding, notes: e.notes }} /></p>
-      <p style={{ fontFamily: 'var(--serif)', fontSize: '1.25rem', maxWidth: '65ch' }}>{e.summary}</p>
+      <p className="lede">{e.summary}</p>
       {e.finding && <div className="notice"><b>Finding:</b> {e.finding}</div>}
       {e.notes && <div className="notice warn" style={{ marginTop: '.6rem' }}><b>Research note:</b> {e.notes}</div>}
       {e.participants.length > 0 && <>

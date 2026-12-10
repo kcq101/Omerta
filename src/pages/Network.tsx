@@ -7,7 +7,7 @@ cytoscape.use(fcose);
 import { useGraph } from '../data/store';
 import { useEvidence } from '../components/Evidence';
 import { activeIn, yearOf, fmtDate } from '../data/dates';
-import { CAT_COLOR, CAT_LABEL, REL_LABEL, CLASS_SHORT } from '../data/labels';
+import { CAT_COLOR, CAT_LINE, CAT_LABEL, REL_LABEL, CLASS_SHORT } from '../data/labels';
 import type { RelCategory, Relationship } from '../data/types';
 import { relPeriod } from '../components/bits';
 
@@ -49,21 +49,21 @@ export default function Network() {
         ...scopeRels.map((r) => ({ data: { id: r.id, source: r.from, target: r.to, cat: r.category, cls: r.classification, label: r.category === 'hierarchy' ? (r.role ?? '') : (REL_LABEL[r.type] ?? r.type) } })),
       ],
       style: [
-        { selector: 'node', style: { 'background-color': '#3a332e', 'border-width': 1, 'border-color': '#6b5f55', label: 'data(label)', color: '#e6dfd3', 'font-size': 10, 'font-family': 'Inter, sans-serif', 'text-valign': 'bottom', 'text-margin-y': 4, width: 22, height: 22, 'text-outline-color': '#0f0e0d', 'text-outline-width': 2 } },
-        { selector: 'node[cat="mafia"]', style: { 'background-color': '#5a2522', 'border-color': '#b23a3a' } },
-        { selector: 'node[cat="cooperator"]', style: { 'background-color': '#4b3a5a', 'border-color': '#9a6fb0' } },
-        { selector: 'node[cat="magistrate"], node[cat="law-enforcement"]', style: { 'background-color': '#2c3a48', 'border-color': '#5b7fa6' } },
-        { selector: 'node.photo', style: { 'background-image': 'data(img)', 'background-fit': 'cover', 'background-image-containment': 'inside', width: 34, height: 34, 'border-width': 2, 'background-position-y': '30%' } as cytoscape.Css.Node },
-        { selector: 'node[kind="org"]', style: { shape: 'round-rectangle', width: (n: cytoscape.NodeSingular) => String(n.data('label')).length * 6.2 + 14, height: 22, 'background-color': '#1d1a18', 'border-color': '#c9a96e', 'text-valign': 'center', 'text-margin-y': 0, color: '#c9a96e', 'font-family': 'Cormorant Garamond, serif', 'font-size': 13 } },
-        { selector: 'edge', style: { width: 1.6, 'curve-style': 'bezier', 'line-color': '#7d8fa3', opacity: 0.85, 'target-arrow-shape': 'none', label: '', 'font-size': 8, color: '#9a9086', 'text-rotation': 'autorotate', 'text-outline-color': '#0f0e0d', 'text-outline-width': 2 } },
-        ...CATS.map((c) => ({ selector: `edge[cat="${c}"]`, style: { 'line-color': CAT_COLOR[c], 'target-arrow-color': CAT_COLOR[c] } })),
-        { selector: 'edge[cat="association"]', style: { 'line-style': 'dashed' } },
-        { selector: 'edge[cat="succession"]', style: { 'target-arrow-shape': 'triangle', 'line-style': 'dotted', width: 2.2 } },
-        { selector: 'edge[cat="hierarchy"]', style: { 'target-arrow-shape': 'triangle-backcurve' } },
-        { selector: 'edge[cls="alleged"], edge[cls="testimony"]', style: { opacity: 0.5 } },
-        { selector: 'edge:selected, edge.hover', style: { label: 'data(label)', width: 3, opacity: 1 } },
-        { selector: 'node:selected', style: { 'border-width': 3, 'border-color': '#e9dfcc' } },
-        { selector: '.dead', style: { opacity: 0.35 } },
+        { selector: 'node', style: { 'background-color': '#F2EBDD', 'border-width': 1.2, 'border-color': '#292720', label: 'data(label)', color: '#292720', 'font-size': 10.5, 'font-family': 'Inter, sans-serif', 'text-valign': 'bottom', 'text-margin-y': 4, width: 20, height: 20, 'text-outline-color': '#E8DFC9', 'text-outline-width': 2.5 } },
+        { selector: 'node[cat="mafia"]', style: { 'background-color': '#E9D7CF', 'border-color': '#813D3B' } },
+        { selector: 'node[cat="cooperator"]', style: { 'background-color': '#E6E3D2', 'border-color': '#77745C' } },
+        { selector: 'node[cat="magistrate"], node[cat="law-enforcement"]', style: { 'background-color': '#E1E3DF', 'border-color': '#5c6566' } },
+        { selector: 'node.photo', style: { 'background-image': 'data(img)', 'background-fit': 'cover', 'background-image-containment': 'inside', width: 36, height: 36, 'border-width': 2.5, 'background-position-y': '30%', 'background-image-opacity': 1 } as cytoscape.Css.Node },
+        { selector: 'node[kind="org"]', style: { shape: 'rectangle', width: (n: cytoscape.NodeSingular) => String(n.data('label')).length * 6.6 + 18, height: 24, 'background-color': '#F2EBDD', 'border-width': 1, 'border-color': '#292720', 'border-style': 'double', 'text-valign': 'center', 'text-margin-y': 0, color: '#292720', 'font-family': 'Bodoni Moda, Georgia, serif', 'font-style': 'italic', 'font-size': 13, 'text-outline-width': 0 } },
+        { selector: 'edge', style: { width: 1.3, 'curve-style': 'bezier', 'line-color': '#777F80', opacity: 0.9, 'target-arrow-shape': 'none', 'arrow-scale': 0.8, label: '', 'font-size': 9, 'font-family': 'Source Serif 4, Georgia, serif', 'font-style': 'italic', color: '#292720', 'text-rotation': 'autorotate', 'text-outline-color': '#F2EBDD', 'text-outline-width': 2.5 } },
+        ...CATS.map((c) => ({ selector: `edge[cat="${c}"]`, style: { 'line-color': CAT_COLOR[c], 'target-arrow-color': CAT_COLOR[c], 'line-style': CAT_LINE[c] } })),
+        { selector: 'edge[cat="hierarchy"]', style: { 'target-arrow-shape': 'triangle-backcurve', width: 1.5 } },
+        { selector: 'edge[cat="family"]', style: { width: 1.8 } },
+        { selector: 'edge[cat="succession"]', style: { 'target-arrow-shape': 'triangle', width: 1.8 } },
+        { selector: 'edge[cls="alleged"], edge[cls="testimony"]', style: { opacity: 0.45 } },
+        { selector: 'edge:selected, edge.hover', style: { label: 'data(label)', width: 2.6, opacity: 1 } },
+        { selector: 'node:selected', style: { 'border-width': 3, 'border-color': '#813D3B', 'overlay-opacity': 0 } },
+        { selector: '.dead', style: { opacity: 0.3 } },
         { selector: '.hidden', style: { display: 'none' } },
       ],
       layout: { name: 'fcose', animate: false, quality: 'proof', randomize: true, nodeRepulsion: () => 12000, idealEdgeLength: (e: cytoscape.EdgeSingular) => (e.data('cat') === 'hierarchy' ? 130 : 90), edgeElasticity: () => 0.3, gravity: 0.15, gravityRange: 2.4, nodeSeparation: 90, padding: 40, packComponents: true } as unknown as cytoscape.LayoutOptions,
@@ -107,7 +107,7 @@ export default function Network() {
       <div className="graph-stage">
         <div className="cy" ref={ref} />
         <div className="map-controls">
-          <div className="row">{CATS.map((c) => <button key={c} className={`chip ${cats.has(c) ? 'on' : ''}`} onClick={() => toggle(c)}><span className="swatch" style={{ background: CAT_COLOR[c] }} />{CAT_LABEL[c]}</button>)}</div>
+          <div className="row">{CATS.map((c) => <button key={c} className={`chip ${cats.has(c) ? 'on' : ''}`} onClick={() => toggle(c)}><span className="swatch" style={{ borderTopColor: CAT_COLOR[c], borderTopStyle: CAT_LINE[c] }} />{CAT_LABEL[c]}</button>)}</div>
           <div className="row">
             <button className={`chip ${hideWeak ? 'on' : ''}`} onClick={() => setHideWeak(!hideWeak)}>Hide alleged & testimony-only</button>
             <button className={`chip ${undated ? 'on' : ''}`} onClick={() => setUndated(!undated)}>Include undated links</button>
@@ -125,7 +125,7 @@ export default function Network() {
         <h2 style={{ fontSize: '1.5rem' }}>{focus ? `Around ${g.name(focus)}` : orgFocus ? g.name(orgFocus) : 'The whole archive'}</h2>
         <p className="small muted">Each line is a separately sourced record. Select a line to open its evidence, or a node to see its links. Move the slider to see only the relationships documented as active in that year. Faded people were not alive in the selected year.</p>
         <div className="small" style={{ margin: '.6rem 0 1rem' }}>
-          {CATS.map((c) => <div key={c}><span className="swatch" style={{ background: CAT_COLOR[c] }} />{CAT_LABEL[c]}{c === 'association' ? ' (dashed)' : c === 'succession' ? ' (dotted, arrow → successor)' : c === 'hierarchy' ? ' (person → body)' : ''}</div>)}
+          {CATS.map((c) => <div key={c} className="legend-row"><span className="swatch" style={{ borderTopColor: CAT_COLOR[c], borderTopStyle: CAT_LINE[c] }} />{CAT_LABEL[c]}{c === 'association' ? ' (dashed)' : c === 'succession' ? ' (dotted, arrow → successor)' : c === 'hierarchy' ? ' (person → body)' : ''}</div>)}
           <div className="muted">Faint lines rest on testimony or allegation.</div>
         </div>
         {sp && <div className="card">
@@ -138,7 +138,7 @@ export default function Network() {
           {selRels.map((r) => {
             const other = r.from === sel ? r.to : r.from;
             return <li key={r.id}><button onClick={() => open({ title: `${g.name(r.from)} — ${g.name(r.to)}`, subtitle: relPeriod(r), classification: r.classification, evidence: r.evidence, notes: r.notes, dispute: r.dispute })}>
-              <span className="t"><span className="swatch" style={{ background: CAT_COLOR[r.category] }} />{r.role ?? REL_LABEL[r.type]}: {g.name(other)}</span>
+              <span className="t"><span className="swatch" style={{ borderTopColor: CAT_COLOR[r.category], borderTopStyle: CAT_LINE[r.category] }} />{r.role ?? REL_LABEL[r.type]}: {g.name(other)}</span>
               <span className="d">{CLASS_SHORT[r.classification]}</span></button></li>;
           })}
         </ul>}

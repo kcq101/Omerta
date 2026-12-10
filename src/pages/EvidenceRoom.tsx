@@ -30,9 +30,11 @@ export function EvidenceRoom() {
   const sources = g.sources.filter((s) => tier === 'all' || s.tier === tier);
   return (
     <div className="page">
+      <div className="page-head">
       <div className="kicker">Transparency</div>
       <h1>The Evidence Room</h1>
-      <p style={{ fontFamily: 'var(--serif)', fontSize: '1.25rem', maxWidth: '64ch' }}>OMERTÀ should show not only what it claims, but why. Every fact, event and relationship is a separate record with its own sources, a classification of what kind of evidence supports it, and an honest account of the gaps.</p>
+      </div>
+      <p className="lede">OMERTÀ should show not only what it claims, but why. Every fact, event and relationship is a separate record with its own sources, a classification of what kind of evidence supports it, and an honest account of the gaps.</p>
 
       <div className="section-title"><h2>How evidence is classified</h2><span className="small muted">{stats.total} classified claims</span></div>
       <table className="tbl"><tbody>{CLASSES.map((c) => (
@@ -42,9 +44,9 @@ export function EvidenceRoom() {
 
       <div className="section-title"><h2>How directly the evidence has been checked</h2></div>
       <div className="grid cols-3">
-        <div className="card"><div className="stat" style={{ color: '#8fc4a4' }}>{stats.byTier.primary}</div><div className="small">claims citing at least one <b>primary</b> source consulted directly (court judgments, official records)</div></div>
+        <div className="card"><div className="stat" style={{ color: 'var(--c-judicial)' }}>{stats.byTier.primary}</div><div className="small">claims citing at least one <b>primary</b> source consulted directly (court judgments, official records)</div></div>
         <div className="card"><div className="stat">{stats.byTier.secondary}</div><div className="small">claims whose best source is <b>secondary</b> (scholarship, journalism)</div></div>
-        <div className="card"><div className="stat" style={{ color: 'var(--gold)' }}>{stats.byTier.tertiary}</div><div className="small">claims that so far rest on <b>tertiary references</b> (encyclopedia articles and the works they cite)</div></div>
+        <div className="card"><div className="stat" style={{ color: 'var(--ink-3)' }}>{stats.byTier.tertiary}</div><div className="small">claims that so far rest on <b>tertiary references</b> (encyclopedia articles and the works they cite)</div></div>
       </div>
       <div className="notice warn" style={{ marginTop: '1rem' }}>Current state of research: most claims rest on encyclopedia articles used as a research index. Each entry records the newspaper, book or court reference the article cites, but those have not yet been consulted directly. Replacing them with primary sources (judgments, Antimafia Commission reports, DIA reports) is the main ongoing research task.</div>
 
@@ -53,18 +55,18 @@ export function EvidenceRoom() {
 
       <div className="section-title"><h2>Sources</h2><span className="small muted">{g.sources.length}</span></div>
       <div className="toolbar">{['all', 'primary', 'secondary', 'tertiary'].map((t) => <button key={t} className={`chip ${tier === t ? 'on' : ''}`} onClick={() => setTier(t)}>{t}</button>)}</div>
-      <table className="tbl">
+      <div className="tbl-wrap"><table className="tbl">
         <thead><tr><th>Source</th><th>Type</th><th>Cited by</th></tr></thead>
         <tbody>{sources.map((s) => (
           <tr key={s.id}><td><Link className="link" to={`/evidence/source/${s.id}`}>{s.title}</Link><div className="small muted">{[s.author, s.date].filter(Boolean).join(' · ')}</div></td>
             <td><span className={`tier ${s.tier}`}>{TIER_LABEL[s.tier]}</span> <span className="small muted">{s.kind}</span></td>
             <td className="mono small">{g.citedBy.get(s.id)?.length ?? 0} records</td></tr>
         ))}</tbody>
-      </table>
+      </table></div>
 
       <div className="section-title"><h2 id="glossary">Glossary</h2></div>
-      <dl className="dl" style={{ gridTemplateColumns: '14rem 1fr' }}>
-        {g.glossary.map((t) => <Fragment key={t.term}><dt style={{ fontFamily: 'var(--serif)', fontSize: '1.1rem', textTransform: 'none', letterSpacing: 0, color: 'var(--paper-2)' }}>{t.term}</dt>
+      <dl className="dl glossary">
+        {g.glossary.map((t) => <Fragment key={t.term}><dt>{t.term}</dt>
           <dd className="small">{t.def} {t.evidence.length > 0 && <Badge c="corroborated" short rec={{ title: t.term, evidence: t.evidence }} />}{!t.evidence.length && <span className="muted">(editorial definition)</span>}</dd></Fragment>)}
       </dl>
 

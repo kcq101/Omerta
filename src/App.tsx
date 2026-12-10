@@ -30,10 +30,19 @@ function Shell() {
   return (
     <div className="shell">
       <ScrollTop />
-      <header className="topbar">
-        <Link to="/" className="brand"><b>OMERT<span>À</span></b><i>The Italian Underworld · an evidence-based atlas</i></Link>
+      <header className="masthead">
+        <div className="mast-top">
+          <div className="mast-note"><b>An evidence-based atlas</b>Italian organized crime, from the documents</div>
+          <Link to="/" className="brand" aria-label="OMERTÀ, home"><b>OMERT<span>À</span></b></Link>
+          <div className="mast-right">
+            <button className="search-btn" onClick={() => setSearch(true)} aria-label="Search the archive">
+              <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden><circle cx="6" cy="6" r="4.6" fill="none" stroke="currentColor" strokeWidth="1.3" /><path d="M9.4 9.4 13 13" stroke="currentColor" strokeWidth="1.3" /></svg>
+              <span className="lbl">Search the archive</span><kbd>/</kbd>
+            </button>
+          </div>
+        </div>
+        <div className="mast-rule" />
         <nav className="nav">{NAV.map(([to, l]) => <NavLink key={to} to={to} end={to === '/'}>{l}</NavLink>)}</nav>
-        <button className="search-btn" onClick={() => setSearch(true)}>Search /</button>
       </header>
       <main>
         <Suspense fallback={<div className="loading">LOADING…</div>}>

@@ -17,8 +17,10 @@ export function Organizations() {
   const top = g.organizations.filter((o) => o.kind === 'organization');
   return (
     <div className="page">
+      <div className="page-head">
       <div className="kicker">Organizations</div>
       <h1>Four organizations, not one model</h1>
+      </div>
       <p className="muted" style={{ maxWidth: '70ch' }}>Cosa Nostra, the Camorra, the 'Ndrangheta and the Sacra Corona Unita developed differently and are organised differently. Each is represented in its own terms. Only Cosa Nostra has been researched so far.</p>
       <div className="grid cols-2" style={{ marginTop: '1.5rem' }}>
         {top.map((o) => {
@@ -58,7 +60,7 @@ export function OrgPage() {
       <h1>{o.name}</h1>
       {o.nativeName && o.nativeName !== o.name && <p className="muted" style={{ marginTop: '-.4rem', fontStyle: 'italic' }}>{o.nativeName}</p>}
       {notStarted && <div className="notice warn">This organization has not been researched yet. No people, hierarchies or events are shown, rather than placeholders or assumptions. It is scheduled for Phase 4.</div>}
-      <p style={{ fontFamily: 'var(--serif)', fontSize: '1.25rem', maxWidth: '65ch' }}>{o.summary}</p>
+      <p className="lede">{o.summary}</p>
       {o.structureNote && <div className="notice">{o.structureNote}</div>}
       {o.evidence.length > 0 && <p style={{ marginTop: '.8rem' }}><Badge c="corroborated" short rec={{ title: o.name, evidence: o.evidence }} /> <span className="small muted">Sources for this description</span></p>}
       {o.seat && <p className="small">Associated place: <Link className="link" to={`/explore/place/${o.seat}`}>{g.loc.get(o.seat)?.name}</Link></p>}
