@@ -4068,5 +4068,31 @@
    "cosa-nostra",
    "campobello-di-licata-family"
   ]
+ },
+ {
+  "id": "arrest-gerlandino-messina",
+  "title": "Gerlandino Messina arrested in Favara",
+  "date": "2010-10-23",
+  "location": "favara",
+  "type": "arrest",
+  "summary": "Gerlandino Messina, considered one of the bosses of Cosa Nostra in Agrigento province and on the most-wanted list since 1999, was captured by a Carabinieri special unit at a house in Favara.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-g-messina",
+    "note": "Cites refs [1] and [5] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "gerlandino-messina",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "porto-empedocle-family"
+  ]
  }
 ]

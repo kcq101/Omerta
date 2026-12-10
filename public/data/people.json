@@ -7904,11 +7904,11 @@
   "id": "domenico-rancadore",
   "name": "Domenico Rancadore",
   "category": "mafia",
-  "role": "Alleged former boss (accused)",
+  "role": "Alleged former boss in Trabia who lived in London as \"Marc Skinner\"",
   "orgs": [
    "cosa-nostra"
   ],
-  "summary": "Accused by the Italian government of being a former Cosa Nostra boss; listed by Italian police among the most wanted. Also known as Marc Skinner.",
+  "summary": "Described in the Italian press as a one-time Cosa Nostra boss in Trabia, province of Palermo, and nicknamed \"the teacher\". Acquitted of mafia crimes in Italy in 1993, he moved to England the same year; in 1999 he was convicted in absentia of membership of a criminal organisation and sentenced to seven years. Arrested in Uxbridge, London, in August 2013 on a European arrest warrant, he was not extradited: in March 2014 the judge ruled against sending him back to Italy.",
   "born": {
    "date": "1949",
    "place": null,
@@ -7923,13 +7923,90 @@
    ]
   },
   "died": null,
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "Marc Skinner",
+    "evidence": [
+     {
+      "source": "wp-rancadore"
+     }
+    ]
+   },
+   {
+    "name": "\"the teacher\"",
+    "evidence": [
+     {
+      "source": "wp-rancadore"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1993",
+    "text": "Acquitted of mafia-related crimes by Italian courts; moved to England the same year.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-rancadore",
+      "note": "Cites ref [2] of the article."
+     }
+    ],
+    "finding": "Acquitted."
+   },
+   {
+    "date": "1999",
+    "text": "Convicted in absentia of being part of a criminal organisation; seven years.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-rancadore",
+      "note": "Cites ref [2] of the article."
+     }
+    ],
+    "finding": "Seven years, in absentia."
+   },
+   {
+    "date": "2012-01",
+    "text": "Italy asked for his extradition; the British authorities did not act on it.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-rancadore",
+      "note": "Cites refs [4] and [5] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2013-08-07",
+    "text": "Arrested at his home in Uxbridge, London, on a European arrest warrant after trying to flee through a back door.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-rancadore",
+      "note": "Cites refs [1], [2], [7] and [8] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2014-03-17",
+    "text": "Westminster Magistrates' Court (Judge Howard Riddle) ruled that he would not be extradited, following a recent Administrative Court decision.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-rancadore",
+      "note": "Cites ref [11] of the article."
+     }
+    ],
+    "finding": "Extradition refused."
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth year is tagged \"citation needed\"",
+    "The accusation that he was a boss has no direct footnote; the Trabia role rests on Italian press reports"
    ]
   },
   "wikidata": "Q16143052"
@@ -10370,11 +10447,12 @@
   "id": "gerlandino-messina",
   "name": "Gerlandino Messina",
   "category": "mafia",
-  "role": "Porto Empedocle mafioso",
+  "role": "Porto Empedocle boss; co-leader of Agrigento province",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "porto-empedocle-family"
   ],
-  "summary": "Cosa Nostra mafioso from Porto Empedocle, known as \"Zi' Nicola\".",
+  "summary": "Mafioso from Porto Empedocle whose father Giuseppe was killed by the Grassonelli clan in July 1986. Considered one of the Cosa Nostra bosses of Agrigento province jointly with Giuseppe Falsone, he was on the Interior Ministry's most-wanted list from 1999, wanted for mafia association and several murders, including that of police officer Giuliano Guazzelli in 1992. He was captured in Favara in October 2010.",
   "born": {
    "date": "1972-07-22",
    "place": "porto-empedocle",
@@ -10389,13 +10467,80 @@
    ]
   },
   "died": null,
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "Zi' Nicola",
+    "evidence": [
+     {
+      "source": "wpit-gerlandino-messina"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1986-07-08",
+    "text": "His father Giuseppe Messina was killed by the Grassonelli clan.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-g-messina",
+      "note": "Cites ref [2] of the article, whose title concerns a different arrest."
+     }
+    ]
+   },
+   {
+    "date": "1999",
+    "text": "Placed on the Interior Ministry's most-wanted list, wanted for mafia association and several murders.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-g-messina",
+      "note": "Cites ref [1] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1992-04",
+    "text": "Named among the killings he was wanted for: the murder of police officer Giuliano Guazzelli.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-g-messina",
+      "note": "Cites ref [6] of the article (La Repubblica, 23 October 2010). An accusation, not a verdict."
+     }
+    ]
+   },
+   {
+    "date": "2007",
+    "text": "Considered one of the bosses of Cosa Nostra in Agrigento province, jointly with Giuseppe Falsone.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-g-messina",
+      "note": "Cites refs [3] and [4] of the article (incl. DIA report, first half of 2007)."
+     }
+    ]
+   },
+   {
+    "date": "2010-10-23",
+    "text": "Captured by a Carabinieri special unit at a house in Favara.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-g-messina",
+      "note": "Cites ref [5] of the article."
+     }
+    ],
+    "event": "arrest-gerlandino-messina"
+   }
+  ],
   "image": "img-gerlandino-messina",
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "A 2012 sentence for illegal firearms possession has no footnote",
+    "His part in the 1986 Porto Empedocle massacre is not stated"
    ]
   },
   "wikidata": "Q1513721"

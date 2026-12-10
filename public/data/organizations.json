@@ -1050,5 +1050,22 @@
    }
   ],
   "research": "in-progress"
+ },
+ {
+  "id": "porto-empedocle-family",
+  "name": "Porto Empedocle family",
+  "nativeName": "Famiglia di Porto Empedocle",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "porto-empedocle",
+  "summary": "Cosa Nostra family of Porto Empedocle, province of Agrigento, which fought the Stidda-aligned Grassonelli clan in the 1980s.",
+  "evidence": [
+   {
+    "source": "wp-g-messina",
+    "note": "Cites ref [2] of the article; the 1986 massacre has no footnote."
+   }
+  ],
+  "research": "in-progress"
  }
 ]

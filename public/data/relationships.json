@@ -9644,5 +9644,64 @@
   "start": null,
   "end": null,
   "notes": "Heroin pipeline through England, early 1980s."
+ },
+ {
+  "id": "boss--gerlandino-messina--porto-empedocle-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "gerlandino-messina",
+  "to": "porto-empedocle-family",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-g-messina",
+    "note": "Cites refs [3] and [4] of the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2010-10-23",
+   "approx": false
+  },
+  "role": "Considered a provincial boss of Agrigento",
+  "rank": "boss"
+ },
+ {
+  "id": "investigated--gerlandino-messina--giuliano-guazzelli",
+  "category": "association",
+  "type": "investigated",
+  "from": "gerlandino-messina",
+  "to": "giuliano-guazzelli",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-g-messina",
+    "note": "Cites ref [6] of the article."
+   }
+  ],
+  "start": {
+   "date": "1992-04",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Wanted for the murder; not a verdict."
+ },
+ {
+  "id": "member--domenico-rancadore--cosa-nostra",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "domenico-rancadore",
+  "to": "cosa-nostra",
+  "classification": "alleged",
+  "evidence": [
+   {
+    "source": "wp-rancadore",
+    "note": "Cites refs [4] and [5] (Italian press)."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Described as a one-time boss in Trabia",
+  "rank": "member"
  }
 ]
