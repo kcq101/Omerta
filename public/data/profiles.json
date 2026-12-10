@@ -835,280 +835,6 @@
   ]
  },
  {
-  "org": "ndrangheta",
-  "dek": "How Calabria's family-based mafia grew from mountain kidnappings to the European cocaine trade, why it has so few turncoats, and how it reached every continent.",
-  "updated": "2026-12-10",
-  "sections": [
-   {
-    "id": "what",
-    "heading": "What it is",
-    "paragraphs": [
-     {
-      "text": "The 'Ndrangheta is the mafia of Calabria, the toe of Italy. Its basic unit is the 'ndrina, a group built on a blood family, and membership is largely hereditary: a Reggio Calabria prosecutor told the parliamentary Antimafia Commission that men often join \"for the simple fact of being born into a mafia family\". 'Ndrine in the same town or district form a locale, which can include branches in other towns or outside Calabria altogether. Each 'ndrina is autonomous in its territory, with no formal authority above its boss.",
-      "evidence": [
-       {
-        "source": "wp-ndrangheta",
-        "note": "Cites refs [29], [31]–[33]; the hereditary, family-based structure in the lead has no footnote."
-       }
-      ],
-      "classification": "corroborated"
-     },
-     {
-      "text": "Estimates of its size vary: around a hundred families with 4,000–5,000 members in Reggio Calabria province alone, 6,000–7,000 members overall, perhaps 10,000 worldwide, with tens of thousands of affiliates. Its revenue has been put at 35–40 billion euros a year in 2007, about 3.5 per cent of Italy's GDP; the research institute Eurispes estimated about 44 billion euros the same year, 62 per cent of it from drugs, and a 2013 estimate reached 53 billion. The criminologist Anna Sergi argues that the name now works more as \"a brand than a description of a tightly integrated organization\".",
-      "evidence": [
-       {
-        "source": "wp-ndrangheta",
-        "note": "Cites refs [4], [10], [24]–[29], [46] and [57] (Eurispes 2007)."
-       }
-      ],
-      "classification": "corroborated"
-     },
-     {
-      "text": "The name is usually traced to the Greek andragathía, \"manly virtue\", and in parts of Calabria 'ndranghitiari means to act with defiant courage. The historian John Dickie disputes the etymology and its flattering connotations: he argues that Calabrian mafiosi adopted the name themselves around the late 1920s, when it first appears in Carabinieri documents, and the writer Corrado Alvaro made it known to a national readership in the Corriere della Sera in 1955.",
-      "evidence": [
-       {
-        "source": "wp-ndrangheta",
-        "note": "Cites refs [12]–[22] (Turone 2008, p. 97; Dickie, Modern Italy 28(3), 2023)."
-       }
-      ],
-      "classification": "corroborated"
-     }
-    ]
-   },
-   {
-    "id": "origins",
-    "heading": "From the picciotteria to the Provincia",
-    "paragraphs": [
-     {
-      "text": "In 1861 the prefect of Reggio Calabria was already reporting \"camorristi\" in the province. From the 1880s police reports and court sentences describe groups called picciotteria, onorata società or 'ndrina; an 1890 Reggio sentence describes their hierarchy and their omertà, and an 1897 sentence from Palmi refers to a written code found in Seminara.",
-      "evidence": [
-       {
-        "source": "wp-ndrangheta",
-        "note": "Cites refs [58]–[61]."
-       }
-      ],
-      "classification": "corroborated"
-     },
-     {
-      "text": "Since at least the 1950s the heads of the locali have met each September near the Sanctuary of Our Lady of {{polsi|Polsi}} in the Aspromonte above {{san-luca|San Luca}}. San Luca keeps a special primacy: a new locale must be authorised there and send it a share of its proceeds. The gathering's chief, the capo crimine, is elected at each meeting and has limited power over family quarrels. Two wars reshaped the organisation: the {{first-ndrangheta-war|first}} (1974–77) left about 233 dead, and the {{second-ndrangheta-war|second}} (1985–91) more than 600. The 1991 peace created a collegial body, the {{ndrangheta-provincia|Provincia}}, with three districts, and {{operation-crimine|Operation Crimine}} in 2010, with 305 arrests, revealed a more pyramidal structure than investigators had believed.",
-      "evidence": [
-       {
-        "source": "wp-ndrangheta",
-        "note": "Cites refs [29], [31], [36]–[40], [62], [65] and [66]. The 2010 sentence has no footnote of its own."
-       }
-      ],
-      "classification": "corroborated"
-     },
-     {
-      "text": "Members rise through ranks. Soldiers are picciotti d'onore; a camorrista commands soldiers; above the 'ndrina are the santisti and the vangelisti, who swear an oath on the Bible. The santa, a secret society inside the 'Ndrangheta whose membership is known only to its members, allowed its santisti to join Freemasonry, a bridge to professionals and officials.",
-      "evidence": [
-       {
-        "source": "wp-ndrangheta",
-        "note": "Cites refs [24], [34] and [38]."
-       }
-      ],
-      "classification": "corroborated"
-     }
-    ]
-   },
-   {
-    "id": "families",
-    "heading": "Wars and the great families",
-    "paragraphs": [
-     {
-      "text": "The modern 'Ndrangheta was shaped by its feuds. The {{first-ndrangheta-war|First 'Ndrangheta War}} opened in November 1974 with an attack on the De Stefano brothers at the Roof Garden bar in Reggio Calabria, ordered by {{domenico-tripodo|Domenico Tripodo}}; it ended with Tripodo killed in Naples' Poggioreale prison in 1976 and the old boss Antonio Macrì dead, leaving the {{de-stefano-ndrina|De Stefano}} family of Archi and the {{piromalli-ndrina|Piromalli}} of Gioia Tauro dominant. The Piromalli later imposed kickbacks on the Gioia Tauro container port from the mid-1990s.",
-      "evidence": [
-       {
-        "source": "wp-de-stefano",
-        "note": "Cites Palmieri, 'Ndrangheta (2005); ANSA, 24 February 2004; Paoli, Mafia Brotherhoods, pp. 50–51."
-       },
-       {
-        "source": "wp-piromalli",
-        "note": "Cites Dickie, Mafia Republic (2013); Paoli (2003), pp. 49, 60, 218; ANSA, 1 February 2008."
-       }
-      ],
-      "classification": "corroborated"
-     },
-     {
-      "text": "The {{second-ndrangheta-war|second war}} began in October 1985, when {{paolo-de-stefano|Paolo De Stefano}} was {{murder-paolo-de-stefano|shot dead}} two days after a failed car bomb against Antonio Imerti, and set the De Stefano, Tegano, Libri and Latella families against the Condello, Imerti, Serraino and Rosmini. It lasted six years and left more than 600 dead before the \"pax mafiosa\" of 1991. Collaborators have said that from the mid-1970s the post of capo crimine rotated between the Piromalli and the Nirta families. In 2010 Operation Crimine arrested the capo crimine of the day, {{domenico-oppedisano|Domenico Oppedisano}}, then 80.",
-      "evidence": [
-       {
-        "source": "wp-de-stefano",
-        "note": "Cites The Observer, 24 February 2008; La Repubblica, 15 October 1985 and 19 February 2008; Antimafia Commission report, 30 July 2003."
-       },
-       {
-        "source": "wp-piromalli",
-        "note": "Cites Paoli (2003), p. 60."
-       },
-       {
-        "source": "wp-oppedisano",
-        "note": "Cites Corriere della Sera, 14 July 2010; The Guardian, 13 July 2010."
-       }
-      ],
-      "classification": "corroborated"
-     },
-     {
-      "text": "Smaller feuds have been just as deadly. In Siderno the {{commisso-ndrina|Commisso}} family fought the Costa from 1987 to 1991, leaving 28 Costa and 8 Commisso dead. In San Luca a quarrel at the 1991 carnival grew into a feud between the {{nirta-strangio-ndrina|Nirta-Strangio}} and {{pelle-vottari-ndrina|Pelle-Vottari}} families; on Christmas Day 2006 Maria Strangio was killed in an attack on her husband, and in August 2007 the feud reached Germany with the Duisburg massacre.",
-      "evidence": [
-       {
-        "source": "wp-commisso",
-        "note": "Cites National Post, 30 July 2005; Edwards & Auger (2012)."
-       },
-       {
-        "source": "wp-san-luca-feud",
-        "note": "Cites BBC News, 16 August 2007; La Repubblica, 29 February 2012."
-       }
-      ],
-      "classification": "corroborated"
-     }
-    ]
-   },
-   {
-    "id": "money",
-    "heading": "How it makes money",
-    "paragraphs": [
-     {
-      "text": "The 'Ndrangheta grew rich first through kidnapping. After the first war, factions seized wealthy people in northern Italy and hid them in the mountains of the Aspromonte. The best-known victim, John Paul Getty III, was taken in 1973 and freed after his grandfather paid a ransom of 2.2 million dollars. More than 200 kidnappings are attributed to the 'Ndrangheta between the 1970s and the mid-1990s; the Barbaro family of Platì alone is credited with seventeen high-profile cases, and the ransoms were reinvested in drugs and in construction around Milan.",
-      "evidence": [
-       {
-        "source": "wp-ndrangheta",
-        "note": "Cites refs [62]–[64]."
-       },
-       {
-        "source": "wp-g-barbaro",
-        "note": "Cites refs [5] and [7] of the Giuseppe Barbaro article."
-       }
-      ],
-      "classification": "corroborated"
-     },
-     {
-      "text": "Cocaine made it the most powerful of the Italian mafias. Italian investigators estimated that about 80 per cent of the cocaine entering Europe passed through the container port of {{gioia-tauro|Gioia Tauro}} under 'Ndrangheta control, although European agencies identify the Iberian peninsula as the main entry point. Clans also use the ports of Rotterdam and Amsterdam. Eurispes's 2007 breakdown gave about 27 billion euros from drugs, 5.7 billion from businesses and public contracts, 5 billion from extortion and usury, and about 3 billion each from arms and from prostitution and human trafficking. The 'Ndrangheta also skims public works and has moved into food fraud: in 2017 olive-oil fraud arrests were linked to the {{piromalli-ndrina|Piromalli}}.",
-      "evidence": [
-       {
-        "source": "wp-ndrangheta",
-        "note": "Cites refs [28], [51], [52], [55], [57] and [178]; the Eurispes table and the public-works sentence have no footnote."
-       }
-      ],
-      "classification": "corroborated"
-     }
-    ]
-   },
-   {
-    "id": "silence",
-    "heading": "Blood, silence and the women who broke it",
-    "paragraphs": [
-     {
-      "text": "Because a cell is a family, betraying it means betraying one's own father, brothers and husband. That is the main reason the 'Ndrangheta has produced so few collaborators: by the end of 2002 there were 157 Calabrian witnesses in the protection programme. Sons are raised from childhood to become \"giovani d'onore\". The organisation has also generally avoided open war on the state, and prosecutors describe a climate of fear and pressure to transfer out of Calabria.",
-      "evidence": [
-       {
-        "source": "wp-ndrangheta",
-        "note": "Cites refs [23] and [28]; the socialisation of sons has no footnote."
-       }
-      ],
-      "classification": "corroborated"
-     },
-     {
-      "text": "Some of the few who broke the silence were women. {{lea-garofalo|Lea Garofalo}}, from Petilia Policastro, sister of a local boss and partner of Carlo Cosco, began cooperating with prosecutors in 2002 and entered witness protection with her daughter Denise. She left the programme in 2009. That November Cosco lured her to Milan, where she was murdered and her body burned. Denise testified against her father. In 2012 six men were convicted; in 2014 the Court of Cassation confirmed the convictions, with life sentences for Carlo and Vito Cosco and two accomplices. In 2013 Milan held a civic funeral for her, and in 2018 President Mattarella awarded her the Gold Medal of Civil Merit.",
-      "evidence": [
-       {
-        "source": "wp-lea-garofalo",
-        "note": "Cites Il Post, 18 October 2010; Tota (2017); La Repubblica, 30 March 2012; Corriere della Sera, 19 December 2014; Quirinale citation. The 2013 appeal outcome and funeral rest on weaker citations."
-       }
-      ],
-      "classification": "judicial",
-      "note": "Convictions confirmed by the Court of Cassation, 18 December 2014."
-     },
-     {
-      "text": "Her story and that of {{maria-concetta-cacciola|Maria Concetta Cacciola}} reached a wide audience through Alex Perry's book The Good Mothers (2018) and the television series of the same name (2023), which premiered at the Berlin Film Festival.",
-      "evidence": [
-       {
-        "source": "wp-ndrangheta",
-        "note": "Cites refs [48] and [201]."
-       },
-       {
-        "source": "wp-lea-garofalo",
-        "note": "Cites Disney press release, 1 March 2023."
-       }
-      ],
-      "classification": "corroborated"
-     }
-    ]
-   },
-   {
-    "id": "state",
-    "heading": "Politics and the state",
-    "paragraphs": [
-     {
-      "text": "The 'Ndrangheta's reach into local government was confirmed in October 2012, when the city council of Reggio Calabria was dissolved for alleged 'Ndrangheta ties, the first time a provincial capital's government had been dismissed. The same month a Lombardy regional minister was arrested for allegedly buying votes from the 'Ndrangheta, a sign of how far north its influence had travelled.",
-      "evidence": [
-       {
-        "source": "wp-ndrangheta",
-        "note": "Cites refs [72]–[76]. Both are allegations at the time of the source."
-       }
-      ],
-      "classification": "official"
-     },
-     {
-      "text": "The Church has spoken out more forcefully in recent years. In June 2014 Pope Francis condemned the 'Ndrangheta's \"adoration of evil and contempt of the common good\"; a Vatican spokesman later clarified that his words were not a formal excommunication under canon law. The organisation's own rituals, though, still borrow heavily from religion, from the gatherings at Polsi to oaths sworn on the Bible.",
-      "evidence": [
-       {
-        "source": "wp-ndrangheta",
-        "note": "Cites refs [34], [36] and [68]."
-       }
-      ],
-      "classification": "corroborated"
-     }
-    ]
-   },
-   {
-    "id": "abroad",
-    "heading": "The most global of the mafias",
-    "paragraphs": [
-     {
-      "text": "Emigration took 'ndrine to every continent. On 15 August 2007 six men were shot dead in {{duisburg-massacre|Duisburg}}, Germany, a spillover of the feud between San Luca families; a 2009 report of the German federal police counted about 900 people involved with the 'Ndrangheta in Germany, the San Luca group the largest. In Canada the Siderno Group, formed by Michele Racco, has been active since the 1950s, and a \"Camera di Controllo\" set up in 1962 is said by a witness to make \"all of the final decisions\". In Australia, where it was known as \"The Honoured Society\", it dominated Italian-Australian organised crime on the east coast; the Barbaro clan is suspected in the 1977 murder of Donald Mackay.",
-      "evidence": [
-       {
-        "source": "wp-ndrangheta",
-        "note": "Cites refs [101], [105], [127]–[136] and [169]–[173]."
-       }
-      ],
-      "classification": "corroborated"
-     },
-     {
-      "text": "Its partners range from New York's Gambino and Bonanno families, targeted with Calabrian clans in the 2014 \"New Bridge\" operation, to South American suppliers: the Colombian AUC paramilitaries of Salvatore Mancuso were closely associated with the 'Ndrangheta. Bosses from Canada and Australia are reported to travel to the Polsi gatherings. In 2018 Alex Perry argued that the 'Ndrangheta was displacing Cosa Nostra as the dominant drug-trafficking group in North America.",
-      "evidence": [
-       {
-        "source": "wp-ndrangheta",
-        "note": "Cites refs [29], [48], [88], [164] and [196]."
-       }
-      ],
-      "classification": "corroborated"
-     }
-    ]
-   },
-   {
-    "id": "culture",
-    "heading": "In books, music and film",
-    "paragraphs": [
-     {
-      "text": "Roberto Saviano's ZeroZeroZero (2013) follows the cocaine trade through 'Ndrangheta hands and was adapted for television by Stefano Sollima in 2020; the Canadian series Bad Blood features 'Ndrangheta families in its second season. From 2000 the producer Francesco Sbano released compilations of Calabrian underworld songs as La musica della mafia, a reminder that the organisation also has its own folk culture. Lea Garofalo's life was filmed by Marco Tullio Giordana for RAI as Lea (2015).",
-      "evidence": [
-       {
-        "source": "wp-ndrangheta",
-        "note": "Cites refs [199] and [200] for the music; the ZeroZeroZero and Bad Blood sentences have no footnote."
-       },
-       {
-        "source": "wp-lea-garofalo",
-        "note": "Cites RAI and IBTimes Italia, 2014–2015."
-       }
-      ],
-      "classification": "corroborated"
-     }
-    ]
-   }
-  ]
- },
- {
   "org": "sacra-corona-unita",
   "dek": "Apulia's prison-born mafia, which got rich on smuggling across the Adriatic in the 1990s and fragmented under pressure from the state.",
   "updated": "2026-12-10",
@@ -4523,6 +4249,412 @@
        }
       ],
       "classification": "official"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "org": "ndrangheta",
+  "dek": "How Calabria's family-based mafia grew from mountain kidnappings to the European cocaine trade, why it has so few turncoats, and how it reached every continent.",
+  "updated": "2026-12-10",
+  "sections": [
+   {
+    "id": "what",
+    "heading": "What it is",
+    "paragraphs": [
+     {
+      "text": "The 'Ndrangheta is the mafia of Calabria, the toe of Italy. Its basic unit is the 'ndrina, a group built on a blood family, and membership is largely hereditary: a Reggio Calabria prosecutor told the parliamentary Antimafia Commission that men often join \"for the simple fact of being born into a mafia family\". 'Ndrine in the same town or district form a locale, which can include branches in other towns or outside Calabria altogether. Each 'ndrina is autonomous in its territory, with no formal authority above its boss.",
+      "evidence": [
+       {
+        "source": "wp-ndrangheta",
+        "note": "Cites refs [29], [31]–[33]; the hereditary, family-based structure in the lead has no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Estimates of its size vary: around a hundred families with 4,000–5,000 members in Reggio Calabria province alone, 6,000–7,000 members overall, perhaps 10,000 worldwide, with tens of thousands of affiliates. Its revenue has been put at 35–40 billion euros a year in 2007, about 3.5 per cent of Italy's GDP; the research institute Eurispes estimated about 44 billion euros the same year, 62 per cent of it from drugs, and a 2013 estimate reached 53 billion. The criminologist Anna Sergi argues that the name now works more as \"a brand than a description of a tightly integrated organization\".",
+      "evidence": [
+       {
+        "source": "wp-ndrangheta",
+        "note": "Cites refs [4], [10], [24]–[29], [46] and [57] (Eurispes 2007)."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "The name is usually traced to the Greek andragathía, \"manly virtue\", and in parts of Calabria 'ndranghitiari means to act with defiant courage. The historian John Dickie disputes the etymology and its flattering connotations: he argues that Calabrian mafiosi adopted the name themselves around the late 1920s, when it first appears in Carabinieri documents, and the writer Corrado Alvaro made it known to a national readership in the Corriere della Sera in 1955.",
+      "evidence": [
+       {
+        "source": "wp-ndrangheta",
+        "note": "Cites refs [12]–[22] (Turone 2008, p. 97; Dickie, Modern Italy 28(3), 2023)."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "origins",
+    "heading": "From the picciotteria to the Provincia",
+    "paragraphs": [
+     {
+      "text": "In 1861 the prefect of Reggio Calabria was already reporting \"camorristi\" in the province. From the 1880s police reports and court sentences describe groups called picciotteria, onorata società or 'ndrina; an 1890 Reggio sentence describes their hierarchy and their omertà, and an 1897 sentence from Palmi refers to a written code found in Seminara.",
+      "evidence": [
+       {
+        "source": "wp-ndrangheta",
+        "note": "Cites refs [58]–[61]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Since at least the 1950s the heads of the locali have met each September near the Sanctuary of Our Lady of {{polsi|Polsi}} in the Aspromonte above {{san-luca|San Luca}}. San Luca keeps a special primacy: a new locale must be authorised there and send it a share of its proceeds. The gathering's chief, the capo crimine, is elected at each meeting and has limited power over family quarrels. Two wars reshaped the organisation: the {{first-ndrangheta-war|first}} (1974–77) left about 233 dead, and the {{second-ndrangheta-war|second}} (1985–91) more than 600. The 1991 peace created a collegial body, the {{ndrangheta-provincia|Provincia}}, with three districts, and {{operation-crimine|Operation Crimine}} in 2010, with 305 arrests, revealed a more pyramidal structure than investigators had believed.",
+      "evidence": [
+       {
+        "source": "wp-ndrangheta",
+        "note": "Cites refs [29], [31], [36]–[40], [62], [65] and [66]. The 2010 sentence has no footnote of its own."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Members rise through ranks. Soldiers are picciotti d'onore; a camorrista commands soldiers; above the 'ndrina are the santisti and the vangelisti, who swear an oath on the Bible. The santa, a secret society inside the 'Ndrangheta whose membership is known only to its members, allowed its santisti to join Freemasonry, a bridge to professionals and officials.",
+      "evidence": [
+       {
+        "source": "wp-ndrangheta",
+        "note": "Cites refs [24], [34] and [38]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "families",
+    "heading": "Wars and the great families",
+    "paragraphs": [
+     {
+      "text": "The modern 'Ndrangheta was shaped by its feuds. The {{first-ndrangheta-war|First 'Ndrangheta War}} opened in November 1974 with an attack on the De Stefano brothers at the Roof Garden bar in Reggio Calabria, ordered by {{domenico-tripodo|Domenico Tripodo}}; it ended with Tripodo killed in Naples' Poggioreale prison in 1976 and the old boss Antonio Macrì dead, leaving the {{de-stefano-ndrina|De Stefano}} family of Archi and the {{piromalli-ndrina|Piromalli}} of Gioia Tauro dominant. The Piromalli later imposed kickbacks on the Gioia Tauro container port from the mid-1990s.",
+      "evidence": [
+       {
+        "source": "wp-de-stefano",
+        "note": "Cites Palmieri, 'Ndrangheta (2005); ANSA, 24 February 2004; Paoli, Mafia Brotherhoods, pp. 50–51."
+       },
+       {
+        "source": "wp-piromalli",
+        "note": "Cites Dickie, Mafia Republic (2013); Paoli (2003), pp. 49, 60, 218; ANSA, 1 February 2008."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "The {{second-ndrangheta-war|second war}} began in October 1985, when {{paolo-de-stefano|Paolo De Stefano}} was {{murder-paolo-de-stefano|shot dead}} two days after a failed car bomb against Antonio Imerti, and set the De Stefano, Tegano, Libri and Latella families against the Condello, Imerti, Serraino and Rosmini. It lasted six years and left more than 600 dead before the \"pax mafiosa\" of 1991. Collaborators have said that from the mid-1970s the post of capo crimine rotated between the Piromalli and the Nirta families. In 2010 Operation Crimine arrested the capo crimine of the day, {{domenico-oppedisano|Domenico Oppedisano}}, then 80.",
+      "evidence": [
+       {
+        "source": "wp-de-stefano",
+        "note": "Cites The Observer, 24 February 2008; La Repubblica, 15 October 1985 and 19 February 2008; Antimafia Commission report, 30 July 2003."
+       },
+       {
+        "source": "wp-piromalli",
+        "note": "Cites Paoli (2003), p. 60."
+       },
+       {
+        "source": "wp-oppedisano",
+        "note": "Cites Corriere della Sera, 14 July 2010; The Guardian, 13 July 2010."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Smaller feuds have been just as deadly. In Siderno the {{commisso-ndrina|Commisso}} family fought the Costa from 1987 to 1991, leaving 28 Costa and 8 Commisso dead. In San Luca a quarrel at the 1991 carnival grew into a feud between the {{nirta-strangio-ndrina|Nirta-Strangio}} and {{pelle-vottari-ndrina|Pelle-Vottari}} families; on Christmas Day 2006 Maria Strangio was killed in an attack on her husband, and in August 2007 the feud reached Germany with the Duisburg massacre.",
+      "evidence": [
+       {
+        "source": "wp-commisso",
+        "note": "Cites National Post, 30 July 2005; Edwards & Auger (2012)."
+       },
+       {
+        "source": "wp-san-luca-feud",
+        "note": "Cites BBC News, 16 August 2007; La Repubblica, 29 February 2012."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "money",
+    "heading": "How it makes money",
+    "paragraphs": [
+     {
+      "text": "The 'Ndrangheta grew rich first through kidnapping. After the first war, factions seized wealthy people in northern Italy and hid them in the mountains of the Aspromonte. The best-known victim, John Paul Getty III, was taken in 1973 and freed after his grandfather paid a ransom of 2.2 million dollars. More than 200 kidnappings are attributed to the 'Ndrangheta between the 1970s and the mid-1990s; the Barbaro family of Platì alone is credited with seventeen high-profile cases, and the ransoms were reinvested in drugs and in construction around Milan.",
+      "evidence": [
+       {
+        "source": "wp-ndrangheta",
+        "note": "Cites refs [62]–[64]."
+       },
+       {
+        "source": "wp-g-barbaro",
+        "note": "Cites refs [5] and [7] of the Giuseppe Barbaro article."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Cocaine made it the most powerful of the Italian mafias. Italian investigators estimated that about 80 per cent of the cocaine entering Europe passed through the container port of {{gioia-tauro|Gioia Tauro}} under 'Ndrangheta control, although European agencies identify the Iberian peninsula as the main entry point. Clans also use the ports of Rotterdam and Amsterdam. Eurispes's 2007 breakdown gave about 27 billion euros from drugs, 5.7 billion from businesses and public contracts, 5 billion from extortion and usury, and about 3 billion each from arms and from prostitution and human trafficking. The 'Ndrangheta also skims public works and has moved into food fraud: in 2017 olive-oil fraud arrests were linked to the {{piromalli-ndrina|Piromalli}}.",
+      "evidence": [
+       {
+        "source": "wp-ndrangheta",
+        "note": "Cites refs [28], [51], [52], [55], [57] and [178]; the Eurispes table and the public-works sentence have no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "silence",
+    "heading": "Blood, silence and the women who broke it",
+    "paragraphs": [
+     {
+      "text": "Because a cell is a family, betraying it means betraying one's own father, brothers and husband. That is the main reason the 'Ndrangheta has produced so few collaborators: by the end of 2002 there were 157 Calabrian witnesses in the protection programme. Sons are raised from childhood to become \"giovani d'onore\". The organisation has also generally avoided open war on the state, and prosecutors describe a climate of fear and pressure to transfer out of Calabria.",
+      "evidence": [
+       {
+        "source": "wp-ndrangheta",
+        "note": "Cites refs [23] and [28]; the socialisation of sons has no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Some of the few who broke the silence were women. {{lea-garofalo|Lea Garofalo}}, from Petilia Policastro, sister of a local boss and partner of Carlo Cosco, began cooperating with prosecutors in 2002 and entered witness protection with her daughter Denise. She left the programme in 2009. That November Cosco lured her to Milan, where she was murdered and her body burned. Denise testified against her father. In 2012 six men were convicted; in 2014 the Court of Cassation confirmed the convictions, with life sentences for Carlo and Vito Cosco and two accomplices. In 2013 Milan held a civic funeral for her, and in 2018 President Mattarella awarded her the Gold Medal of Civil Merit.",
+      "evidence": [
+       {
+        "source": "wp-lea-garofalo",
+        "note": "Cites Il Post, 18 October 2010; Tota (2017); La Repubblica, 30 March 2012; Corriere della Sera, 19 December 2014; Quirinale citation. The 2013 appeal outcome and funeral rest on weaker citations."
+       }
+      ],
+      "classification": "judicial",
+      "note": "Convictions confirmed by the Court of Cassation, 18 December 2014."
+     },
+     {
+      "text": "Her story and that of {{maria-concetta-cacciola|Maria Concetta Cacciola}} reached a wide audience through Alex Perry's book The Good Mothers (2018) and the television series of the same name (2023), which premiered at the Berlin Film Festival.",
+      "evidence": [
+       {
+        "source": "wp-ndrangheta",
+        "note": "Cites refs [48] and [201]."
+       },
+       {
+        "source": "wp-lea-garofalo",
+        "note": "Cites Disney press release, 1 March 2023."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "state",
+    "heading": "Politics and the state",
+    "paragraphs": [
+     {
+      "text": "The 'Ndrangheta's reach into local government was confirmed in October 2012, when the city council of Reggio Calabria was dissolved for alleged 'Ndrangheta ties, the first time a provincial capital's government had been dismissed. The same month a Lombardy regional minister was arrested for allegedly buying votes from the 'Ndrangheta, a sign of how far north its influence had travelled.",
+      "evidence": [
+       {
+        "source": "wp-ndrangheta",
+        "note": "Cites refs [72]–[76]. Both are allegations at the time of the source."
+       }
+      ],
+      "classification": "official"
+     },
+     {
+      "text": "The Church has spoken out more forcefully in recent years. In June 2014 Pope Francis condemned the 'Ndrangheta's \"adoration of evil and contempt of the common good\"; a Vatican spokesman later clarified that his words were not a formal excommunication under canon law. The organisation's own rituals, though, still borrow heavily from religion, from the gatherings at Polsi to oaths sworn on the Bible.",
+      "evidence": [
+       {
+        "source": "wp-ndrangheta",
+        "note": "Cites refs [34], [36] and [68]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "land",
+    "heading": "Ports, plains and public works",
+    "paragraphs": [
+     {
+      "text": "Behind the cocaine lies an older economy of land and public money. On the plain of Gioia Tauro the {{piromalli-ndrina|Piromalli}} turned a rural gang into a contractor. When the state promised Calabria a steelworks and a port after the 1970 Reggio revolt, the Macrì, Piromalli and De Stefano families refused the builders' offer of a three per cent kickback and demanded the subcontracts instead; of contracts worth US$3.8 billion, the 'Ndrangheta directly managed 70 per cent. The steelworks was never built. The port was, and its container terminal paid the clans US$1.50 for every container transhipped, about half the operators' net profit, and hired workers they chose.",
+      "evidence": [
+       {
+        "source": "wp-piromalli",
+        "note": "Cites refs [13]–[22] of the Piromalli article."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "The land itself pays too. From the 1980s the clans claimed European subsidies for \"paper oranges\" that were never grown, and many groves on the plain are now under their control; the Piromalli exported counterfeit olive oil to the United States. Around Vibo Valentia the {{mancuso-ndrina|Mancuso}}, called by a former Antimafia Commission president the richest clan in Europe, launder money through seaside hotels and had such a hold on Nicotera's administration that its council was dissolved in 2010. In Reggio Calabria in the 1980s the De Stefano controlled almost the whole wholesale meat market by forcing butchers and supermarkets to buy from their firms.",
+      "evidence": [
+       {
+        "source": "wp-piromalli",
+        "note": "Cites refs [33]–[35] of the Piromalli article."
+       },
+       {
+        "source": "wp-mancuso",
+        "note": "Cites refs [7], [11], [13] of the Mancuso article."
+       },
+       {
+        "source": "wp-de-stefano",
+        "note": "Cites ref [19] of the De Stefano article."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "kidnap",
+    "heading": "Kidnapping country",
+    "paragraphs": [
+     {
+      "text": "Platì, in the Aspromonte, has been called the cradle of kidnapping. In the 1980s {{francesco-barbaro|Francesco Barbaro}} of the {{barbaro-ndrina|Barbaro}} clan was known as the king of kidnapping, and 17 high-profile abductions have been attributed to the clan. When his son Giuseppe was arrested in 2001, police found tunnels under the hills of Platì, some wide enough for a lorry, with remote-controlled trapdoors opening into houses. Victims were suspected of having been held there. The ransoms of the 1970s became the capital that the clans later put into heroin and cocaine.",
+      "evidence": [
+       {
+        "source": "wp-barbaro-ndrina",
+        "note": "Cites refs [10]–[15] of the Barbaro article."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "lodges",
+    "heading": "The Santa and the lodges",
+    "paragraphs": [
+     {
+      "text": "The turning point inside the organisation was the Santa, a secret society created in the early 1970s among the top bosses who wanted public works and drug money, both forbidden by the old code. Through masonic lodges its members met officials, judges and politicians who controlled public contracts. The old guard, {{domenico-tripodo|Domenico Tripodo}} and {{antonio-macri|Antonio Macrì}}, opposed it; both died in the first war, and the Santa was accepted. The {{de-stefano-ndrina|De Stefano}} backed the 1970 Reggio revolt and the neo-fascist Borghese coup plan, and investigators have since alleged a secret \"super cupola\" that influenced appointments and elections in Calabria for more than a decade.",
+      "evidence": [
+       {
+        "source": "wp-de-stefano",
+        "note": "Cites refs [6]–[15], [35], [36] of the De Stefano article. The super cupola is an investigative allegation."
+       }
+      ],
+      "classification": "alleged"
+     }
+    ]
+   },
+   {
+    "id": "north",
+    "heading": "In the north",
+    "paragraphs": [
+     {
+      "text": "The 'Ndrangheta is no longer only Calabrian. From the 1970s Platì's families settled in Buccinasco and Corsico outside Milan, where after the big anti-mafia operations they stopped killing and invested in construction, clubs and restaurants; in 2010 a former mayor nearby was accused of corruption and association with the clan. The {{bellocco-ndrina|Bellocco}} ran drugs in Varese, the {{morabito-ndrina|Morabito}} moved cocaine through Milan's wholesale fruit and vegetable market, and the Piromalli took over that market from them. The Pesce of Rosarno claimed about 500 affiliates and supplied cocaine from Colombia, Brazil and Spain to Milan, Como and Naples.",
+      "evidence": [
+       {
+        "source": "wp-barbaro-ndrina",
+        "note": "Cites refs [15], [16], [20], [21] of the Barbaro article."
+       },
+       {
+        "source": "wp-bellocco",
+        "note": "Cites ref [5] of the Bellocco article."
+       },
+       {
+        "source": "wp-morabito-ndrina",
+        "note": "Cites refs [25], [26] of the Morabito article."
+       },
+       {
+        "source": "wp-pesce",
+        "note": "Cites refs [7], [11], [12] of the Pesce article."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "world",
+    "heading": "Toronto, Griffith, Lomé",
+    "paragraphs": [
+     {
+      "text": "Emigrant families built branches that sometimes outgrew home. The {{commisso-ndrina|Commisso}} of Siderno settled in Toronto in the 1960s; by the late 1970s their operation there, with heroin, counterfeiting, extortion, fraud and contract killings, was said to rival the best Sicilian structures in the United States, and police now believe the Canadian branch can take decisions affecting Siderno itself. In Australia a royal commission into the 1977 disappearance of the anti-drugs campaigner Donald Mackay in Griffith, New South Wales, named a Barbaro as a member of the Calabrian mafia growing cannabis, and in 2008 a Melbourne Barbaro was linked to 15 million ecstasy pills, then the largest haul in the world. The Mancuso use Togo as a logistics centre for cocaine.",
+      "evidence": [
+       {
+        "source": "wp-commisso",
+        "note": "Cites refs [2], [15]–[18] of the Commisso article."
+       },
+       {
+        "source": "wp-barbaro-ndrina",
+        "note": "Cites refs [27], [28] of the Barbaro article."
+       },
+       {
+        "source": "wp-mancuso",
+        "note": "Cites refs [5], [6] of the Mancuso article."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "After {{duisburg-massacre|Duisburg}} the killings were described as unprecedented in the 'Ndrangheta's history, and in Germany they inspired an anti-mafia movement, Mafia? Nein, danke!, modelled on Sicily's Addiopizzo. The cocaine broker {{rocco-morabito|Rocco Morabito}} of Africo, caught in Montevideo in 2017 after 23 years on the run, escaped through a hole in the prison roof in 2019 and was recaptured in Brazil two years later.",
+      "evidence": [
+       {
+        "source": "wp-san-luca-feud",
+        "note": "Cites refs [15], [16] of the San Luca feud article."
+       },
+       {
+        "source": "wp-morabito-ndrina",
+        "note": "Cites refs [35]–[42] of the Morabito article."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "abroad",
+    "heading": "The most global of the mafias",
+    "paragraphs": [
+     {
+      "text": "Emigration took 'ndrine to every continent. On 15 August 2007 six men were shot dead in {{duisburg-massacre|Duisburg}}, Germany, a spillover of the feud between San Luca families; a 2009 report of the German federal police counted about 900 people involved with the 'Ndrangheta in Germany, the San Luca group the largest. In Canada the Siderno Group, formed by Michele Racco, has been active since the 1950s, and a \"Camera di Controllo\" set up in 1962 is said by a witness to make \"all of the final decisions\". In Australia, where it was known as \"The Honoured Society\", it dominated Italian-Australian organised crime on the east coast; the Barbaro clan is suspected in the 1977 murder of Donald Mackay.",
+      "evidence": [
+       {
+        "source": "wp-ndrangheta",
+        "note": "Cites refs [101], [105], [127]–[136] and [169]–[173]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Its partners range from New York's Gambino and Bonanno families, targeted with Calabrian clans in the 2014 \"New Bridge\" operation, to South American suppliers: the Colombian AUC paramilitaries of Salvatore Mancuso were closely associated with the 'Ndrangheta. Bosses from Canada and Australia are reported to travel to the Polsi gatherings. In 2018 Alex Perry argued that the 'Ndrangheta was displacing Cosa Nostra as the dominant drug-trafficking group in North America.",
+      "evidence": [
+       {
+        "source": "wp-ndrangheta",
+        "note": "Cites refs [29], [48], [88], [164] and [196]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "culture",
+    "heading": "In books, music and film",
+    "paragraphs": [
+     {
+      "text": "Roberto Saviano's ZeroZeroZero (2013) follows the cocaine trade through 'Ndrangheta hands and was adapted for television by Stefano Sollima in 2020; the Canadian series Bad Blood features 'Ndrangheta families in its second season. From 2000 the producer Francesco Sbano released compilations of Calabrian underworld songs as La musica della mafia, a reminder that the organisation also has its own folk culture. Lea Garofalo's life was filmed by Marco Tullio Giordana for RAI as Lea (2015).",
+      "evidence": [
+       {
+        "source": "wp-ndrangheta",
+        "note": "Cites refs [199] and [200] for the music; the ZeroZeroZero and Bad Blood sentences have no footnote."
+       },
+       {
+        "source": "wp-lea-garofalo",
+        "note": "Cites RAI and IBTimes Italia, 2014–2015."
+       }
+      ],
+      "classification": "corroborated"
      }
     ]
    }
