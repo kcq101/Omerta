@@ -11,9 +11,6 @@ def person(id,name,role,orgs,summary,facts,born=None,died=None,gaps=None,aliases
 def B(date,place,s,note=None): return {'date':date,'place':place,'evidence':[ev(s,note=note)]}
 for sid,t,pg in [('wp-galante','Carmine Galante','Carmine_Galante'),('wp-colombo','Joseph Colombo','Joseph_Colombo')]: src(sid,t,pg,'en')
 L('newburgh-ny','Newburgh, New York',-74.0104,41.5034); L('montreal','Montreal',-73.5674,45.5019)
-event(ds,'palermo-meeting-1957','Bonanno–Galante meeting at the Grand Hotel et des Palmes','1957-10','palermo','meeting',
- 'In October 1957 Joseph Bonanno and Carmine Galante, then his consigliere, held a meeting at the Grand Hotel et des Palmes in Palermo with Sicilian mafiosi. The article on Galante gives no list of the Sicilian participants.',
- 'corroborated',[ev('wp-galante',note='Cites ref [12] of the article.')],[part('joseph-bonanno','attended','corroborated'),part('carmine-galante','attended','corroborated')],['bonanno-family','cosa-nostra'])
 event(ds,'murder-galante','Murder of Carmine Galante','1979-07-12','new-york','murder',
  'Carmine Galante, de facto boss of the Bonanno family, was shot dead on the patio of Joe and Mary\'s restaurant in Bushwick, Brooklyn. The killing is described as ordered by the Commission; Anthony Indelicato received forty years in the Commission Trial in January 1987.',
  'corroborated',[ev('wp-galante',note='Cites refs [2], [28], [29] and [32] of the article; the description of the scene is partly uncited.')],[part('carmine-galante','killed','corroborated')],['bonanno-family'])
@@ -25,7 +22,7 @@ s='wp-galante'
 person('carmine-galante','Carmine Galante','De facto boss of the Bonanno family (1976–1979)',['american-mafia','bonanno-family'],
  'Bonanno family figure born in East Harlem to parents from Castellammare del Golfo. As Joseph Bonanno\'s consigliere he went with him to a meeting at the Grand Hotel et des Palmes in Palermo in October 1957. Deported from Canada in 1956 after organising rackets in Montreal, he was sentenced in 1962 to twenty years for narcotics. After Philip Rastelli was imprisoned he became de facto boss, relying on Sicilian-born "zips", and was shot dead in a Brooklyn restaurant in July 1979.',
  [fact('1956-04','Deported from Canada after organising rackets in Montreal.','official',[ev(s,note='Cites refs [10] and [11] of the article.')]),
-  fact('1957-10','As consigliere, held a meeting with Joseph Bonanno at the Grand Hotel et des Palmes in Palermo.','corroborated',[ev(s,note='Cites ref [12] of the article.')],event='palermo-meeting-1957'),
+  fact('1957-10','As consigliere, held a meeting with Joseph Bonanno at the Grand Hotel et des Palmes in Palermo.','corroborated',[ev(s,note='Cites ref [12] of the article.')],event='palermo-meetings-1957'),
   fact('1962-07-10','Sentenced to twenty years and a $20,000 fine after conviction at his second narcotics trial.','judicial',[ev(s,note='Cites refs [17] and [18] of the article.')],finding='Twenty years and $20,000 fine (federal narcotics case).'),
   fact('1976','Became acting and then de facto boss after Philip Rastelli was imprisoned.','corroborated',[ev(s,note='Cites ref [23] of the article.')]),
   fact('1979-07-12','Shot dead at Joe and Mary\'s restaurant, Bushwick, Brooklyn.','corroborated',[ev(s,note='Cites refs [28] and [29] of the article.')],event='murder-galante')],
@@ -34,7 +31,7 @@ person('carmine-galante','Carmine Galante','De facto boss of the Bonanno family 
 hr('consigliere','carmine-galante','bonanno-family','corroborated',[ev(s,note='Cites ref [12] of the article.')],'1957',role='Consigliere',rank='consigliere',sa=True)
 hr('boss','carmine-galante','bonanno-family','corroborated',[ev(s,note='Cites ref [23] of the article.')],'1976','1979-07-12',role='Acting, then de facto boss',rank='regent')
 rel(ds,A,'associate','joseph-bonanno','carmine-galante','corroborated',[ev(s,note='Cites ref [12] of the article.')],'1957')
-addpart('palermo-meeting-1957','joseph-bonanno','attended','corroborated')
+addpart('palermo-meetings-1957','carmine-galante','attended (as Bonanno\'s consigliere)','corroborated')
 
 s='wp-colombo'
 person('joseph-colombo','Joseph Colombo','Boss of the Colombo family (1964–1971)',['american-mafia','colombo-family','american-commission'],

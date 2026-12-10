@@ -86,10 +86,22 @@
     "person": "joseph-bonanno",
     "role": "allegedly attended",
     "classification": "alleged"
+   },
+   {
+    "person": "carmine-galante",
+    "role": "attended (as Bonanno's consigliere)",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-galante",
+      "note": "Cites ref [12] of the article."
+     }
+    ]
    }
   ],
   "orgs": [
-   "commission"
+   "commission",
+   "bonanno-family"
   ],
   "endDate": "1957-10-16",
   "notes": "The American participants are not yet entered as person records. They will be researched in the American Connection phase."
@@ -4380,37 +4392,6 @@
   "orgs": [
    "ndrangheta",
    "pelle-vottari-ndrina"
-  ]
- },
- {
-  "id": "palermo-meeting-1957",
-  "title": "Bonanno–Galante meeting at the Grand Hotel et des Palmes",
-  "date": "1957-10",
-  "location": "palermo",
-  "type": "meeting",
-  "summary": "In October 1957 Joseph Bonanno and Carmine Galante, then his consigliere, held a meeting at the Grand Hotel et des Palmes in Palermo with Sicilian mafiosi. The article on Galante gives no list of the Sicilian participants.",
-  "classification": "corroborated",
-  "evidence": [
-   {
-    "source": "wp-galante",
-    "note": "Cites ref [12] of the article."
-   }
-  ],
-  "participants": [
-   {
-    "person": "carmine-galante",
-    "role": "attended",
-    "classification": "corroborated"
-   },
-   {
-    "person": "joseph-bonanno",
-    "role": "attended",
-    "classification": "corroborated"
-   }
-  ],
-  "orgs": [
-   "bonanno-family",
-   "cosa-nostra"
   ]
  },
  {
