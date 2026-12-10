@@ -38,6 +38,8 @@ for f in sys.argv[1:]:
         if parts[1]=='X': skipped.append(sl); continue
         cat,orgs,role,summary=parts[1],parts[2],parts[3],parts[4]
         p=todo[sl]; o=OVR.get(sl,{})
+        ex=[q for q in ds.d['people'] if q['id']==o.get('id',sl)]
+        if ex and ex[0].get('research',{}).get('status')!='index-card': continue
         src=f"wp{p['introLang']}-{sl}"
         title=(p.get('itwiki') if p['introLang']=='it' else p.get('enwiki')) or p['name']
         ds.upsert('sources',{'id':src,'title':f"{title} — Wikipedia ({'Italian' if p['introLang']=='it' else 'English'})",'kind':'reference','tier':'tertiary','publisher':'Wikipedia','url':p['introUrl'],'language':p['introLang'],'access':'accessed','retrieved':'2026-12-10',

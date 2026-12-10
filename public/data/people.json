@@ -6195,7 +6195,7 @@
   "orgs": [
    "cosa-nostra"
   ],
-  "summary": "Villalba mafioso called the \"boss of bosses\" by the Italian press of his day.",
+  "summary": "Boss of the Villalba Mafia from at least 1914, with interests in land and sulphur mines. Repeatedly tried and acquitted. After the Allied invasion in 1943 the occupation government made him mayor of Villalba. The popular story that he guided the US Army inland is treated by historians as a legend. He was accused over the 1944 shooting at a Communist rally in Villalba but died in 1954 before any verdict. Historians now think his power was exaggerated.",
   "born": {
    "date": "1877-07-24",
    "place": "villalba",
@@ -6214,7 +6214,8 @@
    "place": "villalba",
    "evidence": [
     {
-     "source": "wpit-calogero-vizzini"
+     "source": "wp-vizzini",
+     "note": "Cites La Stampa and The New York Times, 13 July 1954."
     },
     {
      "source": "wikidata",
@@ -6222,16 +6223,145 @@
     }
    ]
   },
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "Don Calò",
+    "evidence": [
+     {
+      "source": "wpit-calogero-vizzini"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1902",
+    "text": "Arrested with the bandit Varsallona's band and acquitted of criminal association.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-vizzini",
+      "note": "Cites Lewis (1964), pp. 47–48; Badolati & Dodaro (1985)."
+     }
+    ],
+    "finding": "Acquitted."
+   },
+   {
+    "date": "1914",
+    "text": "By the start of the First World War, the undisputed head of the Villalba Mafia.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-vizzini",
+      "note": "Cites Lewis, The Honoured Society (1964), pp. 49–50."
+     }
+    ]
+   },
+   {
+    "date": "1917",
+    "text": "Given 20 years at first instance for fraud, corruption and murder; later absolved.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-vizzini",
+      "note": "No footnote in the article."
+     }
+    ],
+    "finding": "20 years at first instance; later absolved."
+   },
+   {
+    "date": "1931-01-08",
+    "text": "Tried and acquitted, but sent into internal exile in Basilicata by the police.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-vizzini",
+      "note": "No footnote in the article."
+     }
+    ],
+    "finding": "Acquitted."
+   },
+   {
+    "date": "1943-07",
+    "text": "Alleged to have helped the US Army during the invasion of Sicily. Historians treat the story of a yellow silk foulard marked \"L\" dropped for him as a legend.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-vizzini",
+      "note": "Cites Lupo (2009), p. 187; Newark (2007); Dickie (2004), pp. 235–40; Pantaleone (1966)."
+     }
+    ]
+   },
+   {
+    "date": "1943",
+    "text": "Appointed mayor of Villalba by the Allied military government.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-vizzini",
+      "note": "Cites Dickie (2004), pp. 235–40; Newark (2007), p. 239."
+     }
+    ]
+   },
+   {
+    "date": "1943-12-06",
+    "text": "Attended the first clandestine regional convention of the Sicilian Independence Movement in Catania.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-vizzini",
+      "note": "Cites Lupo (2009); Antimafia Commission report (1976), p. 117."
+     }
+    ]
+   },
+   {
+    "date": "1944-09-16",
+    "text": "Interrupted a Communist rally in Villalba; 14 people were wounded in the shooting that followed.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-vizzini",
+      "note": "Cites Finkelstein (1998); Dickie (2004)."
+     }
+    ],
+    "event": "villalba-attack-1944"
+   },
+   {
+    "date": "1949",
+    "text": "Set up a candy factory in Palermo with Lucky Luciano that was suspected of heroin trafficking; it closed in April 1954 after the newspaper Avanti! exposed it.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-vizzini",
+      "note": "Cites McCoy (1972); Pantaleone (1983)."
+     }
+    ]
+   },
+   {
+    "date": "1954-07-10",
+    "text": "Died while being taken home by ambulance from a Palermo clinic.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-vizzini",
+      "note": "Cites La Stampa and The New York Times, 13 July 1954."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "He was never convicted over the Villalba shooting because he died first",
+    "The size of his estate at death is disputed"
    ]
   },
-  "wikidata": "Q682117"
+  "wikidata": "Q682117",
+  "conflicts": [
+   "English Wikipedia (citing La Stampa and The New York Times, 13 July 1954) gives 10 July 1954 as his date of death; Italian Wikipedia gives 12 July.",
+   "His help to the Allies in 1943 is disputed; historians call the foulard story a legend."
+  ]
  },
  {
   "id": "calogero-zucchetto",
@@ -7590,11 +7720,12 @@
   "id": "filippo-graviano",
   "name": "Filippo Graviano",
   "category": "mafia",
-  "role": "Palermo mafioso (\"u Baruni\")",
+  "role": "Brancaccio co-regent with his brother Giuseppe",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "brancaccio-family"
   ],
-  "summary": "Palermo mafioso of Cosa Nostra, known as \"u Baruni\".",
+  "summary": "Younger brother of Giuseppe Graviano. From 1990 the two ran the Brancaccio-Ciaculli mandamento after Giuseppe Lucchese's arrest. An Italian intelligence report gives them an important role in organising the 1993 bombings. Both were arrested in Milan in January 1994. He is serving a life sentence and has declared his dissociation from Cosa Nostra.",
   "born": {
    "date": "1961-06-27",
    "place": "palermo",
@@ -7609,13 +7740,111 @@
    ]
   },
   "died": null,
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "u Baruni",
+    "evidence": [
+     {
+      "source": "wp-filippo-graviano"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1990",
+    "text": "With his brother Giuseppe, became acting head (reggente) of the Brancaccio-Ciaculli mandamento after Giuseppe Lucchese's arrest.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-filippo-graviano",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1993",
+    "text": "Given, with his brother, an important role in organising the 1993 bombings in Palermo, Rome, Florence and Milan.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-filippo-graviano",
+      "note": "Cites the SISDE report \"La strategia terroristico-mafiosa connessa con gli attentati del 1993 in Italia\"."
+     }
+    ],
+    "event": "bombings-1993"
+   },
+   {
+    "date": "1993-09-15",
+    "text": "The Graviano brothers received life sentences for ordering the murder of Father Pino Puglisi.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-filippo-graviano",
+      "note": "Cites La Repubblica, 23 June 1994 and 2 March 2003."
+     },
+     {
+      "source": "wp-graviano",
+      "note": "Cites La Repubblica, 20 February 2001."
+     }
+    ],
+    "finding": "Life sentence for the Graviano brothers (reported 20 February 2001).",
+    "event": "murder-puglisi"
+   },
+   {
+    "date": "1994-01-27",
+    "text": "Arrested in Milan with his brother Giuseppe.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-filippo-graviano",
+      "note": "Cites La Repubblica, 7 February 1996; Corriere della Sera, 21 February 1998; BBC News, 23 February 1998."
+     }
+    ],
+    "event": "arrest-graviano"
+   },
+   {
+    "date": "2009-12-11",
+    "text": "Before the Palermo court, denied the claims made by Gaspare Spatuzza.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-spatuzza",
+      "note": "Cites La Repubblica and BBC News, 11 December 2009."
+     }
+    ]
+   },
+   {
+    "date": "2021",
+    "text": "Declared his dissociation from Cosa Nostra, without becoming a collaborator.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-filippo-graviano",
+      "note": "Cites Antimafia Duemila, 19 February 2021."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "2023",
+    "text": "Held under the 41-bis regime at L'Aquila, serving a life sentence.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-filippo-graviano",
+      "note": "Cites PalermoToday, 16 February 2023."
+     }
+    ],
+    "finding": "Life imprisonment (ergastolo). The source does not name every judgment behind it."
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The judgments behind his life sentence have not been read directly",
+    "The article gives no footnote for his 1990 role"
    ]
   },
   "wikidata": "Q3745215"
@@ -8669,12 +8898,12 @@
   "id": "gaspare-spatuzza",
   "name": "Gaspare Spatuzza",
   "category": "cooperator",
-  "role": "Brancaccio mafioso turned state witness",
+  "role": "Brancaccio mafioso; cooperating witness since 2008",
   "orgs": [
    "cosa-nostra",
    "brancaccio-family"
   ],
-  "summary": "Member of the Brancaccio family in Palermo, known as \"u Tignusu\", who became a collaborator of justice.",
+  "summary": "Brancaccio mafioso under the Graviano brothers. He confessed to the murder of Father Pino Puglisi and to stealing the Fiat 126 used in the Via D'Amelio bombing, and received life sentences for the Puglisi killing and the 1993 bombings. After eleven years under the 41-bis regime he began cooperating in 2008; his statements reopened the Borsellino case. His claims about Silvio Berlusconi and Marcello Dell'Utri are allegations that both men deny.",
   "born": {
    "date": "1964-04-08",
    "place": "palermo",
@@ -8689,13 +8918,108 @@
    ]
   },
   "died": null,
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "'u Tignusu",
+    "evidence": [
+     {
+      "source": "wpit-gaspare-spatuzza"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1992-07-19",
+    "text": "By his own later admission, stole the Fiat 126 used as the car bomb that killed Paolo Borsellino.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-spatuzza",
+      "note": "Cites Corriere della Sera, 29 July 2009."
+     }
+    ],
+    "event": "via-damelio-bombing"
+   },
+   {
+    "date": "1993-09-15",
+    "text": "Received a life sentence, with Mangano, Lo Nigro and Giacalone, for the murder of Father Pino Puglisi, to which he later confessed.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-spatuzza",
+      "note": "Cites La Repubblica, 20 February 2001; Reuters, 4 December 2009."
+     }
+    ],
+    "finding": "Life sentence, 14 April 1998.",
+    "event": "murder-puglisi"
+   },
+   {
+    "date": "1997-07",
+    "text": "Arrested.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-spatuzza",
+      "note": "Cites La Repubblica, 15 October 2008."
+     }
+    ]
+   },
+   {
+    "date": "1998-06",
+    "text": "Received a life sentence for the 1993 bombings.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-spatuzza",
+      "note": "Cites La Repubblica, 15 October 2008 and the Centro Impastato chronology."
+     }
+    ],
+    "finding": "Life sentence, June 1998.",
+    "event": "bombings-1993"
+   },
+   {
+    "date": "2008",
+    "text": "Began cooperating with prosecutors after eleven years under the 41-bis regime; this became public in October 2008.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-spatuzza",
+      "note": "Cites Corriere della Sera, 29 July 2009; La Repubblica, 15 October 2008."
+     }
+    ]
+   },
+   {
+    "date": "2009-12-04",
+    "text": "At Marcello Dell'Utri's appeal hearing, repeated his claim that Giuseppe Graviano told him in 1994 that Berlusconi was bargaining with the Mafia. Berlusconi and Dell'Utri deny any link.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-spatuzza",
+      "note": "Cites BBC News and the Daily Telegraph, 4 December 2009; Adnkronos, 23 October 2009."
+     }
+    ]
+   },
+   {
+    "date": "2012-01-17",
+    "text": "Received 12 years for his part in the murder of Giuseppe Di Matteo, whose family he had asked for forgiveness in court.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-spatuzza",
+      "note": "Cites La Repubblica, 17 January 2012 and 3 December 2010."
+     }
+    ],
+    "finding": "12 years, 17 January 2012.",
+    "event": "murder-di-matteo"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The article does not say when he was initiated",
+    "His role after the Graviano arrests rests on a single unsourced sentence"
    ]
   },
   "wikidata": "Q591546"
@@ -10049,11 +10373,11 @@
   "id": "giuseppe-genco-russo",
   "name": "Giuseppe Genco Russo",
   "category": "mafia",
-  "role": "Mussomeli boss and politician",
+  "role": "Boss of Mussomeli",
   "orgs": [
    "cosa-nostra"
   ],
-  "summary": "Mafioso and politician from Mussomeli, linked to Cosa Nostra.",
+  "summary": "Mussomeli mafioso, acquitted of several murders in the 1920s and convicted once under Prefect Mori. The Allied military government made him mayor of Mussomeli in 1943, and he went on to become a Christian Democrat councillor. The press called him Calogero Vizzini's heir, but cooperating witness Antonino Calderone said he was never head of Cosa Nostra. He attended the 1957 Palermo meetings and was sent into exile in the 1960s.",
   "born": {
    "date": "1893-01-26",
    "place": "mussomeli",
@@ -10081,15 +10405,123 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1928",
+    "text": "Acquitted for lack of evidence of four murders, robberies and extortion.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-genco-russo",
+      "note": "Cites La Stampa, 19 March 1976."
+     }
+    ],
+    "finding": "Acquitted for lack of evidence."
+   },
+   {
+    "date": "1929",
+    "text": "Arrested with 331 others by Prefect Cesare Mori; given seven years for criminal association, later reduced to three.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-genco-russo",
+      "note": "Cites La Stampa, 19 March 1976; Dickie (2004)."
+     }
+    ],
+    "finding": "Seven years, reduced to three."
+   },
+   {
+    "date": "1943",
+    "text": "Appointed mayor of Mussomeli by the Allied military government.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-genco-russo",
+      "note": "Cites Servadio (1976); Newark (2007)."
+     }
+    ]
+   },
+   {
+    "date": "1944",
+    "text": "A court granted him rehabilitation for his single conviction.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-genco-russo",
+      "note": "Cites Arlacchi, Mafia Business (1988)."
+     }
+    ],
+    "finding": "Rehabilitation decree."
+   },
+   {
+    "date": "1950",
+    "text": "Calogero Vizzini was a witness at his son's wedding.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-genco-russo",
+      "note": "Cites Dickie (2004); Arlacchi (1988)."
+     }
+    ]
+   },
+   {
+    "date": "1957-10-12",
+    "text": "Attended the meetings at the Grand Hotel et des Palmes in Palermo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-genco-russo",
+      "note": "Cites Servadio (1976); Sterling (1990). Dickie suggests he came because his relative Santo Sorge was there."
+     }
+    ],
+    "event": "palermo-meetings-1957"
+   },
+   {
+    "date": "1962",
+    "text": "Forced to step down as a Christian Democrat town councillor after denunciations in the press.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-genco-russo",
+      "note": "Cites Mangano (2000)."
+     }
+    ]
+   },
+   {
+    "date": "1964-02-06",
+    "text": "Turned himself in during the round-ups after the First Mafia War; later given five years by the Caltanissetta court and sent into exile at Lovere.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-genco-russo",
+      "note": "Cites The Guardian, 8 February 1964; Servadio (1976)."
+     }
+    ],
+    "finding": "Five years (Caltanissetta court); date of sentence not given."
+   },
+   {
+    "date": "1976-03-18",
+    "text": "Died in Mussomeli.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-genco-russo",
+      "note": "Cites La Stampa and The New York Times, 19 March 1976."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The 1960s judgment has not been read directly"
    ]
   },
-  "wikidata": "Q1131317"
+  "wikidata": "Q1131317",
+  "conflicts": [
+   "The press called him \"boss of bosses\" and Vizzini's heir; Antonino Calderone said he was never head of Cosa Nostra, and the article notes there is no such post."
+  ]
  },
  {
   "id": "giuseppe-giacomo-gambino",
@@ -10351,7 +10783,8 @@
   "category": "mafia",
   "role": "Palermo mafioso (\"Lucchiseddu\")",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "brancaccio-family"
   ],
   "summary": "Palermo mafioso.",
   "born": {
@@ -11183,11 +11616,11 @@
   "id": "leonardo-vitale",
   "name": "Leonardo Vitale",
   "category": "cooperator",
-  "role": "The first post-war pentito",
+  "role": "Altarello mafioso; first post-war pentito",
   "orgs": [
    "cosa-nostra"
   ],
-  "summary": "Considered the first collaborator of justice after Melchiorre Allegra; killed in Palermo in December 1984.",
+  "summary": "Mafioso of the Altarello family, led by his uncle Giovanbattista Vitale. In March 1973 he walked into a Palermo police station and described the Mafia's structure, including the Commission. Prosecutors indicted 28 people on his word, but the court doubted his sanity: only he and his uncle were imprisoned, and he spent most of the next years in a psychiatric hospital. He was murdered in December 1984, months after his release. Giovanni Falcone later said the Mafia had understood his importance better than the state.",
   "born": {
    "date": "1941-06-27",
    "place": "palermo",
@@ -11214,24 +11647,120 @@
     }
    ]
   },
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "Leuccio",
+    "evidence": [
+     {
+      "source": "wpit-leonardo-vitale"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1960",
+    "text": "Affiliated with the Altarello family, led by his uncle Giovanbattista \"Titta\" Vitale.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-leonardo-vitale",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1972",
+    "text": "Detained on suspicion of involvement in the kidnapping of the industrialist Luciano Cassina and released after a week in isolation on Asinara. In custody he showed severe distress and was given electroconvulsive therapy.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-leonardo-vitale",
+      "note": "Cites Dickie, Cosa Nostra (2004)."
+     }
+    ]
+   },
+   {
+    "date": "1973-03-29",
+    "text": "Declared himself a Mafia member at a Palermo police station and described the organisation, including the Commission.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-leonardo-vitale",
+      "note": "Cites Stille (1995); Dickie (2004)."
+     }
+    ],
+    "event": "vitale-confession"
+   },
+   {
+    "date": "1977",
+    "text": "Trial on his testimony: of 28 defendants, all but Vitale and his uncle were acquitted for lack of evidence and doubts about his mental state.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-leonardo-vitale",
+      "note": "Cites Dickie (2004)."
+     }
+    ],
+    "finding": "Vitale and his uncle imprisoned; 26 co-defendants acquitted."
+   },
+   {
+    "date": "1984-06",
+    "text": "Released from the psychiatric hospital where he had spent most of the intervening years.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-leonardo-vitale",
+      "note": "Cites Stille (1995); Dickie (2004)."
+     }
+    ]
+   },
+   {
+    "date": "1984-12-02",
+    "text": "Shot dead leaving church after Mass.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-leonardo-vitale",
+      "note": "Cites Dickie (2004); Stille (1995)."
+     }
+    ],
+    "event": "murder-vitale"
+   },
+   {
+    "date": "1986",
+    "text": "His written testimony was used at the Maxi Trial.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-leonardo-vitale",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The 1977 judgment has not been read directly",
+    "His killers are not named in the source"
    ]
   },
-  "wikidata": "Q1083607"
+  "wikidata": "Q1083607",
+  "conflicts": [
+   "The text says his uncle led the Altarello family; the Italian card describes the uncle as head of the Altarello mandamento."
+  ]
  },
  {
   "id": "libero-grassi",
   "name": "Libero Grassi",
   "category": "victim",
-  "role": "Businessman who refused the pizzo",
+  "role": "Palermo clothing manufacturer who refused the pizzo",
   "orgs": [],
-  "summary": "Businessman killed by Cosa Nostra in August 1991 after refusing to pay protection money; a symbol of the fight against crime.",
+  "summary": "Catania-born owner of the Sigma clothing factory in Palermo. In January 1991 he published an open letter, \"Dear extortionist\", refusing to pay protection money and gave the extortionists' names to the police. He was shot dead in August 1991. Members of the Madonia family were convicted of the murder in 2006; his stand inspired the Addiopizzo movement.",
   "born": {
    "date": "1924-07-19",
    "place": "catania",
@@ -11259,12 +11788,72 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1991-01-10",
+    "text": "Published an open letter in the Giornale di Sicilia beginning \"Dear extortionist\" and reported the extortionists' names to the police.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-grassi",
+      "note": "Cites La Sicilia, 30 August 2009; Business Week, 4 November 1991; La Repubblica, 30 August 1991."
+     }
+    ]
+   },
+   {
+    "date": "1991-03",
+    "text": "His report led to five arrests.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-grassi",
+      "note": "Cites Business Week, 4 November 1991."
+     }
+    ]
+   },
+   {
+    "date": "1991-04-11",
+    "text": "Appeared on national television on Michele Santoro's Samarcanda.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-grassi",
+      "note": "Cites La Sicilia, 30 August 2009."
+     }
+    ]
+   },
+   {
+    "date": "1991-08-29",
+    "text": "Shot dead in Via Alfieri, Palermo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-grassi",
+      "note": "Cites La Sicilia, 30 August 2009."
+     }
+    ],
+    "event": "murder-grassi"
+   },
+   {
+    "date": "2006-10",
+    "text": "Members of the Madonia family were convicted of his murder.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-grassi",
+      "note": "Cites La Repubblica, 14 March 2007."
+     }
+    ],
+    "finding": "Madonia family members convicted, October 2006.",
+    "event": "murder-grassi"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The 2006 judgment has not been read directly",
+    "The individual Madonia family members convicted are not listed in the source"
    ]
   },
   "wikidata": "Q371570"
@@ -11495,12 +12084,12 @@
   "id": "luigi-impastato",
   "name": "Luigi Impastato",
   "category": "mafia",
-  "role": "Cinisi mafioso; Peppino's father",
+  "role": "Cinisi mafioso; father of Peppino Impastato",
   "orgs": [
    "cosa-nostra",
    "cinisi"
   ],
-  "summary": "Cinisi mafioso, father of anti-Mafia activist Peppino Impastato and friend of boss Gaetano Badalamenti.",
+  "summary": "Cinisi mafioso from a family of small livestock breeders tied to the local Mafia. His sister married the Cinisi boss Cesare Manzella, and after Manzella's murder in 1963 he stayed close to the new boss, Gaetano Badalamenti. His son Peppino became an outspoken anti-Mafia activist. He was killed by a car at night in September 1977; it was never established whether this was deliberate.",
   "born": {
    "date": "1904-10-12",
    "place": "cinisi",
@@ -11528,12 +12117,69 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1930",
+    "text": "Sent to three years of internal exile (confino) on Ustica for Mafia activity under Fascism.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-luigi-impastato",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1947",
+    "text": "Married Felicia Bartolotta, who had tried to stop the marriage on learning of his Mafia ties.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-luigi-impastato",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1963",
+    "text": "After Cesare Manzella's murder, kept good relations with the new boss Gaetano Badalamenti and helped him.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-luigi-impastato",
+      "note": "Cites peppinoimpastato.com, \"Realtà e fiction ne I cento passi\"."
+     }
+    ]
+   },
+   {
+    "date": "1977-09-19",
+    "text": "Killed by a car at night in Cinisi. It was never established whether the death was deliberate.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-luigi-impastato",
+      "note": "Cites fondazionefrancese.org interview with Felicia Impastato."
+     }
+    ]
+   },
+   {
+    "date": "1977-09",
+    "text": "At his funeral, his son Peppino refused to shake hands with the Cinisi bosses.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-luigi-impastato",
+      "note": "Cites peppinoimpastato.com."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The date of his internal exile is not given; 1930 is an approximation for \"the Fascist era\""
    ]
   },
   "wikidata": "Q3839753",
@@ -12880,9 +13526,9 @@
   "id": "piersanti-mattarella",
   "name": "Piersanti Mattarella",
   "category": "victim",
-  "role": "President of the Sicilian Region",
+  "role": "President of the Sicilian Region, 1978–1980",
   "orgs": [],
-  "summary": "President of the Sicilian Region from 1978, assassinated in Palermo in January 1980 while in office.",
+  "summary": "Christian Democrat, son of the party boss Bernardo Mattarella and brother of the future President of Italy, Sergio Mattarella. As President of the Sicilian Region from 1978 he imposed national building standards that made the Mafia's construction schemes illegal. He was murdered on 6 January 1980; members of the Commission received life sentences in 1995 for ordering the killing.",
   "born": {
    "date": "1935-05-24",
    "place": "castellammare-del-golfo",
@@ -12910,12 +13556,72 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1967",
+    "text": "Elected to the Sicilian Regional Assembly, where he sat until 1978.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-mattarella",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1978-03-20",
+    "text": "Became President of the Sicilian Region.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-mattarella",
+      "note": "Infobox."
+     }
+    ]
+   },
+   {
+    "date": "1979",
+    "text": "Passed a law applying national building standards in Sicily, making the Mafia's building schemes illegal.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mattarella",
+      "note": "Cites Stille (1995), p. 31; National Review, 1 October 2001."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1980-01-06",
+    "text": "Shot dead in Palermo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mattarella",
+      "note": "Cites Stille (1995), p. 31."
+     }
+    ],
+    "event": "murder-mattarella"
+   },
+   {
+    "date": "1980",
+    "text": "According to cooperating witness Francesco Marino Mannoia, Lima and the Salvo cousins had complained about him to Giulio Andreotti before the murder.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-mattarella",
+      "note": "Cites Dickie (2004), pp. 423–24; The Independent, 16 April 1993."
+     }
+    ],
+    "approx": true
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The 1995 judgment has not been read directly",
+    "The gunmen are not identified in the source"
    ]
   },
   "wikidata": "Q2063147"
@@ -14730,9 +15436,9 @@
   "id": "salvo-lima",
   "name": "Salvo Lima",
   "category": "victim",
-  "role": "Christian Democrat politician",
+  "role": "Christian Democrat; mayor of Palermo, MP and MEP",
   "orgs": [],
-  "summary": "Politician killed by Cosa Nostra in Palermo in March 1992.",
+  "summary": "Christian Democrat politician, mayor of Palermo during the Sack of Palermo and later Giulio Andreotti's leading man in Sicily as an MP and MEP. Antimafia Commission reports repeatedly named him as a pillar of Mafia power, and Tommaso Buscetta testified that he was the politician Cosa Nostra turned to most often. He was murdered in March 1992, weeks after the Maxi Trial verdicts became final; Salvatore Riina and others received life sentences for the killing.",
   "born": {
    "date": "1928-01-23",
    "place": "palermo",
@@ -14760,15 +15466,99 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1958-06-07",
+    "text": "Became mayor of Palermo (until 23 January 1963), with Vito Ciancimino in charge of public works.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-lima",
+      "note": "Cites La Repubblica, 14 November 1986; Il Post, 12 March 2022."
+     }
+    ],
+    "event": "sack-of-palermo"
+   },
+   {
+    "date": "1964-06-23",
+    "text": "Judge Cesare Terranova's indictment of Angelo La Barbera and 42 others described links between the La Barbera bosses and Lima, who admitted knowing La Barbera.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-lima",
+      "note": "Cites the indictment of 23 June 1964; Corriere della Sera, 13 March 1992; Jamieson (2000)."
+     }
+    ]
+   },
+   {
+    "date": "1965-01-27",
+    "text": "Mayor of Palermo again, until 9 July 1966.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-lima",
+      "note": "Infobox; the text gives 1965–1968."
+     }
+    ]
+   },
+   {
+    "date": "1968-06-05",
+    "text": "Elected to the Chamber of Deputies for Palermo.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-lima",
+      "note": "Cites Il Post, 12 March 2022."
+     }
+    ]
+   },
+   {
+    "date": "1979-07-17",
+    "text": "Took his seat in the European Parliament.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-lima",
+      "note": "Cites Il Post, 12 March 2022."
+     }
+    ]
+   },
+   {
+    "date": "1992-03-12",
+    "text": "Shot dead in Palermo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-lima",
+      "note": "Cites The New York Times, 13 March 1992."
+     }
+    ],
+    "event": "murder-lima"
+   },
+   {
+    "date": "1992-11-16",
+    "text": "Tommaso Buscetta told the Antimafia Commission that Lima was \"the politician to whom Cosa Nostra turned most often\".",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-lima",
+      "note": "Cites the Commission hearing of 16 November 1992.",
+      "quote": "Salvo Lima was, in fact, the politician to whom Cosa Nostra turned most often"
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The 1998 and 2001 judgments on his murder have not been read directly"
    ]
   },
-  "wikidata": "Q1970552"
+  "wikidata": "Q1970552",
+  "conflicts": [
+   "The infobox gives a second term as mayor of 1965–1966; the text says 1965 to 1968."
+  ]
  },
  {
   "id": "sandro-lo-piccolo",
@@ -16061,11 +16851,11 @@
   "id": "vito-ciancimino",
   "name": "Vito Ciancimino",
   "category": "mafia",
-  "role": "Christian Democrat politician, Corleone",
+  "role": "Christian Democrat politician; mayor of Palermo 1970–71",
   "orgs": [
    "cosa-nostra"
   ],
-  "summary": "Mafioso and Christian Democrat politician. Wikipedia reports a final conviction for Mafia association; the judgment has not yet been consulted.",
+  "summary": "Christian Democrat politician from Corleone. As assessore for public works under mayor Salvo Lima from 1959 he presided over the peak of the Sack of Palermo, and he was briefly mayor himself in 1970–71. Arrested in 1984 after Tommaso Buscetta's testimony, he received 13 years in 1992 for Mafia association and money laundering; the sentence became final in 2001. In 1992 he was approached by Carabinieri colonel Mario Mori. He died in Rome under house arrest in 2002.",
   "born": {
    "date": "1924-04-02",
    "place": "corleone",
@@ -16094,12 +16884,97 @@
    "circumstances": "Died in Roma."
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1959",
+    "text": "Became assessore for public works and building permits after Salvo Lima became mayor of Palermo.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-ciancimino",
+      "note": "No footnote in the article."
+     },
+     {
+      "source": "wp-lima",
+      "note": "Cites La Repubblica, 14 November 1986."
+     }
+    ],
+    "event": "sack-of-palermo"
+   },
+   {
+    "date": "1970-11-25",
+    "text": "Became mayor of Palermo, amid public uproar; stood down on 27 April 1971.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-ciancimino",
+      "note": "Cites The Times obituary, 21 November 2002."
+     }
+    ]
+   },
+   {
+    "date": "1984-11",
+    "text": "Arrested after Tommaso Buscetta's testimony.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-ciancimino",
+      "note": "Cites The New York Times, \"Ex-Palermo Mayor Arrested\", 5 November 1984."
+     }
+    ]
+   },
+   {
+    "date": "1992",
+    "text": "Received 13 years for Mafia association and laundering millions of dollars; after appeals the sentence became final in November 2001.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-ciancimino",
+      "note": "Cites The Times obituary, 21 November 2002. The court is not named."
+     }
+    ],
+    "finding": "13 years for Mafia association and money laundering; final November 2001."
+   },
+   {
+    "date": "1992",
+    "text": "After the murders of Lima, Falcone and Borsellino, was approached by Carabinieri colonel Mario Mori.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-ciancimino",
+      "note": "Cites Follain, Vendetta (2012), p. 187."
+     }
+    ]
+   },
+   {
+    "date": "2002-03",
+    "text": "Palermo city council sought €150 million in damages from him.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-ciancimino",
+      "note": "Cites The Guardian obituary, 26 November 2002."
+     }
+    ]
+   },
+   {
+    "date": "2002-11-19",
+    "text": "Died of a heart attack in Rome while under house arrest.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-ciancimino",
+      "note": "Cites La Repubblica, 19 November 2002."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The 1992 judgment has not been read directly",
+    "What passed between him and Colonel Mori is contested and not recorded here"
    ]
   },
   "wikidata": "Q3561279"

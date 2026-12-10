@@ -2188,5 +2188,375 @@
   },
   "end": null,
   "notes": "Sheltered Greco near Caccamo while he was a fugitive."
+ },
+ {
+  "id": "sibling--filippo-graviano--giuseppe-graviano",
+  "category": "family",
+  "type": "sibling",
+  "from": "filippo-graviano",
+  "to": "giuseppe-graviano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-filippo-graviano"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "boss--filippo-graviano--brancaccio-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "filippo-graviano",
+  "to": "brancaccio-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-filippo-graviano",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1990",
+   "approx": false
+  },
+  "end": {
+   "date": "1994-01-27",
+   "approx": false
+  },
+  "role": "Co-regent with his brother"
+ },
+ {
+  "id": "succeeded--giuseppe-lucchese--filippo-graviano--brancaccio-family",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "giuseppe-lucchese",
+  "to": "filippo-graviano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-filippo-graviano",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1990",
+   "approx": false
+  },
+  "end": null,
+  "notes": "The Graviano brothers took over the mandamento after Lucchese was arrested.",
+  "org": "brancaccio-family"
+ },
+ {
+  "id": "member--gaspare-spatuzza--brancaccio-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "gaspare-spatuzza",
+  "to": "brancaccio-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-spatuzza"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1997-07",
+   "approx": false
+  }
+ },
+ {
+  "id": "associate--gaspare-spatuzza--giuseppe-graviano",
+  "category": "association",
+  "type": "associate",
+  "from": "gaspare-spatuzza",
+  "to": "giuseppe-graviano",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-spatuzza"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Spatuzza served under the Graviano brothers; his account of their 1994 conversation is contested."
+ },
+ {
+  "id": "succeeded--giuseppe-graviano--gaspare-spatuzza--brancaccio-family",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "giuseppe-graviano",
+  "to": "gaspare-spatuzza",
+  "classification": "alleged",
+  "evidence": [
+   {
+    "source": "wp-spatuzza",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1994",
+   "approx": false
+  },
+  "end": null,
+  "notes": "The article says he \"apparently\" took over as regent after the Graviano arrests.",
+  "org": "brancaccio-family"
+ },
+ {
+  "id": "relative--giovanbattista-vitale--leonardo-vitale",
+  "category": "family",
+  "type": "relative",
+  "from": "giovanbattista-vitale",
+  "to": "leonardo-vitale",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-leonardo-vitale"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Uncle"
+ },
+ {
+  "id": "colleague--vito-ciancimino--salvo-lima",
+  "category": "association",
+  "type": "colleague",
+  "from": "vito-ciancimino",
+  "to": "salvo-lima",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-lima"
+   },
+   {
+    "source": "wp-ciancimino"
+   }
+  ],
+  "start": {
+   "date": "1959",
+   "approx": false
+  },
+  "end": {
+   "date": "1963-01-23",
+   "approx": false
+  },
+  "notes": "Ciancimino ran public works while Lima was mayor of Palermo."
+ },
+ {
+  "id": "betrayal--tommaso-buscetta--vito-ciancimino",
+  "category": "association",
+  "type": "betrayal",
+  "from": "tommaso-buscetta",
+  "to": "vito-ciancimino",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-ciancimino"
+   }
+  ],
+  "start": {
+   "date": "1984",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Ciancimino was arrested after Buscetta's testimony."
+ },
+ {
+  "id": "associate--tommaso-buscetta--salvo-lima",
+  "category": "association",
+  "type": "associate",
+  "from": "tommaso-buscetta",
+  "to": "salvo-lima",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-lima",
+    "note": "Cites Buscetta's Antimafia Commission hearing, 1992."
+   }
+  ],
+  "start": {
+   "date": "1958",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Buscetta said he had known Lima since the late 1950s."
+ },
+ {
+  "id": "investigated--cesare-terranova--salvo-lima",
+  "category": "association",
+  "type": "investigated",
+  "from": "cesare-terranova",
+  "to": "salvo-lima",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-lima"
+   }
+  ],
+  "start": {
+   "date": "1964-06-23",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Terranova's 1964 indictment of the La Barbera bosses described their links to Lima."
+ },
+ {
+  "id": "betrayal--francesco-marino-mannoia--salvo-lima",
+  "category": "association",
+  "type": "betrayal",
+  "from": "francesco-marino-mannoia",
+  "to": "salvo-lima",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-mattarella"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Marino Mannoia testified that Lima and the Salvo cousins complained about Mattarella to Andreotti."
+ },
+ {
+  "id": "parent--luigi-impastato--peppino-impastato",
+  "category": "family",
+  "type": "parent",
+  "from": "luigi-impastato",
+  "to": "peppino-impastato",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-luigi-impastato"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "in-law--luigi-impastato--cesare-manzella",
+  "category": "family",
+  "type": "in-law",
+  "from": "luigi-impastato",
+  "to": "cesare-manzella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-luigi-impastato",
+    "note": "His sister married Manzella."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "associate--luigi-impastato--gaetano-badalamenti",
+  "category": "association",
+  "type": "associate",
+  "from": "luigi-impastato",
+  "to": "gaetano-badalamenti",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-luigi-impastato"
+   }
+  ],
+  "start": {
+   "date": "1963",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "member--luigi-impastato--cinisi",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "luigi-impastato",
+  "to": "cinisi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-luigi-impastato"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "boss--cesare-manzella--cinisi",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "cesare-manzella",
+  "to": "cinisi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-cesare-manzella"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1963-04-26",
+   "approx": false
+  }
+ },
+ {
+  "id": "succeeded--cesare-manzella--gaetano-badalamenti--cinisi",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "cesare-manzella",
+  "to": "gaetano-badalamenti",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-luigi-impastato"
+   }
+  ],
+  "start": {
+   "date": "1963",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Badalamenti became boss of Cinisi after Manzella's murder.",
+  "org": "cinisi"
+ },
+ {
+  "id": "associate--calogero-vizzini--giuseppe-genco-russo",
+  "category": "association",
+  "type": "associate",
+  "from": "calogero-vizzini",
+  "to": "giuseppe-genco-russo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-genco-russo"
+   }
+  ],
+  "start": {
+   "date": "1950",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Vizzini was a witness at Genco Russo's son's wedding."
+ },
+ {
+  "id": "succeeded--calogero-vizzini--giuseppe-genco-russo",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "calogero-vizzini",
+  "to": "giuseppe-genco-russo",
+  "classification": "alleged",
+  "evidence": [
+   {
+    "source": "wp-genco-russo"
+   }
+  ],
+  "start": {
+   "date": "1954",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Regarded by the press as Vizzini's heir.",
+  "dispute": "Antonino Calderone said Genco Russo was never head of Cosa Nostra."
  }
 ]

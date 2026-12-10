@@ -66,6 +66,11 @@
       "source": "wp-ciaschiteddu"
      }
     ]
+   },
+   {
+    "person": "giuseppe-genco-russo",
+    "role": "attendee",
+    "classification": "corroborated"
    }
   ],
   "orgs": [
@@ -1017,6 +1022,11 @@
       "source": "wp-messina-denaro"
      }
     ]
+   },
+   {
+    "person": "gaspare-spatuzza",
+    "role": "stole the car used as the bomb (own admission)",
+    "classification": "testimony"
    }
   ],
   "orgs": [
@@ -1589,6 +1599,16 @@
     "person": "giuseppe-graviano",
     "role": "organiser",
     "classification": "judicial"
+   },
+   {
+    "person": "gaspare-spatuzza",
+    "role": "convicted participant",
+    "classification": "judicial"
+   },
+   {
+    "person": "filippo-graviano",
+    "role": "organiser (SISDE report)",
+    "classification": "official"
    }
   ],
   "orgs": [
@@ -1617,6 +1637,16 @@
     "person": "giuseppe-graviano",
     "role": "ordered the murder",
     "classification": "judicial"
+   },
+   {
+    "person": "filippo-graviano",
+    "role": "ordered the murder",
+    "classification": "judicial"
+   },
+   {
+    "person": "gaspare-spatuzza",
+    "role": "killer (confessed)",
+    "classification": "judicial"
    }
   ],
   "orgs": [
@@ -1641,6 +1671,11 @@
   "participants": [
    {
     "person": "giuseppe-graviano",
+    "role": "arrested",
+    "classification": "corroborated"
+   },
+   {
+    "person": "filippo-graviano",
     "role": "arrested",
     "classification": "corroborated"
    }
@@ -1697,6 +1732,231 @@
   ],
   "orgs": [
    "san-lorenzo-family"
+  ]
+ },
+ {
+  "id": "vitale-confession",
+  "title": "Leonardo Vitale confesses",
+  "date": "1973-03-29",
+  "location": "palermo",
+  "type": "cooperation",
+  "summary": "Leonardo Vitale walked into a Palermo police station, said he was a member of the Mafia, confessed to extortion, arson and two murders, and described how a Mafia family and the Commission were organised, more than a decade before Tommaso Buscetta.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-leonardo-vitale",
+    "note": "Cites Stille, Excellent Cadavers (1995) and Dickie, Cosa Nostra (2004)."
+   }
+  ],
+  "participants": [
+   {
+    "person": "leonardo-vitale",
+    "role": "confessing mafioso",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra"
+  ]
+ },
+ {
+  "id": "murder-vitale",
+  "title": "Murder of Leonardo Vitale",
+  "date": "1984-12-02",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "Leonardo Vitale was shot dead as he left church after Mass with his mother and sister, months after his release from a psychiatric hospital.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-leonardo-vitale",
+    "note": "Cites Dickie (2004) and Stille (1995)."
+   }
+  ],
+  "participants": [
+   {
+    "person": "leonardo-vitale",
+    "role": "victim",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "notes": "The killers are not named in the source."
+ },
+ {
+  "id": "sack-of-palermo",
+  "title": "The Sack of Palermo",
+  "date": "1959",
+  "location": "palermo",
+  "type": "organizational",
+  "summary": "A building boom in Palermo from the late 1950s, during which Salvo Lima was mayor and Vito Ciancimino ran public works. Over five years more than 4,000 building licences were signed, over half in the names of three pensioners.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-lima",
+    "note": "Cites Servadio, Mafioso (1976); Stille (1995); Schneider & Schneider (2003)."
+   },
+   {
+    "source": "wp-ciancimino",
+    "note": "Cites Schneider & Schneider, Reversible Destiny (2003), pp. 14–19."
+   }
+  ],
+  "participants": [
+   {
+    "person": "salvo-lima",
+    "role": "mayor of Palermo",
+    "classification": "official"
+   },
+   {
+    "person": "vito-ciancimino",
+    "role": "assessore for public works",
+    "classification": "official"
+   }
+  ],
+  "orgs": [],
+  "approx": true,
+  "endDate": "1964"
+ },
+ {
+  "id": "murder-lima",
+  "title": "Murder of Salvo Lima",
+  "date": "1992-03-12",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "Salvo Lima, Christian Democrat MEP and former mayor of Palermo, was shot dead by a gunman on a motorcycle about three weeks before the national election, weeks after the Supreme Court upheld the Maxi Trial verdicts.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-lima",
+    "note": "Cites The New York Times, 13 March 1992; BBC News, 15 July 1998; Corriere della Sera, 16 July 1998 and 13 June 2003."
+   }
+  ],
+  "participants": [
+   {
+    "person": "salvo-lima",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "salvatore-riina",
+    "role": "ordered the murder",
+    "classification": "judicial",
+    "note": "Life sentence, July 1998."
+   },
+   {
+    "person": "giovanni-brusca",
+    "role": "convicted",
+    "classification": "judicial",
+    "note": "18 years, July 1998."
+   },
+   {
+    "person": "salvatore-cancemi",
+    "role": "convicted",
+    "classification": "judicial",
+    "note": "18 years, July 1998."
+   },
+   {
+    "person": "francesco-onorato",
+    "role": "convicted (collaborator)",
+    "classification": "judicial",
+    "note": "13 years, July 1998."
+   }
+  ],
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "finding": "July 1998: life sentences for the bosses including Salvatore Riina; 18 years for Cancemi and Brusca; 13 years for the collaborators Onorato and Ferrante. In June 2003 the Court of Cassation annulled the life sentences of Aglieri, Farinella, Graviano and Spera."
+ },
+ {
+  "id": "murder-mattarella",
+  "title": "Murder of Piersanti Mattarella",
+  "date": "1980-01-06",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "Piersanti Mattarella, President of the Sicilian Region, was shot dead in Palermo. At first it was thought to be neo-fascist terrorism; it came to be attributed to Cosa Nostra because of his opposition to Mafia ties among Sicilian politicians and his building-standards law.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-mattarella",
+    "note": "Cites Stille (1995), p. 31; Schneider & Schneider (2003), p. 158; camera.it chronology; Corriere della Sera, 5 April 1995."
+   }
+  ],
+  "participants": [
+   {
+    "person": "piersanti-mattarella",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "salvatore-riina",
+    "role": "Commission member who ordered the murder",
+    "classification": "judicial",
+    "note": "Life sentence, 12 April 1995."
+   },
+   {
+    "person": "bernardo-provenzano",
+    "role": "Commission member who ordered the murder",
+    "classification": "judicial",
+    "note": "Life sentence, 12 April 1995."
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "commission"
+  ],
+  "finding": "12 April 1995: members of the Commission, including Riina and Provenzano, sentenced to life as principals. The source also lists Stefano Bontade, who had died in 1981; this needs checking against the judgment."
+ },
+ {
+  "id": "murder-grassi",
+  "title": "Murder of Libero Grassi",
+  "date": "1991-08-29",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "Libero Grassi, owner of the Sigma clothing factory, was shot three times in Via Alfieri, Palermo, at 7:30 in the morning, eight months after he publicly refused to pay protection money. About 10,000 people protested in the streets.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-grassi",
+    "note": "Cites La Sicilia, 30 August 2009; Business Week, 4 November 1991; New York Times, 12 October 1991; La Repubblica, 14 March 2007."
+   }
+  ],
+  "participants": [
+   {
+    "person": "libero-grassi",
+    "role": "victim",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "finding": "October 2006: members of the Madonia family convicted of the killing. A cooperating witness had named Salvatore Madonia as the gunman in 1993."
+ },
+ {
+  "id": "villalba-attack-1944",
+  "title": "Shooting at the Villalba rally",
+  "date": "1944-09-16",
+  "location": "villalba",
+  "type": "attack",
+  "summary": "At a rally in Villalba, the Communist leaders Girolamo Li Causi and Michele Pantaleone were interrupted by Calogero Vizzini; in the shooting that followed 14 people were wounded, including both speakers. Vizzini's account differs from the others'. The attempted-manslaughter trial dragged on, and Vizzini died before any verdict against him.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-vizzini",
+    "note": "Cites Finkelstein (1998), pp. 95–97; Dickie (2004), pp. 245–48; Servadio (1976), p. 99."
+   }
+  ],
+  "participants": [
+   {
+    "person": "calogero-vizzini",
+    "role": "accused of starting the attack",
+    "classification": "alleged"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra"
   ]
  }
 ]
