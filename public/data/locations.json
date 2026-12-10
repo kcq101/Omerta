@@ -2521,5 +2521,49 @@
   "kind": "district",
   "coordsNote": "Approximate centre point for display; not a historical boundary.",
   "within": "naples"
+ },
+ {
+  "id": "tucson",
+  "name": "Tucson",
+  "coords": [
+   -110.9747,
+   32.2226
+  ],
+  "region": "international",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "staten-island",
+  "name": "Staten Island",
+  "coords": [
+   -74.1502,
+   40.5795
+  ],
+  "region": "international",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "havana",
+  "name": "Havana",
+  "coords": [
+   -82.3666,
+   23.1136
+  ],
+  "region": "international",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "apalachin",
+  "name": "Apalachin, New York",
+  "coords": [
+   -76.1547,
+   42.0695
+  ],
+  "region": "international",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
  }
 ]

@@ -8289,5 +8289,320 @@
   },
   "role": "Head of the clan",
   "rank": "boss"
+ },
+ {
+  "id": "boss--lucky-luciano--genovese-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "lucky-luciano",
+  "to": "genovese-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-luciano",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1931",
+   "approx": false
+  },
+  "end": {
+   "date": "1946",
+   "approx": false
+  },
+  "role": "First official boss",
+  "rank": "boss"
+ },
+ {
+  "id": "founder--lucky-luciano--american-commission",
+  "category": "hierarchy",
+  "type": "founder",
+  "from": "lucky-luciano",
+  "to": "american-commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-luciano",
+    "note": "Cites The New York Times, 20 November 1986."
+   }
+  ],
+  "start": {
+   "date": "1931",
+   "approx": false
+  },
+  "end": null,
+  "role": "Proposed the Commission",
+  "rank": "member"
+ },
+ {
+  "id": "boss--salvatore-maranzano--bonanno-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "salvatore-maranzano",
+  "to": "bonanno-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-maranzano",
+    "note": "Cites Raab (2005)."
+   }
+  ],
+  "start": {
+   "date": "1931",
+   "approx": false
+  },
+  "end": {
+   "date": "1931-09-10",
+   "approx": false
+  },
+  "role": "Head of the Castellammarese family; \"boss of all bosses\"",
+  "rank": "boss"
+ },
+ {
+  "id": "betrayal--lucky-luciano--salvatore-maranzano",
+  "category": "association",
+  "type": "betrayal",
+  "from": "lucky-luciano",
+  "to": "salvatore-maranzano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-maranzano",
+    "note": "Cites Raab (2005); Time, 7 December 1998."
+   }
+  ],
+  "start": {
+   "date": "1931-09-10",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Luciano had him killed months after their alliance against Masseria."
+ },
+ {
+  "id": "associate--vito-cascio-ferro--salvatore-maranzano",
+  "category": "association",
+  "type": "associate",
+  "from": "vito-cascio-ferro",
+  "to": "salvatore-maranzano",
+  "classification": "alleged",
+  "evidence": [
+   {
+    "source": "wp-maranzano",
+    "note": "Cites Sifakis, The Mafia Encyclopedia (2005), p. 56."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Sifakis writes that Cascio Ferro sent Maranzano to take control of US Mafia operations; not corroborated by other sources consulted."
+ },
+ {
+  "id": "boss--joseph-bonanno--bonanno-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "joseph-bonanno",
+  "to": "bonanno-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-bonanno",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1931-09",
+   "approx": false
+  },
+  "end": {
+   "date": "1968",
+   "approx": true
+  },
+  "role": "Boss",
+  "rank": "boss"
+ },
+ {
+  "id": "succeeded--salvatore-maranzano--joseph-bonanno",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "salvatore-maranzano",
+  "to": "joseph-bonanno",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-bonanno",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1931-09",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Bonanno took over most of Maranzano's family."
+ },
+ {
+  "id": "mentor--salvatore-maranzano--joseph-bonanno",
+  "category": "association",
+  "type": "mentor",
+  "from": "salvatore-maranzano",
+  "to": "joseph-bonanno",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-bonanno",
+    "note": "Cites ref [8] of the article."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "boss--carlo-gambino--gambino-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "carlo-gambino",
+  "to": "gambino-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-carlo-gambino",
+    "note": "Cites refs [28]–[30] of the article."
+   }
+  ],
+  "start": {
+   "date": "1957-10-25",
+   "approx": false
+  },
+  "end": {
+   "date": "1976-10-15",
+   "approx": false
+  },
+  "role": "Boss",
+  "rank": "boss"
+ },
+ {
+  "id": "member--carlo-gambino--american-commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "carlo-gambino",
+  "to": "american-commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-carlo-gambino",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1957",
+   "approx": true
+  },
+  "end": null,
+  "role": "Dominant figure after Genovese's imprisonment",
+  "rank": "member"
+ },
+ {
+  "id": "relative--carlo-gambino--john-gambino",
+  "category": "family",
+  "type": "relative",
+  "from": "carlo-gambino",
+  "to": "john-gambino",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-john-gambino",
+    "note": "Cites ref [3] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Distant cousins; John Gambino did not owe Carlo allegiance."
+ },
+ {
+  "id": "associate--john-gambino--michele-sindona",
+  "category": "association",
+  "type": "associate",
+  "from": "john-gambino",
+  "to": "michele-sindona",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-john-gambino",
+    "note": "Cites ref [4] of the article."
+   }
+  ],
+  "start": {
+   "date": "1979-08",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "ally--john-gambino--salvatore-inzerillo",
+  "category": "association",
+  "type": "ally",
+  "from": "john-gambino",
+  "to": "salvatore-inzerillo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-john-gambino",
+    "note": "Cites ref [4] of the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1981-05-11",
+   "approx": false
+  },
+  "notes": "The Gambinos and Inzerillos of Passo di Rigano formed a transatlantic family."
+ },
+ {
+  "id": "boss--frank-cali--gambino-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "frank-cali",
+  "to": "gambino-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cali",
+    "note": "Cites ref [20] of the article."
+   }
+  ],
+  "start": {
+   "date": "2015-08",
+   "approx": false
+  },
+  "end": {
+   "date": "2019-03-13",
+   "approx": false
+  },
+  "role": "Acting boss",
+  "rank": "regent"
+ },
+ {
+  "id": "deputy--frank-cali--gambino-family",
+  "category": "hierarchy",
+  "type": "deputy",
+  "from": "frank-cali",
+  "to": "gambino-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cali",
+    "note": "Cites refs [16] and [17] of the article."
+   }
+  ],
+  "start": {
+   "date": "2012-10",
+   "approx": false
+  },
+  "end": {
+   "date": "2015-08",
+   "approx": false
+  },
+  "role": "Underboss",
+  "rank": "underboss"
  }
 ]

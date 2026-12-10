@@ -465,3 +465,11 @@ table.tbl td { border-bottom: 1px solid var(--rule); padding: .6rem .5rem; verti
   table.tbl td { padding: .5rem .3rem; overflow-wrap: anywhere; }
   table.tbl td .badge { white-space: normal; text-align: left; }
 }
+
+/* American Connection: grid of linked faces */
+.face-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .75rem; margin: .5rem 0 1.5rem; }
+.face-card { display: flex; gap: .75rem; align-items: center; padding: .6rem; border: 1px solid var(--rule); background: var(--ivory); color: var(--ink); text-decoration: none; }
+.face-card:hover { border-color: var(--ink-2); }
+.face-card b { font-family: var(--display, serif); font-weight: 500; }
+.face-lg { flex: 0 0 64px; width: 64px; height: 80px; display: block; }
+.face-lg .face, .face-lg > * { width: 64px !important; height: 80px !important; object-fit: cover; }

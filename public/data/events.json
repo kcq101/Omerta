@@ -81,6 +81,11 @@
     "person": "calcedonio-di-pisa",
     "role": "attended",
     "classification": "corroborated"
+   },
+   {
+    "person": "joseph-bonanno",
+    "role": "allegedly attended",
+    "classification": "alleged"
    }
   ],
   "orgs": [
@@ -3572,6 +3577,189 @@
   "orgs": [
    "nuvoletta-clan",
    "casalesi"
+  ]
+ },
+ {
+  "id": "castellammarese-war",
+  "title": "Castellammarese War",
+  "date": "1930-02-26",
+  "location": "new-york",
+  "type": "war",
+  "summary": "War for control of the New York Mafia between Joe Masseria and Salvatore Maranzano, leader of the Castellammare del Golfo faction, which escalated after the murder of Gaetano Reina on 26 February 1930. It ended when Luciano, Masseria's lieutenant, secretly sided with Maranzano and had Masseria killed in a Coney Island restaurant on 15 April 1931.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-luciano",
+    "note": "Cites Casillo, Gangster Priest (2006); The New York Times, 29 June 2012; Raab, Five Families (2006), p. 31."
+   }
+  ],
+  "participants": [
+   {
+    "person": "salvatore-maranzano",
+    "role": "leader of the Castellammarese faction",
+    "classification": "corroborated"
+   },
+   {
+    "person": "lucky-luciano",
+    "role": "Masseria's lieutenant; switched sides",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "american-mafia"
+  ],
+  "endDate": "1931-04-15"
+ },
+ {
+  "id": "murder-maranzano",
+  "title": "Murder of Salvatore Maranzano",
+  "date": "1931-09-10",
+  "location": "new-york",
+  "type": "murder",
+  "summary": "Four gunmen posing as government agents stabbed and shot Salvatore Maranzano in his office in the New York Central Building, 230 Park Avenue, Manhattan, on Luciano's orders. Luciano then created the Commission; Joseph Bonanno took over most of Maranzano's family.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-maranzano",
+    "note": "Cites Time, 7 December 1998; Crime Library."
+   },
+   {
+    "source": "wp-luciano",
+    "note": "Cites Cohen, Tough Jews (1999), pp. 65–66."
+   }
+  ],
+  "participants": [
+   {
+    "person": "salvatore-maranzano",
+    "role": "killed",
+    "classification": "corroborated"
+   },
+   {
+    "person": "lucky-luciano",
+    "role": "ordered the murder",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "american-mafia",
+   "bonanno-family"
+  ]
+ },
+ {
+  "id": "apalachin-meeting",
+  "title": "Apalachin meeting",
+  "date": "1957-11-14",
+  "location": "apalachin",
+  "type": "meeting",
+  "summary": "Police broke up a gathering of mafiosi at Joseph Barbara's home in Apalachin, New York, a month after the Palermo meetings of October 1957. Carlo Gambino is thought to have attended but was not apprehended; Joseph Bonanno was reported there but denied it. Convictions from the raid were overturned on appeal in 1960.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-carlo-gambino",
+    "note": "Cites refs [40] and [7] of the article."
+   },
+   {
+    "source": "wp-bonanno",
+    "note": "Cites refs [20]–[25] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "carlo-gambino",
+    "role": "thought to have attended; not apprehended",
+    "classification": "alleged"
+   },
+   {
+    "person": "joseph-bonanno",
+    "role": "reported present; he denied it",
+    "classification": "alleged"
+   }
+  ],
+  "orgs": [
+   "american-mafia"
+  ]
+ },
+ {
+  "id": "sindona-fake-kidnapping",
+  "title": "Sindona's staged kidnapping",
+  "date": "1979-08",
+  "location": "new-york",
+  "type": "attack",
+  "summary": "The banker Michele Sindona disappeared from New York in August 1979 in a staged kidnapping, organised with John Gambino's help, that covered an 11-week secret trip to Sicily before his fraud trial.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-john-gambino",
+    "note": "Cites ref [4] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "michele-sindona",
+    "role": "staged his own kidnapping",
+    "classification": "corroborated"
+   },
+   {
+    "person": "john-gambino",
+    "role": "obtained a false passport and helped stage it",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "american-mafia",
+   "cosa-nostra"
+  ]
+ },
+ {
+  "id": "operation-old-bridge",
+  "title": "Operation Old Bridge",
+  "date": "2008-02-07",
+  "location": "new-york",
+  "type": "arrest",
+  "summary": "Joint US–Italian operation against the Gambino family and its Sicilian partners: Frank Cali and 61 others were arrested in New York and charged with federal racketeering offences.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cali",
+    "note": "Cites ref [7] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "frank-cali",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "gambino-family",
+   "cosa-nostra"
+  ],
+  "notes": "The article dates the arrests to 8 February 2008; most sources give 7 February. Date to be checked against the indictment."
+ },
+ {
+  "id": "murder-frank-cali",
+  "title": "Murder of Frank Cali",
+  "date": "2019-03-13",
+  "location": "staten-island",
+  "type": "murder",
+  "summary": "Frank Cali, acting boss of the Gambino family, was shot outside his home on Hilltop Terrace, Todt Hill, Staten Island, and died in hospital. Anthony Comello, 24, was arrested three days later; found unfit for trial in 2020, he later pleaded guilty to manslaughter.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cali",
+    "note": "Cites refs [23], [25], [31] and [35] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "frank-cali",
+    "role": "killed",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "gambino-family"
   ]
  }
 ]

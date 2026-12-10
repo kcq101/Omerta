@@ -875,5 +875,129 @@
    }
   ],
   "research": "in-progress"
+ },
+ {
+  "id": "american-mafia",
+  "name": "American Mafia",
+  "nativeName": "Cosa Nostra (United States)",
+  "kind": "organization",
+  "region": "international",
+  "seat": "new-york",
+  "summary": "The Italian-American Mafia, organised after the Castellammarese War of 1930–31 into families, five of them in New York, under a Commission of bosses that Lucky Luciano set up in 1931. Many of its founders came from western Sicily, and its ties with Sicilian Cosa Nostra ran through kinship (the Gambino and Inzerillo families of Passo di Rigano), meetings (Palermo, 1957) and the heroin trade.",
+  "evidence": [
+   {
+    "source": "wp-luciano",
+    "note": "Cites The New York Times, 20 November 1986 (\"The Commission's Origins\")."
+   },
+   {
+    "source": "wp-maranzano",
+    "note": "Cites Raab, Five Families (2005)."
+   }
+  ],
+  "research": "in-progress",
+  "color": "#2f4a6d",
+  "structure": "families-commission"
+ },
+ {
+  "id": "american-commission",
+  "name": "The Commission (United States)",
+  "nativeName": "The Commission",
+  "kind": "body",
+  "region": "international",
+  "seat": "new-york",
+  "summary": "Governing body of the American Mafia, proposed by Lucky Luciano at a meeting in Chicago in 1931 after Maranzano's murder, with the boss of each family represented.",
+  "evidence": [
+   {
+    "source": "wp-luciano",
+    "note": "Cites The New York Times, 20 November 1986."
+   }
+  ],
+  "research": "in-progress",
+  "parent": "american-mafia"
+ },
+ {
+  "id": "genovese-family",
+  "name": "Genovese family",
+  "nativeName": "Genovese family",
+  "kind": "family",
+  "region": "international",
+  "seat": "new-york",
+  "summary": "One of the five New York families created in 1931. Luciano's family (later named after Vito Genovese); Luciano was its first official boss, 1931–1946.",
+  "evidence": [
+   {
+    "source": "wp-maranzano",
+    "note": "Cites Raab, Five Families (2005)."
+   }
+  ],
+  "research": "in-progress",
+  "parent": "american-mafia"
+ },
+ {
+  "id": "bonanno-family",
+  "name": "Bonanno family",
+  "nativeName": "Bonanno family",
+  "kind": "family",
+  "region": "international",
+  "seat": "new-york",
+  "summary": "One of the five New York families created in 1931. Maranzano's family, taken over by Joseph Bonanno after Maranzano's murder in September 1931; Castellammarese in origin, with strong ties to western Sicily.",
+  "evidence": [
+   {
+    "source": "wp-maranzano",
+    "note": "Cites Raab, Five Families (2005)."
+   }
+  ],
+  "research": "in-progress",
+  "parent": "american-mafia"
+ },
+ {
+  "id": "gambino-family",
+  "name": "Gambino family",
+  "nativeName": "Gambino family",
+  "kind": "family",
+  "region": "international",
+  "seat": "new-york",
+  "summary": "One of the five New York families created in 1931. The Mangano family until Albert Anastasia's murder in October 1957, when Carlo Gambino took it over and it took his name. Through Gambino relatives from Passo di Rigano it was tied to the Inzerillo family of Palermo.",
+  "evidence": [
+   {
+    "source": "wp-maranzano",
+    "note": "Cites Raab, Five Families (2005)."
+   }
+  ],
+  "research": "in-progress",
+  "parent": "american-mafia"
+ },
+ {
+  "id": "lucchese-family",
+  "name": "Lucchese family",
+  "nativeName": "Lucchese family",
+  "kind": "family",
+  "region": "international",
+  "seat": "new-york",
+  "summary": "One of the five New York families created in 1931. The Gagliano family of 1931, later named after Tommy Lucchese.",
+  "evidence": [
+   {
+    "source": "wp-maranzano",
+    "note": "Cites Raab, Five Families (2005)."
+   }
+  ],
+  "research": "in-progress",
+  "parent": "american-mafia"
+ },
+ {
+  "id": "colombo-family",
+  "name": "Colombo family",
+  "nativeName": "Colombo family",
+  "kind": "family",
+  "region": "international",
+  "seat": "new-york",
+  "summary": "One of the five New York families created in 1931. The Profaci family of 1931, later named after Joseph Colombo.",
+  "evidence": [
+   {
+    "source": "wp-maranzano",
+    "note": "Cites Raab, Five Families (2005)."
+   }
+  ],
+  "research": "in-progress",
+  "parent": "american-mafia"
  }
 ]

@@ -13,13 +13,17 @@ const fetchPaced = async (u) => { for (let i = 0; i < 6; i++) { await sleep(1000
 const get = async (u) => { const r = await fetchPaced(u); if (!r.ok) throw new Error(`${r.status}`); return r.json(); };
 const strip = (h) => (h ?? '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 const SKIP = /(Flag|Coat_of_arms|Stemma|Logo|Icon|Commons-logo|Wiki|Edit-clear|Question_book|Disambig|Map|Mappa|Locator|\.svg$)/i;
+const titles = JSON.parse(readFileSync('scripts/wiki-titles.json', 'utf8'));
 const qidOf = (p) => (JSON.stringify(p).match(/"locator":\s*"(Q\d+)"/) || [])[1];
 const CAPI = 'https://commons.wikimedia.org/w/api.php?format=json&action=query';
 mkdirSync('candidates-broad', { recursive: true });
 const out = [];
 for (const p of people) {
   const files = new Map(); // title -> { api, via }
-  const q = qidOf(p);
+  let q = qidOf(p);
+  if (!q && titles[p.id]?.en) { // no Wikidata locator recorded: resolve the item from the English Wikipedia title
+    try { const j = await get(`https://www.wikidata.org/w/api.php?format=json&action=wbgetentities&props=info&sites=enwiki&titles=${encodeURIComponent(titles[p.id].en)}`); q = Object.keys(j.entities).find((k) => /^Q\d+$/.test(k)); } catch (err) { console.log(p.id, 'qid', err.message); }
+  }
   if (q) {
     try {
       const j = await get(`https://www.wikidata.org/w/api.php?format=json&action=wbgetentities&props=claims|sitelinks&ids=${q}`);
