@@ -2824,5 +2824,369 @@
    "approx": false
   },
   "notes": "She gave her testimony to Borsellino, who became a father figure to her."
+ },
+ {
+  "id": "succeeded--antonino-matranga--francesco-madonia",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "antonino-matranga",
+  "to": "francesco-madonia",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-francesco-madonia",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1971",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Succeeded Matranga as patriarch of the Resuttana family."
+ },
+ {
+  "id": "ally--francesco-madonia--corleonesi",
+  "category": "association",
+  "type": "ally",
+  "from": "francesco-madonia",
+  "to": "corleonesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-francesco-madonia",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": false
+  },
+  "end": {
+   "date": "1984",
+   "approx": false
+  }
+ },
+ {
+  "id": "parent--raffaele-ganci--calogero-ganci",
+  "category": "family",
+  "type": "parent",
+  "from": "raffaele-ganci",
+  "to": "calogero-ganci",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-raffaele-ganci"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "associate--raffaele-ganci--salvatore-riina",
+  "category": "association",
+  "type": "associate",
+  "from": "raffaele-ganci",
+  "to": "salvatore-riina",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-raffaele-ganci",
+    "note": "Cites the Caltanissetta custody order of 11 April 1994."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Described as Riina's right-hand man."
+ },
+ {
+  "id": "succeeded--salvatore-scaglione--raffaele-ganci",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "salvatore-scaglione",
+  "to": "raffaele-ganci",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-raffaele-ganci",
+    "note": "Cites Paoli (2003)."
+   }
+  ],
+  "start": {
+   "date": "1983",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Ganci killed Scaglione and took over the Noce."
+ },
+ {
+  "id": "betrayal--calogero-ganci--raffaele-ganci",
+  "category": "association",
+  "type": "betrayal",
+  "from": "calogero-ganci",
+  "to": "raffaele-ganci",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-raffaele-ganci"
+   }
+  ],
+  "start": {
+   "date": "1996",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Calogero Ganci became a cooperating witness and testified about his family."
+ },
+ {
+  "id": "succeeded--giovanni-bontate--pietro-aglieri",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "giovanni-bontate",
+  "to": "pietro-aglieri",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-aglieri",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1988",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Became boss of Santa Maria di Gesù after Bontate's murder."
+ },
+ {
+  "id": "boss--pietro-aglieri--santa-maria-di-gesu",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "pietro-aglieri",
+  "to": "santa-maria-di-gesu",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-aglieri"
+   }
+  ],
+  "start": {
+   "date": "1988",
+   "approx": false
+  },
+  "end": {
+   "date": "1997-06-06",
+   "approx": false
+  }
+ },
+ {
+  "id": "ally--pietro-aglieri--bernardo-provenzano",
+  "category": "association",
+  "type": "ally",
+  "from": "pietro-aglieri",
+  "to": "bernardo-provenzano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-aglieri",
+    "note": "Cites Longrigg (2008)."
+   }
+  ],
+  "start": {
+   "date": "1993",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "relative--giuseppe-madonia-1946--luigi-ilardo",
+  "category": "family",
+  "type": "relative",
+  "from": "giuseppe-madonia-1946",
+  "to": "luigi-ilardo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-piddu-madonia"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Cousin"
+ },
+ {
+  "id": "betrayal--luigi-ilardo--giuseppe-madonia-1946",
+  "category": "association",
+  "type": "betrayal",
+  "from": "luigi-ilardo",
+  "to": "giuseppe-madonia-1946",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-piddu-madonia",
+    "note": "Cites La Repubblica, 10 November 2002."
+   }
+  ],
+  "start": {
+   "date": "1993-10",
+   "approx": false
+  },
+  "end": {
+   "date": "1996-05-10",
+   "approx": false
+  },
+  "notes": "Ilardo informed on Madonia's organisation."
+ },
+ {
+  "id": "betrayal--leonardo-messina--giuseppe-madonia-1946",
+  "category": "association",
+  "type": "betrayal",
+  "from": "leonardo-messina",
+  "to": "giuseppe-madonia-1946",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-piddu-madonia"
+   },
+   {
+    "source": "wp-leonardo-messina"
+   }
+  ],
+  "start": {
+   "date": "1992",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Messina was the main accuser at the Capaci trial."
+ },
+ {
+  "id": "ally--gaetano-fidanzati--gerlando-alberti",
+  "category": "association",
+  "type": "ally",
+  "from": "gaetano-fidanzati",
+  "to": "gerlando-alberti",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-fidanzati",
+    "note": "Cites l'Unità, 24 February 1990."
+   }
+  ],
+  "start": {
+   "date": "1960",
+   "approx": true
+  },
+  "end": null
+ },
+ {
+  "id": "member--gerlando-alberti--porta-nuova",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "gerlando-alberti",
+  "to": "porta-nuova",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-alberti",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "associate--gerlando-alberti--tommaso-buscetta",
+  "category": "association",
+  "type": "associate",
+  "from": "gerlando-alberti",
+  "to": "tommaso-buscetta",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-alberti"
+   }
+  ],
+  "start": {
+   "date": "1963",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Suspected with Buscetta of the 1963 attack on Angelo La Barbera; together in the car stopped in Milan in 1970."
+ },
+ {
+  "id": "associate--leonardo-messina--paolo-borsellino",
+  "category": "association",
+  "type": "associate",
+  "from": "leonardo-messina",
+  "to": "paolo-borsellino",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-leonardo-messina"
+   }
+  ],
+  "start": {
+   "date": "1992-06-30",
+   "approx": false
+  },
+  "end": {
+   "date": "1992-07-19",
+   "approx": false
+  },
+  "notes": "Messina gave information to Borsellino."
+ },
+ {
+  "id": "betrayal--francesco-marino-mannoia--francesco-di-carlo",
+  "category": "association",
+  "type": "betrayal",
+  "from": "francesco-marino-mannoia",
+  "to": "francesco-di-carlo",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-di-carlo"
+   }
+  ],
+  "start": {
+   "date": "1991-07",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Accused him of the Calvi murder."
+ },
+ {
+  "id": "associate--giuseppe-calo--francesco-di-carlo",
+  "category": "association",
+  "type": "associate",
+  "from": "giuseppe-calo",
+  "to": "francesco-di-carlo",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-di-carlo"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Di Carlo said Calò approached him about killing Calvi."
+ },
+ {
+  "id": "betrayal--gioacchino-la-barbera--giovanni-brusca",
+  "category": "association",
+  "type": "betrayal",
+  "from": "gioacchino-la-barbera",
+  "to": "giovanni-brusca",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-gioacchino-la-barbera"
+   }
+  ],
+  "start": {
+   "date": "1993-11",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Testified about Brusca's role at Capaci."
  }
 ]

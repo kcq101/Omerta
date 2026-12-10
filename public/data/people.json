@@ -7298,7 +7298,20 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1992-11-14",
+    "text": "Salvatore Riina and Francesco Madonia were sentenced to life for his murder.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-francesco-madonia",
+      "note": "Cites La Repubblica, 15 November 1992."
+     }
+    ],
+    "finding": "Life imprisonment for Riina and Madonia."
+   }
+  ],
   "image": null,
   "research": {
    "status": "index-card",
@@ -8090,11 +8103,11 @@
   "id": "francesco-di-carlo",
   "name": "Francesco Di Carlo",
   "category": "cooperator",
-  "role": "Altofonte mafioso turned state witness",
+  "role": "Altofonte boss; cooperating witness from 1996",
   "orgs": [
    "cosa-nostra"
   ],
-  "summary": "Altofonte mafioso who became a collaborator of justice; he was accused of being the killer of Roberto Calvi.",
+  "summary": "Altofonte mafioso who became head of his family in the 1970s, was expelled from Cosa Nostra in 1982 and moved to England, where he was convicted in 1987 of heroin trafficking. Francesco Marino Mannoia accused him of killing the banker Roberto Calvi; he denied it, while admitting Calò had approached him. He began cooperating in 1996 and testified about politicians and the De Mauro case. He died in Paris in 2020.",
   "born": {
    "date": "1941-02-18",
    "place": "altofonte",
@@ -8122,13 +8135,102 @@
    ],
    "circumstances": "Died in Parigi."
   },
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "Franco",
+    "evidence": [
+     {
+      "source": "wpit-francesco-di-carlo"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1966",
+    "text": "Initiated into the Altofonte family.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-di-carlo",
+      "note": "Cites the court ruling on Dell'Utri and Cinà, 11 December 2004."
+     }
+    ]
+   },
+   {
+    "date": "1982",
+    "text": "Expelled from Cosa Nostra, by his own account for refusing to betray members of the Cuntrera-Caruana clan.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-di-carlo",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1987-03",
+    "text": "Convicted in Britain of heroin trafficking and sentenced to 25 years.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-di-carlo",
+      "note": "Cites The New York Times, 12 March 1987."
+     }
+    ],
+    "finding": "25 years (UK court)."
+   },
+   {
+    "date": "1991-07",
+    "text": "Francesco Marino Mannoia claimed Di Carlo killed Roberto Calvi on Giuseppe Calò's orders; Di Carlo denied it.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-di-carlo",
+      "note": "Cites the Daily Telegraph, 10 December 2005; Sunday Mirror, 12 May 2012."
+     }
+    ]
+   },
+   {
+    "date": "1996-06",
+    "text": "Began cooperating with Italian authorities and was transferred from a British prison to Rome.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-carlo",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "2001-01-26",
+    "text": "Said Mauro De Mauro was killed after learning of the Borghese coup plans.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-di-carlo",
+      "note": "Cites La Repubblica, 26 January 2001."
+     }
+    ],
+    "event": "disappearance-de-mauro"
+   },
+   {
+    "date": "2020-04-16",
+    "text": "Died in Paris of COVID-19, aged 79.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-carlo",
+      "note": "Cites Tp24.it, 16 April 2020."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His becoming head of the family is stated without a footnote"
    ]
   },
   "wikidata": "Q3749916"
@@ -8369,12 +8471,12 @@
   "id": "francesco-madonia",
   "name": "Francesco Madonia",
   "category": "mafia",
-  "role": "Boss of Resuttana–San Lorenzo, Palermo",
+  "role": "Boss of Resuttana; Commission member",
   "orgs": [
    "cosa-nostra",
    "commission"
   ],
-  "summary": "Boss of the Resuttana-San Lorenzo-Pallavicino area of Palermo; joined the Commission in 1978.",
+  "summary": "Head of the Resuttana family in Palermo, who joined the Commission in 1978 and backed the Corleonesi throughout the Second Mafia War; his sons took part in its killings. Arrested in 1987, he was sentenced to life at the Maxi Trial and later for the murders of Captain Emanuele Basile, Rocco Chinnici and Libero Grassi. He died in a prison hospital in 2007.",
   "born": {
    "date": "1924-03-31",
    "place": "palermo",
@@ -8402,8 +8504,52 @@
    ],
    "circumstances": "Died in Napoli."
   },
-  "aliases": [],
+  "aliases": [
+   {
+    "name": "Ciccio",
+    "evidence": [
+     {
+      "source": "wpit-francesco-madonia"
+     }
+    ]
+   }
+  ],
   "facts": [
+   {
+    "date": "1978",
+    "text": "Became head of the Resuttana mandamento and joined the Commission, at Riina's request.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-francesco-madonia",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1981",
+    "text": "Backed the Corleonesi in the Second Mafia War; his sons Nino and Salvuccio took part in murders.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-francesco-madonia",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true,
+    "event": "second-mafia-war"
+   },
+   {
+    "date": "1987",
+    "text": "Arrested with his son Giuseppe.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-francesco-madonia",
+      "note": "Cites La Repubblica, 17 December 1987."
+     }
+    ]
+   },
    {
     "date": "1987-12-16",
     "text": "Sentenced to life at the first-instance Maxi Trial verdict.",
@@ -8412,21 +8558,63 @@
      {
       "source": "wp-maxi-trial",
       "note": "Cites the list of the 19 life sentences in The New York Times, 17 December 1987."
+     },
+     {
+      "source": "wp-francesco-madonia",
+      "note": "Cites La Repubblica, 17 December 1987."
      }
     ],
     "finding": "Life imprisonment, Corte d'Assise di Palermo, 16 December 1987 (first instance).",
     "event": "maxi-trial-verdict"
+   },
+   {
+    "date": "1992-11-14",
+    "text": "Sentenced to life, with Salvatore Riina, for the murder of Carabinieri captain Emanuele Basile.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-francesco-madonia",
+      "note": "Cites La Repubblica, 15 November 1992."
+     }
+    ],
+    "finding": "Life imprisonment (Basile murder)."
+   },
+   {
+    "date": "2002-06",
+    "text": "Sentenced to life for the murder of Rocco Chinnici.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-francesco-madonia",
+      "note": "Cites La Repubblica, 26 June 2002."
+     }
+    ],
+    "finding": "Life imprisonment (Chinnici bombing).",
+    "event": "murder-chinnici"
+   },
+   {
+    "date": "2007-03-13",
+    "text": "Died in a prison hospital in Naples while serving life under the 41-bis regime.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-francesco-madonia",
+      "note": "Cites La Repubblica, 14 March 2007."
+     }
+    ]
    }
   ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far",
-    "Appeal and Cassation outcomes of the Maxi Trial not yet recorded for this person"
+    "His role in the murders of Mattarella, dalla Chiesa and Cassarà is stated in the article without footnotes and is not recorded here"
    ]
   },
-  "wikidata": "Q1595550"
+  "wikidata": "Q1595550",
+  "conflicts": [
+   "The Madonia article dates his conviction for the Grassi murder to 1991; the Libero Grassi article says the Madonias were convicted in October 2006."
+  ]
  },
  {
   "id": "francesco-mangion",
@@ -8773,12 +8961,12 @@
   "id": "gaetano-fidanzati",
   "name": "Gaetano Fidanzati",
   "category": "mafia",
-  "role": "Boss of Arenella-Acquasanta (\"Don Tanino\")",
+  "role": "Boss of the Arenella; heroin trafficker",
   "orgs": [
    "cosa-nostra",
    "acquasanta-family"
   ],
-  "summary": "Boss of Arenella-Acquasanta in Palermo; on the list of Italy's thirty most dangerous fugitives until his arrest in 2009.",
+  "summary": "One of five brothers from Palermo's Arenella district who moved to Milan in the 1960s and allied with Gerlando Alberti. Acquitted at the Trial of the 114 in 1968, he received 12 years for drug trafficking at the Maxi Trial but was freed on a technicality and fled. He was arrested in Buenos Aires in 1990 and, after years in and out of prison, captured in Milan in 2009 by Alessandro Giuliano, son of Boris Giuliano. He died in 2013.",
   "born": {
    "date": "1935-09-06",
    "place": "palermo",
@@ -8806,13 +8994,81 @@
    ],
    "circumstances": "Died in Milano."
   },
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "Don Tanino",
+    "evidence": [
+     {
+      "source": "wpit-gaetano-fidanzati"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1968",
+    "text": "Acquitted, with most of the other defendants, at the Trial of the 114.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-fidanzati",
+      "note": "Cites Sterling, Octopus (1990)."
+     }
+    ],
+    "finding": "Acquitted."
+   },
+   {
+    "date": "1987-12-16",
+    "text": "Sentenced to 12 years for drug trafficking at the Maxi Trial; soon freed on a technicality, he fled.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-fidanzati",
+      "note": "Cites The Independent, 20 April 1993."
+     }
+    ],
+    "finding": "12 years (first instance).",
+    "event": "maxi-trial-verdict"
+   },
+   {
+    "date": "1990-02-22",
+    "text": "Arrested in Buenos Aires; extradited to Italy in April 1993.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-fidanzati",
+      "note": "Cites The Independent, 20 April 1993; Corriere della Sera, 19 April 1993."
+     }
+    ]
+   },
+   {
+    "date": "2009-12-05",
+    "text": "Arrested in Milan by Flying Squad chief Alessandro Giuliano, son of Boris Giuliano.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-fidanzati",
+      "note": "Cites La Repubblica, 5 December 2009."
+     }
+    ]
+   },
+   {
+    "date": "2013-10-05",
+    "text": "Died, aged 78.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-fidanzati",
+      "note": "Cites Livesicilia, 5 October 2013."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The article names Arenella, not Acquasanta; the Italian card describes him as boss of Arenella-Acquasanta"
    ]
   },
   "wikidata": "Q3756981"
@@ -9188,12 +9444,12 @@
   "id": "gerlando-alberti",
   "name": "Gerlando Alberti",
   "category": "mafia",
-  "role": "Porta Nuova mafioso (\"U Paccarè\")",
+  "role": "Porta Nuova mafioso; heroin trafficker",
   "orgs": [
    "cosa-nostra",
    "porta-nuova"
   ],
-  "summary": "Member of the Porta Nuova family led by Giuseppe Calò.",
+  "summary": "Porta Nuova mafioso under Giuseppe Calò, known as \"U Paccarè\" (the imperturbable). He set up a base in Milan in 1961, was repeatedly tried in the Trials of the 114, and in 1980 was caught at a heroin refinery in Trabia with three Corsican chemists. He survived an attempt on his life in prison in 1983 and was still being tried in his eighties. He died in 2012.",
   "born": {
    "date": "1927-09-18",
    "place": "palermo",
@@ -9220,13 +9476,114 @@
     }
    ]
   },
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "U Paccarè",
+    "evidence": [
+     {
+      "source": "wpit-gerlando-alberti"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1961",
+    "text": "Set up a textile business in Milan and formed a group with bases in Milan and Genoa.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-alberti",
+      "note": "Cites Farrell (1997); Servadio (1976)."
+     }
+    ]
+   },
+   {
+    "date": "1970-06-17",
+    "text": "Stopped by Milan traffic police in a car with Tommaso Buscetta, Gaetano Badalamenti and Giuseppe Calderone, and let go.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-alberti",
+      "note": "Cites Servadio (1976), pp. 230–42; Shawcross & Young (1987), p. 88."
+     }
+    ]
+   },
+   {
+    "date": "1971-05-05",
+    "text": "Pietro Scaglione was killed in the district Alberti controlled; Alberti had arrived from Naples just before and left right after.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-alberti",
+      "note": "Cites Servadio (1976)."
+     }
+    ],
+    "event": "murder-scaglione"
+   },
+   {
+    "date": "1974",
+    "text": "Given six years at the second Trial of the 114.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-alberti",
+      "note": "Paragraph cites Servadio (1976)."
+     }
+    ],
+    "finding": "Six years."
+   },
+   {
+    "date": "1980-08-25",
+    "text": "Arrested at a heroin refinery in Trabia with three Corsican chemists.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-alberti",
+      "note": "Cites Lodato (1994); The Scotsman, 31 January 2004."
+     }
+    ]
+   },
+   {
+    "date": "1983-02-09",
+    "text": "Survived an attempt on his life in Ucciardone prison.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-alberti",
+      "note": "Cites Lodato (1994)."
+     }
+    ]
+   },
+   {
+    "date": "2008-01-21",
+    "text": "Acquitted by the Palermo court in the Gotha case; on appeal he received 8 years and 5 months.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-alberti",
+      "note": "Cites La Repubblica, 21 January 2008; Adnkronos, 14 January 2010."
+     }
+    ],
+    "finding": "Acquitted at first instance; 8 years 5 months on appeal."
+   },
+   {
+    "date": "2012-02-01",
+    "text": "Died at home in Porta Nuova.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-alberti",
+      "note": "Cites Adnkronos, 1 February 2012."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His membership of Porta Nuova under Calò is stated without a footnote"
    ]
   },
   "wikidata": "Q3761054"
@@ -9280,11 +9637,11 @@
   "id": "gioacchino-la-barbera",
   "name": "Gioacchino La Barbera",
   "category": "cooperator",
-  "role": "Altofonte mafioso turned state witness",
+  "role": "Altofonte mafioso; cooperating witness from 1993",
   "orgs": [
    "cosa-nostra"
   ],
-  "summary": "Altofonte mafioso who became a collaborator of justice.",
+  "summary": "Altofonte mafioso who became regent of his family in 1986. Arrested in March 1993 after police taped him planning bombings, he began cooperating that November and confessed to his part in the Capaci bombing, following Falcone's car and keeping in contact with the bomb team. In 1994 his father was murdered and the killing staged as a suicide.",
   "born": {
    "date": "1959-11-23",
    "place": "altofonte",
@@ -9300,15 +9657,86 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1981",
+    "text": "Initiated into the Altofonte family.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-gioacchino-la-barbera",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1986",
+    "text": "Became regent of the Altofonte family after Bernardo Brusca's arrest.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-gioacchino-la-barbera",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1992-05-23",
+    "text": "By his own confession, followed Falcone's car and stayed in contact with Bagarella, Gioè and Brusca near Capaci; Brusca set off the explosion.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-gioacchino-la-barbera",
+      "note": "Cites The New York Times, 13 November 1993."
+     }
+    ],
+    "event": "capaci-bombing"
+   },
+   {
+    "date": "1993-03-23",
+    "text": "Arrested in Palermo with Antonino Gioè after police taped them planning bomb attacks.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-gioacchino-la-barbera",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1993-11",
+    "text": "Began cooperating with the authorities.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-gioacchino-la-barbera",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1994-06-10",
+    "text": "His father Girolamo was murdered and the killing staged as a suicide.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-gioacchino-la-barbera",
+      "note": "Cites La Sicilia, 3 March 2003."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The article's infobox and text disagree on his own sentences"
    ]
   },
-  "wikidata": "Q3764834"
+  "wikidata": "Q3764834",
+  "conflicts": [
+   "The article says Domenico Raccuglia and Michele Traina got life for his father's murder in June 2005, but cites a 2003 article for it."
+  ]
  },
  {
   "id": "gioacchino-pennino",
@@ -11134,11 +11562,11 @@
   "id": "giuseppe-madonia-1946",
   "name": "Giuseppe Madonia",
   "category": "mafia",
-  "role": "Caltanissetta boss (\"Piddu\")",
+  "role": "Head of Cosa Nostra in Caltanissetta province",
   "orgs": [
    "cosa-nostra"
   ],
-  "summary": "Considered one of Cosa Nostra's most powerful and violent bosses.",
+  "summary": "Son of the Vallelunga boss Francesco Madonia, who was murdered in 1978. According to cooperating witnesses he became Caltanissetta's provincial representative and deputy regional representative in 1982. A fugitive from 1983, he waged war on the Stidda in Gela and was arrested in 1992. He has life sentences, final since 2008, for the Capaci and Via D'Amelio bombings, and in 2017 was sentenced to life for the murder of his cousin, the informant Luigi Ilardo.",
   "born": {
    "date": "1946-12-18",
    "place": "vallelunga-pratameno",
@@ -11153,13 +11581,103 @@
    ]
   },
   "died": null,
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "Piddu",
+    "evidence": [
+     {
+      "source": "wpit-giuseppe-madonia-1946"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1978-03-16",
+    "text": "His father Francesco, head of the Vallelunga family, was killed; the order is attributed to Giuseppe Di Cristina and Giuseppe Calderone.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-piddu-madonia",
+      "note": "Cites Tescaroli (2003); La Repubblica, 8 September 1992."
+     }
+    ]
+   },
+   {
+    "date": "1982",
+    "text": "Became Caltanissetta provincial representative and deputy regional representative, according to Antonino Calderone and Leonardo Messina.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-piddu-madonia",
+      "note": "Cites Tescaroli (2003); La Repubblica, 11 October 1988."
+     }
+    ]
+   },
+   {
+    "date": "1983-10-09",
+    "text": "An arrest warrant signed by Giovanni Falcone was issued against him; he went into hiding.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-piddu-madonia",
+      "note": "Cites La Repubblica, 8 September 1992."
+     }
+    ]
+   },
+   {
+    "date": "1992-09-06",
+    "text": "Arrested at Ponte di Costozza after nine years as a fugitive.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-piddu-madonia",
+      "note": "Cites La Repubblica, 8 September 1992."
+     }
+    ]
+   },
+   {
+    "date": "2008",
+    "text": "His life sentences for the Capaci and Via D'Amelio bombings became final.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-piddu-madonia",
+      "note": "Cites La Repubblica, 27 September 1997, 9 December 1999, 22 April 2006 and 19 September 2008."
+     }
+    ],
+    "finding": "Life imprisonment for the Capaci and Via D'Amelio bombings; final in 2008.",
+    "event": "capaci-bombing"
+   },
+   {
+    "date": "2016",
+    "text": "Testifying at the Borsellino quater trial, denied involvement in the 1992 bombings.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-piddu-madonia",
+      "note": "Cites La Sicilia, 15 January 2016."
+     }
+    ]
+   },
+   {
+    "date": "2017",
+    "text": "Sentenced to life by the Catania Assize Court for the 1996 murder of Luigi Ilardo.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-piddu-madonia",
+      "note": "Cites Giornale di Sicilia, 22 March 2017; Il Fatto Quotidiano, 18 February 2019."
+     }
+    ],
+    "finding": "Life imprisonment (Ilardo murder), Corte d'Assise di Catania."
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Many of his other trials are listed in the article but not recorded here"
    ]
   },
   "wikidata": "Q106610674"
@@ -11971,11 +12489,11 @@
   "id": "leonardo-messina",
   "name": "Leonardo Messina",
   "category": "cooperator",
-  "role": "San Cataldo mafioso turned state witness",
+  "role": "San Cataldo mafioso; cooperating witness from 1992",
   "orgs": [
    "cosa-nostra"
   ],
-  "summary": "San Cataldo mafioso whose cooperation with prosecutor Paolo Borsellino contributed to the arrest of 200 mafiosi.",
+  "summary": "San Cataldo mafioso initiated in 1982. Arrested in 1992, he began cooperating that June and spoke to Paolo Borsellino weeks before Borsellino was killed. His statements led to 203 arrest warrants in Operation Leopard and, in December 1992, he testified before the Antimafia Commission. Some of his claims, about Andreotti, freemasonry and a global Mafia commission, remain allegations; specialists reject the last.",
   "born": {
    "date": "1955-09-22",
    "place": "san-cataldo",
@@ -11991,12 +12509,79 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1982-04",
+    "text": "Became a man of honour of the San Cataldo family after four years in prison for armed robbery.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-leonardo-messina",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1992-04",
+    "text": "Arrested; decided to cooperate.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-leonardo-messina",
+      "note": "Cites Stille (1995), p. 365."
+     }
+    ]
+   },
+   {
+    "date": "1992-06-30",
+    "text": "Began cooperating and gave information to Paolo Borsellino.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-leonardo-messina",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1992-11-17",
+    "text": "His statements led to 203 arrest warrants in Operation Leopard.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-leonardo-messina",
+      "note": "Cites Stille (1995), p. 365."
+     }
+    ]
+   },
+   {
+    "date": "1992-12-04",
+    "text": "Testified before the parliamentary Antimafia Commission.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-leonardo-messina",
+      "note": "Cites the Commission transcript of 4 December 1992."
+     }
+    ]
+   },
+   {
+    "date": "1992-12-04",
+    "text": "Named Giulio Andreotti as the final reference point for efforts to alter the Maxi Trial verdict, with Salvo Lima as liaison.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-leonardo-messina",
+      "note": "Cites Stille (1995), pp. 381–82, 390."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The article does not report his own sentences"
    ]
   },
   "wikidata": "Q3830407"
@@ -13233,12 +13818,11 @@
   "id": "melchiorre-allegra",
   "name": "Melchiorre Allegra",
   "category": "cooperator",
-  "role": "Physician; early Mafia informant",
+  "role": "Physician; author of the 1937 confession",
   "orgs": [
-   "cosa-nostra",
-   "castelvetrano"
+   "cosa-nostra"
   ],
-  "summary": "Physician and mafioso who in 1937 gave the first systematic insider description of the organization's structure.",
+  "summary": "Physician from Gibellina initiated into the Mafia's Pagliarelli family in Palermo. Arrested in 1937 over a murder, he gave police a long statement describing the organisation from the inside, the first such account. It stayed in the files until Mauro De Mauro published it in L'Ora in 1962. He died in Castelvetrano in 1951.",
   "born": {
    "date": "1881-07-27",
    "place": "gibellina",
@@ -13266,12 +13850,74 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1924",
+    "text": "Stood unsuccessfully in the elections on a list arranged by Salvatore Maranzano.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-allegra",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1926",
+    "text": "Opened a clinic in Castelvetrano.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-allegra",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1928",
+    "text": "Arrested over an extortion letter; later acquitted of aiding and abetting.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-allegra",
+      "note": "No footnote in the article."
+     }
+    ],
+    "finding": "Acquitted."
+   },
+   {
+    "date": "1937",
+    "text": "Arrested over the murder of a mafioso named Ponzio; gave police in Alcamo a long statement on the structure of the Mafia.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-allegra",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1962-01",
+    "text": "Mauro De Mauro published 25 of the 26 pages of his statement in L'Ora.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-allegra",
+      "note": "No footnote in the article."
+     },
+     {
+      "source": "wp-de-mauro",
+      "note": "Cites La Repubblica, 20 February 2009."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Most of the article is unfootnoted",
+    "The date of his army service is disputed (1911, 1916 or 1926)"
    ]
   },
   "wikidata": "Q3854165",
@@ -14104,12 +14750,13 @@
   "id": "pietro-aglieri",
   "name": "Pietro Aglieri",
   "category": "mafia",
-  "role": "Palermo mafioso",
+  "role": "Boss of Santa Maria di Gesù",
   "orgs": [
    "cosa-nostra",
+   "santa-maria-di-gesu",
    "corleonesi"
   ],
-  "summary": "Considered one of the most ruthless members of the Corleonese faction.",
+  "summary": "Took over the Santa Maria di Gesù family after Giovanni Bontate was killed in 1988. A fugitive from 1989, he was sentenced to life in absentia for the 1992 bombings and, after Riina's arrest, sided with Provenzano's quieter strategy. Arrested in Bagheria in 1997 in a hideout with its own chapel, he later studied theology in prison and in 2004 said he preferred harsh prison to cooperating with justice.",
   "born": {
    "date": "1959-06-09",
    "place": "palermo",
@@ -14125,12 +14772,84 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1988",
+    "text": "Became boss of the Santa Maria di Gesù family after the murder of Giovanni Bontate.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-aglieri",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1992",
+    "text": "Sentenced to life in absentia for the bombings that killed Falcone and Borsellino.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-aglieri",
+      "note": "Cites The Independent, 7 June 1997; BBC News, 14 February 1999; La Repubblica, 22 April 2006."
+     }
+    ],
+    "finding": "Life imprisonment (1992 bombings).",
+    "event": "capaci-bombing"
+   },
+   {
+    "date": "1993",
+    "text": "After Riina's arrest, supported Bernardo Provenzano's less violent strategy.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-aglieri",
+      "note": "Cites Longrigg, Boss of Bosses (2008), p. 80."
+     }
+    ]
+   },
+   {
+    "date": "1997-06-06",
+    "text": "Arrested in Bagheria.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-aglieri",
+      "note": "Cites The Independent, 7 June 1997."
+     }
+    ],
+    "event": "arrest-aglieri"
+   },
+   {
+    "date": "2002-03-28",
+    "text": "Wrote to prosecutors Pierluigi Vigna and Pietro Grasso asking to negotiate a \"dissociation\" from Cosa Nostra.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-aglieri",
+      "note": "Cites La Repubblica, 17 April 2002."
+     }
+    ]
+   },
+   {
+    "date": "2003-06-13",
+    "text": "The Court of Cassation annulled his life sentence for the murder of Salvo Lima.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-lima",
+      "note": "Cites Corriere della Sera, 13 June 2003 and the Cassation judgment."
+     }
+    ],
+    "finding": "Life sentence annulled by the Court of Cassation.",
+    "event": "murder-lima"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The article says he was given life for the murder of judge Antonino Scopelliti, without a footnote; not recorded here"
    ]
   },
   "wikidata": "Q3903625",
@@ -14679,12 +15398,13 @@
   "id": "raffaele-ganci",
   "name": "Raffaele Ganci",
   "category": "mafia",
-  "role": "Commission member; Riina loyalist",
+  "role": "Boss of the Noce; Commission member; Riina's right-hand man",
   "orgs": [
    "cosa-nostra",
-   "commission"
+   "commission",
+   "corleonesi"
   ],
-  "summary": "Considered a trusted man of Totò Riina and a member of the provincial Commission.",
+  "summary": "Butcher from Palermo's Noce district, described in a 1994 court order as Totò Riina's right-hand man. He sided with the Corleonesi in the Second Mafia War and took over the Noce after killing his own boss, Salvatore Scaglione. Arrested in 1993 after five years on the run, he received life sentences for the murders of General dalla Chiesa and Rocco Chinnici. His son Calogero later became a cooperating witness. He died in 2022.",
   "born": {
    "date": "1932-01-04",
    "place": "palermo",
@@ -14713,12 +15433,84 @@
    "circumstances": "Died in Milano."
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1981",
+    "text": "Held responsible for the killings of Stefano Bontade and Salvatore Inzerillo.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-raffaele-ganci",
+      "note": "Cites La Repubblica, 11 June 1993."
+     }
+    ],
+    "event": "second-mafia-war"
+   },
+   {
+    "date": "1982-09-03",
+    "text": "Received a life sentence for the murder of General Carlo Alberto dalla Chiesa; in 1996 he reportedly confessed to it.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-raffaele-ganci",
+      "note": "Cites RaiNews24, 3 September 2007; Corriere della Sera, 19 June 1996."
+     }
+    ],
+    "finding": "Life imprisonment (dalla Chiesa murder). The court and year are not given in the source.",
+    "event": "murder-dalla-chiesa"
+   },
+   {
+    "date": "1983",
+    "text": "Appointed by Riina to the Commission for the Noce mandamento, after killing his own boss Salvatore Scaglione.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-raffaele-ganci",
+      "note": "Cites Paoli, Mafia Brotherhoods (2003), p. 54."
+     }
+    ]
+   },
+   {
+    "date": "1993-06-10",
+    "text": "Arrested in Terrasini after five years as a fugitive, with his son Calogero and son-in-law Francesco Paolo Anzelmo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-raffaele-ganci",
+      "note": "Cites La Repubblica, 11 June 1993."
+     }
+    ]
+   },
+   {
+    "date": "2002-06-26",
+    "text": "Sentenced to life for his role in the Chinnici bombing.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-raffaele-ganci",
+      "note": "Cites La Repubblica, 26 June 2002."
+     }
+    ],
+    "finding": "Life imprisonment (Chinnici bombing).",
+    "event": "murder-chinnici"
+   },
+   {
+    "date": "2022-06-03",
+    "text": "Died in Milan, aged 90.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-raffaele-ganci",
+      "note": "Cites La Repubblica, 3 June 2022."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His alleged roles in the 1992 and 1993 bombings rest on unfootnoted text or his son's testimony"
    ]
   },
   "wikidata": "Q3929093"

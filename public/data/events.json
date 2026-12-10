@@ -486,6 +486,12 @@
     "person": "bernardo-brusca",
     "role": "convicted",
     "classification": "judicial"
+   },
+   {
+    "person": "raffaele-ganci",
+    "role": "convicted",
+    "classification": "judicial",
+    "note": "Life sentence; confessed in 1996."
    }
   ],
   "orgs": [],
@@ -534,6 +540,18 @@
     "person": "michele-greco",
     "role": "reported to have given instructions",
     "classification": "alleged"
+   },
+   {
+    "person": "francesco-madonia",
+    "role": "ordered the bombing",
+    "classification": "judicial",
+    "note": "Life sentence, June 2002."
+   },
+   {
+    "person": "raffaele-ganci",
+    "role": "convicted",
+    "classification": "judicial",
+    "note": "Life sentence, June 2002."
    }
   ],
   "orgs": [],
@@ -902,6 +920,11 @@
     "role": "sentenced to life",
     "classification": "judicial",
     "note": "Named \"Giuseppe Marchese\" in the source; matched to this record by name."
+   },
+   {
+    "person": "gaetano-fidanzati",
+    "role": "sentenced to 12 years",
+    "classification": "judicial"
    }
   ],
   "orgs": [
@@ -1009,6 +1032,23 @@
     "person": "salvatore-cancemi",
     "role": "lookout",
     "classification": "corroborated"
+   },
+   {
+    "person": "pietro-aglieri",
+    "role": "convicted in absentia",
+    "classification": "judicial",
+    "note": "Life sentence."
+   },
+   {
+    "person": "giuseppe-madonia-1946",
+    "role": "member of the regional leadership; convicted",
+    "classification": "judicial",
+    "note": "Life sentence; final 2008."
+   },
+   {
+    "person": "gioacchino-la-barbera",
+    "role": "tracked Falcone's car (own confession)",
+    "classification": "testimony"
    }
   ],
   "orgs": [
@@ -1068,6 +1108,12 @@
     "person": "gaspare-spatuzza",
     "role": "stole the car used as the bomb (own admission)",
     "classification": "testimony"
+   },
+   {
+    "person": "giuseppe-madonia-1946",
+    "role": "convicted",
+    "classification": "judicial",
+    "note": "Life sentence; final 2008."
    }
   ],
   "orgs": [
@@ -1903,6 +1949,12 @@
     "role": "convicted (collaborator)",
     "classification": "judicial",
     "note": "13 years, July 1998."
+   },
+   {
+    "person": "pietro-aglieri",
+    "role": "life sentence annulled",
+    "classification": "judicial",
+    "note": "Annulled by the Court of Cassation, 13 June 2003."
    }
   ],
   "orgs": [
@@ -1968,6 +2020,12 @@
     "person": "libero-grassi",
     "role": "victim",
     "classification": "corroborated"
+   },
+   {
+    "person": "francesco-madonia",
+    "role": "ordered the killing",
+    "classification": "judicial",
+    "note": "Conviction reported in La Repubblica, 14 March 2007; the year is disputed between sources."
    }
   ],
   "orgs": [
@@ -2153,6 +2211,11 @@
     "person": "salvatore-riina",
     "role": "suspect; not brought to trial",
     "classification": "alleged"
+   },
+   {
+    "person": "gerlando-alberti",
+    "role": "suspect; not brought to trial",
+    "classification": "alleged"
    }
   ],
   "orgs": [
@@ -2306,5 +2369,31 @@
    "corleonesi"
   ],
   "notes": "The article says Antonio \"Nino\" Marchese received a life sentence for the murder, without a footnote."
+ },
+ {
+  "id": "arrest-aglieri",
+  "title": "Arrest of Pietro Aglieri",
+  "date": "1997-06-06",
+  "location": "bagheria",
+  "type": "arrest",
+  "summary": "Pietro Aglieri, boss of Santa Maria di Gesù and a fugitive since 1989, was arrested in a disused lemon warehouse in Bagheria. His hideout contained a chapel where a priest had said Mass for him.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-aglieri",
+    "note": "Cites The Independent, 7 June 1997; BBC News, 4 November 1997."
+   }
+  ],
+  "participants": [
+   {
+    "person": "pietro-aglieri",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "santa-maria-di-gesu"
+  ]
  }
 ]
