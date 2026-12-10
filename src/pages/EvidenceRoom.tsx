@@ -73,10 +73,10 @@ export function EvidenceRoom() {
       </dl>
 
       <div className="section-title"><h2 id="photo-credits">Photo credits</h2><span className="small muted">{g.media.length}</span></div>
-      <p className="small muted">Every photograph is reproduced under the licence or public-domain status recorded here. Select a name to open the dossier.</p>
+      <p className="small muted">Every photograph is credited here with its licence or public-domain status. Openly licensed and public-domain images are preferred. Italian photographs taken before 1976 are public domain in Italy as simple photographs. Where no free image exists, a small low-resolution copy is shown for identification under fair use in this non-commercial project, and will be removed on request.</p>
       <ul className="credits">{g.media.map((m) => (
         <li key={m.id}><img className="face" src={m.url} alt="" loading="lazy" style={{ objectPosition: m.focus ?? '50% 30%' }} />
-          <div>{m.person ? <Link to={`/people/${m.person}`}><b>{g.name(m.person)}</b></Link> : null}{m.caption ? `${m.caption}. ` : ''}{m.credit} · {m.licenseUrl ? <a href={m.licenseUrl} target="_blank" rel="noreferrer noopener">{m.license}</a> : m.license}{m.commonsPage && <> · <a href={m.commonsPage} target="_blank" rel="noreferrer noopener">source page</a></>}</div></li>
+          <div>{m.person ? <Link to={`/people/${m.person}`}><b>{g.name(m.person)}</b></Link> : null}{m.caption ? `${m.caption}. ` : ''}{m.credit} · {m.licenseUrl ? <a href={m.licenseUrl} target="_blank" rel="noreferrer noopener">{m.license}</a> : m.license}{m.commonsPage && <> · <a href={m.commonsPage} target="_blank" rel="noreferrer noopener">source page</a></>}{m.rights === 'fair-use' && <span className="tier" style={{ marginLeft: '.4rem' }}>fair use</span>}</div></li>
       ))}</ul>
 
       <div className="section-title"><h2>Corrections</h2></div>

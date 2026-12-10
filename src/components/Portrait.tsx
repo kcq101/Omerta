@@ -18,10 +18,10 @@ export function Portrait({ p, caption = false }: { p: Person; caption?: boolean 
   );
   const initials = p.name.split(' ').map((w) => w[0]).slice(0, 2).join('');
   return (
-    <div className="portrait" aria-label="No licensed photograph on file">
+    <div className="portrait" aria-label="No photograph on file">
       <div className="ph">
         <svg width="54" height="54" viewBox="0 0 54 54" aria-hidden><rect x="1" y="1" width="52" height="52" fill="none" stroke="currentColor" strokeOpacity=".5" strokeDasharray="3 3" /><text x="27" y="34" textAnchor="middle" fontFamily="Bodoni Moda,Georgia,serif" fontSize="20" fill="currentColor">{initials}</text></svg>
-        No licensed<br />photograph on file
+        No photograph<br />on file
         {caption && p.externalImage && <div style={{ marginTop: '.7rem', textTransform: 'none', letterSpacing: 0, fontFamily: 'var(--sans)', fontSize: '.72rem' }}>
           <a href={p.externalImage.url} target="_blank" rel="noreferrer noopener">View image at {p.externalImage.label} ↗</a>
           <div style={{ marginTop: '.3rem' }}>{p.externalImage.note}</div></div>}

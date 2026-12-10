@@ -154,5 +154,70 @@
   "commonsPage": "https://commons.wikimedia.org/wiki/File:Placido_Rizzotto.jpg",
   "focus": "50% 30%",
   "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/Placido_Rizzotto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+ },
+ {
+  "id": "img-michele-navarra",
+  "person": "michele-navarra",
+  "url": "media/michele-navarra.jpg",
+  "source": "photo-michele-navarra",
+  "license": "Public domain in Italy (simple photograph, art. 92 L. 633/1941)",
+  "licenseUrl": null,
+  "credit": "Unknown photographer",
+  "caption": "Portrait, before 1958",
+  "commonsPage": "https://en.wikipedia.org/wiki/File:Michele_Navarra.jpg",
+  "focus": "50% 30%",
+  "rights": "pd-italy"
+ },
+ {
+  "id": "img-stefano-bontade",
+  "person": "stefano-bontade",
+  "url": "media/stefano-bontade.jpg",
+  "source": "photo-stefano-bontade",
+  "license": "Public domain in Italy (simple photograph, art. 92 L. 633/1941)",
+  "licenseUrl": null,
+  "credit": "Unknown photographer",
+  "caption": "Portrait, undated (apparently 1960s)",
+  "commonsPage": "https://en.wikipedia.org/wiki/File:Stefano_Bontade.jpg",
+  "focus": "50% 30%",
+  "rights": "pd-italy"
+ },
+ {
+  "id": "img-leoluca-bagarella",
+  "person": "leoluca-bagarella",
+  "url": "media/leoluca-bagarella.jpg",
+  "source": "photo-leoluca-bagarella",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "Unknown photographer",
+  "caption": "Police photograph, undated",
+  "commonsPage": "https://en.wikipedia.org/wiki/File:Leoluca_Bagarella.jpg",
+  "focus": "50% 30%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-giovanni-brusca",
+  "person": "giovanni-brusca",
+  "url": "media/giovanni-brusca.jpg",
+  "source": "photo-giovanni-brusca",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "Unknown photographer",
+  "caption": "Police photograph, undated",
+  "commonsPage": "https://it.wikipedia.org/wiki/File:Giovanni_Brusca.jpeg",
+  "focus": "50% 30%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-gaetano-badalamenti",
+  "person": "gaetano-badalamenti",
+  "url": "media/gaetano-badalamenti.jpg",
+  "source": "photo-gaetano-badalamenti",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "Unknown photographer",
+  "caption": "Portrait, undated",
+  "commonsPage": "https://en.wikipedia.org/wiki/File:Gaetano_Badalamenti.jpg",
+  "focus": "50% 30%",
+  "rights": "fair-use"
  }
 ]

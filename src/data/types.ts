@@ -34,7 +34,7 @@ export interface Relationship {
 export interface CaseSection { heading: string; body: string; evidence: EvidenceRef[]; note?: string }
 export interface CaseFile { id: string; title: string; dek: string; people: string[]; events: string[]; locations: string[]; orgs: string[]; sections: CaseSection[] }
 export interface GlossaryEntry { term: string; def: string; evidence: EvidenceRef[] }
-export interface Media { id: string; person?: string; url: string; source: string; license: string; licenseUrl?: string | null; credit: string; caption?: string; commonsPage?: string; focus?: string; original?: string }
+export interface Media { id: string; person?: string; url: string; source: string; license: string; licenseUrl?: string | null; credit: string; caption?: string; commonsPage?: string; focus?: string; original?: string; rights?: 'free' | 'pd-italy' | 'fair-use' }
 
 export interface Dataset {
   sources: Source[]; people: Person[]; organizations: Organization[]; locations: Location[]; events: HistEvent[];

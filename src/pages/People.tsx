@@ -22,7 +22,7 @@ export function People() {
     <div className="page wide">
       <div className="page-head"><div className="kicker">The dossier archive</div>
       <h1>People</h1>
-      <p className="muted" style={{ maxWidth: '72ch', margin: 0 }}>Mafia figures, cooperating witnesses, and the magistrates, officers and victims whose stories are bound up with them. A photograph appears only when its licence and provenance are recorded: public-domain or openly licensed files from Wikimedia Commons, each credited on the dossier. Where no such image exists, a neutral placeholder is shown.</p></div>
+      <p className="muted" style={{ maxWidth: '72ch', margin: 0 }}>Mafia figures, cooperating witnesses, and the magistrates, officers and victims whose stories are bound up with them. Every photograph is credited, with its licence or public-domain status, under the picture and in the <Link className="link" to="/evidence#photo-credits">photo credits</Link>. Where no photograph of the right person can be found, a neutral placeholder is shown.</p></div>
       <div className="toolbar">
         <input className="field" placeholder="Filter by name or alias" value={q} onChange={(e) => setQ(e.target.value)} />
         <select className="field" value={cat} onChange={(e) => setCat(e.target.value)}><option value="all">All roles</option>{cats.map((c) => <option key={c} value={c}>{CATEGORY_LABEL[c] ?? c}</option>)}</select>
