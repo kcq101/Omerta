@@ -1,5 +1,5 @@
-import { Fragment, useMemo, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Fragment, useEffect, useMemo, useState } from 'react';
+import { Link, useLocation, useParams } from 'react-router-dom';
 import { useGraph } from '../data/store';
 import { CLASS_LABEL, CLASS_HELP, TIER_LABEL, REL_LABEL } from '../data/labels';
 import type { Classification, EvidenceRef } from '../data/types';
@@ -10,6 +10,8 @@ const CLASSES: Classification[] = ['judicial', 'official', 'corroborated', 'test
 export function EvidenceRoom() {
   const g = useGraph();
   const [tier, setTier] = useState('all');
+  const { hash } = useLocation();
+  useEffect(() => { if (hash) setTimeout(() => document.getElementById(hash.slice(1))?.scrollIntoView(), 50); }, [hash]);
   const stats = useMemo(() => {
     const claims: { c: Classification; ev: EvidenceRef[] }[] = [
       ...g.people.flatMap((p) => p.facts.map((f) => ({ c: f.classification, ev: f.evidence }))),
@@ -69,6 +71,13 @@ export function EvidenceRoom() {
         {g.glossary.map((t) => <Fragment key={t.term}><dt>{t.term}</dt>
           <dd className="small">{t.def} {t.evidence.length > 0 && <Badge c="corroborated" short rec={{ title: t.term, evidence: t.evidence }} />}{!t.evidence.length && <span className="muted">(editorial definition)</span>}</dd></Fragment>)}
       </dl>
+
+      <div className="section-title"><h2 id="photo-credits">Photo credits</h2><span className="small muted">{g.media.length}</span></div>
+      <p className="small muted">Every photograph is reproduced under the licence or public-domain status recorded here. Select a name to open the dossier.</p>
+      <ul className="credits">{g.media.map((m) => (
+        <li key={m.id}><img className="face" src={m.url} alt="" loading="lazy" style={{ objectPosition: m.focus ?? '50% 30%' }} />
+          <div>{m.person ? <Link to={`/people/${m.person}`}><b>{g.name(m.person)}</b></Link> : null}{m.caption ? `${m.caption}. ` : ''}{m.credit} · {m.licenseUrl ? <a href={m.licenseUrl} target="_blank" rel="noreferrer noopener">{m.license}</a> : m.license}{m.commonsPage && <> · <a href={m.commonsPage} target="_blank" rel="noreferrer noopener">source page</a></>}</div></li>
+      ))}</ul>
 
       <div className="section-title"><h2>Corrections</h2></div>
       <p className="small">The archive is stored as plain data files, separate from the application. A correction is a change to one record: a source added, a date fixed, a classification downgraded. It is checked automatically before publication. Every relationship must cite evidence, judicial classifications must state what the court found, and no one may hold a position before birth or after death. The application loads the data at runtime, so a correction does not require rebuilding the site.</p>

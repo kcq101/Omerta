@@ -392,3 +392,12 @@ table.tbl td { border-bottom: 1px solid var(--rule); padding: .6rem .5rem; verti
 .dl.glossary dt { font-family: var(--display); font-style: italic; font-size: 1.12rem; text-transform: none; letter-spacing: 0; color: var(--ink); font-weight: 500; padding-top: .55rem; }
 .dl.glossary dd { padding: .6rem 0; border-bottom: 1px solid var(--rule); }
 @media (max-width: 600px) { .dl.glossary { grid-template-columns: 1fr; } .dl.glossary dd { padding-top: .1rem; } }
+.photo-credit details summary { list-style: none; cursor: pointer; }
+.photo-credit details summary::-webkit-details-marker { display: none; }
+.photo-credit .pc-toggle { font-family: var(--sans); font-size: .68rem; letter-spacing: .04em; color: var(--ink-3); border-bottom: 1px dotted var(--ink-3); white-space: nowrap; }
+.photo-credit details[open] .pc-toggle { color: var(--burgundy); border-bottom-color: var(--burgundy); }
+.photo-credit .pc-body { margin-top: .3rem; }
+.credits { list-style: none; padding: 0; margin: 0; columns: 2 22rem; column-gap: 2rem; }
+.credits li { break-inside: avoid; display: flex; gap: .7rem; padding: .5rem 0; border-bottom: 1px solid var(--rule); font-family: var(--sans); font-size: .8rem; color: var(--ink-2); }
+.credits li b { font-family: var(--display); font-weight: 500; font-size: 1rem; color: var(--ink); display: block; }
+.credits a { color: var(--burgundy); border-bottom: 1px solid rgba(129,61,59,.3); }

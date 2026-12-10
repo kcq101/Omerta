@@ -68,7 +68,7 @@ function Shell() {
       </main>
       <footer className="footer">
         <span>OMERTÀ is a nonfiction research project. Unknowns are left unknown; allegations are labelled as allegations.</span>
-        <span>Boundaries © ISTAT, CC-BY 4.0 (via openpolis). <Link className="link" to="/evidence">How evidence is classified</Link></span>
+        <span>Boundaries © ISTAT, CC-BY 4.0 (via openpolis). <Link className="link" to="/evidence">How evidence is classified</Link> · <Link className="link" to="/evidence#photo-credits">Photo credits</Link></span>
       </footer>
       {search && <SearchOverlay onClose={() => setSearch(false)} />}
     </div>
