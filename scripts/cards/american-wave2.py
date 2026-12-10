@@ -31,11 +31,11 @@ for pid,name,yrs,fine in [('salvatore-mazzurco','Salvatore Mazzurco','35','a $50
      [fact('1987-03-02','Convicted at the Pizza Connection trial.','judicial',[ev(s,note='Cites The New York Times, 3 March 1987; 626 F. Supp. 658 (S.D.N.Y. 1986) for the defendant list.')],finding='Jury verdict, US District Court (S.D.N.Y.).',event='pizza-connection-verdict'),
       fact('1987-06-22',f'Sentenced to {yrs} years, {fine}.','judicial',UPI,finding=f'{yrs} years\' imprisonment.',event='pizza-connection-sentencing')])
     addpart('pizza-connection-verdict',pid,'convicted','judicial')
-person('gaetano-mazzara','Gaetano Mazzara','Pizza Connection defendant; murdered during the trial',['american-mafia'],
+person('gaetano-mazzara','Gaetano Mazzara','Pizza Connection defendant; murdered during the trial',[],
  'Pizza Connection defendant whom Salvatore Contorno placed at the 1980 Bagheria heroin meeting. He was murdered while the trial was under way.',
  [fact('1980','Attended a meeting in Bagheria about heroin, according to Salvatore Contorno.','testimony',[ev(s,note='Cites The New York Times, 3 January 1986.')]),
   fact('1986','Murdered during the trial.','corroborated',[ev(s,note='Cites UPI, 22 June 1987.')],approx=True)],['Date and place of his murder not given in the source consulted'])
-person('pietro-alfano','Pietro Alfano','Pizza Connection defendant; Badalamenti\'s relative',['american-mafia'],
+person('pietro-alfano','Pietro Alfano','Pizza Connection defendant',[],
  'Pizza Connection defendant arrested in Madrid with Gaetano and Vito Badalamenti in April 1984. He was seriously wounded in a shooting during the trial.',
  [fact('1984-04-08','Arrested in Madrid with the Badalamentis.','corroborated',[ev(s,note='Cites The New York Times, 3 May 2004.')]),
   fact('1987','Seriously wounded in a shooting during the trial.','corroborated',[ev(s,note='Cites UPI, 22 June 1987.')],approx=True)],['Kinship with Badalamenti not stated in the source consulted'])
@@ -51,5 +51,4 @@ ds.save(); print('ok')
 ds=DS(); P={p['id']:p for p in ds.d['people']}
 p=P['vito-badalamenti']
 p['facts']=[f for f in p['facts'] if f.get('event')!='pizza-connection-verdict']+[fact('1987-03-02','Acquitted at the Pizza Connection trial, the only defendant acquitted.','judicial',[ev('wp-pizza',note='Cites The New York Times, 28 July 1988; La Repubblica, 23 June 1987.')],finding='Acquitted (jury verdict, US District Court, S.D.N.Y.).',event='pizza-connection-verdict')]
-if 'american-mafia' not in p['orgs']: p['orgs'].append('american-mafia')
 ds.save(); print('vb ok')

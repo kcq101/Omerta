@@ -20184,8 +20184,7 @@
   "category": "mafia",
   "role": "Cinisi mafioso",
   "orgs": [
-   "cosa-nostra",
-   "american-mafia"
+   "cosa-nostra"
   ],
   "summary": "Mafioso from Cinisi.",
   "born": {
@@ -32526,9 +32525,7 @@
    }
   ],
   "role": "Pizza Connection defendant; murdered during the trial",
-  "orgs": [
-   "american-mafia"
-  ],
+  "orgs": [],
   "summary": "Pizza Connection defendant whom Salvatore Contorno placed at the 1980 Bagheria heroin meeting. He was murdered while the trial was under way.",
   "research": {
    "status": "tertiary-index",
@@ -32572,9 +32569,7 @@
    }
   ],
   "role": "Pizza Connection defendant; arrested with Badalamenti",
-  "orgs": [
-   "american-mafia"
-  ],
+  "orgs": [],
   "summary": "Pizza Connection defendant arrested in Madrid with Gaetano and Vito Badalamenti in April 1984. He was seriously wounded in a shooting during the trial.",
   "research": {
    "status": "tertiary-index",
