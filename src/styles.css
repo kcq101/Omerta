@@ -530,3 +530,13 @@ table.tbl td { border-bottom: 1px solid var(--rule); padding: .6rem .5rem; verti
   .story-nav { grid-template-columns: 1fr 1fr; }
   .story-nav > :nth-child(2) { grid-column: 1 / -1; grid-row: 2; text-align: center; }
 }
+
+/* Family trees on phones: controls above the graph, not over it */
+@media (max-width: 600px) {
+  .graph-wrap { grid-template-rows: auto; }
+  .graph-stage { display: flex; flex-direction: column; }
+  .graph-stage .map-controls { position: static; max-width: none; padding: .8rem .9rem .4rem; }
+  .graph-stage .map-controls .chip { font-size: .72rem; padding: .3rem .5rem; }
+  .graph-stage .cy { position: relative; inset: auto; height: 72vh; }
+  .graph-stage .timebar { position: static; margin: 0 .9rem .9rem; }
+}

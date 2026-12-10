@@ -75,6 +75,11 @@ export default function Network() {
     });
     cy.on('mouseover', 'edge', (e) => e.target.addClass('hover')); cy.on('mouseout', 'edge', (e) => e.target.removeClass('hover'));
     if (focus) cy.$id(focus).select();
+    // Phones: a whole-network fit makes faces dot-sized, so start closer in and let people pan.
+    if (cy.width() < 600 && cy.zoom() < 0.75) {
+      const f = focus ? cy.$id(focus) : cy.collection();
+      cy.zoom(0.75); cy.center(f.nonempty() ? f : cy.nodes().sort((a, b) => b.degree(false) - a.degree(false)).first());
+    }
     cyRef.current = cy;
     return () => cy.destroy();
   }, [g, scopeRels, focus, open]);
@@ -112,6 +117,12 @@ export default function Network() {
             <button className={`chip ${hideWeak ? 'on' : ''}`} onClick={() => setHideWeak(!hideWeak)}>Hide alleged & testimony-only</button>
             <button className={`chip ${undated ? 'on' : ''}`} onClick={() => setUndated(!undated)}>Include undated links</button>
             {(focus || orgFocus) && <button className="chip" onClick={() => { setParams({}); setSel(null); }}>Show whole archive ✕</button>}
+          </div>
+          <div className="row">
+            <select className="field" value={orgFocus ?? ''} onChange={(e) => { setSel(null); setParams(e.target.value ? { org: e.target.value } : {}); }} aria-label="Start from a family">
+              <option value="">Start from a family or clan…</option>
+              {g.organizations.filter((o) => o.kind !== 'organization' && (g.peopleOfOrg.get(o.id)?.size ?? 0) >= 4).sort((a, b) => a.name.localeCompare(b.name)).map((o) => <option key={o.id} value={o.id}>{o.name} ({g.peopleOfOrg.get(o.id)!.size})</option>)}
+            </select>
           </div>
         </div>
         <div className="timebar">
