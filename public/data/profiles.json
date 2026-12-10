@@ -3649,5 +3649,403 @@
     ]
    }
   ]
+ },
+ {
+  "org": "santa-maria-di-gesu",
+  "dek": "The Bontades' family on Palermo's southern edge: heroin, bankers, freemasons and prime ministers' friends.",
+  "updated": "2026-12-10",
+  "sections": [
+   {
+    "id": "who",
+    "heading": "The Prince of Villagrazia",
+    "paragraphs": [
+     {
+      "text": "The Santa Maria di Gesù family controlled the rural districts on Palermo's southern edge, Villagrazia, Santa Maria di Gesù and Guadagna, which became part of the city in the 1960s. The Bontade men led it for generations. Francesco Paolo \"Don Paolino\" Bontade was one of the most powerful mafiosi in Sicily and a pallbearer at the 1954 funeral of {{calogero-vizzini|Calogero Vizzini}}. In 1964 his son {{stefano-bontade|Stefano}}, 25 years old, took over; he was called \"the Prince of Villagrazia\" and \"the Falcon\". He was among those who ordered the {{viale-lazio|Viale Lazio}} killing of {{michele-cavataio|Michele Cavataio}} in 1969, and in 1970 he sat with {{gaetano-badalamenti|Badalamenti}} and {{luciano-leggio|Leggio}} in the triumvirate that revived the {{commission|Commission}}.",
+      "evidence": [
+       {
+        "source": "wp-bontade",
+        "note": "Cites refs [1]–[6], [24]. Family-level history is drawn from the article on Stefano Bontade."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "money",
+    "heading": "Cigarettes, heroin and building",
+    "paragraphs": [
+     {
+      "text": "When banished mafiosi entered cigarette smuggling, Bontade and others imposed protection on the smugglers of Naples and Palermo. Then came heroin. Bontade was closely tied to the Spatola–Inzerillo–Gambino network that refined Turkish morphine base in Sicily and supplied the {{gambino-family|Gambino family}} in New York; {{giovanni-falcone|Giovanni Falcone}} estimated its earnings at about US$600 million, much of it put into property, and {{rosario-spatola-1940|Rosario Spatola}} became Palermo's biggest builder. {{francesco-marino-mannoia|Francesco Marino Mannoia}}, a chemist of the family, later said he refined at least 1,000 kilograms of heroin for Bontade, and that the banker {{michele-sindona|Michele Sindona}} laundered the proceeds.",
+      "evidence": [
+       {
+        "source": "wp-bontade",
+        "note": "Cites refs [7]–[11]. Marino Mannoia's statements are testimony."
+       }
+      ],
+      "classification": "testimony"
+     }
+    ]
+   },
+   {
+    "id": "politics",
+    "heading": "Politicians and freemasons",
+    "paragraphs": [
+     {
+      "text": "Bontade was linked to the Christian Democrat {{salvo-lima|Salvo Lima}}, and through the Salvo cousins, Sicily's tax collectors, to Giulio Andreotti; in 2004 the Court of Cassation found that Andreotti had had close ties with Bontade and Badalamenti. Marino Mannoia said Andreotti asked Bontade to prevent the killing of {{piersanti-mattarella|Piersanti Mattarella}}, who was nevertheless {{murder-mattarella|murdered}} in January 1980. Bontade's brother-in-law, a fellow freemason, helped organise Sindona's secret trip to Sicily.",
+      "evidence": [
+       {
+        "source": "wp-bontade",
+        "note": "Cites refs [16]–[20]; the Cassation finding is judicial, the rest testimony."
+       }
+      ],
+      "classification": "judicial"
+     }
+    ]
+   },
+   {
+    "id": "end",
+    "heading": "The end of the family's power",
+    "paragraphs": [
+     {
+      "text": "The Corleonesi went after Bontade's coalition for control of the heroin trade, killing his allies outside Palermo first. On 23 April 1981, his 42nd birthday, Bontade was {{murder-bontade|shot dead}} at a red light on his way home, by a gunman with an AK-47. In the following months many of his friends and relatives were killed to stop them avenging him. Two of his closest men, {{tommaso-buscetta|Tommaso Buscetta}} and {{salvatore-contorno|Salvatore Contorno}}, became state witnesses, and their testimony helped Falcone and {{paolo-borsellino|Borsellino}} build the Maxi Trial.",
+      "evidence": [
+       {
+        "source": "wp-bontade",
+        "note": "Cites refs [1], [26]–[29]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "org": "cinisi",
+  "dek": "Don Tano's town: an airport built on his stone, a radio that mocked him, and the murder of Peppino Impastato.",
+  "updated": "2026-12-10",
+  "sections": [
+   {
+    "id": "who",
+    "heading": "Don Tano",
+    "paragraphs": [
+     {
+      "text": "{{gaetano-badalamenti|Gaetano \"Don Tano\" Badalamenti}} (1923–2004) was capofamiglia of {{cinisi|Cinisi}}, west of Palermo, and in the 1970s head of the Commission. A field hand from the age of ten, he fled to the United States in 1947 to escape a murder charge, was deported in 1950 and set up a lemon business at home. He took over the Cinisi family in 1963, after a car bomb killed his predecessor {{cesare-manzella|Cesare Manzella}} during the First Mafia War.",
+      "evidence": [
+       {
+        "source": "wp-badalamenti",
+        "note": "Cites refs [1], [3]–[5]. Family history is drawn from the article on Badalamenti."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "money",
+    "heading": "The airport and the Pizza Connection",
+    "paragraphs": [
+     {
+      "text": "Badalamenti's construction firms, concrete plant and trucks supplied crushed rock for Palermo's Punta Raisi airport, which lay within the Cinisi family's territory; in the early 1960s he bribed officials to put the airport near his town despite the awkward geography. His companies employed many townspeople and made him rich. From 1975 to 1984 he was one of the ringleaders of the {{pizza-connection-trial|Pizza Connection}}, a US$1.65 billion operation that moved heroin from the Middle East through pizzerias in the American north-east and Midwest. {{arrest-badalamenti|Arrested in Madrid}} in 1984 and tried in New York, he received 45 years in 1987.",
+      "evidence": [
+       {
+        "source": "wp-badalamenti",
+        "note": "Cites refs [1], [2], [4], [5], [7], [15]–[20]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "town",
+    "heading": "\"Mafiopoli\"",
+    "paragraphs": [
+     {
+      "text": "Badalamenti controlled Cinisi completely. The local Carabinieri reportedly liked him, and Giovanni Impastato told the Antimafia Commission he often saw police walking \"arm in arm\" with him and his men. Giovanni's brother {{peppino-impastato|Peppino Impastato}} answered with satire: on his daily radio programme he mocked politicians and mafiosi, called the town \"Mafiopoli\" and Badalamenti \"Tano Seduto\", Sitting Tano. He was {{murder-impastato|murdered}} in 1978. In April 2002 an Italian court convicted Badalamenti of the killing and gave him life.",
+      "evidence": [
+       {
+        "source": "wp-badalamenti",
+        "note": "Cites refs [6], [28], [29]."
+       }
+      ],
+      "classification": "judicial"
+     },
+     {
+      "text": "By then Badalamenti had long lost his power. He was {{expulsion-badalamenti|expelled from the Commission}} in 1978 after killing Francesco Madonia against the advice of his allies, was replaced in Cinisi by his cousin Antonio, and fled to Brazil. He died in an American prison hospital in 2004. Writers disagreed about him: one called him \"a manipulator who would do anything to regain leadership\", another \"a man of unusual dignity\".",
+      "evidence": [
+       {
+        "source": "wp-badalamenti",
+        "note": "Cites refs [3], [13], [14], [30]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "org": "castelvetrano",
+  "dek": "Matteo Messina Denaro's town: thirty years of hiding, and supermarkets, wind farms and olive groves as a bank.",
+  "updated": "2026-12-10",
+  "sections": [
+   {
+    "id": "who",
+    "heading": "Don Ciccio and his son",
+    "paragraphs": [
+     {
+      "text": "Castelvetrano, in the province of Trapani, was the mandamento of {{francesco-messina-denaro|Francesco \"Don Ciccio\" Messina Denaro}}, who began as an armed guard for the D'Alì family, wealthy landowners and founders of the Banca Sicula, and became their estate overseer. His son {{matteo-messina-denaro|Matteo}}, born there in 1962, reportedly learned to shoot at 14. When Don Ciccio died in 1998 Matteo took over the mandamento, and after {{vincenzo-virga|Vincenzo Virga}}'s arrest in 2001 he led the Mafia of the whole province, said to have merged its 20 families into a single mandamento.",
+      "evidence": [
+       {
+        "source": "wp-messina-denaro",
+        "note": "Cites refs [4], [5], [7], [10]; the claim that the Trapani Mafia is the strongest outside Palermo has no footnote and is left out."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "money",
+    "heading": "A bank of businesses",
+    "paragraphs": [
+     {
+      "text": "Investigators traced his networks to Venezuela, Colombian cartels, the 'Ndrangheta, Belgium and Germany. His money moved through legitimate business. In 2008, 700 million euros were seized from the man who held the SPAR supermarket franchise for western Sicily, believed to launder for Cosa Nostra; a prosecutor said Messina Denaro knew the supermarkets' accounts in detail. In 2010 a record 1.5 billion euros was seized from an investor in wind and solar energy, and further seizures hit construction magnates and olive groves. At his arrest his assets were estimated at at least 4 billion euros.",
+      "evidence": [
+       {
+        "source": "wp-messina-denaro",
+        "note": "Cites refs [11], [37], [41]–[43], [51], [54], [76], [77]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "image",
+    "heading": "Diabolik",
+    "paragraphs": [
+     {
+      "text": "He was called \"Diabolik\", after the comic-book thief, and \"the Skinny\". The press painted him as a playboy with a Porsche, Rolex, Ray-Bans and Armani, unlike Riina and Provenzano with their show of conservative family values. He took a prominent role in the {{bombings-1993|1993 bombings}} in Florence, Milan and Rome, went into hiding that June, and later received life sentences for those attacks and for {{capaci-bombing|Capaci}} and {{via-damelio-bombing|via D'Amelio}}.",
+      "evidence": [
+       {
+        "source": "wp-messina-denaro",
+        "note": "Cites refs [1], [8], [17], [18], [22], [58]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "hiding",
+    "heading": "Thirty years",
+    "paragraphs": [
+     {
+      "text": "For about thirty years he lived largely undetected, communicating by pizzini signed \"Alessio\". His brother and sister were convicted of helping him. Searches around Castelvetrano failed; in 2021 Dutch police arrested an Englishman by mistake. On 16 January 2023 he was {{arrest-messina-denaro|arrested}} outside a private clinic in Palermo where he was receiving chemotherapy under a false name. A prosecutor said part of the local middle class had helped him. He died of colon cancer on 25 September 2023.",
+      "evidence": [
+       {
+        "source": "wp-messina-denaro",
+        "note": "Cites refs [29], [46]–[50], [64], [66], [72]–[79]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "org": "porta-nuova",
+  "dek": "The family of Pippo Calò, Cosa Nostra's cashier in Rome, and of a Christmas train bomb.",
+  "updated": "2026-12-10",
+  "sections": [
+   {
+    "id": "who",
+    "heading": "Pippo Calò",
+    "paragraphs": [
+     {
+      "text": "The Porta Nuova family of Palermo was led from about 1962–63 by {{giuseppe-calo|Giuseppe \"Pippo\" Calò}}, who had been initiated at 23 after killing a man to avenge his father, and who succeeded the respected elder Gaetano Filippone. From 1974 Calò sat on the {{commission|Commission}} as head of the Porta Nuova mandamento, strengthened ties with Camorra bosses in the mid-1970s, and in the {{second-mafia-war|Second Mafia War}} sided with {{salvatore-riina|Riina}}. He had been a close friend of {{tommaso-buscetta|Tommaso Buscetta}}, yet in September 1982 he took part in the murder of Buscetta's sons.",
+      "evidence": [
+       {
+        "source": "wp-calo",
+        "note": "Cites refs [1]–[4]. Family history is drawn from the article on Calò."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "money",
+    "heading": "The cashier",
+    "paragraphs": [
+     {
+      "text": "Calò was known as the \"cassiere di Cosa Nostra\", the cashier, because he handled the organisation's money, above all its laundering. In the early 1970s he moved to Rome, posed as an antiques dealer under a false name and invested in property for many families. There he built links with the Banda della Magliana, neo-fascist groups and members of the intelligence services. Pentiti later accused him, with Licio Gelli, of ordering the 1982 death of Roberto Calvi, the banker of the Banco Ambrosiano; Calò and his co-defendants were acquitted for insufficient evidence in 2007, a verdict confirmed in 2011.",
+      "evidence": [
+       {
+        "source": "wp-calo",
+        "note": "The cashier role and the Rome network have no footnote; the Calvi case cites refs [11]–[22]."
+       }
+      ],
+      "classification": "alleged"
+     }
+    ]
+   },
+   {
+    "id": "train",
+    "heading": "The Christmas train",
+    "paragraphs": [
+     {
+      "text": "On 23 December 1984 Calò arranged the bombing of the 904 express between Florence and Bologna, which killed 16 people and injured 267. It was meant to draw attention away from the revelations of Buscetta and other informants, and his men worked with neo-fascist terrorists and a Camorra boss. He was convicted in 1989 and given life. Arrested in 1985, he was also convicted at the {{maxi-trial-verdict|Maxi Trial}}, and {{salvatore-cancemi|Salvatore Cancemi}} replaced him at the head of the family. In 2001, in court, Calò admitted that Cosa Nostra existed and that he had sat on its Commission, without turning witness: \"I am a mafioso but I don't want to be accused of bloodbaths.\"",
+      "evidence": [
+       {
+        "source": "wp-calo",
+        "note": "Cites refs [5]–[9], [38]."
+       }
+      ],
+      "classification": "judicial"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "org": "san-giuseppe-jato",
+  "dek": "The Bruscas' mandamento: the hill above Capaci, a boy dissolved in acid, and a farmhouse turned anti-mafia guesthouse.",
+  "updated": "2026-12-10",
+  "sections": [
+   {
+    "id": "who",
+    "heading": "Four generations",
+    "paragraphs": [
+     {
+      "text": "In San Giuseppe Jato, south-west of Palermo, the Brusca family had been made members for generations; {{giovanni-brusca|Giovanni Brusca}}'s grandfather and great-grandfather were farmers and mafiosi. His father {{bernardo-brusca|Bernardo}} (1929–2000) replaced {{antonio-salamone|Antonio Salamone}} as capomandamento and tied the family to the Corleonesi of Riina, Provenzano and Bagarella. When Bernardo went to prison in 1985, Giovanni took over the district.",
+      "evidence": [
+       {
+        "source": "wp-giovanni-brusca",
+        "note": "Cites refs [1], [3]. Family history is drawn from the article on Giovanni Brusca."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "violence",
+    "heading": "Capaci and the boy",
+    "paragraphs": [
+     {
+      "text": "Giovanni Brusca detonated the {{capaci-bombing|Capaci bomb}} in 1992 by remote control, watching the convoy through binoculars from a hill. He later said he had committed between 100 and 200 murders. When {{santino-di-matteo|Santino Di Matteo}}, one of the Capaci killers, began cooperating in 1993, the Mafia {{kidnapping-di-matteo|kidnapped his 11-year-old son}} Giuseppe; the kidnappers posed as police officers and told the boy he was going to see his father. He was held for 779 days. On 11 January 1996, on Brusca's orders, {{murder-di-matteo|he was strangled}} and his body dissolved in acid.",
+      "evidence": [
+       {
+        "source": "wp-giovanni-brusca",
+        "note": "Cites refs [1], [4]–[13], [23]."
+       }
+      ],
+      "classification": "judicial"
+     }
+    ]
+   },
+   {
+    "id": "after",
+    "heading": "Arrest, release and the land",
+    "paragraphs": [
+     {
+      "text": "Brusca was arrested in May 1996 near Agrigento, and officers at Palermo police headquarters celebrated openly when he arrived. He then cooperated, to widespread scepticism, and his sentences were reduced. His release in May 2021 provoked public anger and criticism from politicians across the spectrum.",
+      "evidence": [
+       {
+        "source": "wp-giovanni-brusca",
+        "note": "Cites refs [1], [2], [4], [8], [19]–[25]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "The family's land was confiscated and in 2000 handed to a consortium that returns mafia property to the community. In 2004 the Brusca farmhouse became Sicily's first anti-mafia agriturismo, its pasta and wine produced by a cooperative named after {{placido-rizzotto|Placido Rizzotto}}, the union leader shot by the Mafia in 1948.",
+      "evidence": [
+       {
+        "source": "wp-giovanni-brusca",
+        "note": "Cites refs [31], [32]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "org": "corleone-family",
+  "dek": "\"Our father\": the doctor who ran Corleone, and the young men who killed him.",
+  "updated": "2026-12-10",
+  "sections": [
+   {
+    "id": "doctor",
+    "heading": "U patri nostru",
+    "paragraphs": [
+     {
+      "text": "In 1943 the physician {{michele-navarra|Michele Navarra}} succeeded {{calogero-lo-bue|Calogero Lo Bue}} as boss of the Corleone family. His maternal uncle had belonged to the Fratuzzi, the town's old Mafia of gabellotti, the leaseholders who sublet land to peasants at extortionate rents. Navarra, known as \"u patri nostru\", our father, was of the old style: refined, well dressed, ruthless, and usually letting others do the killing. Between 1944 and 1948 Corleone recorded 57 murders.",
+      "evidence": [
+       {
+        "source": "wp-navarra",
+        "note": "Cites refs [1]–[3]. Family history is drawn from the article on Navarra."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "power",
+    "heading": "Hospitals, trucks and votes",
+    "paragraphs": [
+     {
+      "text": "Navarra built his power through the Mafia's network of favours and through public posts. With abandoned Allied army vehicles he started a trucking company that served his cattle rustling. He became chief doctor of Corleone's hospital in 1946 after his predecessor was murdered, and medical adviser to the state railways after a competition in which he was the only candidate. A new hospital stood empty from 1952 until his death. He issued false certificates of blindness so his men could accompany \"blind\" voters into the polling booth. After a brief flirtation with separatism he joined the Christian Democrats in 1948. The Antimafia Commission later concluded from his modest estate that he had pursued power rather than money.",
+      "evidence": [
+       {
+        "source": "wp-navarra",
+        "note": "Cites refs [1], [3]–[8], [13]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "rizzotto",
+    "heading": "Rizzotto and the shepherd boy",
+    "paragraphs": [
+     {
+      "text": "In March 1948 Navarra's protégé {{luciano-leggio|Luciano Leggio}} {{murder-rizzotto|murdered}} the Socialist trade unionist {{placido-rizzotto|Placido Rizzotto}}. The only witness, an 11-year-old shepherd, {{giuseppe-letizia|Giuseppe Letizia}}, died after an injection at Navarra's hospital, and the press blamed Navarra. He was arrested but never convicted, and was sent into internal exile in Calabria, where he grew close to the 'Ndrangheta boss {{antonio-macri|Antonio Macrì}}; his political friends had him home within a year.",
+      "evidence": [
+       {
+        "source": "wp-navarra",
+        "note": "Cites refs [3], [9], [10]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "end",
+    "heading": "The end of the doctor",
+    "paragraphs": [
+     {
+      "text": "Leggio built rackets of his own, and the two fell out over a planned dam on the Belice river, which Navarra's landowners opposed and Leggio wanted for the haulage contracts. In June 1958 Navarra's gunmen failed to kill Leggio. On 2 August 1958 Navarra and a colleague with no criminal links were {{murder-navarra|machine-gunned}} in their car on a country road. Three of Navarra's friends were killed in September, and reprisals went on until 1963. Leggio became boss of Corleone; {{bernardo-provenzano|Provenzano}} and {{salvatore-riina|Riina}} were among the suspected killers, and with them the family became the core of the {{corleonesi|Corleonesi}}.",
+      "evidence": [
+       {
+        "source": "wp-navarra",
+        "note": "Cites refs [1], [9], [11], [12]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   }
+  ]
  }
 ]
