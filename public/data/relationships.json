@@ -1538,5 +1538,655 @@
   },
   "end": null,
   "org": "antimafia-pool"
+ },
+ {
+  "id": "boss--michele-cavataio--acquasanta-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "michele-cavataio",
+  "to": "acquasanta-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cavataio"
+   }
+  ],
+  "start": {
+   "date": "1955",
+   "approx": false
+  },
+  "end": {
+   "date": "1969-12-10",
+   "approx": false
+  },
+  "role": "Boss"
+ },
+ {
+  "id": "member--michele-cavataio--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "michele-cavataio",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cavataio"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member of the first Commission"
+ },
+ {
+  "id": "rival--michele-cavataio--salvatore-greco-ciaschiteddu",
+  "category": "association",
+  "type": "rival",
+  "from": "michele-cavataio",
+  "to": "salvatore-greco-ciaschiteddu",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-cavataio",
+    "note": "Cites Dickie, p. 328; Stille, pp. 103–04."
+   }
+  ],
+  "start": {
+   "date": "1962",
+   "approx": false
+  },
+  "end": {
+   "date": "1969-12-10",
+   "approx": false
+  },
+  "notes": "Greco pushed for Cavataio's killing at the Zürich meeting, according to Buscetta's account."
+ },
+ {
+  "id": "rival--bernardo-provenzano--michele-cavataio",
+  "category": "association",
+  "type": "rival",
+  "from": "bernardo-provenzano",
+  "to": "michele-cavataio",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-cavataio",
+    "note": "Cites La Repubblica, 29 April 2009."
+   }
+  ],
+  "start": {
+   "date": "1969-12-10",
+   "approx": false
+  },
+  "end": {
+   "date": "1969-12-10",
+   "approx": false
+  },
+  "notes": "Provenzano took part in the killing at Viale Lazio.",
+  "finding": "Life sentence for Provenzano for the Viale Lazio massacre, April 2009."
+ },
+ {
+  "id": "rival--gaetano-badalamenti--peppino-impastato",
+  "category": "association",
+  "type": "rival",
+  "from": "gaetano-badalamenti",
+  "to": "peppino-impastato",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-impastato"
+   }
+  ],
+  "start": {
+   "date": "1976",
+   "approx": false
+  },
+  "end": {
+   "date": "1978-05-09",
+   "approx": false
+  },
+  "notes": "Impastato mocked Badalamenti on Radio Aut.",
+  "finding": "Badalamenti sentenced to life for ordering Impastato's murder, Corte di Assise di Palermo, 11 April 2002."
+ },
+ {
+  "id": "investigated--cesare-terranova--luciano-leggio",
+  "category": "association",
+  "type": "investigated",
+  "from": "cesare-terranova",
+  "to": "luciano-leggio",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-terranova",
+    "note": "Cites Servadio, pp. 169–70."
+   }
+  ],
+  "start": {
+   "date": "1965",
+   "approx": false
+  },
+  "end": {
+   "date": "1969",
+   "approx": false
+  },
+  "notes": "Terranova ordered the prosecution of Leggio and over sixty Corleonesi."
+ },
+ {
+  "id": "colleague--cesare-terranova--pio-la-torre",
+  "category": "association",
+  "type": "colleague",
+  "from": "cesare-terranova",
+  "to": "pio-la-torre",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-terranova",
+    "note": "Cites Jamieson, pp. 22–23."
+   },
+   {
+    "source": "wp-la-torre"
+   }
+  ],
+  "start": {
+   "date": "1972",
+   "approx": false
+  },
+  "end": {
+   "date": "1979",
+   "approx": false
+  },
+  "notes": "Co-authors of the 1976 Antimafia Commission minority report."
+ },
+ {
+  "id": "succeeded--cesare-terranova--rocco-chinnici",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "cesare-terranova",
+  "to": "rocco-chinnici",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-terranova",
+    "note": "Cites Schneider & Schneider, p. 135; Stille, pp. 30–31."
+   }
+  ],
+  "start": {
+   "date": "1979",
+   "approx": false
+  },
+  "end": null,
+  "role": "Head of the Palermo Office of Instruction",
+  "notes": "Chinnici succeeded Terranova after his murder."
+ },
+ {
+  "id": "boss--rosario-riccobono--partanna-mondello-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "rosario-riccobono",
+  "to": "partanna-mondello-family",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-riccobono",
+    "note": "Cites Tribunale di Palermo, sentenza Lima, 15 July 1998."
+   }
+  ],
+  "start": {
+   "date": "1968",
+   "approx": false
+  },
+  "end": {
+   "date": "1982-11-30",
+   "approx": false
+  },
+  "role": "Boss",
+  "finding": "Stated in the Tribunale di Palermo judgment in the Lima trial, 15 July 1998."
+ },
+ {
+  "id": "member--rosario-riccobono--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "rosario-riccobono",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-riccobono"
+   }
+  ],
+  "start": {
+   "date": "1974",
+   "approx": false
+  },
+  "end": {
+   "date": "1982-11-30",
+   "approx": false
+  },
+  "role": "Capo mandamento for Partanna"
+ },
+ {
+  "id": "ally--rosario-riccobono--salvatore-riina",
+  "category": "association",
+  "type": "ally",
+  "from": "rosario-riccobono",
+  "to": "salvatore-riina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-riccobono",
+    "note": "Cites Stille, pp. 111–12."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": false
+  },
+  "end": {
+   "date": "1982-11",
+   "approx": false
+  },
+  "notes": "Sided with the Corleonesi in the Second Mafia War before being killed by them."
+ },
+ {
+  "id": "betrayal--salvatore-riina--rosario-riccobono",
+  "category": "association",
+  "type": "betrayal",
+  "from": "salvatore-riina",
+  "to": "rosario-riccobono",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-riccobono",
+    "note": "Cites Lo Forte (1999); Paoli, pp. 92–93."
+   }
+  ],
+  "start": {
+   "date": "1982-11-30",
+   "approx": false
+  },
+  "end": {
+   "date": "1982-11-30",
+   "approx": false
+  },
+  "notes": "Riccobono and his men were eliminated by the Corleonesi."
+ },
+ {
+  "id": "member--gaspare-mutolo--partanna-mondello-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "gaspare-mutolo",
+  "to": "partanna-mondello-family",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-mutolo"
+   }
+  ],
+  "start": {
+   "date": "1973",
+   "approx": false
+  },
+  "end": {
+   "date": "1992",
+   "approx": false
+  },
+  "role": "Soldier; Riccobono's right-hand man"
+ },
+ {
+  "id": "associate--gaspare-mutolo--rosario-riccobono",
+  "category": "association",
+  "type": "associate",
+  "from": "gaspare-mutolo",
+  "to": "rosario-riccobono",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-riccobono",
+    "note": "Cites Mutolo interrogation, 17 July 1992."
+   },
+   {
+    "source": "wp-mutolo"
+   }
+  ],
+  "start": {
+   "date": "1967",
+   "approx": false
+  },
+  "end": {
+   "date": "1982-11-30",
+   "approx": false
+  },
+  "notes": "Childhood acquaintances; Mutolo was his right-hand man."
+ },
+ {
+  "id": "associate--gaspare-mutolo--salvatore-riina",
+  "category": "association",
+  "type": "associate",
+  "from": "gaspare-mutolo",
+  "to": "salvatore-riina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mutolo"
+   }
+  ],
+  "start": {
+   "date": "1965",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Cellmates at Ucciardone in 1965; Mutolo later acted as Riina's driver."
+ },
+ {
+  "id": "investigated--paolo-borsellino--gaspare-mutolo",
+  "category": "association",
+  "type": "investigated",
+  "from": "paolo-borsellino",
+  "to": "gaspare-mutolo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mutolo"
+   }
+  ],
+  "start": {
+   "date": "1992-07-16",
+   "approx": false
+  },
+  "end": {
+   "date": "1992-07-19",
+   "approx": false
+  },
+  "notes": "Borsellino questioned Mutolo in the days before his murder."
+ },
+ {
+  "id": "member--francesco-marino-mannoia--santa-maria-di-gesu",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "francesco-marino-mannoia",
+  "to": "santa-maria-di-gesu",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-marino-mannoia",
+    "note": "Cites Stille, pp. 302–10."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1981",
+   "approx": false
+  },
+  "role": "Soldier; heroin chemist"
+ },
+ {
+  "id": "associate--francesco-marino-mannoia--stefano-bontade",
+  "category": "association",
+  "type": "associate",
+  "from": "francesco-marino-mannoia",
+  "to": "stefano-bontade",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-marino-mannoia",
+    "note": "Cites Stille, pp. 302–10."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1981-04-23",
+   "approx": false
+  },
+  "notes": "Refined heroin for Bontade."
+ },
+ {
+  "id": "investigated--giovanni-falcone--francesco-marino-mannoia",
+  "category": "association",
+  "type": "investigated",
+  "from": "giovanni-falcone",
+  "to": "francesco-marino-mannoia",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-marino-mannoia"
+   }
+  ],
+  "start": {
+   "date": "1989-10-08",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Falcone took his testimony."
+ },
+ {
+  "id": "boss--benedetto-santapaola--catania-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "benedetto-santapaola",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-santapaola"
+   }
+  ],
+  "start": {
+   "date": "1975",
+   "approx": true
+  },
+  "end": null,
+  "role": "Boss"
+ },
+ {
+  "id": "ally--benedetto-santapaola--salvatore-riina",
+  "category": "association",
+  "type": "ally",
+  "from": "benedetto-santapaola",
+  "to": "salvatore-riina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-santapaola",
+    "note": "No citation attached in the article."
+   }
+  ],
+  "start": {
+   "date": "1975",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Riina backed Santapaola's faction and reportedly hunted with him while a fugitive."
+ },
+ {
+  "id": "associate--rosario-riccobono--benedetto-santapaola",
+  "category": "association",
+  "type": "associate",
+  "from": "rosario-riccobono",
+  "to": "benedetto-santapaola",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-riccobono",
+    "note": "Cites Stille, p. 79."
+   }
+  ],
+  "start": {
+   "date": "1980",
+   "approx": true
+  },
+  "end": {
+   "date": "1982",
+   "approx": false
+  },
+  "notes": "Negotiated heroin shipments from Thailand together."
+ },
+ {
+  "id": "boss--giuseppe-graviano--brancaccio-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-graviano",
+  "to": "brancaccio-family",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-graviano",
+    "note": "Cites ordinanza, Tribunale di Caltanissetta, 11 April 1994."
+   }
+  ],
+  "start": {
+   "date": "1990",
+   "approx": true
+  },
+  "end": {
+   "date": "1994-01-27",
+   "approx": false
+  },
+  "role": "Boss, with his brother Filippo",
+  "finding": "Described in the custody order of the Tribunale di Caltanissetta, 11 April 1994."
+ },
+ {
+  "id": "associate--giuseppe-graviano--matteo-messina-denaro",
+  "category": "association",
+  "type": "associate",
+  "from": "giuseppe-graviano",
+  "to": "matteo-messina-denaro",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-graviano"
+   }
+  ],
+  "start": {
+   "date": "1993",
+   "approx": false
+  },
+  "end": {
+   "date": "1994",
+   "approx": false
+  },
+  "notes": "Among the bosses who met after Riina's arrest and chose the 1993 bombing campaign."
+ },
+ {
+  "id": "member--salvatore-lo-piccolo--partanna-mondello-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "salvatore-lo-piccolo",
+  "to": "partanna-mondello-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-lo-piccolo"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1982-11",
+   "approx": false
+  },
+  "role": "Riccobono's driver"
+ },
+ {
+  "id": "boss--salvatore-lo-piccolo--san-lorenzo-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "salvatore-lo-piccolo",
+  "to": "san-lorenzo-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-lo-piccolo"
+   }
+  ],
+  "start": {
+   "date": "1993",
+   "approx": false
+  },
+  "end": {
+   "date": "2007-11-05",
+   "approx": false
+  },
+  "role": "Capomandamento"
+ },
+ {
+  "id": "associate--salvatore-lo-piccolo--bernardo-provenzano",
+  "category": "association",
+  "type": "associate",
+  "from": "salvatore-lo-piccolo",
+  "to": "bernardo-provenzano",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-lo-piccolo",
+    "note": "Notes seized at Provenzano's arrest; cites The Guardian, 21 June 2006."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2006-04-11",
+   "approx": false
+  },
+  "notes": "Corresponded with Provenzano by pizzini, signing as number 30."
+ },
+ {
+  "id": "boss--antonino-giuffre--caccamo-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "antonino-giuffre",
+  "to": "caccamo-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giuffre",
+    "note": "Cites La Repubblica, 18 Oct 2002."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2002-04-16",
+   "approx": false
+  },
+  "role": "Capomandamento"
+ },
+ {
+  "id": "associate--antonino-giuffre--bernardo-provenzano",
+  "category": "association",
+  "type": "associate",
+  "from": "antonino-giuffre",
+  "to": "bernardo-provenzano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giuffre",
+    "note": "Cites Adnkronos, 23 Nov 2002."
+   }
+  ],
+  "start": {
+   "date": "1993",
+   "approx": false
+  },
+  "end": {
+   "date": "2002-04-16",
+   "approx": false
+  },
+  "notes": "One of Provenzano's right-hand men after Riina's arrest."
+ },
+ {
+  "id": "associate--antonino-giuffre--michele-greco",
+  "category": "association",
+  "type": "associate",
+  "from": "antonino-giuffre",
+  "to": "michele-greco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giuffre",
+    "note": "Cites Adnkronos, 23 Nov 2002."
+   }
+  ],
+  "start": {
+   "date": "1980",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Sheltered Greco near Caccamo while he was a fugitive."
  }
 ]

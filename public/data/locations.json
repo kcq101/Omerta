@@ -306,5 +306,144 @@
   "region": "apulia",
   "kind": "city",
   "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "catania",
+  "name": "Catania",
+  "coords": [
+   15.087,
+   37.502
+  ],
+  "region": "sicily",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "montelepre",
+  "name": "Montelepre",
+  "coords": [
+   13.174,
+   38.091
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "portella-della-ginestra",
+  "name": "Portella della Ginestra",
+  "coords": [
+   13.262,
+   37.989
+  ],
+  "region": "sicily",
+  "kind": "site",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "note": "Mountain pass between Piana degli Albanesi and San Giuseppe Jato."
+ },
+ {
+  "id": "petralia-sottana",
+  "name": "Petralia Sottana",
+  "coords": [
+   14.091,
+   37.808
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "bagheria",
+  "name": "Bagheria",
+  "coords": [
+   13.508,
+   38.08
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "roccapalumba",
+  "name": "Roccapalumba",
+  "coords": [
+   13.635,
+   37.806
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "giardinello",
+  "name": "Giardinello",
+  "coords": [
+   13.155,
+   38.087
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "caccamo",
+  "name": "Caccamo",
+  "coords": [
+   13.667,
+   37.933
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "acquasanta",
+  "name": "Acquasanta",
+  "coords": [
+   13.367,
+   38.148
+  ],
+  "region": "sicily",
+  "kind": "district",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "within": "palermo",
+  "note": "Seaside district in the north of Palermo."
+ },
+ {
+  "id": "partanna-mondello",
+  "name": "Partanna-Mondello",
+  "coords": [
+   13.322,
+   38.19
+  ],
+  "region": "sicily",
+  "kind": "district",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "within": "palermo",
+  "note": "District in the north of Palermo, towards Mondello."
+ },
+ {
+  "id": "brancaccio",
+  "name": "Brancaccio",
+  "coords": [
+   13.392,
+   38.096
+  ],
+  "region": "sicily",
+  "kind": "district",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "within": "palermo",
+  "note": "District in the south-east of Palermo."
+ },
+ {
+  "id": "florence",
+  "name": "Florence",
+  "coords": [
+   11.256,
+   43.769
+  ],
+  "region": "tuscany",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
  }
 ]

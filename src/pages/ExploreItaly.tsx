@@ -140,7 +140,7 @@ export function ExploreItaly() {
               {markers.map(({ l, n, seats, people }) => {
                 const [x, y] = project(l.coords); const s = Math.pow(k, 0.8);
                 const r = n ? (2.4 + Math.sqrt(n) * 1.6) / s : 2.6 / s; const seat = seats.length > 0;
-                const showLabel = k > 2.5 || n >= 6;
+                const showLabel = n >= Math.max(1, 9 - k) || (seat && k > 3);
                 return (
                   <g key={l.id} className={`marker ${seat ? 'seat' : ''} ${place === l.id ? 'sel' : ''}`} transform={`translate(${x},${y})`} onClick={(e) => { e.stopPropagation(); nav(`/explore/place/${l.id}`); }}>
                     <circle className="hit" r={Math.max(r + 4 / s, 9 / k)} />

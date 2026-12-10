@@ -9,7 +9,7 @@
   "color": "#8e2a2a",
   "structure": "pyramidal-commission",
   "structureNote": "Families (cosche) grouped into mandamenti; mandamento representatives sat on a provincial Commission. Per the Wikipedia summary of Buscetta's testimony, the Commission decided by consensus and acted as a consultation body, not a central government. The unitary model (the 'Buscetta theorem') was upheld by the Court of Cassation on 30 January 1992.",
-  "summary": "The Sicilian Mafia. This first research phase covers Palermo province, Corleone and Trapani province from the late 1940s to 2023.",
+  "summary": "The Sicilian Mafia. Research so far covers Palermo and its province, Corleone, Trapani province and Catania, from the late 1940s to the present.",
   "evidence": [
    {
     "source": "wp-commission",
@@ -262,5 +262,106 @@
   "summary": "Not yet researched. This organisation is scheduled for Phase 4. No people, relationships or events have been entered.",
   "evidence": [],
   "research": "not-started"
+ },
+ {
+  "id": "acquasanta-family",
+  "name": "Acquasanta family",
+  "nativeName": "Famiglia dell'Acquasanta",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "acquasanta",
+  "summary": "Palermo family whose boss from 1955 was Michele Cavataio, killed in the Viale Lazio massacre of 1969.",
+  "evidence": [
+   {
+    "source": "wp-cavataio"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "partanna-mondello-family",
+  "name": "Partanna-Mondello family",
+  "nativeName": "Famiglia di Partanna-Mondello",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "partanna-mondello",
+  "summary": "Palermo family led by Rosario Riccobono from 1968 until he and his men were wiped out in November 1982. Gaspare Mutolo and Salvatore Lo Piccolo began their careers in it.",
+  "evidence": [
+   {
+    "source": "wp-riccobono"
+   },
+   {
+    "source": "wp-mutolo"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "catania-family",
+  "name": "Catania family (Santapaola)",
+  "nativeName": "Famiglia di Catania",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "catania",
+  "summary": "The Cosa Nostra family of Catania, led by Giuseppe Calderone until Benedetto \"Nitto\" Santapaola took over in the 1970s with Corleonesi backing.",
+  "evidence": [
+   {
+    "source": "wp-santapaola"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "brancaccio-family",
+  "name": "Brancaccio mandamento",
+  "nativeName": "Mandamento di Brancaccio",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "brancaccio",
+  "summary": "Palermo mandamento (Brancaccio-Ciaculli) represented on the Commission by the Graviano brothers in the early 1990s, in place of the imprisoned Giuseppe Lucchese.",
+  "evidence": [
+   {
+    "source": "wp-graviano",
+    "note": "Cites ordinanza di custodia cautelare, Tribunale di Caltanissetta, 11 April 1994."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "san-lorenzo-family",
+  "name": "San Lorenzo mandamento",
+  "nativeName": "Mandamento di San Lorenzo",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "palermo",
+  "summary": "Palermo mandamento headed by Salvatore Lo Piccolo from 1993, after Salvatore Biondino was imprisoned.",
+  "evidence": [
+   {
+    "source": "wp-lo-piccolo"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "caccamo-family",
+  "name": "Caccamo mandamento",
+  "nativeName": "Mandamento di Caccamo",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "caccamo",
+  "summary": "Mandamento in the province of Palermo headed by Antonino Giuffrè after the arrest of Francesco Intile.",
+  "evidence": [
+   {
+    "source": "wp-giuffre",
+    "note": "Cites Bolzoni, La Repubblica, 18 Oct 2002."
+   }
+  ],
+  "research": "in-progress"
  }
 ]

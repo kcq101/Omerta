@@ -25,5 +25,5 @@ export const CAT_COLOR = { family: '#77745C', hierarchy: '#813D3B', association:
 export const CAT_LINE = { family: 'solid', hierarchy: 'solid', association: 'dashed', succession: 'dotted' } as const;
 export const TIER_LABEL = { primary: 'Primary', secondary: 'Secondary', tertiary: 'Tertiary reference' } as const;
 export const CATEGORY_LABEL: Record<string, string> = {
-  mafia: 'Mafia figure', cooperator: 'Cooperating witness', magistrate: 'Magistrate', 'law-enforcement': 'Law enforcement', victim: 'Victim', family: 'Family member', official: 'Official',
+  mafia: 'Mafia figure', cooperator: 'Cooperating witness', magistrate: 'Magistrate', 'law-enforcement': 'Law enforcement', victim: 'Victim', family: 'Family member', official: 'Official', other: 'Other',
 };

@@ -158,6 +158,12 @@
     "person": "salvatore-greco-ciaschiteddu",
     "role": "reported intended target",
     "classification": "corroborated"
+   },
+   {
+    "person": "michele-cavataio",
+    "role": "held responsible for the bomb",
+    "classification": "alleged",
+    "note": "Rests on Buscetta's account and uncited statements."
    }
   ],
   "orgs": [
@@ -201,6 +207,11 @@
    }
   ],
   "participants": [
+   {
+    "person": "michele-cavataio",
+    "role": "target; killed",
+    "classification": "corroborated"
+   },
    {
     "person": "bernardo-provenzano",
     "role": "member of hit squad",
@@ -838,6 +849,18 @@
       "source": "wp-dalla-chiesa"
      }
     ]
+   },
+   {
+    "person": "gaspare-mutolo",
+    "role": "sentenced",
+    "classification": "judicial",
+    "note": "16 years."
+   },
+   {
+    "person": "benedetto-santapaola",
+    "role": "sentenced",
+    "classification": "judicial",
+    "note": "Life in absentia."
    }
   ],
   "orgs": [
@@ -934,6 +957,11 @@
    {
     "person": "matteo-messina-denaro",
     "role": "convicted as instigator (life, 2020)",
+    "classification": "judicial"
+   },
+   {
+    "person": "benedetto-santapaola",
+    "role": "sentenced to life (1997)",
     "classification": "judicial"
    }
   ],
@@ -1124,6 +1152,11 @@
     "person": "matteo-messina-denaro",
     "role": "convicted (life, 2012)",
     "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-graviano",
+    "role": "sentenced to life (2012)",
+    "classification": "judicial"
    }
   ],
   "orgs": [],
@@ -1196,5 +1229,474 @@
    }
   ],
   "orgs": []
+ },
+ {
+  "id": "portella-della-ginestra",
+  "title": "Portella della Ginestra massacre",
+  "date": "1947-05-01",
+  "location": "portella-della-ginestra",
+  "type": "massacre",
+  "summary": "Salvatore Giuliano's band fired on a May Day gathering of peasants at Portella della Ginestra, killing 11 people, among them a woman and three children, and wounding two to three dozen. Who, if anyone, commissioned the attack remains disputed.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-giuliano",
+    "note": "Cites Chandler, King of the Mountain, pp. 92–94, 206–07."
+   }
+  ],
+  "participants": [
+   {
+    "person": "salvatore-giuliano",
+    "role": "leader of the band",
+    "classification": "judicial",
+    "note": "Killed before the trial ended."
+   }
+  ],
+  "orgs": [],
+  "finding": "Viterbo court, May 1952: twelve members of the band, including Gaspare Pisciotta, sentenced to life.",
+  "notes": "Pisciotta accused politicians of commissioning the massacre; these accusations were never proven."
+ },
+ {
+  "id": "death-giuliano",
+  "title": "Death of Salvatore Giuliano",
+  "date": "1950-07-05",
+  "location": "castelvetrano",
+  "type": "murder",
+  "summary": "Giuliano was killed in Castelvetrano. The police presented it as a gun battle; reporting by Tommaso Besozzi and later admissions showed that his lieutenant Gaspare Pisciotta had shot him, by agreement with the Carabinieri.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giuliano",
+    "note": "Cites Chandler, pp. 188–203."
+   }
+  ],
+  "participants": [
+   {
+    "person": "salvatore-giuliano",
+    "role": "killed",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": []
+ },
+ {
+  "id": "murder-impastato",
+  "title": "Murder of Peppino Impastato",
+  "date": "1978-05-09",
+  "location": "cinisi",
+  "type": "murder",
+  "summary": "Activist Peppino Impastato was killed with explosives on the railway line at Cinisi. Investigators first called him a terrorist killed by his own bomb. The case was reopened in 1996, and in 2002 Gaetano Badalamenti was sentenced to life for ordering the murder.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-impastato",
+    "note": "Cites Corte di Assise di Palermo, 11 April 2002."
+   }
+  ],
+  "participants": [
+   {
+    "person": "peppino-impastato",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "gaetano-badalamenti",
+    "role": "ordered the murder",
+    "classification": "judicial",
+    "note": "Life sentence, 11 April 2002."
+   }
+  ],
+  "orgs": [
+   "cinisi"
+  ],
+  "finding": "Corte di Assise di Palermo, 11 April 2002: life imprisonment for Gaetano Badalamenti."
+ },
+ {
+  "id": "murder-terranova",
+  "title": "Murder of Cesare Terranova",
+  "date": "1979-09-25",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "Judge Cesare Terranova and his bodyguard Lenin Mancuso were shot dead in Palermo, months after Terranova returned to the courts. Cooperating witnesses said Luciano Leggio ordered it from prison; Leggio was acquitted. In 2000 members of the Commission were sentenced to life as instigators.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-terranova",
+    "note": "Cites Corriere della Sera and La Repubblica, 16 Jan 2000; Giornale di Sicilia, 8 Oct 2004."
+   }
+  ],
+  "participants": [
+   {
+    "person": "cesare-terranova",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "luciano-leggio",
+    "role": "accused of ordering it; acquitted 1983 and 1986",
+    "classification": "alleged"
+   },
+   {
+    "person": "salvatore-riina",
+    "role": "instigator",
+    "classification": "judicial"
+   },
+   {
+    "person": "michele-greco",
+    "role": "instigator",
+    "classification": "judicial"
+   },
+   {
+    "person": "bernardo-provenzano",
+    "role": "instigator (life, 2000)",
+    "classification": "judicial"
+   },
+   {
+    "person": "bernardo-brusca",
+    "role": "instigator (life, 2000)",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-calo",
+    "role": "instigator (life, 2000)",
+    "classification": "judicial"
+   },
+   {
+    "person": "leoluca-bagarella",
+    "role": "accused as killer; acquitted",
+    "classification": "alleged"
+   }
+  ],
+  "orgs": [
+   "commission"
+  ],
+  "finding": "15 January 2000: life sentences for Riina, B. Brusca, Provenzano, F. Madonia, Calò, Geraci and M. Greco; confirmed by Cassation in October 2004 for Riina, Greco, Geraci and Madonia."
+ },
+ {
+  "id": "murder-la-torre",
+  "title": "Murder of Pio La Torre",
+  "date": "1982-04-30",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "Communist deputy Pio La Torre and his driver Rosario Di Salvo were shot dead in Palermo. After the murder of dalla Chiesa that September, Parliament passed La Torre's law creating the crime of Mafia-type association (article 416-bis).",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-la-torre",
+    "note": "Cites La Stampa, 13 Apr 1995; La Repubblica, 29 June 2004."
+   }
+  ],
+  "participants": [
+   {
+    "person": "pio-la-torre",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "giuseppe-greco-scarpuzzedda",
+    "role": "named in the hit team",
+    "classification": "corroborated"
+   },
+   {
+    "person": "michele-greco",
+    "role": "instigator (life, 1995)",
+    "classification": "judicial"
+   },
+   {
+    "person": "salvatore-riina",
+    "role": "instigator (life, 1995)",
+    "classification": "judicial"
+   },
+   {
+    "person": "bernardo-provenzano",
+    "role": "instigator (life, 1995)",
+    "classification": "judicial"
+   },
+   {
+    "person": "bernardo-brusca",
+    "role": "instigator (life, 1995)",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-calo",
+    "role": "instigator (life, 1995)",
+    "classification": "judicial"
+   }
+  ],
+  "orgs": [
+   "commission"
+  ],
+  "finding": "12 April 1995: life sentences for Commission members M. Greco, Riina, B. Brusca, Provenzano, Calò, F. Madonia and Geraci; 2004: life for Antonino Madonia and Giuseppe Lucchese."
+ },
+ {
+  "id": "riccobono-massacre",
+  "title": "Elimination of the Riccobono family",
+  "date": "1982-11-30",
+  "location": "palermo",
+  "type": "massacre",
+  "summary": "Rosario Riccobono and eight of his men vanished at the end of November 1982. According to informants they were separated at a gathering at Michele Greco's estate and strangled. Most of his entourage was killed within days.",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-riccobono",
+    "note": "Cites Paoli, Mafia Brotherhoods, pp. 92–93; Stille, pp. 111–12."
+   }
+  ],
+  "participants": [
+   {
+    "person": "rosario-riccobono",
+    "role": "victim",
+    "classification": "testimony"
+   },
+   {
+    "person": "giuseppe-greco-scarpuzzedda",
+    "role": "named by informants as the killer",
+    "classification": "testimony"
+   },
+   {
+    "person": "salvatore-lo-piccolo",
+    "role": "survivor (Riccobono's driver)",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "partanna-mondello-family",
+   "corleonesi"
+  ],
+  "notes": "Exact date uncertain: Riccobono's death was confirmed only in 1989. Early press blamed Buscetta, who was in Brazil and had no part in it.",
+  "approx": true
+ },
+ {
+  "id": "marino-mannoia-cooperation",
+  "title": "Marino Mannoia begins cooperating",
+  "date": "1989-10-08",
+  "location": "palermo",
+  "type": "cooperation",
+  "summary": "Francesco Marino Mannoia began giving testimony to Giovanni Falcone, months after his brother Agostino disappeared.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-marino-mannoia",
+    "note": "Cites Stille, pp. 302–10."
+   }
+  ],
+  "participants": [
+   {
+    "person": "francesco-marino-mannoia",
+    "role": "cooperating witness",
+    "classification": "corroborated"
+   },
+   {
+    "person": "giovanni-falcone",
+    "role": "interrogating magistrate",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": []
+ },
+ {
+  "id": "bagheria-reprisal-1989",
+  "title": "Murders of the Marino Mannoia women",
+  "date": "1989-11-23",
+  "location": "bagheria",
+  "type": "murder",
+  "summary": "Francesco Marino Mannoia's mother, sister and aunt were murdered in Bagheria in reprisal for his cooperation.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-marino-mannoia"
+   }
+  ],
+  "participants": [
+   {
+    "person": "francesco-marino-mannoia",
+    "role": "relatives killed in reprisal",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": []
+ },
+ {
+  "id": "mutolo-cooperation",
+  "title": "Mutolo begins cooperating",
+  "date": "1992-07-16",
+  "location": "rome",
+  "type": "cooperation",
+  "summary": "Gaspare Mutolo was questioned by Paolo Borsellino on 16 July 1992 and the next day began to speak about collusion between Cosa Nostra and state officials. Borsellino was killed on 19 July.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mutolo",
+    "note": "Cites La Repubblica, 8 June 1994."
+   }
+  ],
+  "participants": [
+   {
+    "person": "gaspare-mutolo",
+    "role": "cooperating witness",
+    "classification": "corroborated"
+   },
+   {
+    "person": "paolo-borsellino",
+    "role": "questioning magistrate",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [],
+  "notes": "The place of the interviews is not stated in the source; shown at Rome for display only."
+ },
+ {
+  "id": "arrest-santapaola",
+  "title": "Arrest of Nitto Santapaola",
+  "date": "1993-05-18",
+  "location": "catania",
+  "type": "arrest",
+  "summary": "Benedetto Santapaola was arrested at a farmhouse outside Catania after eleven years as a fugitive.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-santapaola",
+    "note": "Cites New York Times, 27 June 1993."
+   }
+  ],
+  "participants": [
+   {
+    "person": "benedetto-santapaola",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "catania-family"
+  ]
+ },
+ {
+  "id": "bombings-1993",
+  "title": "Bombings in Florence, Milan and Rome",
+  "date": "1993-05-27",
+  "location": "florence",
+  "type": "massacre",
+  "summary": "After Riina's arrest, bombs in Florence (Via dei Georgofili, 27 May 1993), Milan and Rome killed 10 people and injured 93. The Graviano brothers were sentenced to life as organisers.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-graviano",
+    "note": "Cites La Repubblica, 6 May 2002; Almanacco dei Misteri."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giuseppe-graviano",
+    "role": "organiser",
+    "classification": "judicial"
+   }
+  ],
+  "orgs": [
+   "brancaccio-family"
+  ],
+  "finding": "Life sentences for Giuseppe and Filippo Graviano, confirmed on appeal (reported 6 May 2002).",
+  "notes": "The day-by-day dates of the individual attacks are not yet sourced in OMERTÀ beyond the start and end of the campaign.",
+  "endDate": "1993-07-28"
+ },
+ {
+  "id": "murder-puglisi",
+  "title": "Murder of Father Pino Puglisi",
+  "date": "1993-09-15",
+  "location": "brancaccio",
+  "type": "murder",
+  "summary": "Father Pino Puglisi, a parish priest in Brancaccio who opposed the Mafia, was shot dead. The Graviano brothers were sentenced to life for ordering the killing.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-graviano",
+    "note": "Cites La Repubblica, 23 June 1994 and 20 Feb 2001."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giuseppe-graviano",
+    "role": "ordered the murder",
+    "classification": "judicial"
+   }
+  ],
+  "orgs": [
+   "brancaccio-family"
+  ],
+  "finding": "Life sentence for the Graviano brothers (reported 20 February 2001)."
+ },
+ {
+  "id": "arrest-graviano",
+  "title": "Arrest of the Graviano brothers",
+  "date": "1994-01-27",
+  "location": "milan",
+  "type": "arrest",
+  "summary": "Giuseppe and Filippo Graviano were arrested in Milan.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-graviano",
+    "note": "Cites La Repubblica, 29 Jan 1994."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giuseppe-graviano",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "brancaccio-family"
+  ]
+ },
+ {
+  "id": "arrest-giuffre",
+  "title": "Arrest of Antonino Giuffrè",
+  "date": "2002-04-16",
+  "location": "roccapalumba",
+  "type": "arrest",
+  "summary": "Antonino Giuffrè was arrested in a sheepfold near Roccapalumba with hundreds of pizzini. He began cooperating in June.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giuffre",
+    "note": "Cites La Repubblica, 17 Apr 2002."
+   }
+  ],
+  "participants": [
+   {
+    "person": "antonino-giuffre",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "caccamo-family"
+  ]
+ },
+ {
+  "id": "arrest-lo-piccolo",
+  "title": "Arrest of Salvatore Lo Piccolo",
+  "date": "2007-11-05",
+  "location": "giardinello",
+  "type": "arrest",
+  "summary": "Salvatore Lo Piccolo, his son Sandro, Gaspare Pulizzi and Andrea Adamo were arrested at a villa near Giardinello, between Cinisi and Terrasini.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-lo-piccolo",
+    "note": "Cites La Repubblica, 5 Nov 2007; BBC News, 5 Nov 2007."
+   }
+  ],
+  "participants": [
+   {
+    "person": "salvatore-lo-piccolo",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "san-lorenzo-family"
+  ]
  }
 ]
