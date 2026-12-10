@@ -41,3 +41,7 @@ Accepted as PD-Italy: Michele Navarra (died 1958), Stefano Bontade (apparently 1
 Accepted as fair use: Leoluca Bagarella, Giovanni Brusca, Gaetano Badalamenti, Bernardo Brusca, Matteo Messina Denaro (cropped to the photograph; the age-progressed identikit half is not shown), Francesco Messina Denaro, Giuseppe Calò, Giuseppe "Pino" Greco, Francesca Morvillo, Salvatore Contorno. Several of these carry "public domain" or "own work" tags on their file pages that are implausible for post-1976 or press photographs; OMERTÀ does not rely on those tags.
 
 Rejected: Calogero Bagarella (sole source is a 2025 "own work" upload; identity cannot be checked), Salvatore "Ciaschiteddu" Greco (only photos of Michele Greco found), Giuseppe Di Matteo (only a distant photo on horseback; face not identifiable), Antonietta Bagarella and Santino Di Matteo (nothing found).
+
+## Review 4 (2026-12-10): wave-1 figures
+
+Accepted: Cavataio (L'Ora 1963, PD-Italy), Impastato (1977, PD-Italy, Centro Impastato), Terranova (Camera dei deputati, CC BY-SA 4.0), La Torre (Camera dei deputati, PD-Italy), Giuliano (1940s, PD-Italy), Riccobono (before 1982, PD-Italy), Marino Mannoia (1986, in custody, PD-Italy), Santapaola (police photo, PD-Italy), Lo Piccolo (police photo, PD-Italy), Graviano (fair use), Giuffrè (fair use; 2025 "own work" upload not relied on). Mutolo: nothing found.
