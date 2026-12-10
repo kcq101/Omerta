@@ -3773,12 +3773,13 @@
   "classification": "corroborated",
   "evidence": [
    {
-    "source": "wpen-maurizio-zuccaro"
+    "source": "wp-zuccaro",
+    "note": "Cites ref [8] (Santo La Causa's testimony)."
    }
   ],
   "start": null,
   "end": null,
-  "role": "Member",
+  "role": "Commanded his own group",
   "rank": "member"
  },
  {
@@ -9911,5 +9912,223 @@
   "start": null,
   "end": null,
   "notes": "Introduced Leggio to the Palermo meat market."
+ },
+ {
+  "id": "founder--francesco-la-rocca--caltagirone-family",
+  "category": "hierarchy",
+  "type": "founder",
+  "from": "francesco-la-rocca",
+  "to": "caltagirone-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-la-rocca",
+    "note": "Cites ref [2] of the article."
+   }
+  ],
+  "start": {
+   "date": "1982",
+   "approx": false
+  },
+  "end": null,
+  "role": "Founder"
+ },
+ {
+  "id": "boss--francesco-la-rocca--caltagirone-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "francesco-la-rocca",
+  "to": "caltagirone-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-la-rocca",
+    "note": "Cites ref [2] of the article."
+   }
+  ],
+  "start": {
+   "date": "1982",
+   "approx": false
+  },
+  "end": null,
+  "role": "Boss of the family",
+  "rank": "boss"
+ },
+ {
+  "id": "mentor--calogero-conti--francesco-la-rocca",
+  "category": "association",
+  "type": "mentor",
+  "from": "calogero-conti",
+  "to": "francesco-la-rocca",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-la-rocca",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Conti initiated him."
+ },
+ {
+  "id": "mentor--francesco-la-rocca--maurizio-di-gati",
+  "category": "association",
+  "type": "mentor",
+  "from": "francesco-la-rocca",
+  "to": "maurizio-di-gati",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-la-rocca",
+    "note": "Cites refs [2], [4] and [5] of the article."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "associate--francesco-la-rocca--bernardo-provenzano",
+  "category": "association",
+  "type": "associate",
+  "from": "francesco-la-rocca",
+  "to": "bernardo-provenzano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-la-rocca",
+    "note": "Cites refs [2] and [3] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Reportedly sheltered Provenzano."
+ },
+ {
+  "id": "ally--francesco-la-rocca--benedetto-santapaola",
+  "category": "association",
+  "type": "ally",
+  "from": "francesco-la-rocca",
+  "to": "benedetto-santapaola",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-la-rocca",
+    "note": "Cites ref [2] of the article."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "associate--antonino-sorci--lucky-luciano",
+  "category": "association",
+  "type": "associate",
+  "from": "antonino-sorci",
+  "to": "lucky-luciano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-sorci",
+    "note": "Cites ref [4] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Regarded as Luciano's lieutenant in Palermo, mid-1950s."
+ },
+ {
+  "id": "associate--antonino-sorci--rosario-mancino",
+  "category": "association",
+  "type": "associate",
+  "from": "antonino-sorci",
+  "to": "rosario-mancino",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-sorci",
+    "note": "Cites refs [1] and [5] of the article."
+   }
+  ],
+  "start": {
+   "date": "1950-09",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Joint land purchases."
+ },
+ {
+  "id": "member--rosario-mancino--brancaccio-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "rosario-mancino",
+  "to": "brancaccio-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mancino",
+    "note": "Cites ref [1] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Affiliated with the Brancaccio family",
+  "rank": "member"
+ },
+ {
+  "id": "associate--rosario-mancino--lucky-luciano",
+  "category": "association",
+  "type": "associate",
+  "from": "rosario-mancino",
+  "to": "lucky-luciano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mancino",
+    "note": "Cites refs [8]–[10] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Narcotics shipments."
+ },
+ {
+  "id": "associate--rosario-mancino--angelo-la-barbera",
+  "category": "association",
+  "type": "associate",
+  "from": "rosario-mancino",
+  "to": "angelo-la-barbera",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mancino",
+    "note": "Cites refs [2], [11] and [12] of the article."
+   }
+  ],
+  "start": {
+   "date": "1960",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "investigated--maurizio-zuccaro--luigi-ilardo",
+  "category": "association",
+  "type": "investigated",
+  "from": "maurizio-zuccaro",
+  "to": "luigi-ilardo",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-zuccaro",
+    "note": "Cites refs [3]–[5] of the article."
+   }
+  ],
+  "start": {
+   "date": "1996",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Under investigation for Ilardo's murder; not a verdict."
  }
 ]

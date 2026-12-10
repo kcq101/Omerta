@@ -4125,5 +4125,30 @@
    "cosa-nostra",
    "villabate-family"
   ]
+ },
+ {
+  "id": "murder-sorci",
+  "title": "Murder of Antonino Sorci and his son",
+  "date": "1983-04-12",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "Antonino \"Nino\" Sorci, an old Palermo mafioso once regarded as Lucky Luciano's lieutenant, was shot dead at about 8:15 pm at his estate in Villagrazia, Palermo, together with his son Carlo, 32.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-sorci",
+    "note": "Cites refs [8] and [9] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "antonino-sorci",
+    "role": "victim",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra"
+  ]
  }
 ]

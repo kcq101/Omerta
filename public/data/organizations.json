@@ -1067,5 +1067,22 @@
    }
   ],
   "research": "in-progress"
+ },
+ {
+  "id": "caltagirone-family",
+  "name": "Caltagirone family",
+  "nativeName": "Famiglia di Caltagirone",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "caltagirone",
+  "summary": "Cosa Nostra family founded in 1982 by Francesco La Rocca as an autonomous family in Caltagirone, province of Catania, closely aligned with the Catania family of Benedetto Santapaola.",
+  "evidence": [
+   {
+    "source": "wp-la-rocca",
+    "note": "Cites ref [2] of the article."
+   }
+  ],
+  "research": "in-progress"
  }
 ]

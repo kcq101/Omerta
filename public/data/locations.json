@@ -2610,5 +2610,17 @@
   "kind": "town",
   "coordsNote": "Approximate centre point for display; not a historical boundary.",
   "within": "agrigento"
+ },
+ {
+  "id": "caltagirone",
+  "name": "Caltagirone",
+  "coords": [
+   14.512,
+   37.237
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "within": "catania"
  }
 ]

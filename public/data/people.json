@@ -5701,11 +5701,11 @@
   "id": "antonino-sorci",
   "name": "Antonino Sorci",
   "category": "mafia",
-  "role": "Head of the Villagrazia family",
+  "role": "Palermo mafioso, \"u riccu\"; Luciano's lieutenant",
   "orgs": [
    "cosa-nostra"
   ],
-  "summary": "Head of the Villagrazia family in Palermo, involved in tobacco smuggling and narcotics. Known as \"u riccu\".",
+  "summary": "Wealthy Palermo mafioso, nicknamed \"u riccu\" (the rich one), with a police record for criminal association. In the mid-1950s he was regarded as Lucky Luciano's lieutenant in Palermo, and with Rosario Mancino he bought land on the D'Orleans estate. He and his son Carlo were shot dead at his estate in Villagrazia in April 1983, after the fall of Stefano Bontade.",
   "born": {
    "date": "1904",
    "place": "palermo",
@@ -5732,13 +5732,78 @@
     }
    ]
   },
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "Nino Sorci",
+    "evidence": [
+     {
+      "source": "wp-sorci"
+     }
+    ]
+   },
+   {
+    "name": "u riccu",
+    "evidence": [
+     {
+      "source": "wp-sorci"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": null,
+    "text": "Police records described him as having a record for criminal association.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-sorci",
+      "note": "Cites ref [1] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1950-09",
+    "text": "Bought two plots of land with Rosario Mancino; further D'Orleans estate transactions followed in 1954 and 1959.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-sorci",
+      "note": "Cites refs [1] and [5] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1955",
+    "text": "Regarded as Luciano's \"lieutenant\" in Palermo in the mid-1950s.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-sorci",
+      "note": "Cites ref [4] of the article."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1983-04-12",
+    "text": "Shot dead with his son Carlo at his estate in Villagrazia, Palermo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-sorci",
+      "note": "Cites refs [8] and [9] of the article."
+     }
+    ],
+    "event": "murder-sorci"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth year (1904) and his role as head of the Villagrazia family have no footnote",
+    "Drug trafficking claims are uncited"
    ]
   },
   "wikidata": "Q139713506"
@@ -9504,11 +9569,12 @@
   "id": "francesco-la-rocca",
   "name": "Francesco La Rocca",
   "category": "mafia",
-  "role": "Head of the Caltagirone family",
+  "role": "Founder and boss of the Caltagirone family; mediator",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "caltagirone-family"
   ],
-  "summary": "Considered the undisputed head of the Caltagirone Mafia family; died in Bari in December 2020.",
+  "summary": "Livestock breeder from San Michele di Ganzaria who started as a soldier of the Mazzarino family and in 1982 founded an autonomous family in Caltagirone, close to Santapaola's Catania family. Known as a mediator between the Catania and Palermo mafias, he reportedly sheltered Bernardo Provenzano during his time in hiding, mentored Maurizio Di Gati, and after the 1998 war tried to reorganise the factions of Enna, Agrigento and Caltanissetta. He died in custody in Bari in December 2020, aged 82.",
   "born": {
    "date": "1938",
    "place": "san-michele-di-ganzaria",
@@ -9537,12 +9603,70 @@
    "circumstances": "Died in Bari."
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1955",
+    "text": "Initiated at eighteen by Calogero Conti, head of the Ramacca family.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-la-rocca",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1982",
+    "text": "Founded an autonomous family in Caltagirone, closely aligned with the Catania family under Benedetto Santapaola.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-la-rocca",
+      "note": "Cites ref [2] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1998",
+    "text": "After a mafia war, tried with his nephew Gesualdo to reorganise the factions of Enna, Agrigento and Caltanissetta.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-la-rocca",
+      "note": "Cites ref [2] of the article."
+     }
+    ]
+   },
+   {
+    "date": null,
+    "text": "Reportedly hosted Bernardo Provenzano during his years in hiding.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-la-rocca",
+      "note": "Cites refs [2] and [3] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2020-12-22",
+    "text": "Died in Bari, aged 82, while in custody.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-la-rocca",
+      "note": "Cites refs [1] and [3] of the article."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth year (1938) and initiation date have no footnote",
+    "The article gives no arrest or sentencing dates for him"
    ]
   },
   "wikidata": "Q137568064"
@@ -15667,12 +15791,12 @@
   "id": "maurizio-zuccaro",
   "name": "Maurizio Zuccaro",
   "category": "mafia",
-  "role": "Catania mafioso",
+  "role": "Catania mafioso of the Santapaola orbit; life for murder",
   "orgs": [
    "cosa-nostra",
    "catania-family"
   ],
-  "summary": "Figure within the Catania Mafia family.",
+  "summary": "Catania mafioso, born in 1961, who according to the collaborator Santo La Causa commanded a loyal group of associates and relatives. He received a life sentence for the 1996 murder of Salvatore Vittorio, whose body was found in 2010 after an anonymous letter, and remains under investigation for the 1996 murder of Luigi Ilardo. In 2023 he received a further 20 years for mafia association in the \"Zeta\" investigation.",
   "born": {
    "date": "1961",
    "place": null,
@@ -15688,12 +15812,60 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1996",
+    "text": "Salvatore Vittorio disappeared (lupara bianca); the case was reopened in 2010 after an anonymous letter led to the body. Zuccaro was given life for the murder.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-zuccaro",
+      "note": "Cites refs [3]–[5] of the article (paragraph-level)."
+     }
+    ],
+    "finding": "Life imprisonment for the murder of Salvatore Vittorio (date not given)."
+   },
+   {
+    "date": null,
+    "text": "Under investigation for the 1996 murder of Luigi Ilardo.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-zuccaro",
+      "note": "Cites refs [3]–[5]; none of their titles mention Ilardo."
+     }
+    ]
+   },
+   {
+    "date": "2013",
+    "text": "Harmed his own health by bloodletting while in Ferrarotto Hospital; custody was reinstated.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-zuccaro",
+      "note": "Cites refs [6] and [7] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2023",
+    "text": "Further 20 years for mafia association in the \"Zeta\" investigation (2016–17).",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-zuccaro",
+      "note": "Cites refs [9]–[11] of the article."
+     }
+    ],
+    "finding": "20 years for mafia association."
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth year and family background (father Saro, capodecina; brother-in-law Enzo Santapaola) have no footnote",
+    "Other murder allegations rest on paragraph-level citations"
    ]
   },
   "wikidata": "Q134617164"
@@ -18367,12 +18539,12 @@
   "id": "rosario-mancino",
   "name": "Rosario Mancino",
   "category": "mafia",
-  "role": "Brancaccio mafioso; heroin trafficker",
+  "role": "Palermo heroin trafficker of the 1950s–60s, Luciano associate",
   "orgs": [
    "cosa-nostra",
    "brancaccio-family"
   ],
-  "summary": "Member of the Brancaccio family, considered a leading figure in Mafia heroin trafficking from the 1950s to the 1960s.",
+  "summary": "Palermo port labourer turned shipping agent, considered one of the leading Mafia heroin traffickers of the 1950s and 1960s and one of Lucky Luciano's trusted Sicilian associates in arranging narcotics shipments. He set up a food factory in Beirut suspected of hiding a heroin laboratory, was detained in Mexico City in 1960 with Angelo La Barbera, and was charged with criminal association in 1963. Arrested by chance in Naples in 1967, he was sentenced to four years by the Catanzaro court of assizes in 1970.",
   "born": {
    "date": "1915-01-14",
    "place": "palermo",
@@ -18388,12 +18560,83 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1933",
+    "text": "Convicted of theft by the Palermo court of assizes (after a 1932 suspended sentence for forgery) and again by the Court of Appeal of Tripoli in 1938; later rehabilitated.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-mancino",
+      "note": "Cites ref [2] (parliamentary antimafia commission report, 1971)."
+     }
+    ],
+    "finding": "Theft convictions (1933, 1938); later rehabilitated."
+   },
+   {
+    "date": "1952",
+    "text": "Set up a food-processing factory in Beirut that authorities suspected of hiding a heroin laboratory.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-mancino",
+      "note": "Cites refs [2] and [7] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1960",
+    "text": "Detained in Mexico City with Angelo La Barbera and Giovanni Mira on suspicion of organising narcotics trafficking.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-mancino",
+      "note": "Cites refs [2] and [11] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1963-06",
+    "text": "A Palermo investigating magistrate issued a warrant charging him with criminal association; he became a fugitive.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-mancino",
+      "note": "Cites refs [2], [12] and [13] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1967-10-20",
+    "text": "Recognised and arrested by chance in Naples.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mancino",
+      "note": "Cites refs [2] and [13] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1970-12",
+    "text": "Sentenced by the Catanzaro court of assizes to four years for criminal association.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-mancino",
+      "note": "Cites refs [2] and [13] of the article."
+     }
+    ],
+    "finding": "Four years for criminal association (Catanzaro)."
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth date and parents have no footnote",
+    "His attendance at the 1957 Grand Hotel des Palmes meeting is uncited",
+    "Date of death unknown"
    ]
   },
   "wikidata": "Q139700029"
