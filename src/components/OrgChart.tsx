@@ -23,6 +23,17 @@ const BODY_TIERS: Tier[] = [
   { key: 'lead', title: 'Leadership', ranks: ['head', 'secretary', 'triumvir'], note: 'Who chaired or coordinated the Commission.' },
   { key: 'seats', title: 'Capimandamento', ranks: ['capomandamento', 'member'], note: 'Each represents a mandamento of three or four neighbouring families.' },
 ];
+const CLAN_TIERS: Tier[] = [
+  { key: 'top', title: 'Boss', ranks: ['boss', 'capomandamento', 'regent', 'head'], note: 'Head of the clan. Camorra clans are independent and usually built on kinship; a regent stands in for a boss in prison or on the run.' },
+  { key: 'under', title: 'Second in command', ranks: ['underboss', 'consigliere'], note: 'Deputy, co-head of operations or right-hand man.' },
+  { key: 'capi', title: 'Lieutenants', ranks: ['capodecina'], note: 'Military chiefs and lieutenants.' },
+  { key: 'mem', title: 'Members, rank not documented', ranks: ['member', 'soldier'], note: 'The sources place them in the clan without saying what post they held.' },
+];
+const NDRINA_TIERS: Tier[] = [
+  { key: 'top', title: 'Capobastone', ranks: ['boss', 'capomandamento', 'regent', 'head'], note: 'Head of the ’ndrina, usually the senior man of the family.' },
+  { key: 'under', title: 'Second in command', ranks: ['underboss', 'consigliere'], note: '' },
+  { key: 'mem', title: 'Members, rank not documented', ranks: ['member', 'soldier', 'capodecina'], note: 'Ranks such as picciotto, camorrista or santista are rarely documented in the sources.' },
+];
 const FACTION_TIERS: Tier[] = [
   { key: 'top', title: 'Leadership', ranks: ['boss', 'head', 'capomandamento', 'regent'], note: '' },
   { key: 'under', title: 'Second in command', ranks: ['underboss'], note: '' },
@@ -46,13 +57,13 @@ function Post({ r }: { r: Relationship }) {
   );
 }
 
-export function OrgChart({ orgId, kind }: { orgId: string; kind: string }) {
+export function OrgChart({ orgId, kind, root }: { orgId: string; kind: string; root?: string }) {
   const g = useGraph();
   const rels = useMemo(() => (g.relsOf.get(orgId) || []).filter((r) => r.category === 'hierarchy' && r.to === orgId && g.person.has(r.from)), [g, orgId]);
   const years = rels.flatMap((r) => [r.start && yearOf(r.start.date), r.end && yearOf(r.end.date)]).filter((y): y is number => !!y);
   const lo = years.length ? Math.min(...years) : 1950; const hi = Math.min(2026, Math.max(...years, lo + 1));
   const [year, setYear] = useState<number | null>(null);
-  const tiers = kind === 'body' ? BODY_TIERS : kind === 'faction' ? FACTION_TIERS : FAMILY_TIERS;
+  const tiers = kind === 'body' ? BODY_TIERS : kind === 'faction' ? FACTION_TIERS : root === 'camorra' ? CLAN_TIERS : root === 'ndrangheta' ? NDRINA_TIERS : FAMILY_TIERS;
   const shown = year == null ? rels : rels.filter((r) => activeIn(year, r.start, r.end, false));
   const undated = year == null ? [] : rels.filter((r) => !r.start && !r.end);
   const linked = year == null && kind === 'family'

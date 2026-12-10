@@ -233,9 +233,14 @@
   "seat": "naples",
   "color": "#6d5a2f",
   "structure": "decentralised-clans",
-  "summary": "Not yet researched. This organisation is scheduled for Phase 4. No people, relationships or events have been entered.",
-  "evidence": [],
-  "research": "not-started"
+  "summary": "The Camorra of Naples and Campania is a loose confederation of independent clans, each led by its own boss and bound by kinship, with no central leadership. Its \"horizontal\" structure makes it prone to feuds but resilient to arrests. Raffaele Cutolo's attempt to unify it in the 1970s as the Nuova Camorra Organizzata failed against the Nuova Famiglia; today the Secondigliano Alliance, the Mazzarella and the Casalesi are among the strongest groups.",
+  "evidence": [
+   {
+    "source": "wp-camorra",
+    "note": "Cites notes 35, 41, 58 of the article for the clan structure."
+   }
+  ],
+  "research": "in-progress"
  },
  {
   "id": "ndrangheta",
@@ -246,9 +251,14 @@
   "seat": "reggio-calabria",
   "color": "#3f5a4a",
   "structure": "kinship-locali",
-  "summary": "Not yet researched. This organisation is scheduled for Phase 4. No people, relationships or events have been entered.",
-  "evidence": [],
-  "research": "not-started"
+  "summary": "The 'Ndrangheta of Calabria is built on kinship. Its basic unit is the 'ndrina, a family that controls a town or district, grouped into locali. Since 1991 a superior body, La Provincia (the Crimine), has sat above three mandamenti: the Ionian coast, the Tyrrhenian plain of Gioia Tauro, and Reggio Calabria. Its head, the capo crimine, is elected for a limited term at the annual meeting near the sanctuary of Polsi; his power over the families is limited. Operation Crimine in July 2010 showed the structure to be more hierarchical than previously thought.",
+  "evidence": [
+   {
+    "source": "wp-ndrangheta",
+    "note": "No author or page given for the structure section."
+   }
+  ],
+  "research": "in-progress"
  },
  {
   "id": "sacra-corona-unita",
@@ -502,6 +512,149 @@
    {
     "source": "wp-virga",
     "note": "No footnote in the article."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "ndrangheta-provincia",
+  "name": "La Provincia (the Crimine)",
+  "nativeName": "La Provincia / Il Crimine",
+  "kind": "body",
+  "parent": "ndrangheta",
+  "region": "calabria",
+  "seat": "polsi",
+  "summary": "The superior body of the 'Ndrangheta, set up in 1991 after the Second 'Ndrangheta War, above the three mandamenti. Its head, the capo crimine, is elected for a limited term at the meeting of locale bosses held near the sanctuary of Polsi since at least the 1950s. Pentiti have said the post rotated between the Piromalli and Nirta families from the mid-1970s.",
+  "evidence": [
+   {
+    "source": "wp-ndrangheta"
+   },
+   {
+    "source": "wp-piromalli",
+    "note": "Cites Paoli, Mafia Brotherhoods (2003), p. 60."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "nco",
+  "name": "Nuova Camorra Organizzata",
+  "nativeName": "Nuova Camorra Organizzata",
+  "kind": "faction",
+  "parent": "camorra",
+  "region": "campania",
+  "seat": "ottaviano",
+  "summary": "Founded by Raffaele Cutolo in Ottaviano on 24 October 1970 in an attempt to unify the Camorra under one hierarchy. Cutolo ran it from prison with his sister Rosetta; its war with the Nuova Famiglia in 1980–83 left several hundred dead, and about 1,000 of its members were arrested in June 1983.",
+  "evidence": [
+   {
+    "source": "wp-cutolo",
+    "note": "Cites Behan, The Camorra (1996), pp. 52–53, 58; Haycraft (1987), p. 207."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "nuova-famiglia",
+  "name": "Nuova Famiglia",
+  "nativeName": "Nuova Famiglia",
+  "kind": "faction",
+  "parent": "camorra",
+  "region": "campania",
+  "seat": "naples",
+  "summary": "Confederation of Camorra clans formed in 1979 to oppose Cutolo's NCO, including Carmine Alfieri, Pasquale Galasso, Mario Fabbrocino, the Nuvoletta of Marano, Antonio Bardellino of Casal di Principe and Michele Zaza.",
+  "evidence": [
+   {
+    "source": "wp-cutolo",
+    "note": "Cites Behan (1996), p. 58; Haycraft (1987), p. 207."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "casalesi",
+  "name": "Casalesi clan",
+  "nativeName": "Clan dei Casalesi",
+  "kind": "family",
+  "parent": "camorra",
+  "region": "campania",
+  "seat": "casal-di-principe",
+  "summary": "Confederation of clans from Casal di Principe, in Caserta province, formed by Antonio Bardellino in the 1970s. After Bardellino was killed in 1988, Francesco Schiavone took over, with Francesco Bidognetti; Antonio Iovine and Michele Zagaria later ruled jointly. The Spartacus trial ended in June 2008 with 36 convictions, 16 of them life sentences.",
+  "evidence": [
+   {
+    "source": "wp-casalesi",
+    "note": "Cites Saviano, Gomorrah; The Telegraph and Corriere del Mezzogiorno, 20 June 2008."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "secondigliano-alliance",
+  "name": "Secondigliano Alliance",
+  "nativeName": "Alleanza di Secondigliano",
+  "kind": "faction",
+  "parent": "camorra",
+  "region": "campania",
+  "seat": "secondigliano",
+  "summary": "Alliance of the Licciardi, Contini and Mallardo clans formed in north Naples around the turn of the 1990s. After its founders died or were jailed, Maria Licciardi led it until her arrest in 2001. Prosecutors named it in 2023 as one of the two most powerful Camorra groups.",
+  "evidence": [
+   {
+    "source": "wp-secondigliano-alliance",
+    "note": "Cites Behan, See Naples and Die (2002); Fiandaca (2007), p. 15."
+   },
+   {
+    "source": "wp-camorra",
+    "note": "Cites note 5 (prosecutor Giovanni Melillo, 2023)."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "di-lauro-clan",
+  "name": "Di Lauro clan",
+  "nativeName": "Clan Di Lauro",
+  "kind": "family",
+  "parent": "camorra",
+  "region": "campania",
+  "seat": "secondigliano",
+  "summary": "Founded in Secondigliano in 1982 by Paolo Di Lauro. At its peak it made Secondigliano Europe's largest open-air drug market. When Paolo went on the run in 2002 his sons Cosimo and Vincenzo took over; former allies broke away as the Scissionisti and the Scampia feud of 2004–05 followed.",
+  "evidence": [
+   {
+    "source": "wp-di-lauro-clan",
+    "note": "Cites El País, 10 March 2019; International Herald Tribune, 17 September 2005."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "de-stefano-ndrina",
+  "name": "De Stefano 'ndrina",
+  "nativeName": "'Ndrina De Stefano",
+  "kind": "family",
+  "parent": "ndrangheta",
+  "region": "calabria",
+  "seat": "archi",
+  "summary": "Family from the Archi district of Reggio Calabria, also called De Stefano-Tegano. The De Stefano brothers rose in the First 'Ndrangheta War (1974–76); Giorgio was killed in 1977 and Paolo in 1985, which opened the Second War. Orazio De Stefano and his cousin Giorgio then led it, followed by Paolo's son Giuseppe.",
+  "evidence": [
+   {
+    "source": "wp-de-stefano",
+    "note": "Cites Paoli, Mafia Brotherhoods, pp. 50–51; La Repubblica, 15 October 1985."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "piromalli-ndrina",
+  "name": "Piromalli 'ndrina",
+  "nativeName": "'Ndrina Piromalli",
+  "kind": "family",
+  "parent": "ndrangheta",
+  "region": "calabria",
+  "seat": "gioia-tauro",
+  "summary": "Family of Gioia Tauro on the Tyrrhenian coast. Girolamo \"Mommo\" Piromalli led its rise and shared power with Antonio Macrì and Domenico Tripodo until the First 'Ndrangheta War; his brother Giuseppe succeeded him in 1979. It imposed kickbacks on the Gioia Tauro container port from the mid-1990s. The Molè family was its \"military arm\".",
+  "evidence": [
+   {
+    "source": "wp-piromalli",
+    "note": "Cites Paoli, Mafia Brotherhoods (2003), pp. 49, 60, 218; ANSA, 1 February 2008."
    }
   ],
   "research": "in-progress"

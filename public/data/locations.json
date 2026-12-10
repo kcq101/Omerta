@@ -1404,5 +1404,162 @@
   "region": "calabria",
   "kind": "city",
   "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "casal-di-principe",
+  "name": "Casal di Principe",
+  "coords": [
+   14.1306,
+   41.0089
+  ],
+  "region": "campania",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "ottaviano",
+  "name": "Ottaviano",
+  "coords": [
+   14.4808,
+   40.8506
+  ],
+  "region": "campania",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "secondigliano",
+  "name": "Secondigliano",
+  "coords": [
+   14.2603,
+   40.8986
+  ],
+  "region": "campania",
+  "kind": "district",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "within": "naples"
+ },
+ {
+  "id": "scampia",
+  "name": "Scampia",
+  "coords": [
+   14.2392,
+   40.905
+  ],
+  "region": "campania",
+  "kind": "district",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "within": "naples"
+ },
+ {
+  "id": "castel-volturno",
+  "name": "Castel Volturno",
+  "coords": [
+   13.9417,
+   41.0331
+  ],
+  "region": "campania",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "giugliano",
+  "name": "Giugliano in Campania",
+  "coords": [
+   14.1953,
+   40.9283
+  ],
+  "region": "campania",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "archi",
+  "name": "Archi",
+  "coords": [
+   15.6603,
+   38.1361
+  ],
+  "region": "calabria",
+  "kind": "district",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "within": "reggio-calabria"
+ },
+ {
+  "id": "gioia-tauro",
+  "name": "Gioia Tauro",
+  "coords": [
+   15.8986,
+   38.4247
+  ],
+  "region": "calabria",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "san-luca",
+  "name": "San Luca",
+  "coords": [
+   16.0669,
+   38.1469
+  ],
+  "region": "calabria",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "rosarno",
+  "name": "Rosarno",
+  "coords": [
+   15.9789,
+   38.4878
+  ],
+  "region": "calabria",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "polsi",
+  "name": "Sanctuary of Polsi",
+  "coords": [
+   16.0444,
+   38.15
+  ],
+  "region": "calabria",
+  "kind": "landmark",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "locri",
+  "name": "Locri",
+  "coords": [
+   16.2614,
+   38.2392
+  ],
+  "region": "calabria",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "siderno",
+  "name": "Siderno",
+  "coords": [
+   16.3011,
+   38.2794
+  ],
+  "region": "calabria",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "duisburg",
+  "name": "Duisburg",
+  "coords": [
+   6.7623,
+   51.4344
+  ],
+  "region": "international",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
  }
 ]

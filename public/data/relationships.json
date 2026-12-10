@@ -4962,5 +4962,784 @@
   },
   "role": "Capomandamento, Passo di Rigano–Boccadifalco, after his cousin Salvatore Buscemi",
   "rank": "capomandamento"
+ },
+ {
+  "id": "head--raffaele-cutolo--nco",
+  "category": "hierarchy",
+  "type": "head",
+  "from": "raffaele-cutolo",
+  "to": "nco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cutolo",
+    "note": "Cites Behan (1996), pp. 52–53."
+   }
+  ],
+  "start": {
+   "date": "1970-10-24",
+   "approx": false
+  },
+  "end": {
+   "date": "2021-02-17",
+   "approx": false
+  },
+  "role": "Founder and head",
+  "rank": "boss"
+ },
+ {
+  "id": "deputy--rosetta-cutolo--nco",
+  "category": "hierarchy",
+  "type": "deputy",
+  "from": "rosetta-cutolo",
+  "to": "nco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cutolo",
+    "note": "Cites Haycraft (1987), p. 200; The Guardian, 16 February 2004."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Ran day-to-day operations",
+  "rank": "underboss"
+ },
+ {
+  "id": "sibling--raffaele-cutolo--rosetta-cutolo",
+  "category": "family",
+  "type": "sibling",
+  "from": "raffaele-cutolo",
+  "to": "rosetta-cutolo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cutolo"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "member--vincenzo-casillo--nco",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "vincenzo-casillo",
+  "to": "nco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cutolo"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1983-01",
+   "approx": false
+  },
+  "role": "Main military chief",
+  "rank": "capodecina"
+ },
+ {
+  "id": "member--pasquale-barra--nco",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "pasquale-barra",
+  "to": "nco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cutolo",
+    "note": "Cites Behan (1996), p. 55."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Lieutenant",
+  "rank": "capodecina"
+ },
+ {
+  "id": "boss--carmine-alfieri--nuova-famiglia",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "carmine-alfieri",
+  "to": "nuova-famiglia",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cutolo",
+    "note": "Cites Behan (1996), p. 58; Haycraft (1987), p. 207."
+   }
+  ],
+  "start": {
+   "date": "1979",
+   "approx": false
+  },
+  "end": null,
+  "role": "Leader (Saviano)",
+  "rank": "boss"
+ },
+ {
+  "id": "founder--antonio-bardellino--casalesi",
+  "category": "hierarchy",
+  "type": "founder",
+  "from": "antonio-bardellino",
+  "to": "casalesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-casalesi",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1975",
+   "approx": true
+  },
+  "end": {
+   "date": "1988",
+   "approx": false
+  },
+  "role": "Founder and boss",
+  "rank": "boss"
+ },
+ {
+  "id": "member--antonio-bardellino--nuova-famiglia",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "antonio-bardellino",
+  "to": "nuova-famiglia",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cutolo",
+    "note": "Cites Behan (1996), p. 58."
+   }
+  ],
+  "start": {
+   "date": "1979",
+   "approx": false
+  },
+  "end": null,
+  "role": "Leader (Casal di Principe)",
+  "rank": "boss"
+ },
+ {
+  "id": "deputy--mario-iovine--casalesi",
+  "category": "hierarchy",
+  "type": "deputy",
+  "from": "mario-iovine",
+  "to": "casalesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-casalesi",
+    "note": "Cites Saviano, Gomorrah."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1988",
+   "approx": false
+  },
+  "role": "Right-hand man to Bardellino",
+  "rank": "underboss"
+ },
+ {
+  "id": "betrayal--mario-iovine--antonio-bardellino",
+  "category": "association",
+  "type": "betrayal",
+  "from": "mario-iovine",
+  "to": "antonio-bardellino",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-casalesi",
+    "note": "Cites Saviano, Gomorrah."
+   }
+  ],
+  "start": {
+   "date": "1988",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Iovine killed Bardellino."
+ },
+ {
+  "id": "boss--francesco-schiavone--casalesi",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "francesco-schiavone",
+  "to": "casalesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-casalesi",
+    "note": "Cites Saviano, Gomorrah."
+   }
+  ],
+  "start": {
+   "date": "1988",
+   "approx": false
+  },
+  "end": {
+   "date": "1998",
+   "approx": false
+  },
+  "role": "Boss after Bardellino",
+  "rank": "boss"
+ },
+ {
+  "id": "succeeded--antonio-bardellino--francesco-schiavone",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "antonio-bardellino",
+  "to": "francesco-schiavone",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-casalesi",
+    "note": "Cites Saviano, Gomorrah."
+   }
+  ],
+  "start": {
+   "date": "1988",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "deputy--francesco-bidognetti--casalesi",
+  "category": "hierarchy",
+  "type": "deputy",
+  "from": "francesco-bidognetti",
+  "to": "casalesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-casalesi",
+    "note": "Cites Saviano, Gomorrah."
+   }
+  ],
+  "start": {
+   "date": "1988",
+   "approx": false
+  },
+  "end": null,
+  "role": "Co-head of military operations",
+  "rank": "underboss"
+ },
+ {
+  "id": "boss--antonio-iovine--casalesi",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "antonio-iovine",
+  "to": "casalesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-casalesi",
+    "note": "Cites BBC News, 17 November 2010."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2010-11-17",
+   "approx": false
+  },
+  "role": "Joint head with Zagaria",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--michele-zagaria--casalesi",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "michele-zagaria",
+  "to": "casalesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-casalesi",
+    "note": "Cites BBC News, 7 December 2011."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2011-12-07",
+   "approx": false
+  },
+  "role": "Joint head; sole head from November 2010",
+  "rank": "boss"
+ },
+ {
+  "id": "founder--gennaro-licciardi--secondigliano-alliance",
+  "category": "hierarchy",
+  "type": "founder",
+  "from": "gennaro-licciardi",
+  "to": "secondigliano-alliance",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-secondigliano-alliance",
+    "note": "Cites Behan, See Naples and Die (2002)."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Founder",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--maria-licciardi--secondigliano-alliance",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "maria-licciardi",
+  "to": "secondigliano-alliance",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-secondigliano-alliance",
+    "note": "Cites Fiandaca, Women and the Mafia (2007), p. 15."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2001",
+   "approx": false
+  },
+  "role": "Head after the founders",
+  "rank": "regent"
+ },
+ {
+  "id": "sibling--gennaro-licciardi--maria-licciardi",
+  "category": "family",
+  "type": "sibling",
+  "from": "gennaro-licciardi",
+  "to": "maria-licciardi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-secondigliano-alliance"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "founder--edoardo-contini--secondigliano-alliance",
+  "category": "hierarchy",
+  "type": "founder",
+  "from": "edoardo-contini",
+  "to": "secondigliano-alliance",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-secondigliano-alliance",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Co-founder; co-leader after 2001",
+  "rank": "boss"
+ },
+ {
+  "id": "founder--francesco-mallardo--secondigliano-alliance",
+  "category": "hierarchy",
+  "type": "founder",
+  "from": "francesco-mallardo",
+  "to": "secondigliano-alliance",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-secondigliano-alliance",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2025-05-29",
+   "approx": false
+  },
+  "role": "Co-founder",
+  "rank": "boss"
+ },
+ {
+  "id": "founder--paolo-di-lauro--di-lauro-clan",
+  "category": "hierarchy",
+  "type": "founder",
+  "from": "paolo-di-lauro",
+  "to": "di-lauro-clan",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-lauro-clan",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1982",
+   "approx": false
+  },
+  "end": null,
+  "role": "Founder and boss",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--cosimo-di-lauro--di-lauro-clan",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "cosimo-di-lauro",
+  "to": "di-lauro-clan",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-lauro-clan",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "2002",
+   "approx": false
+  },
+  "end": {
+   "date": "2005",
+   "approx": false
+  },
+  "role": "Co-leader with his brother Vincenzo",
+  "rank": "regent"
+ },
+ {
+  "id": "member--marco-di-lauro--di-lauro-clan",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "marco-di-lauro",
+  "to": "di-lauro-clan",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-lauro-clan"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Son of the founder",
+  "rank": "member"
+ },
+ {
+  "id": "parent--paolo-di-lauro--cosimo-di-lauro",
+  "category": "family",
+  "type": "parent",
+  "from": "paolo-di-lauro",
+  "to": "cosimo-di-lauro",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-lauro-clan"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "parent--paolo-di-lauro--marco-di-lauro",
+  "category": "family",
+  "type": "parent",
+  "from": "paolo-di-lauro",
+  "to": "marco-di-lauro",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-lauro-clan"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "boss--paolo-de-stefano--de-stefano-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "paolo-de-stefano",
+  "to": "de-stefano-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-de-stefano",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1977-11",
+   "approx": false
+  },
+  "end": {
+   "date": "1985-10-13",
+   "approx": false
+  },
+  "role": "Capobastone",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--giorgio-de-stefano-1977--de-stefano-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giorgio-de-stefano-1977",
+  "to": "de-stefano-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-de-stefano",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1977-11-07",
+   "approx": false
+  },
+  "role": "Early boss",
+  "rank": "boss"
+ },
+ {
+  "id": "sibling--giorgio-de-stefano-1977--paolo-de-stefano",
+  "category": "family",
+  "type": "sibling",
+  "from": "giorgio-de-stefano-1977",
+  "to": "paolo-de-stefano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-de-stefano"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "succeeded--giorgio-de-stefano-1977--paolo-de-stefano",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "giorgio-de-stefano-1977",
+  "to": "paolo-de-stefano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-de-stefano",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1977-11",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "boss--girolamo-piromalli--piromalli-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "girolamo-piromalli",
+  "to": "piromalli-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-piromalli",
+    "note": "Cites Paoli (2003), p. 49."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1979",
+   "approx": false
+  },
+  "role": "Capobastone",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--giuseppe-piromalli-1921--piromalli-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-piromalli-1921",
+  "to": "piromalli-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-piromalli",
+    "note": "Cites Paoli (2003), p. 49."
+   }
+  ],
+  "start": {
+   "date": "1979",
+   "approx": false
+  },
+  "end": {
+   "date": "2005-02-19",
+   "approx": false
+  },
+  "role": "Capobastone",
+  "rank": "boss"
+ },
+ {
+  "id": "succeeded--girolamo-piromalli--giuseppe-piromalli-1921",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "girolamo-piromalli",
+  "to": "giuseppe-piromalli-1921",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-piromalli",
+    "note": "Cites Paoli (2003), p. 49."
+   }
+  ],
+  "start": {
+   "date": "1979",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "sibling--girolamo-piromalli--giuseppe-piromalli-1921",
+  "category": "family",
+  "type": "sibling",
+  "from": "girolamo-piromalli",
+  "to": "giuseppe-piromalli-1921",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-piromalli"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "rival--giuseppe-piromalli-1921--giorgio-de-stefano-1977",
+  "category": "association",
+  "type": "rival",
+  "from": "giuseppe-piromalli-1921",
+  "to": "giorgio-de-stefano-1977",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-de-stefano",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1977-11-07",
+   "approx": false
+  },
+  "notes": "Said to have led the squad that killed Giorgio De Stefano."
+ },
+ {
+  "id": "head--domenico-oppedisano--ndrangheta-provincia",
+  "category": "hierarchy",
+  "type": "head",
+  "from": "domenico-oppedisano",
+  "to": "ndrangheta-provincia",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-oppedisano",
+    "note": "Cites Corriere della Sera, 8 March 2012."
+   }
+  ],
+  "start": {
+   "date": "2009-08",
+   "approx": false
+  },
+  "end": {
+   "date": "2010-07",
+   "approx": false
+  },
+  "role": "Capo crimine",
+  "rank": "head"
+ },
+ {
+  "id": "head--antonio-pelle--ndrangheta-provincia",
+  "category": "hierarchy",
+  "type": "head",
+  "from": "antonio-pelle",
+  "to": "ndrangheta-provincia",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-oppedisano",
+    "note": "Paragraph cites Corriere della Sera, 8 March 2012."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2009",
+   "approx": false
+  },
+  "role": "Capo crimine",
+  "rank": "head"
+ },
+ {
+  "id": "succeeded--antonio-pelle--domenico-oppedisano",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "antonio-pelle",
+  "to": "domenico-oppedisano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-oppedisano",
+    "note": "Cites Corriere della Sera, 8 March 2012."
+   }
+  ],
+  "start": {
+   "date": "2009",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "rival--domenico-tripodo--paolo-de-stefano",
+  "category": "association",
+  "type": "rival",
+  "from": "domenico-tripodo",
+  "to": "paolo-de-stefano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-de-stefano"
+   }
+  ],
+  "start": {
+   "date": "1974-11",
+   "approx": false
+  },
+  "end": {
+   "date": "1976",
+   "approx": false
+  }
+ },
+ {
+  "id": "ally--girolamo-piromalli--domenico-tripodo",
+  "category": "association",
+  "type": "ally",
+  "from": "girolamo-piromalli",
+  "to": "domenico-tripodo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-piromalli",
+    "note": "Cites Paoli (2003), p. 60."
+   }
+  ],
+  "start": {
+   "date": "1962",
+   "approx": true
+  },
+  "end": {
+   "date": "1974",
+   "approx": false
+  },
+  "notes": "Triumvirate with Antonio Macrì."
  }
 ]

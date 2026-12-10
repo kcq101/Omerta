@@ -20153,5 +20153,1245 @@
    ]
   },
   "wikidata": "Q16622977"
+ },
+ {
+  "id": "raffaele-cutolo",
+  "name": "Raffaele Cutolo",
+  "category": "mafia",
+  "image": null,
+  "born": {
+   "date": "1941-11-04",
+   "place": "ottaviano",
+   "evidence": [
+    {
+     "source": "wp-cutolo",
+     "note": "No footnote in the article."
+    }
+   ]
+  },
+  "died": {
+   "date": "2021-02-17",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wp-cutolo",
+     "note": "Cites Gazzetta del Sud, 17 February 2021."
+    }
+   ],
+   "circumstances": "Died in the prison ward of the Maggiore Hospital, Parma."
+  },
+  "aliases": [
+   {
+    "name": "'o Professore",
+    "evidence": [
+     {
+      "source": "wp-cutolo"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1963-02-24",
+    "text": "Committed his first murder; sentenced to life, reduced to 24 years on appeal.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-cutolo",
+      "note": "Cites Jacquemet (1996), pp. 28–30; Dickie, Mafia Republic (2013), pp. 216–217."
+     }
+    ],
+    "finding": "Life imprisonment, reduced on appeal to 24 years (court not named)."
+   },
+   {
+    "date": "1970-10-24",
+    "text": "Founded the Nuova Camorra Organizzata in Ottaviano.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cutolo",
+      "note": "Cites Behan (1996), pp. 52–53."
+     }
+    ],
+    "event": "founding-nco"
+   },
+   {
+    "date": "1978-02",
+    "text": "Escaped from a psychiatric prison.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cutolo",
+      "note": "Cites Haycraft (1987), p. 214."
+     }
+    ]
+   },
+   {
+    "date": "1979-05-15",
+    "text": "Arrested at Albanella and returned to Poggioreale.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cutolo",
+      "note": "Cites Haycraft (1987), p. 214."
+     }
+    ]
+   },
+   {
+    "date": "1981",
+    "text": "Allegedly involved in securing the release of politician Ciro Cirillo, kidnapped by the Red Brigades.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-cutolo",
+      "note": "Cites Haycraft (1987), p. 214; La Repubblica, 12 April 2001."
+     }
+    ]
+   },
+   {
+    "date": "1983-06",
+    "text": "About 1,000 NCO members were arrested on 16–19 June.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cutolo",
+      "note": "Cites Behan (1996), p. 58."
+     }
+    ],
+    "event": "nco-nf-war"
+   },
+   {
+    "date": "2021-02-17",
+    "text": "Died in prison custody in Parma, aged 79.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cutolo",
+      "note": "Cites Gazzetta del Sud, 17 February 2021."
+     }
+    ]
+   }
+  ],
+  "role": "Founder and head of the Nuova Camorra Organizzata (\"'o Professore\")",
+  "orgs": [
+   "camorra",
+   "nco"
+  ],
+  "summary": "Founder of the Nuova Camorra Organizzata, which he ran from prison for most of his life, with his sister Rosetta handling day-to-day business. His bid to unite the Camorra under one hierarchy led to a war with the Nuova Famiglia that left hundreds dead and ended in his defeat in 1983. He was serving four life terms when he died in prison in Parma in 2021.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "His four life sentences are listed in the infobox without courts or dates"
+   ]
+  }
+ },
+ {
+  "id": "rosetta-cutolo",
+  "name": "Rosetta Cutolo",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [
+   {
+    "name": "Occh'egghiaccio",
+    "evidence": [
+     {
+      "source": "wp-cutolo"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1993",
+    "text": "Surrendered and was charged with Mafia association.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cutolo",
+      "note": "Cites The Daily Telegraph, 25 June 2000."
+     }
+    ]
+   }
+  ],
+  "role": "Sister of Raffaele Cutolo; ran the NCO's day-to-day business",
+  "orgs": [
+   "camorra",
+   "nco"
+  ],
+  "summary": "Raffaele Cutolo's sister, who raised him and ran the NCO's daily operations from its headquarters in the Medici castle at Ottaviano while he was in prison. She surrendered in 1993 and was charged with Mafia association.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "vincenzo-casillo",
+  "name": "Vincenzo Casillo",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": {
+   "date": "1983-01",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wp-cutolo",
+     "note": "Cites Behan (1996), pp. 107–09."
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1983-01",
+    "text": "Killed by allies of Carmine Alfieri.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cutolo",
+      "note": "Cites Behan (1996), pp. 107–09."
+     }
+    ],
+    "event": "nco-nf-war"
+   }
+  ],
+  "role": "Military chief of the NCO (\"'o Nirone\")",
+  "orgs": [
+   "camorra",
+   "nco"
+  ],
+  "summary": "Member of Cutolo's original core group and the NCO's main military chief. His killing by allies of Carmine Alfieri in January 1983 marked the start of Cutolo's decline.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "pasquale-barra",
+  "name": "Pasquale Barra",
+  "category": "cooperator",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "role": "NCO lieutenant; later a cooperating witness (\"'o Nimale\")",
+  "orgs": [
+   "camorra",
+   "nco"
+  ],
+  "summary": "Member of Cutolo's original core group and an NCO lieutenant who later became a cooperating witness.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "carmine-alfieri",
+  "name": "Carmine Alfieri",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "role": "Leader of the Nuova Famiglia, Saviano",
+  "orgs": [
+   "camorra",
+   "nuova-famiglia"
+  ],
+  "summary": "Camorra boss from Saviano and Cutolo's main rival, a leader of the Nuova Famiglia formed in 1979.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "antonio-bardellino",
+  "name": "Antonio Bardellino",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": {
+   "date": "1988",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wp-casalesi",
+     "note": "Cites Saviano, Gomorrah."
+    }
+   ],
+   "circumstances": "Killed in Brazil."
+  },
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1988",
+    "text": "Killed in Brazil by his right-hand man Mario Iovine.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-casalesi",
+      "note": "Cites Saviano, Gomorrah."
+     }
+    ]
+   }
+  ],
+  "role": "Founder of the Casalesi clan; Nuova Famiglia leader",
+  "orgs": [
+   "camorra",
+   "casalesi",
+   "nuova-famiglia"
+  ],
+  "summary": "Patriarch of Casal di Principe who formed the Casalesi clan in the 1970s and was a leader of the Nuova Famiglia against Cutolo. He was killed in Brazil in 1988 by his right-hand man, Mario Iovine.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "mario-iovine",
+  "name": "Mario Iovine",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1988",
+    "text": "Killed Antonio Bardellino in Brazil.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-casalesi",
+      "note": "Cites Saviano, Gomorrah."
+     }
+    ]
+   }
+  ],
+  "role": "Bardellino's right-hand man, Casalesi clan",
+  "orgs": [
+   "camorra",
+   "casalesi"
+  ],
+  "summary": "Antonio Bardellino's right-hand man, who killed him in 1988 and was himself later shot dead in a telephone box in Portugal.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Date of his own death not given"
+   ]
+  }
+ },
+ {
+  "id": "francesco-schiavone",
+  "name": "Francesco Schiavone",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1998",
+    "text": "Arrested.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-camorra",
+      "note": "Cites note 62."
+     }
+    ]
+   },
+   {
+    "date": "2008-06-19",
+    "text": "Sentenced to life at the end of the Spartacus trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-casalesi",
+      "note": "Cites The Telegraph and Corriere del Mezzogiorno, 20 June 2008."
+     }
+    ],
+    "finding": "Life imprisonment (Spartacus trial).",
+    "event": "spartacus-verdict"
+   }
+  ],
+  "role": "Boss of the Casalesi clan (\"Sandokan\")",
+  "orgs": [
+   "camorra",
+   "casalesi"
+  ],
+  "summary": "Took over the Casalesi clan after Bardellino's death in 1988, with Francesco Bidognetti heading its military operations. He was arrested in 1998 and sentenced to life in the Spartacus trial in 2008.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "francesco-bidognetti",
+  "name": "Francesco Bidognetti",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "2008-06-19",
+    "text": "Sentenced to life at the end of the Spartacus trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-casalesi",
+      "note": "Cites The Telegraph and Corriere del Mezzogiorno, 20 June 2008."
+     }
+    ],
+    "finding": "Life imprisonment (Spartacus trial).",
+    "event": "spartacus-verdict"
+   }
+  ],
+  "role": "Co-head of Casalesi military operations",
+  "orgs": [
+   "camorra",
+   "casalesi"
+  ],
+  "summary": "Headed the Casalesi clan's military operations with Francesco Schiavone. Sentenced to life in the Spartacus trial.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "antonio-iovine",
+  "name": "Antonio Iovine",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "2008-06-19",
+    "text": "Sentenced to life at the end of the Spartacus trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-casalesi",
+      "note": "Cites The Telegraph and Corriere del Mezzogiorno, 20 June 2008."
+     }
+    ],
+    "finding": "Life imprisonment (Spartacus trial).",
+    "event": "spartacus-verdict"
+   },
+   {
+    "date": "2010-11-17",
+    "text": "Arrested.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-casalesi",
+      "note": "Cites BBC News, 17 November 2010."
+     }
+    ]
+   }
+  ],
+  "role": "Joint head of the Casalesi clan",
+  "orgs": [
+   "camorra",
+   "casalesi"
+  ],
+  "summary": "Ruled the Casalesi clan jointly with Michele Zagaria. Sentenced to life in the Spartacus trial in his absence, he was arrested on 17 November 2010.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "michele-zagaria",
+  "name": "Michele Zagaria",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "2008-06-19",
+    "text": "Sentenced to life at the end of the Spartacus trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-casalesi",
+      "note": "Cites The Telegraph and Corriere del Mezzogiorno, 20 June 2008."
+     }
+    ],
+    "finding": "Life imprisonment (Spartacus trial).",
+    "event": "spartacus-verdict"
+   },
+   {
+    "date": "2011-12-07",
+    "text": "Arrested in a bunker after 16 years on the run.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-casalesi",
+      "note": "Cites BBC News, 7 December 2011."
+     },
+     {
+      "source": "wp-camorra",
+      "note": "Cites note 64."
+     }
+    ]
+   }
+  ],
+  "role": "Joint head, then sole head, of the Casalesi clan",
+  "orgs": [
+   "camorra",
+   "casalesi"
+  ],
+  "summary": "Ruled the Casalesi clan jointly with Antonio Iovine, then alone after Iovine's arrest. Sentenced to life in the Spartacus trial, he was found in a bunker in his home province on 7 December 2011 after 16 years on the run.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "gennaro-licciardi",
+  "name": "Gennaro Licciardi",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "role": "Founder of the Licciardi clan and the Secondigliano Alliance",
+  "orgs": [
+   "camorra",
+   "secondigliano-alliance"
+  ],
+  "summary": "Built the Licciardi clan in Secondigliano and started the alliance with the Contini and Mallardo clans.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "maria-licciardi",
+  "name": "Maria Licciardi",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "2001",
+    "text": "Arrested.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-secondigliano-alliance",
+      "note": "Cites Behan (2002); The Telegraph, 19 June 2001."
+     }
+    ]
+   },
+   {
+    "date": "2019-06",
+    "text": "Reportedly escaped arrest in an operation against the alliance that led to more than 120 arrests.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-secondigliano-alliance",
+      "note": "Cites Fanpage.it, 26 June 2019."
+     }
+    ]
+   }
+  ],
+  "role": "Head of the Secondigliano Alliance until 2001",
+  "orgs": [
+   "camorra",
+   "secondigliano-alliance"
+  ],
+  "summary": "Sister of Gennaro Licciardi. After the alliance's founders died or were jailed she took charge, and the group became more organised and secretive under her. Arrested in 2001.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "edoardo-contini",
+  "name": "Edoardo Contini",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [],
+  "role": "Co-founder of the Secondigliano Alliance (Contini clan)",
+  "orgs": [
+   "camorra",
+   "secondigliano-alliance"
+  ],
+  "summary": "Head of the Contini clan and a co-founder of the alliance; he co-led it after 2001.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "francesco-mallardo",
+  "name": "Francesco Mallardo",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": {
+   "date": "2025-05-29",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wp-secondigliano-alliance",
+     "note": "Cites NapoliToday, retrieved 2 July 2025."
+    }
+   ]
+  },
+  "aliases": [
+   {
+    "name": "Ciccio 'e Carlantonio",
+    "evidence": [
+     {
+      "source": "wp-secondigliano-alliance"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "2025-05-29",
+    "text": "Died while serving a 30-year sentence, after transfer to a rehabilitation facility for health reasons.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-secondigliano-alliance",
+      "note": "Cites NapoliToday, retrieved 2 July 2025."
+     }
+    ]
+   }
+  ],
+  "role": "Co-founder of the Secondigliano Alliance (Mallardo clan)",
+  "orgs": [
+   "camorra",
+   "secondigliano-alliance"
+  ],
+  "summary": "Head of the Mallardo clan of Giugliano and a co-founder of the alliance. He was serving a 30-year sentence when he died in 2025.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "paolo-di-lauro",
+  "name": "Paolo Di Lauro",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [
+   {
+    "name": "Ciruzzo il milionario",
+    "evidence": [
+     {
+      "source": "wp-di-lauro-clan"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1982",
+    "text": "Founded the Di Lauro clan in Secondigliano.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-lauro-clan",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "2002",
+    "text": "Became a fugitive.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-lauro-clan",
+      "note": "No footnote in the article."
+     }
+    ]
+   }
+  ],
+  "role": "Founder of the Di Lauro clan (\"Ciruzzo 'o milionario\")",
+  "orgs": [
+   "camorra",
+   "di-lauro-clan"
+  ],
+  "summary": "Founded the Di Lauro clan in Secondigliano in 1982 and built the largest open-air drug market in Europe. He went on the run in 2002, leaving his sons in charge; former allies then broke away and fought the Scampia feud.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "His 2005 arrest is not in the clan article; to be taken from his own article"
+   ]
+  }
+ },
+ {
+  "id": "cosimo-di-lauro",
+  "name": "Cosimo Di Lauro",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": {
+   "date": "2022-06",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wp-di-lauro-clan",
+     "note": "Cites Internapoli, 14 June 2022."
+    }
+   ],
+   "circumstances": "Died in prison."
+  },
+  "aliases": [],
+  "facts": [
+   {
+    "date": "2005",
+    "text": "Arrested; later sentenced to life for the murder of Mariano Nocera.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-di-lauro-clan",
+      "note": "Cites Napoli Fanpage, 6 May 2019."
+     }
+    ],
+    "finding": "Life imprisonment (Nocera murder; court and date not given)."
+   },
+   {
+    "date": "2022-06",
+    "text": "Died in prison.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-lauro-clan",
+      "note": "Cites Internapoli, 14 June 2022."
+     }
+    ]
+   }
+  ],
+  "role": "Co-leader of the Di Lauro clan",
+  "orgs": [
+   "camorra",
+   "di-lauro-clan"
+  ],
+  "summary": "Son of Paolo Di Lauro who co-led the clan with his brother Vincenzo after their father went on the run, during the Scampia feud. Arrested in 2005 and sentenced to life for the murder of Mariano Nocera, he died in prison in 2022.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "marco-di-lauro",
+  "name": "Marco Di Lauro",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "2019-03-02",
+    "text": "Arrested in Naples.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-lauro-clan",
+      "note": "Cites The Citizen."
+     }
+    ]
+   },
+   {
+    "date": "2019-11",
+    "text": "Sentenced to life for the murder of an innocent man.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-di-lauro-clan",
+      "note": "Cites La Repubblica, 11 November 2019."
+     }
+    ],
+    "finding": "Life imprisonment (court not named)."
+   }
+  ],
+  "role": "Son of Paolo Di Lauro; fugitive until 2019",
+  "orgs": [
+   "camorra",
+   "di-lauro-clan"
+  ],
+  "summary": "Son of Paolo Di Lauro, arrested in Naples on 2 March 2019 and sentenced to life for the murder of an innocent man.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "paolo-de-stefano",
+  "name": "Paolo De Stefano",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": {
+   "date": "1985-10-13",
+   "place": "reggio-calabria",
+   "evidence": [
+    {
+     "source": "wp-de-stefano",
+     "note": "Cites La Repubblica, 15 October 1985."
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1985-10-13",
+    "text": "Shot dead in Reggio Calabria.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-de-stefano",
+      "note": "Cites La Repubblica, 15 October 1985."
+     }
+    ],
+    "event": "murder-paolo-de-stefano"
+   }
+  ],
+  "role": "Head of the De Stefano 'ndrina",
+  "orgs": [
+   "ndrangheta",
+   "de-stefano-ndrina"
+  ],
+  "summary": "Led the Archi family of Reggio Calabria after his brother Giorgio was killed in 1977. His murder on 13 October 1985, after a failed attack on Antonio Imerti, opened the Second 'Ndrangheta War.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "giorgio-de-stefano-1977",
+  "name": "Giorgio De Stefano (d. 1977)",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": {
+   "date": "1977-11-07",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wp-de-stefano",
+     "note": "No footnote in the article."
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1974-11",
+    "text": "Wounded in the Roof Garden bar attack ordered by Domenico Tripodo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-de-stefano",
+      "note": "Cites ANSA, 24 February 2004."
+     }
+    ],
+    "event": "first-ndrangheta-war"
+   },
+   {
+    "date": "1977-11-07",
+    "text": "Killed by a hit squad led, according to the article, by Giuseppe \"Peppe\" Piromalli.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-de-stefano",
+      "note": "No footnote in the article."
+     },
+     {
+      "source": "wp-piromalli",
+      "note": "Cites Dickie, Mafia Republic (2013), pp. 190–194."
+     }
+    ]
+   }
+  ],
+  "role": "Eldest De Stefano brother; early boss",
+  "orgs": [
+   "ndrangheta",
+   "de-stefano-ndrina"
+  ],
+  "summary": "Eldest of the De Stefano brothers, wounded in the Roof Garden bar attack of November 1974 that opened the First 'Ndrangheta War, and killed on 7 November 1977.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "girolamo-piromalli",
+  "name": "Girolamo Piromalli",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": {
+   "date": "1979",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wp-piromalli",
+     "note": "Cites Paoli, Mafia Brotherhoods (2003), p. 49."
+    }
+   ],
+   "circumstances": "Died of natural causes."
+  },
+  "aliases": [
+   {
+    "name": "Mommo",
+    "evidence": [
+     {
+      "source": "wp-piromalli"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1962",
+    "text": "Formed a triumvirate with Antonio Macrì and Domenico Tripodo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-piromalli",
+      "note": "Cites Paoli (2003), p. 60."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1979",
+    "text": "Died of natural causes.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-piromalli",
+      "note": "Cites Paoli (2003), p. 49."
+     }
+    ]
+   }
+  ],
+  "role": "Head of the Piromalli 'ndrina (\"Mommo\")",
+  "orgs": [
+   "ndrangheta",
+   "piromalli-ndrina"
+  ],
+  "summary": "Led the rise of the Piromalli family of Gioia Tauro and, from the early 1960s until the First 'Ndrangheta War, shared power in the 'Ndrangheta with Antonio Macrì and Domenico Tripodo. He died of natural causes in 1979.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "giuseppe-piromalli-1921",
+  "name": "Giuseppe Piromalli (1921)",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": {
+   "date": "2005-02-19",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wp-piromalli",
+     "note": "Cites Paoli (2003), p. 49."
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1979",
+    "text": "Succeeded his brother Girolamo at the head of the family.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-piromalli",
+      "note": "Cites Paoli (2003), p. 49."
+     }
+    ]
+   },
+   {
+    "date": "1984-02-24",
+    "text": "Captured.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-piromalli",
+      "note": "No footnote in the article."
+     }
+    ]
+   }
+  ],
+  "role": "Head of the Piromalli 'ndrina (\"Peppe\")",
+  "orgs": [
+   "ndrangheta",
+   "piromalli-ndrina"
+  ],
+  "summary": "Brother of Girolamo, whom he succeeded in 1979. Captured on 24 February 1984, he died in 2005 aged 83. The De Stefano article says he led the hit squad that killed Giorgio De Stefano in 1977.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "domenico-oppedisano",
+  "name": "Domenico Oppedisano",
+  "category": "mafia",
+  "image": null,
+  "born": {
+   "date": "1930-12-05",
+   "place": "rosarno",
+   "evidence": [
+    {
+     "source": "wp-oppedisano",
+     "note": "No footnote in the article."
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "2009-08",
+    "text": "Chosen as capo crimine at a wedding attended by about 2,000 people, and took office at a banquet at the sanctuary of Polsi.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-oppedisano",
+      "note": "Cites Corriere della Sera, 8 March 2012; The Guardian, 13 July 2010; La Stampa, 14 July 2010."
+     }
+    ]
+   },
+   {
+    "date": "2010-07",
+    "text": "Arrested in Operation Crimine.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-oppedisano",
+      "note": "Cites Corriere della Sera, 14 July 2010."
+     }
+    ],
+    "event": "operation-crimine"
+   },
+   {
+    "date": "2012-03-08",
+    "text": "Sentenced to 10 years in Reggio Calabria; the prosecution had sought 20.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-oppedisano",
+      "note": "Cites Corriere della Sera, 8 March 2012; The Independent, 9 March 2012."
+     }
+    ],
+    "finding": "10 years' imprisonment, Reggio Calabria."
+   }
+  ],
+  "role": "Capo crimine of the 'Ndrangheta (2009–10)",
+  "orgs": [
+   "ndrangheta",
+   "ndrangheta-provincia"
+  ],
+  "summary": "Elderly Rosarno figure, little known to police, who was chosen as capo crimine in 2009, reportedly with the backing of Vincenzo Pesce. Arrested in Operation Crimine in July 2010 at the age of 80, he was sentenced to 10 years in 2012.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": []
+  }
+ },
+ {
+  "id": "antonio-pelle",
+  "name": "Antonio Pelle",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [
+   {
+    "name": "Gambazza",
+    "evidence": [
+     {
+      "source": "wp-oppedisano"
+     }
+    ]
+   }
+  ],
+  "facts": [],
+  "role": "Capo crimine before Oppedisano (\"Gambazza\")",
+  "orgs": [
+   "ndrangheta",
+   "ndrangheta-provincia"
+  ],
+  "summary": "San Luca figure described as the capo crimine before Domenico Oppedisano; he died of natural causes a few months after the 2009 wedding at which his successor was chosen.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Dates not given in the source"
+   ]
+  }
+ },
+ {
+  "id": "giovanni-strangio",
+  "name": "Giovanni Strangio",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "2009-03-12",
+    "text": "Arrested by Dutch police in Diemen, near Amsterdam.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-duisburg",
+      "note": "Cites Spiegel Online and The Guardian, 13 March 2009."
+     }
+    ]
+   },
+   {
+    "date": "2011-07-12",
+    "text": "Sentenced to life by the Criminal Court of Locri for the Duisburg massacre.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-duisburg",
+      "note": "Cites La Repubblica, Associated Press and Der Spiegel, 12 July 2011."
+     }
+    ],
+    "finding": "Life imprisonment, Locri, 12 July 2011.",
+    "event": "duisburg-massacre"
+   }
+  ],
+  "role": "Nirta-Strangio gunman, Duisburg massacre",
+  "orgs": [
+   "ndrangheta"
+  ],
+  "summary": "Member of the Nirta-Strangio family of San Luca, arrested near Amsterdam in March 2009 and sentenced to life in 2011 for the Duisburg massacre.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "domenico-tripodo",
+  "name": "Domenico Tripodo",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1974-11",
+    "text": "Ordered the attack on the De Stefano brothers at the Roof Garden bar.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-de-stefano",
+      "note": "Cites ANSA, 24 February 2004."
+     }
+    ],
+    "event": "first-ndrangheta-war"
+   },
+   {
+    "date": "1975-02",
+    "text": "Arrested.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-de-stefano",
+      "note": "Cites Palmieri, 'Ndrangheta (2005)."
+     }
+    ]
+   },
+   {
+    "date": "1976",
+    "text": "Killed in Poggioreale prison, Naples, with the help of Raffaele Cutolo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-de-stefano",
+      "note": "Cites Palmieri, 'Ndrangheta (2005)."
+     }
+    ],
+    "approx": true
+   }
+  ],
+  "role": "Reggio Calabria boss; member of the 1960s triumvirate (\"Mico\")",
+  "orgs": [
+   "ndrangheta"
+  ],
+  "summary": "Reggio Calabria boss who, with Girolamo Piromalli and Antonio Macrì, shared power in the 'Ndrangheta from the early 1960s. The De Stefano brothers rose from his clan; he ordered the November 1974 attack on them that opened the First 'Ndrangheta War, was arrested in February 1975 and was killed in Poggioreale prison with the help of Raffaele Cutolo.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Dates of birth and death to be taken from his own article"
+   ]
+  }
  }
 ]

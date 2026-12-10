@@ -2715,5 +2715,331 @@
    "cosa-nostra",
    "cinisi"
   ]
+ },
+ {
+  "id": "founding-nco",
+  "title": "Founding of the Nuova Camorra Organizzata",
+  "date": "1970-10-24",
+  "location": "ottaviano",
+  "type": "organizational",
+  "summary": "Raffaele Cutolo founded the NCO in his home town of Ottaviano on the feast of his patron saint, aiming to bind the Camorra into a single hierarchy.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cutolo",
+    "note": "Cites Behan (1996), pp. 52–53."
+   }
+  ],
+  "participants": [
+   {
+    "person": "raffaele-cutolo",
+    "role": "founder",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "camorra",
+   "nco"
+  ]
+ },
+ {
+  "id": "nco-nf-war",
+  "title": "War between the NCO and the Nuova Famiglia",
+  "date": "1980",
+  "location": "naples",
+  "type": "war",
+  "summary": "Conflict around Naples between Cutolo's NCO and the Nuova Famiglia, which left several hundred dead. It turned against Cutolo after his military chief Vincenzo Casillo was killed in January 1983; about 1,000 NCO members were arrested on 16–19 June 1983.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cutolo",
+    "note": "Cites Behan (1996), pp. 58, 107–09; Haycraft (1987), p. 207."
+   }
+  ],
+  "participants": [
+   {
+    "person": "raffaele-cutolo",
+    "role": "leader of the NCO",
+    "classification": "corroborated"
+   },
+   {
+    "person": "carmine-alfieri",
+    "role": "Nuova Famiglia leader",
+    "classification": "corroborated"
+   },
+   {
+    "person": "antonio-bardellino",
+    "role": "Nuova Famiglia leader",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "camorra",
+   "nco",
+   "nuova-famiglia"
+  ],
+  "endDate": "1983"
+ },
+ {
+  "id": "spartacus-verdict",
+  "title": "Spartacus trial verdict",
+  "date": "2008-06-19",
+  "location": "casal-di-principe",
+  "type": "verdict",
+  "summary": "After about ten years, the Spartacus trial of 36 members of the Casalesi clan ended with all defendants found guilty and 16 life sentences, including Francesco Schiavone, Francesco Bidognetti, Antonio Iovine and Michele Zagaria.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-casalesi",
+    "note": "Cites The Telegraph and Corriere del Mezzogiorno, 20 June 2008."
+   }
+  ],
+  "participants": [
+   {
+    "person": "francesco-schiavone",
+    "role": "sentenced to life",
+    "classification": "judicial"
+   },
+   {
+    "person": "francesco-bidognetti",
+    "role": "sentenced to life",
+    "classification": "judicial"
+   },
+   {
+    "person": "antonio-iovine",
+    "role": "sentenced to life",
+    "classification": "judicial"
+   },
+   {
+    "person": "michele-zagaria",
+    "role": "sentenced to life",
+    "classification": "judicial"
+   }
+  ],
+  "orgs": [
+   "camorra",
+   "casalesi"
+  ],
+  "finding": "All 36 defendants convicted; 16 life sentences. The court is not named in the source.",
+  "notes": "The courtroom was in Santa Maria Capua Vetere according to other reports; not yet verified here."
+ },
+ {
+  "id": "castel-volturno-massacre",
+  "title": "Castel Volturno massacre",
+  "date": "2008-09-18",
+  "location": "castel-volturno",
+  "type": "massacre",
+  "summary": "Six African immigrants were shot dead in Castel Volturno. A riot followed the next day and 500 soldiers were sent to the area; three wanted men were arrested on 30 September with AK-47s.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-casalesi",
+    "note": "Cites BBC News, 19 and 23 September 2008."
+   },
+   {
+    "source": "wp-camorra",
+    "note": "Cites note 66."
+   }
+  ],
+  "participants": [],
+  "orgs": [
+   "camorra",
+   "casalesi"
+  ]
+ },
+ {
+  "id": "scampia-feud",
+  "title": "Scampia feud",
+  "date": "2004",
+  "location": "scampia",
+  "type": "war",
+  "summary": "Former allies of the Di Lauro clan broke away as the Scissionisti di Secondigliano, led by Raffaele Amato, and fought the Di Lauros for control of the drug market in Scampia and Secondigliano. The feud of 2004–05 caused more than 100 killings.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-camorra",
+    "note": "Cites note 45."
+   },
+   {
+    "source": "wp-di-lauro-clan",
+    "note": "Cites International Herald Tribune, 17 September 2005."
+   }
+  ],
+  "participants": [
+   {
+    "person": "cosimo-di-lauro",
+    "role": "led the Di Lauro side",
+    "classification": "corroborated"
+   },
+   {
+    "person": "paolo-di-lauro",
+    "role": "clan founder, on the run",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "camorra",
+   "di-lauro-clan"
+  ],
+  "endDate": "2005"
+ },
+ {
+  "id": "first-ndrangheta-war",
+  "title": "First 'Ndrangheta War",
+  "date": "1974-11",
+  "location": "reggio-calabria",
+  "type": "war",
+  "summary": "Began with an attack on the De Stefano brothers at the Roof Garden bar in Reggio Calabria in November 1974, ordered by Domenico Tripodo. It ended with the deaths of Tripodo, killed in Poggioreale prison in 1976, and Antonio Macrì, leaving the De Stefano and Piromalli families dominant. About 233 people died.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-de-stefano",
+    "note": "Cites Palmieri, 'Ndrangheta (2005); ANSA, 24 February 2004."
+   },
+   {
+    "source": "wp-ndrangheta"
+   },
+   {
+    "source": "wp-piromalli",
+    "note": "Cites Dickie, Mafia Republic (2013)."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giorgio-de-stefano-1977",
+    "role": "wounded in the opening attack",
+    "classification": "corroborated"
+   },
+   {
+    "person": "paolo-de-stefano",
+    "role": "De Stefano leader",
+    "classification": "corroborated"
+   },
+   {
+    "person": "domenico-tripodo",
+    "role": "opposing leader; killed",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "ndrangheta",
+   "de-stefano-ndrina",
+   "piromalli-ndrina"
+  ],
+  "endDate": "1977"
+ },
+ {
+  "id": "second-ndrangheta-war",
+  "title": "Second 'Ndrangheta War",
+  "date": "1985-10-13",
+  "location": "reggio-calabria",
+  "type": "war",
+  "summary": "Six-year war in Reggio Calabria between the De Stefano, Tegano, Libri and Latella families and the Condello, Imerti, Serraino and Rosmini families, set off after a failed attack on Antonio Imerti and the murder of Paolo De Stefano. Sources put the dead at more than 600. It ended in 1991 with a \"pax mafiosa\" and the creation of La Provincia.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-de-stefano",
+    "note": "Cites The Observer, 24 February 2008; La Repubblica, 19 February 2008; Antimafia Commission report, 30 July 2003."
+   },
+   {
+    "source": "wp-ndrangheta"
+   }
+  ],
+  "participants": [
+   {
+    "person": "paolo-de-stefano",
+    "role": "killed at the outset",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "ndrangheta",
+   "de-stefano-ndrina",
+   "ndrangheta-provincia"
+  ],
+  "endDate": "1991"
+ },
+ {
+  "id": "murder-paolo-de-stefano",
+  "title": "Murder of Paolo De Stefano",
+  "date": "1985-10-13",
+  "location": "reggio-calabria",
+  "type": "murder",
+  "summary": "Paolo De Stefano, head of the Archi family, was shot dead two days after a failed car-bomb attack on Antonio Imerti, opening the Second 'Ndrangheta War.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-de-stefano",
+    "note": "Cites La Repubblica, 15 October 1985."
+   }
+  ],
+  "participants": [
+   {
+    "person": "paolo-de-stefano",
+    "role": "victim",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "ndrangheta",
+   "de-stefano-ndrina"
+  ]
+ },
+ {
+  "id": "duisburg-massacre",
+  "title": "Duisburg massacre",
+  "date": "2007-08-15",
+  "location": "duisburg",
+  "type": "massacre",
+  "summary": "Six men aged 16 to 38 were shot dead in their cars outside a pizzeria in Duisburg, Germany, in the San Luca feud between the Nirta-Strangio and Pelle-Vottari families. The feud began at the 1991 carnival in San Luca; on Christmas Day 2006 Maria Strangio, wife of Nirta-Strangio boss Giovanni Luca Nirta, was killed in an attack on their home.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-duisburg",
+    "note": "Cites The Times and Der Spiegel, 15 August 2007; BBC News, 16 August 2007; La Repubblica, 29 February 2012."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giovanni-strangio",
+    "role": "convicted gunman",
+    "classification": "judicial",
+    "note": "Life sentence, Locri, 12 July 2011."
+   }
+  ],
+  "orgs": [
+   "ndrangheta"
+  ],
+  "finding": "12 July 2011, Criminal Court of Locri: life sentences for Giovanni Strangio, Gianluca, Francesco and Giuseppe Nirta, Francesco Pelle, Sebastiano Romeo, Francesco and Sebastiano Vottari; three others 9–12 years; three acquitted."
+ },
+ {
+  "id": "operation-crimine",
+  "title": "Operation Crimine",
+  "date": "2010-07-13",
+  "location": "reggio-calabria",
+  "type": "arrest",
+  "summary": "Two-year investigation ending in about 300 arrests in Calabria and Lombardy, including the capo crimine Domenico Oppedisano, aged 80. It showed the 'Ndrangheta to be more hierarchical than previously believed.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-oppedisano",
+    "note": "Cites Corriere della Sera, 14 July 2010; The Guardian, 13 July 2010."
+   },
+   {
+    "source": "wp-ndrangheta"
+   }
+  ],
+  "participants": [
+   {
+    "person": "domenico-oppedisano",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "ndrangheta",
+   "ndrangheta-provincia"
+  ],
+  "approx": true
  }
 ]
