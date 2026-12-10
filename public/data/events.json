@@ -876,6 +876,32 @@
     "role": "sentenced",
     "classification": "judicial",
     "note": "Life in absentia."
+   },
+   {
+    "person": "francesco-madonia",
+    "role": "sentenced to life",
+    "classification": "judicial"
+   },
+   {
+    "person": "salvatore-montalto",
+    "role": "sentenced to life",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-lucchese",
+    "role": "sentenced to life in absentia",
+    "classification": "judicial"
+   },
+   {
+    "person": "pietro-vernengo",
+    "role": "sentenced to life in absentia",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-marchese",
+    "role": "sentenced to life",
+    "classification": "judicial",
+    "note": "Named \"Giuseppe Marchese\" in the source; matched to this record by name."
    }
   ],
   "orgs": [

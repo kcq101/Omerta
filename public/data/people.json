@@ -8403,12 +8403,27 @@
    "circumstances": "Died in Napoli."
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1987-12-16",
+    "text": "Sentenced to life at the first-instance Maxi Trial verdict.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-maxi-trial",
+      "note": "Cites the list of the 19 life sentences in The New York Times, 17 December 1987."
+     }
+    ],
+    "finding": "Life imprisonment, Corte d'Assise di Palermo, 16 December 1987 (first instance).",
+    "event": "maxi-trial-verdict"
+   }
+  ],
   "image": null,
   "research": {
    "status": "index-card",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Index card: only the essentials are recorded so far",
+    "Appeal and Cassation outcomes of the Maxi Trial not yet recorded for this person"
    ]
   },
   "wikidata": "Q1595550"
@@ -11090,12 +11105,27 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1987-12-16",
+    "text": "Sentenced to life in absentia at the first-instance Maxi Trial verdict.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-maxi-trial",
+      "note": "Cites the list of the 19 life sentences in The New York Times, 17 December 1987."
+     }
+    ],
+    "finding": "Life imprisonment, Corte d'Assise di Palermo, 16 December 1987 (first instance).",
+    "event": "maxi-trial-verdict"
+   }
+  ],
   "image": null,
   "research": {
    "status": "index-card",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Index card: only the essentials are recorded so far",
+    "Appeal and Cassation outcomes of the Maxi Trial not yet recorded for this person"
    ]
   },
   "wikidata": "Q373363"
@@ -11240,12 +11270,27 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1987-12-16",
+    "text": "Sentenced to life at the first-instance Maxi Trial verdict.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-maxi-trial",
+      "note": "Cites the list of the 19 life sentences in The New York Times, 17 December 1987."
+     }
+    ],
+    "finding": "Life imprisonment, Corte d'Assise di Palermo, 16 December 1987 (first instance).",
+    "event": "maxi-trial-verdict"
+   }
+  ],
   "image": null,
   "research": {
    "status": "index-card",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Index card: only the essentials are recorded so far",
+    "Appeal and Cassation outcomes of the Maxi Trial not yet recorded for this person"
    ]
   },
   "wikidata": "Q633748"
@@ -14470,12 +14515,27 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1987-12-16",
+    "text": "Sentenced to life in absentia at the first-instance Maxi Trial verdict.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-maxi-trial",
+      "note": "Cites the list of the 19 life sentences in The New York Times, 17 December 1987."
+     }
+    ],
+    "finding": "Life imprisonment, Corte d'Assise di Palermo, 16 December 1987 (first instance).",
+    "event": "maxi-trial-verdict"
+   }
+  ],
   "image": null,
   "research": {
    "status": "index-card",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Index card: only the essentials are recorded so far",
+    "Appeal and Cassation outcomes of the Maxi Trial not yet recorded for this person"
    ]
   },
   "wikidata": "Q118745208"
@@ -15940,12 +16000,27 @@
    "circumstances": "Died in Milano."
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1987-12-16",
+    "text": "Sentenced to life at the first-instance Maxi Trial verdict.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-maxi-trial",
+      "note": "Cites the list of the 19 life sentences in The New York Times, 17 December 1987."
+     }
+    ],
+    "finding": "Life imprisonment, Corte d'Assise di Palermo, 16 December 1987 (first instance).",
+    "event": "maxi-trial-verdict"
+   }
+  ],
   "image": null,
   "research": {
    "status": "index-card",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Index card: only the essentials are recorded so far",
+    "Appeal and Cassation outcomes of the Maxi Trial not yet recorded for this person"
    ]
   },
   "wikidata": "Q3946145"
