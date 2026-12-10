@@ -20184,7 +20184,8 @@
   "category": "mafia",
   "role": "Cinisi mafioso",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "american-mafia"
   ],
   "summary": "Mafioso from Cinisi.",
   "born": {
@@ -20202,7 +20203,21 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1987-03-02",
+    "text": "Acquitted at the Pizza Connection trial, the only defendant acquitted.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-pizza",
+      "note": "Cites The New York Times, 28 July 1988; La Repubblica, 23 June 1987."
+     }
+    ],
+    "finding": "Acquitted (jury verdict, US District Court, S.D.N.Y.).",
+    "event": "pizza-connection-verdict"
+   }
+  ],
   "image": "img-vito-badalamenti",
   "research": {
    "status": "index-card",
@@ -32272,5 +32287,301 @@
    "gaps": []
   },
   "fullName": "Francesco Paolo Augusto Cali"
+ },
+ {
+  "id": "salvatore-catalano",
+  "name": "Salvatore Catalano",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1980",
+    "text": "Attended a meeting in Bagheria about heroin, according to Salvatore Contorno.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-pizza",
+      "note": "Cites The New York Times, 3 January 1986."
+     }
+    ]
+   },
+   {
+    "date": "1987-03-02",
+    "text": "Convicted at the Pizza Connection trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-pizza",
+      "note": "Cites The New York Times, 3 March 1987."
+     }
+    ],
+    "finding": "Jury verdict, US District Court (S.D.N.Y.).",
+    "event": "pizza-connection-verdict"
+   },
+   {
+    "date": "1987-06-22",
+    "text": "Sentenced to 45 years, a $1.15 million fine and $1 million restitution.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-pizza",
+      "note": "Cites UPI, 22 June 1987."
+     }
+    ],
+    "finding": "45 years' imprisonment.",
+    "event": "pizza-connection-sentencing"
+   }
+  ],
+  "role": "Pizza Connection defendant; Sicilian faction of the Bonanno family",
+  "orgs": [
+   "american-mafia",
+   "bonanno-family"
+  ],
+  "summary": "Sicilian-born Pizza Connection defendant. The undercover FBI agent Joseph Pistone testified that a Bonanno faction was allied with a Sicilian faction involving Catalano, and Salvatore Contorno placed him at a 1980 meeting in Bagheria about heroin. Convicted in March 1987, he received 45 years, a $1.15 million fine and $1 million restitution.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "salvatore-mazzurco",
+  "name": "Salvatore Mazzurco",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1987-03-02",
+    "text": "Convicted at the Pizza Connection trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-pizza",
+      "note": "Cites The New York Times, 3 March 1987; 626 F. Supp. 658 (S.D.N.Y. 1986) for the defendant list."
+     }
+    ],
+    "finding": "Jury verdict, US District Court (S.D.N.Y.).",
+    "event": "pizza-connection-verdict"
+   },
+   {
+    "date": "1987-06-22",
+    "text": "Sentenced to 35 years, a $50,000 fine and $500,000 restitution.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-pizza",
+      "note": "Cites UPI, 22 June 1987."
+     }
+    ],
+    "finding": "35 years' imprisonment.",
+    "event": "pizza-connection-sentencing"
+   }
+  ],
+  "role": "Pizza Connection defendant",
+  "orgs": [
+   "american-mafia"
+  ],
+  "summary": "One of the 22 Sicilian-born defendants in the Pizza Connection trial. Convicted in March 1987, he was sentenced to 35 years, a $50,000 fine and $500,000 restitution.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "giuseppe-lamberti",
+  "name": "Giuseppe Lamberti",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1987-03-02",
+    "text": "Convicted at the Pizza Connection trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-pizza",
+      "note": "Cites The New York Times, 3 March 1987; 626 F. Supp. 658 (S.D.N.Y. 1986) for the defendant list."
+     }
+    ],
+    "finding": "Jury verdict, US District Court (S.D.N.Y.).",
+    "event": "pizza-connection-verdict"
+   },
+   {
+    "date": "1987-06-22",
+    "text": "Sentenced to 35 years, a $150,000 fine and $500,000 restitution.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-pizza",
+      "note": "Cites UPI, 22 June 1987."
+     }
+    ],
+    "finding": "35 years' imprisonment.",
+    "event": "pizza-connection-sentencing"
+   }
+  ],
+  "role": "Pizza Connection defendant",
+  "orgs": [
+   "american-mafia"
+  ],
+  "summary": "One of the 22 Sicilian-born defendants in the Pizza Connection trial. Convicted in March 1987, he was sentenced to 35 years, a $150,000 fine and $500,000 restitution.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "salvatore-lamberti",
+  "name": "Salvatore Lamberti",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1987-03-02",
+    "text": "Convicted at the Pizza Connection trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-pizza",
+      "note": "Cites The New York Times, 3 March 1987; 626 F. Supp. 658 (S.D.N.Y. 1986) for the defendant list."
+     }
+    ],
+    "finding": "Jury verdict, US District Court (S.D.N.Y.).",
+    "event": "pizza-connection-verdict"
+   },
+   {
+    "date": "1987-06-22",
+    "text": "Sentenced to 20 years, a $50,000 fine and $500,000 restitution.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-pizza",
+      "note": "Cites UPI, 22 June 1987."
+     }
+    ],
+    "finding": "20 years' imprisonment.",
+    "event": "pizza-connection-sentencing"
+   }
+  ],
+  "role": "Pizza Connection defendant",
+  "orgs": [
+   "american-mafia"
+  ],
+  "summary": "One of the 22 Sicilian-born defendants in the Pizza Connection trial. Convicted in March 1987, he was sentenced to 20 years, a $50,000 fine and $500,000 restitution.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "gaetano-mazzara",
+  "name": "Gaetano Mazzara",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1980",
+    "text": "Attended a meeting in Bagheria about heroin, according to Salvatore Contorno.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-pizza",
+      "note": "Cites The New York Times, 3 January 1986."
+     }
+    ]
+   },
+   {
+    "date": "1986",
+    "text": "Murdered during the trial.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-pizza",
+      "note": "Cites UPI, 22 June 1987."
+     }
+    ],
+    "approx": true
+   }
+  ],
+  "role": "Pizza Connection defendant; murdered during the trial",
+  "orgs": [
+   "american-mafia"
+  ],
+  "summary": "Pizza Connection defendant whom Salvatore Contorno placed at the 1980 Bagheria heroin meeting. He was murdered while the trial was under way.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Date and place of his murder not given in the source consulted",
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "pietro-alfano",
+  "name": "Pietro Alfano",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1984-04-08",
+    "text": "Arrested in Madrid with the Badalamentis.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-pizza",
+      "note": "Cites The New York Times, 3 May 2004."
+     }
+    ]
+   },
+   {
+    "date": "1987",
+    "text": "Seriously wounded in a shooting during the trial.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-pizza",
+      "note": "Cites UPI, 22 June 1987."
+     }
+    ],
+    "approx": true
+   }
+  ],
+  "role": "Pizza Connection defendant; arrested with Badalamenti",
+  "orgs": [
+   "american-mafia"
+  ],
+  "summary": "Pizza Connection defendant arrested in Madrid with Gaetano and Vito Badalamenti in April 1984. He was seriously wounded in a shooting during the trial.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Kinship with Badalamenti not stated in the source consulted",
+    "Birth date and place not yet taken from a source"
+   ]
+  }
  }
 ]

@@ -8919,5 +8919,73 @@
    "approx": true
   },
   "end": null
+ },
+ {
+  "id": "member--salvatore-catalano--bonanno-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "salvatore-catalano",
+  "to": "bonanno-family",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-pizza",
+    "note": "Cites The New York Times, 9 February 1986 (Pistone testimony)."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Linked to the Sicilian faction allied with the Bonannos"
+ },
+ {
+  "id": "co-conspirator--gaetano-badalamenti--salvatore-catalano",
+  "category": "association",
+  "type": "co-conspirator",
+  "from": "gaetano-badalamenti",
+  "to": "salvatore-catalano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-pizza"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Co-defendants in the Pizza Connection trial."
+ },
+ {
+  "id": "co-conspirator--gaetano-badalamenti--gaetano-mazzara",
+  "category": "association",
+  "type": "co-conspirator",
+  "from": "gaetano-badalamenti",
+  "to": "gaetano-mazzara",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-pizza"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Co-defendants in the Pizza Connection trial."
+ },
+ {
+  "id": "co-conspirator--gaetano-badalamenti--pietro-alfano",
+  "category": "association",
+  "type": "co-conspirator",
+  "from": "gaetano-badalamenti",
+  "to": "pietro-alfano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-pizza"
+   }
+  ],
+  "start": {
+   "date": "1984",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Arrested together in Madrid; co-defendants."
  }
 ]

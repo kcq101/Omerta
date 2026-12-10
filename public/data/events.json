@@ -763,7 +763,8 @@
     ]
    }
   ],
-  "orgs": []
+  "orgs": [],
+  "notes": "English Wikipedia's trial article gives 30 September 1985 as the start of the trial (citing The New York Times, 3 May 2004, and La Repubblica, 4 March 1987); the date shown here comes from the earlier source. To be checked against court records. English Wikipedia's trial article gives 30 September 1985 as the start of the trial (citing The New York Times, 3 May 2004, and La Repubblica, 4 March 1987); the date shown here comes from the earlier source. To be checked against court records."
  },
  {
   "id": "pizza-connection-verdict",
@@ -771,7 +772,7 @@
   "date": "1987-03-02",
   "location": "new-york",
   "type": "verdict",
-  "summary": "The jury convicted all but one of the 19 remaining defendants. Gaetano Badalamenti was sentenced on 22 June 1987 to 45 years.",
+  "summary": "After about 17 months, then the longest federal trial in US history, the jury in the Southern District of New York (Judge Pierre N. Leval) convicted 18 of the 19 remaining defendants of running a heroin and money-laundering network that used pizzerias as fronts; two others had pleaded guilty to lesser currency charges and Vito Badalamenti was the only one acquitted.",
   "classification": "judicial",
   "evidence": [
    {
@@ -780,12 +781,45 @@
    },
    {
     "source": "wp-badalamenti"
+   },
+   {
+    "source": "wp-pizza",
+    "note": "Cites The New York Times and The Washington Post, 3 March 1987."
+   },
+   {
+    "source": "wp-pizza",
+    "note": "Cites The New York Times and The Washington Post, 3 March 1987."
    }
   ],
   "participants": [
    {
     "person": "gaetano-badalamenti",
     "role": "convicted",
+    "classification": "judicial"
+   },
+   {
+    "person": "salvatore-mazzurco",
+    "role": "convicted",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-lamberti",
+    "role": "convicted",
+    "classification": "judicial"
+   },
+   {
+    "person": "salvatore-lamberti",
+    "role": "convicted",
+    "classification": "judicial"
+   },
+   {
+    "person": "salvatore-catalano",
+    "role": "convicted",
+    "classification": "judicial"
+   },
+   {
+    "person": "vito-badalamenti",
+    "role": "acquitted (the only defendant acquitted)",
     "classification": "judicial"
    }
   ],
@@ -3807,5 +3841,53 @@
    "cosa-nostra",
    "commission"
   ]
+ },
+ {
+  "id": "pizza-connection-sentencing",
+  "title": "Pizza Connection sentences",
+  "date": "1987-06-22",
+  "location": "new-york",
+  "type": "verdict",
+  "summary": "Judge Pierre N. Leval sentenced the convicted Pizza Connection defendants: five received 45 years, including Gaetano Badalamenti and Salvatore Catalano, and the other thirteen terms of 15 to 40 years. During the trial Gaetano Mazzara had been murdered and Pietro Alfano seriously wounded.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-pizza",
+    "note": "Cites UPI, 22 June 1987."
+   }
+  ],
+  "participants": [
+   {
+    "person": "gaetano-badalamenti",
+    "role": "45 years and a $125,000 fine",
+    "classification": "judicial"
+   },
+   {
+    "person": "salvatore-catalano",
+    "role": "45 years",
+    "classification": "judicial"
+   },
+   {
+    "person": "salvatore-mazzurco",
+    "role": "35 years",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-lamberti",
+    "role": "35 years",
+    "classification": "judicial"
+   },
+   {
+    "person": "salvatore-lamberti",
+    "role": "20 years",
+    "classification": "judicial"
+   }
+  ],
+  "orgs": [
+   "american-mafia",
+   "bonanno-family",
+   "cosa-nostra"
+  ],
+  "finding": "Sentences imposed by Judge Pierre N. Leval, US District Court, Southern District of New York, 22 June 1987."
  }
 ]
