@@ -40,7 +40,7 @@ export function RelationshipList({ rels, self }: { rels: Relationship[]; self: s
   const g = useGraph();
   if (!rels.length) return <p className="muted small">None recorded.</p>;
   return (
-    <table className="tbl">
+    <table className="tbl stack">
       <tbody>
         {rels.map((r) => {
           const other = r.from === self ? r.to : r.from;
@@ -50,11 +50,11 @@ export function RelationshipList({ rels, self }: { rels: Relationship[]; self: s
           if (r.type === 'mentor') label = r.from === self ? 'Mentor of' : 'Mentored by';
           if (r.category === 'hierarchy') label = r.role || label;
           return (
-            <tr key={r.id}>
-              <td style={{ width: 6, padding: 0, background: CAT_COLOR[r.category] }} />
-              <td><span className="small muted">{label}{r.org && r.org !== other ? ` · ${g.name(r.org)}` : ''}</span><br /><EntityLink id={other} /></td>
-              <td className="mono small muted">{relPeriod(r)}</td>
-              <td style={{ textAlign: 'right' }}><Badge c={r.classification} short rec={{ title: `${g.name(r.from)} — ${g.name(r.to)}`, subtitle: `${label} · ${relPeriod(r)}`, evidence: r.evidence, notes: r.notes, dispute: r.dispute }} /></td>
+            <tr key={r.id} style={{ ['--cat' as string]: CAT_COLOR[r.category], ['--cat-pad' as string]: '.6rem' } as React.CSSProperties}>
+              <td className="strip" style={{ width: 6, padding: 0, background: CAT_COLOR[r.category] }} />
+              <td className="grow"><span className="small muted">{label}{r.org && r.org !== other ? ` · ${g.name(r.org)}` : ''}</span><br /><EntityLink id={other} /></td>
+              <td className="mono small muted meta">{relPeriod(r)}</td>
+              <td className="end2" style={{ textAlign: 'right' }}><Badge c={r.classification} short rec={{ title: `${g.name(r.from)} — ${g.name(r.to)}`, subtitle: `${label} · ${relPeriod(r)}`, evidence: r.evidence, notes: r.notes, dispute: r.dispute }} /></td>
             </tr>
           );
         })}

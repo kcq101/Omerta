@@ -80,10 +80,10 @@ export function OrgPage() {
       {(o.kind === 'institution' || o.kind === 'organization') && positions.length > 0 && <><div className="section-title"><h2>Documented positions</h2><span className="small muted">time-bounded, each with its own evidence</span></div>
         <RelationshipList rels={positions} self={o.id} /></>}
       {succession.length > 0 && <><div className="section-title"><h2>Succession</h2></div>
-        <table className="tbl"><tbody>{succession.map((r) => (
-          <tr key={r.id}><td><Link className="link" to={`/people/${r.from}`}>{g.name(r.from)}</Link> → <Link className="link" to={`/people/${r.to}`}>{g.name(r.to)}</Link>{r.dispute && <div className="small" style={{ color: 'var(--c-alleged)' }}>Disputed: {r.dispute}</div>}</td>
-            <td className="mono small muted">{r.start?.date ?? '?'}</td>
-            <td style={{ textAlign: 'right' }}><Badge c={r.classification} short rec={{ title: `${g.name(r.from)} → ${g.name(r.to)}`, evidence: r.evidence, notes: r.notes, dispute: r.dispute }} /></td></tr>))}</tbody></table></>}
+        <table className="tbl stack"><tbody>{succession.map((r) => (
+          <tr key={r.id}><td className="grow"><Link className="link" to={`/people/${r.from}`}>{g.name(r.from)}</Link> → <Link className="link" to={`/people/${r.to}`}>{g.name(r.to)}</Link>{r.dispute && <div className="small" style={{ color: 'var(--c-alleged)' }}>Disputed: {r.dispute}</div>}</td>
+            <td className="mono small muted meta">{r.start?.date ?? '?'}</td>
+            <td className="end2" style={{ textAlign: 'right' }}><Badge c={r.classification} short rec={{ title: `${g.name(r.from)} → ${g.name(r.to)}`, evidence: r.evidence, notes: r.notes, dispute: r.dispute }} /></td></tr>))}</tbody></table></>}
       {other.length > 0 && <><div className="section-title"><h2>Cooperation with the authorities</h2></div><RelationshipList rels={other} self={o.id} /></>}
       {events.length > 0 && <><div className="section-title"><h2>Events</h2></div><EventList events={events} /></>}
       {!notStarted && <p style={{ marginTop: '1.5rem' }}><Link className="link" to={`/network?org=${o.id}`}>View this organization in the relationship graph →</Link></p>}

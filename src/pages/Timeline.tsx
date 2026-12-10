@@ -67,9 +67,9 @@ export function EventPage() {
       {e.notes && <div className="notice warn" style={{ marginTop: '.6rem' }}><b>Research note:</b> {e.notes}</div>}
       {e.participants.length > 0 && <>
         <div className="section-title"><h2>People and their documented roles</h2></div>
-        <table className="tbl"><tbody>{e.participants.map((p) => (
-          <tr key={p.person}><td><span className="who"><Face id={p.person} /><EntityLink id={p.person} /></span></td><td className="small">{p.role}{p.note && <div className="muted">{p.note}</div>}</td>
-            <td style={{ textAlign: 'right' }}><Badge c={p.classification} short rec={{ title: `${g.name(p.person)}: ${p.role}`, subtitle: e.title, evidence: p.evidence ?? e.evidence, finding: p.classification === 'judicial' ? e.finding : undefined, notes: p.note }} /></td></tr>
+        <table className="tbl stack"><tbody>{e.participants.map((p) => (
+          <tr key={p.person}><td className="lead"><span className="who"><Face id={p.person} /><EntityLink id={p.person} /></span></td><td className="small grow">{p.role}{p.note && <div className="muted">{p.note}</div>}</td>
+            <td className="end" style={{ textAlign: 'right' }}><Badge c={p.classification} short rec={{ title: `${g.name(p.person)}: ${p.role}`, subtitle: e.title, evidence: p.evidence ?? e.evidence, finding: p.classification === 'judicial' ? e.finding : undefined, notes: p.note }} /></td></tr>
         ))}</tbody></table>
         <p className="small muted">A role shown as “alleged” has not been established by a court or by corroborated sources. It is reported, not proven.</p>
       </>}

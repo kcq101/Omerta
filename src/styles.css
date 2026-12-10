@@ -462,8 +462,20 @@ table.tbl td { border-bottom: 1px solid var(--rule); padding: .6rem .5rem; verti
 }
 .ranks li b { display: inline; font-size: 1rem; }
 @media (max-width: 600px) {
-  table.tbl td { padding: .5rem .3rem; overflow-wrap: anywhere; }
-  table.tbl td .badge { white-space: normal; text-align: left; }
+  table.tbl td { padding: .5rem .3rem; overflow-wrap: break-word; }
+  table.tbl td.mono, table.tbl td .badge { white-space: nowrap; }
+  .section-title { flex-wrap: wrap; row-gap: .15rem; }
+  .section-title > span { flex-basis: 100%; }
+  /* Stacked rows: label and badge on one line, long text full width underneath */
+  table.tbl.stack, table.tbl.stack tbody { display: block; }
+  table.tbl.stack tr { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .8rem; padding: .7rem 0 .7rem .2rem; border-bottom: 1px solid var(--rule); border-left: 4px solid var(--cat, transparent); padding-left: var(--cat-pad, .2rem); }
+  table.tbl.stack td { display: block; border: 0; padding: 0; }
+  table.tbl.stack td.strip { display: none; }
+  table.tbl.stack td.lead { order: 1; min-width: 0; }
+  table.tbl.stack td.end { order: 2; margin-left: auto; text-align: right; }
+  table.tbl.stack td.grow { order: 3; flex: 1 1 100%; }
+  table.tbl.stack td.meta { order: 4; }
+  table.tbl.stack td.end2 { order: 5; margin-left: auto; }
 }
 
 /* American Connection: grid of linked faces */

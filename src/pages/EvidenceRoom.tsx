@@ -39,8 +39,8 @@ export function EvidenceRoom() {
       <p className="lede">OMERTÀ should show not only what it claims, but why. Every fact, event and relationship is a separate record with its own sources, a classification of what kind of evidence supports it, and an honest account of the gaps.</p>
 
       <div className="section-title"><h2>How evidence is classified</h2><span className="small muted">{stats.total} classified claims</span></div>
-      <table className="tbl"><tbody>{CLASSES.map((c) => (
-        <tr key={c}><td style={{ width: '13rem' }}><span className={`badge b-${c}`} style={{ cursor: 'default' }}>{CLASS_LABEL[c]}</span></td><td className="small">{CLASS_HELP[c]}</td><td className="mono" style={{ textAlign: 'right' }}>{stats.byClass[c]}</td></tr>
+      <table className="tbl stack"><tbody>{CLASSES.map((c) => (
+        <tr key={c}><td className="lead" style={{ width: '13rem' }}><span className={`badge b-${c}`} style={{ cursor: 'default' }}>{CLASS_LABEL[c]}</span></td><td className="small grow">{CLASS_HELP[c]}</td><td className="mono end" style={{ textAlign: 'right' }}>{stats.byClass[c]}</td></tr>
       ))}</tbody></table>
       <p className="small muted">The classification describes the kind of evidence (for example, a court finding). It is separate from how directly OMERTÀ has checked that evidence, which is measured next. No numerical confidence scores are used.</p>
 
