@@ -2558,5 +2558,271 @@
   "end": null,
   "notes": "Regarded by the press as Vizzini's heir.",
   "dispute": "Antonino Calderone said Genco Russo was never head of Cosa Nostra."
+ },
+ {
+  "id": "colleague--boris-giuliano--giorgio-ambrosoli",
+  "category": "association",
+  "type": "colleague",
+  "from": "boris-giuliano",
+  "to": "giorgio-ambrosoli",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-boris-giuliano",
+    "note": "Cites Time, 7 April 1980."
+   }
+  ],
+  "start": {
+   "date": "1979",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Coordinated the investigation into Sindona's banks."
+ },
+ {
+  "id": "investigated--boris-giuliano--leoluca-bagarella",
+  "category": "association",
+  "type": "investigated",
+  "from": "boris-giuliano",
+  "to": "leoluca-bagarella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-boris-giuliano"
+   }
+  ],
+  "start": {
+   "date": "1979",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Found Bagarella's hideout shortly before his own murder."
+ },
+ {
+  "id": "colleague--pietro-scaglione--cesare-terranova",
+  "category": "association",
+  "type": "colleague",
+  "from": "pietro-scaglione",
+  "to": "cesare-terranova",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-scaglione",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1963",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Together led the repression of the Mafia after the First Mafia War."
+ },
+ {
+  "id": "investigated--joe-petrosino--vito-cascio-ferro",
+  "category": "association",
+  "type": "investigated",
+  "from": "joe-petrosino",
+  "to": "vito-cascio-ferro",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-petrosino",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1903",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Arrested him on suspicion of murder in New York; Cascio Ferro was acquitted."
+ },
+ {
+  "id": "parent--francesco-di-cristina--giuseppe-di-cristina",
+  "category": "family",
+  "type": "parent",
+  "from": "francesco-di-cristina",
+  "to": "giuseppe-di-cristina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-cristina"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "associate--giuseppe-di-cristina--damiano-caruso",
+  "category": "association",
+  "type": "associate",
+  "from": "giuseppe-di-cristina",
+  "to": "damiano-caruso",
+  "classification": "alleged",
+  "evidence": [
+   {
+    "source": "wp-di-cristina",
+    "note": "Cites Stille (1995)."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Caruso is described as one of his trusted men."
+ },
+ {
+  "id": "ally--giuseppe-di-cristina--giuseppe-calderone",
+  "category": "association",
+  "type": "ally",
+  "from": "giuseppe-di-cristina",
+  "to": "giuseppe-calderone",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-cristina",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Calderone was best man at his wedding."
+ },
+ {
+  "id": "rival--giuseppe-di-cristina--corleonesi",
+  "category": "association",
+  "type": "rival",
+  "from": "giuseppe-di-cristina",
+  "to": "corleonesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-cristina"
+   }
+  ],
+  "start": {
+   "date": "1977",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "associate--giuseppe-di-cristina--salvatore-pillera",
+  "category": "association",
+  "type": "associate",
+  "from": "giuseppe-di-cristina",
+  "to": "salvatore-pillera",
+  "classification": "alleged",
+  "evidence": [
+   {
+    "source": "wp-di-cristina",
+    "note": "Cites Tescaroli (2003)."
+   }
+  ],
+  "start": {
+   "date": "1978-03-16",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "boss--salvatore-cancemi--porta-nuova",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "salvatore-cancemi",
+  "to": "porta-nuova",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cancemi",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1985",
+   "approx": false
+  },
+  "end": {
+   "date": "1993-07-22",
+   "approx": false
+  }
+ },
+ {
+  "id": "succeeded--giuseppe-calo--salvatore-cancemi",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "giuseppe-calo",
+  "to": "salvatore-cancemi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cancemi",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1985",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Replaced Calò on the Commission."
+ },
+ {
+  "id": "associate--vittorio-mangano--salvatore-cancemi",
+  "category": "association",
+  "type": "associate",
+  "from": "vittorio-mangano",
+  "to": "salvatore-cancemi",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-cancemi"
+   }
+  ],
+  "start": {
+   "date": "1976",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Mangano was his sponsor at initiation."
+ },
+ {
+  "id": "betrayal--salvatore-cancemi--salvatore-riina",
+  "category": "association",
+  "type": "betrayal",
+  "from": "salvatore-cancemi",
+  "to": "salvatore-riina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cancemi"
+   }
+  ],
+  "start": {
+   "date": "1993-07-22",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "associate--rita-atria--paolo-borsellino",
+  "category": "association",
+  "type": "associate",
+  "from": "rita-atria",
+  "to": "paolo-borsellino",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-atria"
+   }
+  ],
+  "start": {
+   "date": "1991-11",
+   "approx": false
+  },
+  "end": {
+   "date": "1992-07-19",
+   "approx": false
+  },
+  "notes": "She gave her testimony to Borsellino, who became a father figure to her."
  }
 ]

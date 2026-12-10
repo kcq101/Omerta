@@ -238,6 +238,11 @@
     "person": "salvatore-greco-ciaschiteddu",
     "role": "instigated the decision (Zürich meeting)",
     "classification": "testimony"
+   },
+   {
+    "person": "damiano-caruso",
+    "role": "alleged gunman",
+    "classification": "alleged"
    }
   ],
   "orgs": [
@@ -428,6 +433,11 @@
     "person": "tommaso-buscetta",
     "role": "father of the victims",
     "classification": "corroborated"
+   },
+   {
+    "person": "salvatore-cancemi",
+    "role": "killer (own confession)",
+    "classification": "testimony"
    }
   ],
   "orgs": [],
@@ -968,6 +978,11 @@
     "person": "benedetto-santapaola",
     "role": "sentenced to life (1997)",
     "classification": "judicial"
+   },
+   {
+    "person": "salvatore-cancemi",
+    "role": "lookout",
+    "classification": "corroborated"
    }
   ],
   "orgs": [
@@ -1958,5 +1973,312 @@
   "orgs": [
    "cosa-nostra"
   ]
+ },
+ {
+  "id": "murder-boris-giuliano",
+  "title": "Murder of Boris Giuliano",
+  "date": "1979-07-21",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "Boris Giuliano, head of the Palermo Flying Squad, was shot dead early in the morning at the Lux Bar while drinking a cappuccino. He had been investigating heroin trafficking and money flowing through Michele Sindona's banks.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-boris-giuliano",
+    "note": "Cites Sterling, Octopus (1990); The Independent, 26 June 1995; Corriere della Sera, 1 March 1997."
+   }
+  ],
+  "participants": [
+   {
+    "person": "boris-giuliano",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "leoluca-bagarella",
+    "role": "gunman",
+    "classification": "judicial",
+    "note": "Life sentence, reported 1 March 1997."
+   },
+   {
+    "person": "salvatore-riina",
+    "role": "Commission member; reported life sentence",
+    "classification": "alleged",
+    "note": "The article's footnote for this is a 1995 report on the dalla Chiesa case; to be checked against the judgment."
+   },
+   {
+    "person": "bernardo-provenzano",
+    "role": "Commission member; reported life sentence",
+    "classification": "alleged",
+    "note": "The article's footnote for this is a 1995 report on the dalla Chiesa case; to be checked against the judgment."
+   },
+   {
+    "person": "michele-greco",
+    "role": "Commission member; reported life sentence",
+    "classification": "alleged",
+    "note": "The article's footnote for this is a 1995 report on the dalla Chiesa case; to be checked against the judgment."
+   },
+   {
+    "person": "francesco-madonia",
+    "role": "Commission member; reported life sentence",
+    "classification": "alleged",
+    "note": "The article's footnote for this is a 1995 report on the dalla Chiesa case; to be checked against the judgment."
+   },
+   {
+    "person": "giuseppe-calo",
+    "role": "Commission member; reported life sentence",
+    "classification": "alleged",
+    "note": "The article's footnote for this is a 1995 report on the dalla Chiesa case; to be checked against the judgment."
+   },
+   {
+    "person": "bernardo-brusca",
+    "role": "Commission member; reported life sentence",
+    "classification": "alleged",
+    "note": "The article's footnote for this is a 1995 report on the dalla Chiesa case; to be checked against the judgment."
+   },
+   {
+    "person": "nene-geraci",
+    "role": "Commission member; reported life sentence",
+    "classification": "alleged",
+    "note": "The article's footnote for this is a 1995 report on the dalla Chiesa case; to be checked against the judgment."
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "corleonesi"
+  ],
+  "finding": "Leoluca Bagarella sentenced to life for the killing (Corriere della Sera, 1 March 1997). The court is not named in the source."
+ },
+ {
+  "id": "disappearance-de-mauro",
+  "title": "Disappearance of Mauro De Mauro",
+  "date": "1970-09-16",
+  "location": "palermo",
+  "type": "kidnapping",
+  "summary": "Journalist Mauro De Mauro of L'Ora was kidnapped outside his home in Via delle Magnolie, Palermo, and never found. He had been researching the death of ENI president Enrico Mattei. Totò Riina, the last defendant, was acquitted in 2011; the appeal court in 2014 attributed the killing to Stefano Bontade's group.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-de-mauro",
+    "note": "Cites The New York Times, 22 September 1970; La Repubblica, 10 June 2011; Gazzetta del Mezzogiorno, 27 January 2014; La Repubblica, 4 February 2016."
+   }
+  ],
+  "participants": [
+   {
+    "person": "mauro-de-mauro",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "salvatore-riina",
+    "role": "defendant, acquitted",
+    "classification": "judicial",
+    "note": "Acquitted 10 June 2011; confirmed on appeal 2014 and by the Court of Cassation 2015."
+   },
+   {
+    "person": "stefano-bontade",
+    "role": "his group held responsible by the appeal court",
+    "classification": "judicial",
+    "note": "Palermo Court of Appeal, 27 January 2014."
+   },
+   {
+    "person": "boris-giuliano",
+    "role": "investigator",
+    "classification": "corroborated"
+   },
+   {
+    "person": "pietro-scaglione",
+    "role": "chief prosecutor; reportedly the last person to see him",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "finding": "Palermo court, 10 June 2011: Riina acquitted for insufficient evidence. Court of Appeal, 27 January 2014: acquittal confirmed; killing attributed to Bontade's group. Court of Cassation, June 2015: acquittal final."
+ },
+ {
+  "id": "murder-scaglione",
+  "title": "Murder of Pietro Scaglione",
+  "date": "1971-05-05",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "Palermo's Chief Prosecutor Pietro Scaglione and his driver Antonino Lo Russo were shot dead after his daily visit to his wife's grave at the Cappuccini cemetery: the first murder of an Italian magistrate by the Mafia since the war. No one has been convicted.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-scaglione",
+    "note": "Cites Servadio, Mafioso (1976), p. 230; The New York Times, 15 May 1973; La Sicilia, 23 July 2006."
+   }
+  ],
+  "participants": [
+   {
+    "person": "pietro-scaglione",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "luciano-leggio",
+    "role": "suspect; tried twice and acquitted",
+    "classification": "alleged",
+    "note": "Buscetta said Leggio killed Scaglione with Riina's help."
+   },
+   {
+    "person": "salvatore-riina",
+    "role": "suspect; not brought to trial",
+    "classification": "alleged"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "notes": "In January 1991 prosecutors decided not to bring suspects including Fidanzati, Alberti, Riina, Leggio and Calò to court for lack of proof."
+ },
+ {
+  "id": "murder-notarbartolo",
+  "title": "Murder of Emanuele Notarbartolo",
+  "date": "1893-02-01",
+  "location": "termini-imerese",
+  "type": "murder",
+  "summary": "Emanuele Notarbartolo, former mayor of Palermo and director-general of the Banco di Sicilia, was stabbed 27 times on the train between Termini Imerese and Trabia. The politician Raffaele Palizzolo was tried as the instigator: convicted in 1902, the verdict was annulled, and he was acquitted in Florence in 1904.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-notarbartolo",
+    "note": "Cites Dickie, Cosa Nostra (2004), p. 112; storiamediterranea.it on the Palizzolo trial."
+   }
+  ],
+  "participants": [
+   {
+    "person": "emanuele-notarbartolo",
+    "role": "victim",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "finding": "1902: Raffaele Palizzolo found guilty and given 30 years; annulled by the Court of Cassation. July 1904: acquitted in Florence for insufficient evidence."
+ },
+ {
+  "id": "murder-petrosino",
+  "title": "Murder of Joe Petrosino",
+  "date": "1909-03-12",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "New York police lieutenant Joe Petrosino, on a secret mission to gather evidence for deporting Italian criminals, was shot dead in Piazza Marina, Palermo, while waiting for an informant. No one was convicted. Vito Cascio Ferro was arrested and released on an alibi.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-petrosino",
+    "note": "Cites The New York Times, 14 March 1909 and 13 May 1909; Purcell (2000); Dash, The First Family (2009)."
+   }
+  ],
+  "participants": [
+   {
+    "person": "joe-petrosino",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "vito-cascio-ferro",
+    "role": "suspect; arrested and released",
+    "classification": "alleged"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "notes": "Historian Mike Dash names Carlo Costantino and Antonio Passananti as the likely gunmen. In 2014 a descendant of Paolo Palazzotto was overheard claiming Palazzotto did it for Cascio Ferro."
+ },
+ {
+  "id": "murder-livatino",
+  "title": "Murder of Rosario Livatino",
+  "date": "1990-09-21",
+  "location": "agrigento",
+  "type": "murder",
+  "summary": "Judge Rosario Livatino was killed on the SS 640 road while driving to court in Agrigento without an escort, by four gunmen paid by the Stidda of Agrigento. He was beatified in 2021.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-livatino",
+    "note": "Cites Antimafiaduemila.com."
+   }
+  ],
+  "participants": [
+   {
+    "person": "rosario-livatino",
+    "role": "victim",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [],
+  "notes": "The source does not name the court or year of the killers' convictions. One of them, Gaetano Puzzangaro, was interviewed in prison in 2017."
+ },
+ {
+  "id": "murder-fava",
+  "title": "Murder of Giuseppe Fava",
+  "date": "1984-01-05",
+  "location": "catania",
+  "type": "murder",
+  "summary": "Writer and journalist Giuseppe \"Pippo\" Fava, founder of I Siciliani, was shot dead in Catania while waiting to collect his granddaughter from a theatre rehearsal. Nitto Santapaola and Aldo Ercolano were convicted of ordering the killing.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-fava",
+    "note": "Cites Associated Press, 7 January 1984; BBC News, 19 July 1998; Antimafia Duemila, 5 January 2009."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giuseppe-fava",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "benedetto-santapaola",
+    "role": "ordered the killing",
+    "classification": "judicial",
+    "note": "Life sentence 1998; confirmed 2001 and 2003."
+   },
+   {
+    "person": "aldo-ercolano",
+    "role": "ordered the killing",
+    "classification": "judicial",
+    "note": "Life sentence 1998; confirmed 2001 and 2003."
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "catania-family"
+  ],
+  "finding": "1998: Santapaola and Ercolano convicted. 2001: Catania Court of Appeal confirmed the sentences of Santapaola, Ercolano and the confessed killer Maurizio Avola, and acquitted three others. 2003: confirmed by the Supreme Court."
+ },
+ {
+  "id": "murder-di-cristina",
+  "title": "Murder of Giuseppe Di Cristina",
+  "date": "1978-05-30",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "Giuseppe Di Cristina, boss of Riesi, was shot dead at a bus stop in Palermo, weeks after secretly describing the Corleonesi to the Carabinieri. The killing, in Salvatore Inzerillo's territory, is attributed to the Corleonesi.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-cristina",
+    "note": "Cites Stille, Excellent Cadavers (1995)."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giuseppe-di-cristina",
+    "role": "victim",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "corleonesi"
+  ],
+  "notes": "The article says Antonio \"Nino\" Marchese received a life sentence for the murder, without a footnote."
  }
 ]

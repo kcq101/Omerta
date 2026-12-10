@@ -5882,9 +5882,9 @@
   "id": "boris-giuliano",
   "name": "Boris Giuliano",
   "category": "law-enforcement",
-  "role": "Head of the Palermo Squadra Mobile",
+  "role": "Head of the Palermo Flying Squad",
   "orgs": [],
-  "summary": "Police investigator and head of the Palermo Flying Squad, murdered by Cosa Nostra in July 1979.",
+  "summary": "Police investigator who joined the Palermo Flying Squad in 1963 and led it from 1976. He worked on the disappearance of Mauro De Mauro, on heroin trafficking, and with Giorgio Ambrosoli on money flowing through Michele Sindona's banks. Shortly before his death he found a hideout of Leoluca Bagarella. He was shot dead in a Palermo bar in July 1979; Bagarella was later sentenced to life for the killing.",
   "born": {
    "date": "1930-10-22",
    "place": "piazza-armerina",
@@ -5912,12 +5912,84 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1963",
+    "text": "Assigned at his own request to the Palermo Flying Squad, during the First Mafia War.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-boris-giuliano",
+      "note": "Cites Antimafia Duemila no. 18, 2001–02."
+     }
+    ]
+   },
+   {
+    "date": "1970-09",
+    "text": "Took part in the investigation into the disappearance of journalist Mauro De Mauro.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-boris-giuliano",
+      "note": "Cites La Repubblica, 18 June 2005."
+     }
+    ],
+    "event": "disappearance-de-mauro"
+   },
+   {
+    "date": "1976",
+    "text": "Became head of the Palermo Flying Squad.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-boris-giuliano",
+      "note": "Cites La Sicilia, 21 July 2013."
+     }
+    ]
+   },
+   {
+    "date": "1979",
+    "text": "Found a suitcase at Punta Raisi airport holding $500,000, which opened an investigation into heroin money; coordinated with Giorgio Ambrosoli, liquidator of Sindona's banks.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-boris-giuliano",
+      "note": "Cites Sterling, Octopus (1990), pp. 215–16; Chicago Tribune, 20 December 1987; Time, 7 April 1980."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1979",
+    "text": "Found a hideout of Leoluca Bagarella containing weapons, four kilograms of heroin and false documents; Bagarella escaped.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-boris-giuliano",
+      "note": "Cites Antimafia Duemila no. 14, 2001."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1979-07-21",
+    "text": "Shot dead at the Lux Bar in Palermo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-boris-giuliano",
+      "note": "Cites Sterling (1990); The Independent, 26 June 1995."
+     }
+    ],
+    "event": "murder-boris-giuliano"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The judgments on his murder have not been read directly",
+    "The life sentences for Commission members rest on a footnote about another case"
    ]
   },
   "wikidata": "Q642428"
@@ -7310,7 +7382,7 @@
   "category": "victim",
   "role": "Banker; former mayor of Palermo",
   "orgs": [],
-  "summary": "Mayor of Palermo (1873–1876) and director-general of the Banco di Sicilia; killed in February 1893, known as the first \"illustrious victim\" of the Mafia.",
+  "summary": "Palermo aristocrat, mayor of Palermo and director-general of the Banco di Sicilia, whose integrity at the bank made him enemies. In February 1893 he was stabbed to death on a train, the first \"illustrious victim\" of the Mafia. The politician Raffaele Palizzolo was tried as the instigator, convicted in 1902, and finally acquitted in 1904.",
   "born": {
    "date": "1834-02-23",
    "place": "palermo",
@@ -7338,15 +7410,54 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1873",
+    "text": "Mayor of Palermo until 1876.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wpit-emanuele-notarbartolo"
+     }
+    ]
+   },
+   {
+    "date": "1893-02-01",
+    "text": "Stabbed 27 times on the train between Termini Imerese and Trabia by Matteo Filippello and Giuseppe Fontana.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-notarbartolo",
+      "note": "No footnote in the article."
+     }
+    ],
+    "event": "murder-notarbartolo"
+   },
+   {
+    "date": "1904-07",
+    "text": "The Florence court acquitted Raffaele Palizzolo, the alleged instigator, for insufficient evidence.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-notarbartolo",
+      "note": "Cites storiamediterranea.it."
+     }
+    ],
+    "finding": "Acquitted for insufficient evidence.",
+    "event": "murder-notarbartolo"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The trial records have not been read directly"
    ]
   },
-  "wikidata": "Q1334872"
+  "wikidata": "Q1334872",
+  "conflicts": [
+   "Wikidata gives Trabia as his place of death; the Wikipedia articles give Termini Imerese."
+  ]
  },
  {
   "id": "emanuele-piazza",
@@ -10159,11 +10270,11 @@
   "id": "giuseppe-di-cristina",
   "name": "Giuseppe Di Cristina",
   "category": "mafia",
-  "role": "Riesi boss (\"la tigre\")",
+  "role": "Boss of Riesi; head of Cosa Nostra in Caltanissetta province",
   "orgs": [
    "cosa-nostra"
   ],
-  "summary": "Riesi mafioso nicknamed \"the tiger\", born into a family of long Mafia tradition; son of Francesco Di Cristina. Killed in Palermo in May 1978.",
+  "summary": "Boss of Riesi from a Mafia dynasty, known as \"the tiger\". He became head of Cosa Nostra in Caltanissetta province in 1975 and clashed with the Corleonesi. In April 1978, after surviving an attack, he secretly told a Carabinieri officer about the Corleonesi's death squad and the rise of Riina and Provenzano. He was shot dead in Palermo the following month.",
   "born": {
    "date": "1923-04-22",
    "place": "riesi",
@@ -10190,16 +10301,131 @@
     }
    ]
   },
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "la tigre",
+    "evidence": [
+     {
+      "source": "wpit-giuseppe-di-cristina"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1963",
+    "text": "Sent into internal exile in Turin after the Ciaculli massacre.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-di-cristina",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1969-12-10",
+    "text": "One of his trusted men, Damiano Caruso, is alleged to have been among the killers of Michele Cavataio on Viale Lazio.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-di-cristina",
+      "note": "Cites Stille (1995), pp. 103–04."
+     }
+    ],
+    "event": "viale-lazio"
+   },
+   {
+    "date": "1970",
+    "text": "Allegedly visited Prince Junio Valerio Borghese in Rome with Giuseppe Calderone about support for a coup.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-di-cristina",
+      "note": "Cites Stille (1995), pp. 151–53; La Repubblica, 26 January 2001."
+     }
+    ]
+   },
+   {
+    "date": "1974-07",
+    "text": "Acquitted for lack of evidence at the second Trial of the 114.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-di-cristina",
+      "note": "No footnote in the article."
+     }
+    ],
+    "finding": "Acquitted for lack of evidence."
+   },
+   {
+    "date": "1975",
+    "text": "Became head of Cosa Nostra in the province of Caltanissetta and a member of the Interprovincial Commission.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-cristina",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1977-11-21",
+    "text": "Survived a shooting in which two of his men were killed; the attack is attributed to the Corleonesi.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-di-cristina",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1978-03-16",
+    "text": "Killed Francesco Madonia, boss of Vallelunga, together with Salvatore Pillera.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-di-cristina",
+      "note": "Cites Tescaroli (2003), p. 115."
+     }
+    ]
+   },
+   {
+    "date": "1978-04-16",
+    "text": "Met a Carabinieri officer and described the Corleonesi's secret death squad of fourteen men and the growing power of Riina and Provenzano.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-di-cristina",
+      "note": "Cites Stille (1995), p. 107."
+     }
+    ]
+   },
+   {
+    "date": "1978-05-30",
+    "text": "Shot dead at a bus stop in Palermo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-cristina",
+      "note": "No footnote in the article."
+     }
+    ],
+    "event": "murder-di-cristina"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The judgment against his killer has not been read directly"
    ]
   },
-  "wikidata": "Q371257"
+  "wikidata": "Q371257",
+  "conflicts": [
+   "The Francesco Madonia he is said to have killed in 1978 is the Vallelunga boss, not the Palermo boss of the same name who has a card in this archive."
+  ]
  },
  {
   "id": "giuseppe-di-lavore",
@@ -10329,9 +10555,9 @@
   "id": "giuseppe-fava",
   "name": "Giuseppe Fava",
   "category": "victim",
-  "role": "Writer and journalist, Catania",
+  "role": "Writer and journalist; founder of I Siciliani",
   "orgs": [],
-  "summary": "Writer, journalist and playwright known as \"Pippo\", killed in Catania in January 1984. Wikipedia lists him among victims of Cosa Nostra.",
+  "summary": "Writer, playwright and journalist from Palazzolo Acreide. In January 1983 he launched the monthly I Siciliani in Catania with an exposé of the city's \"four horsemen of the Mafia apocalypse\", four powerful businessmen. He was shot dead in January 1984. Santapaola's nephew Maurizio Avola confessed to the killing in 1994, and Nitto Santapaola and Aldo Ercolano were convicted of ordering it.",
   "born": {
    "date": "1925-09-15",
    "place": "palazzolo-acreide",
@@ -10359,15 +10585,77 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1980",
+    "text": "Became editor-in-chief of Il Giornale del Sud in Catania.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-fava",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1983-01",
+    "text": "Founded I Siciliani; its first issue carried \"I quattro cavalieri dell'apocalisse mafiosa\".",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-fava",
+      "note": "Cites I Siciliani, January 1983."
+     }
+    ]
+   },
+   {
+    "date": "1983-12-28",
+    "text": "In his last interview, with Enzo Biagi, said the Mafiosi were in Parliament.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-fava",
+      "note": "Cites the Biagi interview, 28 December 1983."
+     }
+    ]
+   },
+   {
+    "date": "1984-01-05",
+    "text": "Shot dead in Catania.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-fava",
+      "note": "Cites Associated Press, 7 January 1984."
+     }
+    ],
+    "event": "murder-fava"
+   },
+   {
+    "date": "1998",
+    "text": "Nitto Santapaola and Aldo Ercolano were convicted of ordering his murder; confirmed by the Supreme Court in 2003.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-fava",
+      "note": "Cites BBC News, 19 July 1998; Antimafia Duemila, 5 January 2009."
+     }
+    ],
+    "finding": "Life sentences for Santapaola and Ercolano.",
+    "event": "murder-fava"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The judgments on his murder have not been read directly"
    ]
   },
-  "wikidata": "Q1396100"
+  "wikidata": "Q1396100",
+  "conflicts": [
+   "The article gives the confessed killer Maurizio Avola both a sentence of six years and six months and a confirmed life sentence."
+  ]
  },
  {
   "id": "giuseppe-genco-russo",
@@ -11492,9 +11780,9 @@
   "id": "joe-petrosino",
   "name": "Joe Petrosino",
   "category": "law-enforcement",
-  "role": "Police officer, New York",
+  "role": "NYPD lieutenant; head of the Italian Squad",
   "orgs": [],
-  "summary": "Italian-American police officer and pioneer of the fight against organized crime; killed in Palermo in March 1909.",
+  "summary": "Italian-born New York detective who joined the NYPD in 1883 and led its Italian Squad against the Black Hand. In 1903 he arrested Vito Cascio Ferro, who was acquitted. In 1909 he travelled secretly to Sicily to gather evidence for deportations and was shot dead in Palermo's Piazza Marina. No one was ever convicted.",
   "born": {
    "date": "1860-08-30",
    "place": null,
@@ -11523,12 +11811,68 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1883-10-19",
+    "text": "Joined the New York Police Department.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-petrosino",
+      "note": "Cites Jackson, Encyclopedia of New York City (1995)."
+     }
+    ]
+   },
+   {
+    "date": "1903",
+    "text": "Arrested Vito Cascio Ferro on suspicion of murder; Cascio Ferro was acquitted.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-petrosino",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1908-12",
+    "text": "Promoted to lieutenant and put in charge of the Italian Squad.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-petrosino",
+      "note": "Cites Jackson (1995)."
+     }
+    ]
+   },
+   {
+    "date": "1909-03-12",
+    "text": "Shot dead in Piazza Marina, Palermo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-petrosino",
+      "note": "Cites The New York Times, 14 March 1909."
+     }
+    ],
+    "event": "murder-petrosino"
+   },
+   {
+    "date": "1909-04-12",
+    "text": "Funeral at St Patrick's Cathedral, New York, attended by more than 200,000 people.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-petrosino"
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "No trial for his murder reached a verdict"
    ]
   },
   "wikidata": "Q1361956"
@@ -12668,9 +13012,9 @@
   "id": "mauro-de-mauro",
   "name": "Mauro De Mauro",
   "category": "victim",
-  "role": "Journalist, Palermo",
+  "role": "Journalist, L'Ora",
   "orgs": [],
-  "summary": "Journalist kidnapped by Cosa Nostra in Palermo in September 1970 and never found.",
+  "summary": "Journalist with a Fascist past who rebuilt his career in Palermo and joined L'Ora in 1959. In 1962 he published Melchiorre Allegra's 1937 testimony and a detailed map of the Mafia. In September 1970, while researching the death of Enrico Mattei, he was kidnapped outside his home and never seen again. The courts acquitted Totò Riina and attributed the killing to Stefano Bontade's group; the motive remains debated.",
   "born": {
    "date": "1921-09-06",
    "place": null,
@@ -12700,15 +13044,100 @@
    "circumstances": "Kidnapped on 16 September 1970; never found."
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1948",
+    "text": "Absolved by a court of the accusation of taking part in the Fosse Ardeatine massacre.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-de-mauro",
+      "note": "Cites Romano (2008)."
+     }
+    ],
+    "finding": "Absolved."
+   },
+   {
+    "date": "1959",
+    "text": "Joined the Palermo daily L'Ora.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-de-mauro",
+      "note": "Cites The Independent on Sunday, 19 June 2005."
+     }
+    ]
+   },
+   {
+    "date": "1962-01",
+    "text": "Published in L'Ora the 1937 testimony of Melchiorre Allegra about the Mafia.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-de-mauro",
+      "note": "Cites La Repubblica, 20 February 2009."
+     }
+    ]
+   },
+   {
+    "date": "1970-09-16",
+    "text": "Kidnapped outside his home in Palermo; never found.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-de-mauro",
+      "note": "Cites The New York Times, 22 September 1970."
+     }
+    ],
+    "event": "disappearance-de-mauro"
+   },
+   {
+    "date": "1994-05",
+    "text": "Tommaso Buscetta said the Mafia killed De Mauro because he was investigating Mattei's death, and that Stefano Bontade organised the kidnapping.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-de-mauro",
+      "note": "Cites La Repubblica, 23 May 1994."
+     }
+    ]
+   },
+   {
+    "date": "2001-01-26",
+    "text": "Francesco Di Carlo said De Mauro was killed because he had learned of the Borghese coup plans; the inquiry was reopened.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-de-mauro",
+      "note": "Cites La Repubblica, 26 January 2001; Corriere della Sera, 27 January 2001."
+     }
+    ]
+   },
+   {
+    "date": "2015-06",
+    "text": "The Court of Cassation made Riina's acquittal final, holding that what De Mauro knew about Mattei was the most likely motive.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-de-mauro",
+      "note": "Cites La Repubblica, 4 February 2016."
+     }
+    ],
+    "finding": "Riina acquitted; motive most likely linked to Mattei."
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His body has never been found",
+    "The motive is still debated"
    ]
   },
-  "wikidata": "Q1772252"
+  "wikidata": "Q1772252",
+  "conflicts": [
+   "The Giuseppe Di Cristina article gives 17 September 1970 for the disappearance; the De Mauro article gives the evening of 16 September."
+  ]
  },
  {
   "id": "mauro-rostagno",
@@ -13793,9 +14222,9 @@
   "id": "pietro-scaglione",
   "name": "Pietro Scaglione",
   "category": "magistrate",
-  "role": "Magistrate, Palermo",
+  "role": "Chief Prosecutor of Palermo",
   "orgs": [],
-  "summary": "Magistrate assassinated by Cosa Nostra in Palermo in May 1971.",
+  "summary": "Magistrate who became Chief Prosecutor of Palermo in 1962 and, with Cesare Terranova, led the crackdown after the First Mafia War. He was shot dead with his driver in May 1971, the first magistrate killed by the Mafia since the war. Luciano Leggio was tried twice and acquitted; no one has been convicted. Some observers suspected him over the De Mauro case, but recent research describes him as an honest judge.",
   "born": {
    "date": "1906-03-02",
    "place": "lercara-friddi",
@@ -13823,12 +14252,59 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1962-04",
+    "text": "Became Chief Prosecutor of Palermo.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-scaglione",
+      "note": "Cites La Sicilia, 23 July 2006."
+     }
+    ]
+   },
+   {
+    "date": "1970-09",
+    "text": "Reportedly the last person to see Mauro De Mauro before his disappearance.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-scaglione",
+      "note": "Cites La Sicilia, 23 July 2006."
+     }
+    ],
+    "event": "disappearance-de-mauro"
+   },
+   {
+    "date": "1971-05-05",
+    "text": "Shot dead with his driver Antonino Lo Russo in Palermo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-scaglione",
+      "note": "Cites Servadio (1976), p. 230."
+     }
+    ],
+    "event": "murder-scaglione"
+   },
+   {
+    "date": "1991-01",
+    "text": "Prosecutors decided not to bring the suspects in his murder to court for lack of proof.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-scaglione",
+      "note": "Cites La Sicilia, 23 July 2006."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "No one has been convicted of his murder"
    ]
   },
   "wikidata": "Q3904243"
@@ -14190,10 +14666,10 @@
  {
   "id": "rita-atria",
   "name": "Rita Atria",
-  "category": "victim",
-  "role": "Witness of justice",
+  "category": "other",
+  "role": "Witness of justice, Partanna",
   "orgs": [],
-  "summary": "Witness of justice who took her own life at 17, a week after the Via D'Amelio bombing killed Paolo Borsellino.",
+  "summary": "Daughter of a Partanna mafioso shot dead in 1985. After her brother Nicola was killed in 1991 and his widow Piera Aiello began cooperating, Rita, then 17, gave testimony to Paolo Borsellino naming bosses and the killers of her father and brother. Disowned by her mother and moved to a safe house in Rome, she took her own life a week after Borsellino was killed.",
   "born": {
    "date": "1974-09-04",
    "place": "partanna",
@@ -14222,12 +14698,57 @@
    "circumstances": "Died in Roma."
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1985",
+    "text": "Her father Vito, a shepherd, was shot dead by a hitman from a rival Mafia family.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-atria",
+      "note": "Cites The Independent, 21 September 1992."
+     }
+    ]
+   },
+   {
+    "date": "1991-06",
+    "text": "Her brother Nicola was killed by the Mafia.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-atria",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1991-11",
+    "text": "Decided, aged 17, to testify, following her sister-in-law Piera Aiello; gave her testimony to Paolo Borsellino.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-atria",
+      "note": "Cites the Associazione antimafia Rita Atria; The Independent, 21 September 1992."
+     }
+    ]
+   },
+   {
+    "date": "1992-07-26",
+    "text": "Took her own life in Rome, a week after the Via D'Amelio bombing.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-atria",
+      "note": "Cites The Independent, 21 September 1992."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The names she gave investigators are not recorded here"
    ]
   },
   "wikidata": "Q466724"
@@ -14453,7 +14974,7 @@
   "category": "magistrate",
   "role": "Magistrate, Agrigento",
   "orgs": [],
-  "summary": "Magistrate known for rigorous anti-Mafia investigations, murdered near Favara in September 1990 by the Stidda.",
+  "summary": "Magistrate from Canicattì who served as a prosecutor at Agrigento from 1979 and as a judge from 1989. He was killed in September 1990 by gunmen of the Stidda while driving to court without an escort. In 2021 the Catholic Church beatified him as a martyr, the first magistrate declared \"Blessed\".",
   "born": {
    "date": "1952-10-03",
    "place": "canicatti",
@@ -14481,15 +15002,64 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1979",
+    "text": "Became deputy prosecutor at Agrigento, a post he held until 1989.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-livatino",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1989",
+    "text": "Became an assistant judge (giudice a latere).",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-livatino",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1990-09-21",
+    "text": "Killed on the SS 640 by four gunmen paid by the Stidda of Agrigento.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-livatino",
+      "note": "Cites Antimafiaduemila.com."
+     }
+    ],
+    "event": "murder-livatino"
+   },
+   {
+    "date": "2021-05-09",
+    "text": "Beatified in Agrigento Cathedral, after Pope Francis approved the decree of martyrdom in December 2020.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-livatino",
+      "note": "Cites The Guardian, 22 December 2020; Corriere della Sera, 8 May 2021."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The judgments on his murder have not been read directly"
    ]
   },
-  "wikidata": "Q1059936"
+  "wikidata": "Q1059936",
+  "conflicts": [
+   "Wikidata gives Agrigento as place of death; the Italian article says he was killed near Favara, on the road to Agrigento."
+  ]
  },
  {
   "id": "rosario-lo-bue",
@@ -14923,11 +15493,13 @@
   "id": "salvatore-cancemi",
   "name": "Salvatore Cancemi",
   "category": "cooperator",
-  "role": "Palermo mafioso turned state witness",
+  "role": "Porta Nuova boss; first Commission member to surrender",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "porta-nuova",
+   "commission"
   ],
-  "summary": "Palermo mafioso who became a collaborator of justice.",
+  "summary": "Porta Nuova mafioso who replaced Giuseppe Calò on the Commission in 1985. He was involved in the 1992 attacks on Falcone and Borsellino, acting as a lookout at Capaci. On 22 July 1993 he walked into a Carabinieri station and surrendered, becoming a cooperating witness. He confessed to strangling two of Tommaso Buscetta's sons. His allegations about Berlusconi and Dell'Utri were investigated and closed without charges.",
   "born": {
    "date": "1942-03-19",
    "place": "palermo",
@@ -14955,12 +15527,104 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1976",
+    "text": "Initiated into the Porta Nuova family; his sponsor was Vittorio Mangano.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-cancemi",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1982",
+    "text": "Strangled two of Tommaso Buscetta's sons on Riina's orders, by his own confession in 1993.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-cancemi",
+      "note": "No footnote in the article."
+     }
+    ],
+    "event": "disappearance-buscetta-sons"
+   },
+   {
+    "date": "1985",
+    "text": "Replaced Giuseppe Calò on the Commission and became head of the Porta Nuova mandamento.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cancemi",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1992-05-23",
+    "text": "Acted as a lookout for the Capaci bomb team.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cancemi",
+      "note": "Cites Dickie (2004), pp. 416–17; Stille (1995), pp. 404–05."
+     }
+    ],
+    "event": "capaci-bombing"
+   },
+   {
+    "date": "1993-07-22",
+    "text": "Surrendered at the Carabinieri station on Piazza Verdi, Palermo, and gave up assets estimated at £33 million.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cancemi",
+      "note": "Cites Dickie (2004), pp. 416–17."
+     }
+    ]
+   },
+   {
+    "date": "1996",
+    "text": "Told prosecutors that Berlusconi and Dell'Utri had been in direct contact with Riina; the investigation was closed without charges in 2002.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-cancemi",
+      "note": "Cites The Economist, 26 April 2001; La Repubblica, 5 April 2002."
+     }
+    ]
+   },
+   {
+    "date": "1997-09-27",
+    "text": "Received 21 years in prison.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-cancemi",
+      "note": "Cites La Repubblica, 27 September 1997. The offences are not specified."
+     }
+    ],
+    "finding": "21 years."
+   },
+   {
+    "date": "2011-01-14",
+    "text": "Died of a stroke in a safe house.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cancemi",
+      "note": "Cites La Repubblica, 27 January 2011."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The source does not say which case the 1997 sentence was for"
    ]
   },
   "wikidata": "Q3945990"
