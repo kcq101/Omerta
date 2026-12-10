@@ -11580,5 +11580,53 @@
   "access": "accessed",
   "retrieved": "2026-12-10",
   "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-nco",
+  "title": "Nuova Camorra Organizzata — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nuova_Camorra_Organizzata",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-triangle-death",
+  "title": "Triangle of death (Italy) — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Triangle_of_death_(Italy)",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-peppe-diana",
+  "title": "Giuseppe Diana — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Giuseppe_Diana",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-gomorrah-book",
+  "title": "Gomorrah (book) — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gomorrah_(book)",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
  }
 ]

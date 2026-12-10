@@ -504,5 +504,334 @@
     ]
    }
   ]
+ },
+ {
+  "org": "camorra",
+  "dek": "How the clans of Naples and Campania make their money, from contraband cigarettes to toxic waste, and how they have been fought, mythologised and endured.",
+  "updated": "2026-12-10",
+  "sections": [
+   {
+    "id": "what",
+    "heading": "What it is",
+    "paragraphs": [
+     {
+      "text": "The Camorra is not one organisation but a loose confederation of independent clans in Naples and Campania, each built on kinship and on control of a territory: a neighbourhood of the city, a town of the hinterland. Each clan is led by a boss with tens or hundreds of affiliates. Unlike Cosa Nostra it has no Commission and no pyramid. That makes it prone to feuds, but also hard to decapitate; the collaborator {{pasquale-galasso|Pasquale Galasso}} warned a court that cutting into one Camorra group could make things in Campania worse, not better.",
+      "evidence": [
+       {
+        "source": "wp-camorra",
+        "note": "Cites refs [35], [40] and [41]; \"each clan led by a boss\" has no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Its size has swung with its fortunes. Investigators counted about 12 clans in 1983, 26 by 1987 and 32 by 1988; the encyclopedia's summary estimates about 10,000 full members. Roberto Saviano, author of Gomorrah, argues that the Camorra now exceeds both the Sicilian Mafia and the 'Ndrangheta in numbers, economic power and violence.",
+      "evidence": [
+       {
+        "source": "wp-camorra",
+        "note": "Cites refs [43] and [44]; the 10,000 figure is from the infobox and has no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "origins",
+    "heading": "From the gambling dens to the \"Honoured Society\"",
+    "paragraphs": [
+     {
+      "text": "The most accepted explanation of the name links it to morra, a Neapolitan street game, and the first official use of the word is a royal decree of 1735 licensing eight gambling houses in Naples. The Camorra as a secret criminal society is generally dated to the eighteenth century, and its forerunners, the compagniani, lived off prostitution, gambling and robbery around a tavern near today's central station. Between 1799 and 1815, amid revolution and Bourbon restoration, it emerged as the \"Bella Società Riformata\".",
+      "evidence": [
+       {
+        "source": "wp-camorra",
+        "note": "Cites refs [6]–[14]; the morra etymology, the 1735 decree and the Bella Società Riformata sentence have no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Police records of 1820 describe its disciplinary tribunal, the \"Gran Mamma\", and a written statute; another of 1842 laid down initiation rites and funds for prisoners' families. Members called it the Honoured Society, and omertà was central. Politics drew it into the open. After the failed revolution of 1848 liberals paid camorristi for popular support, and in 1860, as the Bourbon kingdom fell, the police chief Liborio Romano made a Camorra boss, Salvatore De Crescenzo, head of the city guard. {{ciccio-cappuccio|Ciccio Cappuccio}}, elected supreme chief (capintesta) in 1869, ruled until his death in 1892.",
+      "evidence": [
+       {
+        "source": "wp-camorra",
+        "note": "Cites refs [15]–[23]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "The new Italian state hunted the organisation from the 1880s. The decisive blow was the Cuocolo trial of 1911–12, after the 1906 murder of Gennaro Cuocolo and his wife: the prosecution set out to try the Camorra as a whole, and on 8 July 1912 27 bosses were convicted, with sentences totalling 354 years; {{enrico-alfano|Enrico Alfano}} received 30. An official inquiry of 1900–01 had already described a \"high Camorra\" of middle-class middlemen living off political patronage, though scholars still argue whether they belonged to the Camorra proper.",
+      "evidence": [
+       {
+        "source": "wp-camorra",
+        "note": "Cites refs [24]–[34]."
+       }
+      ],
+      "classification": "judicial",
+      "note": "The 1912 verdict is judicial; the \"high Camorra\" description is from the Saredo inquiry, an official source."
+     }
+    ]
+   },
+   {
+    "id": "money",
+    "heading": "How it makes money",
+    "paragraphs": [
+     {
+      "text": "The Camorra's core businesses are drug trafficking, racketeering, counterfeiting and money laundering. From the 1950s to the 1980s its great trade was contraband cigarettes, run across the Gulf of Naples in fast motorboats; {{michele-zaza|Michele Zaza}} was among its leading figures. Extortion reaches far into ordinary commerce: a 2007 report by the shopkeepers' association Confesercenti said the Camorra controlled the trade in milk, fish and coffee and more than 2,500 bakeries in Naples.",
+      "evidence": [
+       {
+        "source": "wp-camorra",
+        "note": "Cites refs [36]–[39] and [42]; the list of core activities has no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Clans have also moved into legitimate-looking businesses. {{paolo-di-lauro|Paolo Di Lauro}}'s companies imported furs, faux furs and lingerie; Dutch investigators attributed counterfeit clothing production to the Licciardi, Di Lauro and Sarno clans. Contractors are extorted, public contracts for sewage and waste management have been captured, and profits are laundered through restaurants, hotels, building firms and financial companies.",
+      "evidence": [
+       {
+        "source": "wp-camorra",
+        "note": "Cites refs [102], [111], [125]–[127], [130], [131] and [142]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "In the 1970s {{raffaele-cutolo|Raffaele Cutolo}}'s {{nco|Nuova Camorra Organizzata}} turned extortion into something like a state: alongside protection money from shops, builders and professionals, it levied its own tax on contraband cigarettes, the \"ICA\", modelled on Italy's VAT. Michele Zaza alone reportedly paid more than 4 billion lire in three months. When the Irpinia earthquake struck on 23 November 1980 and reconstruction money flowed from Rome, the NCO infiltrated relief agencies and charged protection on reconstruction firms.",
+      "evidence": [
+       {
+        "source": "wp-nco",
+        "note": "Cites Jacquemet, Credibility in Court, pp. 35–39, 43–45; Allum & Allum in Gundle & Parker, The New Italian Republic, pp. 238–239; New York Times, 28 April 1981."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "waste",
+    "heading": "Rubbish is gold: waste and the Land of Fires",
+    "paragraphs": [
+     {
+      "text": "\"The rubbish is gold,\" a Camorra member who later cooperated with the authorities is reported to have said. From the 1980s clans took over waste disposal in Campania and built a profitable business out of illegal dumping, with the complicity of industry. Toxic waste was trucked to the countryside, dumped in caves and pits, mixed with textiles and burned, or mixed with household rubbish in landfills and incinerators. In June 2008 President Giorgio Napolitano said the Camorra had systematically brought toxic waste from northern Italian industry to Campania. A Casalesi figure, Gaetano Vassallo, admitted bribing local politicians and officials for about twenty years to allow it.",
+      "evidence": [
+       {
+        "source": "wp-triangle-death",
+        "note": "Cites D'Alisa et al., Ecological Economics 70(2) (2010); La Repubblica and La Stampa, 4 June 2008; l'Espresso, 11 September 2008; reports of 2008 (refs [13], [14])."
+       },
+       {
+        "source": "wp-camorra",
+        "note": "Cites refs [48]–[52]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "The area between Acerra, Nola and Marigliano north-east of Naples became known as the \"triangle of death\" after a 2004 article in The Lancet Oncology reported liver-cancer death rates far above the national average; later reviews by the WHO, the Istituto Superiore di Sanità and others found abnormally high cancer and birth-defect rates in some municipalities, though causation is hard to prove. Saviano titled a chapter of Gomorrah \"Terra dei fuochi\", the land of fires, after the roadside burning of waste. In 2025 the European Court of Human Rights ruled that Italy had violated the right to life of 2.9 million residents. Tens of thousands marched in Naples in November 2013, and buffalo-mozzarella sales collapsed after dioxin was found in milk from some Caserta farms in 2008.",
+      "evidence": [
+       {
+        "source": "wp-triangle-death",
+        "note": "Cites Senior & Mazza, Lancet Oncology 5(9) (2004); WHO/ISS/CNR/Campania review (2007); Martuzzi et al. (2009); Politico (2025, the ECHR sentence has no inline footnote); Corriere della Sera and NYT, March 2008."
+       },
+       {
+        "source": "wp-camorra",
+        "note": "Cites ref [56] for the 2013 march."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "war",
+    "heading": "Cutolo, the NCO and the great war",
+    "paragraphs": [
+     {
+      "text": "Raffaele Cutolo, born in Ottaviano in 1941, built his organisation from inside Poggioreale prison. He founded the NCO on 24 October 1970, his patron saint's day, on a statute deliberately modelled on the nineteenth-century Camorra, and set out to replace the independent clans with a hierarchy under himself. He befriended young inmates, paid the families of jailed members and ran a prisoners' fund; in prison, joining was often compulsory. Police estimated some 7,000 armed associates in 1980, many of them unemployed young men.",
+      "evidence": [
+       {
+        "source": "wp-nco",
+        "note": "Cites Behan, The Camorra, pp. 51–52, 55; Jacquemet, pp. 35–39; Allum & Allum, pp. 238–239. Cutolo's birth and the Poggioreale base have no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Cutolo wrapped the NCO in mythology. He revived nineteenth-century initiation rites and mixed them with Catholic ritual; his book of Poems and Thoughts (1980) was seized by the authorities and treated by members as the organisation's Bible; soldiers called him \"Prince\" and kissed his left hand. One collaborator wrote that \"the true god is our beloved Raffaele Cutolo\". He cast the NCO as the defender of Campanian identity against the Sicilian Mafia.",
+      "evidence": [
+       {
+        "source": "wp-nco",
+        "note": "Cites Jacquemet, pp. 32, 68; Behan, pp. 51–52; Haycraft, The Italian Labyrinth, p. 200."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "The other clans answered by forming the {{nuova-famiglia|Nuova Famiglia}} under Zaza, the {{nuvoletta-clan|Nuvoletta}} and {{antonio-bardellino|Antonio Bardellino}}. The {{nco-nf-war|war}} of 1980–83 left several hundred dead; Campania recorded about 900 murders in 1979–83. When the Red Brigades kidnapped the Christian Democrat politician Ciro Cirillo in April 1981, Cutolo helped negotiate his release, allegedly in exchange for favours; the affair haunted Campanian politics for years. Cutolo was sent to the island prison of Asinara in 1982, his military chief was blown up in January 1983, and on 17 June 1983, the NCO's \"Black Friday\", 856 people were arrested. By the late 1980s the NCO was finished, and the victorious alliance broke up into feuding clans.",
+      "evidence": [
+       {
+        "source": "wp-nco",
+        "note": "Cites Behan, The Camorra, pp. 56–58, 101; Behan, See Naples and Die, pp. 151, 316; Haycraft, p. 214; Gundle & Parker, p. 240; NYT, 28 April 1981; Corriere della Sera, 13 July 2005."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "clans",
+    "heading": "The great clans of the last forty years",
+    "paragraphs": [
+     {
+      "text": "After the defeat of the NCO, power passed to large family-based clans and alliances. In Caserta province, {{antonio-bardellino|Antonio Bardellino}} built the {{casalesi|Casalesi}} confederation in the 1970s; after his death in 1988 {{francesco-schiavone|Francesco Schiavone}} took over with Francesco Bidognetti, followed later by Antonio Iovine and Michele Zagaria. The {{spartacus-verdict|Spartacus trial}}, which ran for about ten years, ended in June 2008 with all 36 defendants convicted and 16 life sentences, among them Schiavone, Bidognetti, Iovine and Zagaria.",
+      "evidence": [
+       {
+        "source": "wp-casalesi",
+        "note": "Cites Saviano, Gomorrah; The Telegraph and Corriere del Mezzogiorno, 20 June 2008."
+       }
+      ],
+      "classification": "judicial",
+      "note": "The Spartacus verdict is judicial (36 convictions, 16 life sentences; court not named in the source); the clan history is corroborated."
+     },
+     {
+      "text": "In north Naples, {{paolo-di-lauro|Paolo Di Lauro}} founded his clan in Secondigliano in 1982 and at its peak made the district Europe's largest open-air drug market. When he went on the run in 2002 his sons took over, former allies broke away as the \"secessionists\" under Raffaele Amato, and the {{scampia-feud|Scampia feud}} of 2004–05 left more than a hundred dead. Nearby, the {{secondigliano-alliance|Secondigliano Alliance}} of the Licciardi, Contini and Mallardo clans formed around 1990; after its founders died or were jailed, {{maria-licciardi|Maria Licciardi}} led it, and in 2023 prosecutors named it one of the two most powerful Camorra groups.",
+      "evidence": [
+       {
+        "source": "wp-di-lauro-clan",
+        "note": "Cites El País, 10 March 2019; International Herald Tribune, 17 September 2005."
+       },
+       {
+        "source": "wp-secondigliano-alliance",
+        "note": "Cites Behan, See Naples and Die (2002); Fiandaca (2007), p. 15."
+       },
+       {
+        "source": "wp-camorra",
+        "note": "Cites note 5 (prosecutor Giovanni Melillo, 2023) and note 45."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "society",
+    "heading": "Jobs, youth and women",
+    "paragraphs": [
+     {
+      "text": "In a region with high unemployment, the Camorra offers young people a community and a wage, steering them into smuggling, drug dealing and theft. It has also opened more room to women than the Sicilian Mafia: {{maria-licciardi|Maria Licciardi}} ran her family's clan and spent time as a fugitive; Anna Terracciano led her clan after her brother's death; others served as paymasters or ran drug sales. Erminia Giuliano ran her brothers' business in Forcella in 2000 until her arrest.",
+      "evidence": [
+       {
+        "source": "wp-camorra",
+        "note": "Cites refs [59], [66], [78], [103], [245]–[248]."
+       },
+       {
+        "source": "wp-erminia-giuliano",
+        "note": "Cites Corriere della Sera, 24 December 2000; BBC News, 24 December 2000."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Since the 2010s the most visible phenomenon has been the paranze, gangs of teenagers and very young men who fight for street-level drug markets and show off their lifestyle on social media; Emanuele Sibillo, one of their leaders, was killed in 2015. The scholar Felia Allum links their rise to the arrest of the traditional bosses, while the former boss Giuseppe Misso argues that real power remains with the established clans. The image of bosses has a pull of its own: {{cosimo-di-lauro|Cosimo Di Lauro}} has been described as a role model for young people because of his look and the stories told about him.",
+      "evidence": [
+       {
+        "source": "wp-camorra",
+        "note": "Cites refs [237]–[240] and [268]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "politics",
+    "heading": "Politics",
+    "paragraphs": [
+     {
+      "text": "Political patronage is the soil the clans grow in: bosses act as brokers between their communities and officials. At the 1911 Cuocolo trial the prosecutor described how candidates paid tolls to the Camorra and voters were coerced, and noted that \"the camorrista has no political ideals\". The pattern persisted: in 2020 a senator from Sant'Antimo was investigated after 59 arrests in the town, with members of his family allegedly involved. In Casal di Principe the government suspended the town council over its Camorra ties in the early 1990s, before the murder of don Peppe Diana.",
+      "evidence": [
+       {
+        "source": "wp-camorra",
+        "note": "Cites refs [35], [57] and [117]–[120]. The 2020 investigation is an allegation, not a verdict."
+       },
+       {
+        "source": "wp-peppe-diana",
+        "note": "Cites The New York Times, 20 March 1994, for the council's suspension."
+       }
+      ],
+      "classification": "alleged"
+     }
+    ]
+   },
+   {
+    "id": "church",
+    "heading": "The Church and don Peppe Diana",
+    "paragraphs": [
+     {
+      "text": "{{giuseppe-diana|Giuseppe \"don Peppe\" Diana}} was the parish priest of Casal di Principe, home town of the {{casalesi|Casalesi}}. In the 1980s he opened a centre for African immigrants to keep them from being recruited by the clans. At Christmas 1991 he published a letter, \"For the love of my people I will not stay silent\", calling the Camorra \"a form of terrorism\" and condemning its extortion, its kickbacks of about 20 per cent on building projects and the drug trade that drew in marginalised young people. He threatened to refuse the sacraments, and to refuse to marry, Camorra members, and he supported a new mayor who was trying to keep Camorra firms out of public contracts.",
+      "evidence": [
+       {
+        "source": "wp-peppe-diana",
+        "note": "Cites The Guardian, 3 October 2008; Saviano, La Repubblica, 18 March 2009; Varese, Global Crime 10(3) (2009). The letter's \"terrorism\" wording has no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "On 19 March 1994, the feast of Saint Joseph, he was {{murder-peppe-diana|shot twice in the head}} in the church of San Nicola di Bari while preparing to say Mass. He was 35. Saviano, who knew him, devoted a chapter of Gomorrah to him and took his title from Diana's words: the time had come \"to stop being a Gomorrah\". In March 2014 Pope Francis warned mafiosi to repent or face excommunication, wearing a stole Diana had once worn.",
+      "evidence": [
+       {
+        "source": "wp-peppe-diana",
+        "note": "Cites The New York Times, 20 March 1994; The Observer, 5 October 2008; Varese (2009). The 2014 papal episode has no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "abroad",
+    "heading": "Abroad",
+    "paragraphs": [
+     {
+      "text": "The clans have spread their business across Europe and beyond. Saviano calls Spain the country most entwined with the Camorra after Italy; the Polverino clan operated in several Spanish cities, and the leader of the Scampia \"secessionists\", {{raffaele-amato|Raffaele Amato}}, was arrested in Barcelona. In Scotland, Antonio La Torre ran an operation in Aberdeen from the mid-1980s until the early 2000s and was extradited to Italy in 2006. In the United States nearly 200 affiliates were reported active, mainly in New York, Los Angeles and Springfield, Massachusetts, and the FBI regards the Camorra as a rising threat. Clan businesses have also been traced to France, the Netherlands, Switzerland, Britain, Romania and Peru.",
+      "evidence": [
+       {
+        "source": "wp-camorra",
+        "note": "Cites refs [128]–[191] (country sections), incl. [163], [164], [167], [168], [174], [185], [186], [189]–[191]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "culture",
+    "heading": "Gomorrah and the image of the Camorra",
+    "paragraphs": [
+     {
+      "text": "Roberto Saviano's Gomorrah, published by Mondadori in 2006, drew on his own investigation of businesses and daily life under the clans. It had sold almost four million copies worldwide by December 2008. Since 2006 Saviano has been threatened by Neapolitan bosses and lives under a permanent police escort. Matteo Garrone's 2008 film of the book was chosen to represent Italy at the Oscars, and a television series loosely based on it followed in 2014.",
+      "evidence": [
+       {
+        "source": "wp-gomorrah-book",
+        "note": "Cites ref [2] for sales and ref [9] (ANICA, 24 September 2008) for the Oscar selection; ref [11] for the series. The threats and escort have no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Earlier screen portrayals ranged from Pasquale Squitieri's Camorra (1972) to Giuseppe Tornatore's The Professor (1986), loosely inspired by Cutolo. Marco Risi's Fortapàsc (2009) told the story of {{giancarlo-siani|Giancarlo Siani}}, the young journalist {{murder-giancarlo-siani|murdered}} by camorristi of the Nuvoletta clan. Abroad, the Camorra has become a stock villain, from television crime series to Hollywood action films.",
+      "evidence": [
+       {
+        "source": "wp-camorra",
+        "note": "Cites ref [272] for Fortapàsc; the other titles have no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   }
+  ]
  }
 ]
