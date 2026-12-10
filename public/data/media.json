@@ -3118,5 +3118,57 @@
   "commonsPage": "https://commons.wikimedia.org/wiki/File:Mario_Prestifilippo.png",
   "focus": "50% 30%",
   "rights": "fair-use"
+ },
+ {
+  "id": "img-stefano-magaddino",
+  "person": "stefano-magaddino",
+  "url": "media/stefano-magaddino.jpg",
+  "source": "photo-stefano-magaddino",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "credit": "Walter Albertin, World Telegram staff photographer",
+  "caption": "Stefano Magaddino, January 1959 (New York World-Telegram)",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Stefano_Magaddino.jpg",
+  "focus": "50% 30%",
+  "rights": "free"
+ },
+ {
+  "id": "img-vito-genovese",
+  "person": "vito-genovese",
+  "url": "media/vito-genovese.jpg",
+  "source": "photo-vito-genovese",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "credit": "Phil Stanziola, World Telegram staff photographer",
+  "caption": "Vito Genovese, 1959 (New York World-Telegram)",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Vito_Genovese_NYWTS.jpg",
+  "focus": "50% 20%",
+  "rights": "free"
+ },
+ {
+  "id": "img-paul-castellano",
+  "person": "paul-castellano",
+  "url": "media/paul-castellano.jpg",
+  "source": "photo-paul-castellano",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "credit": "United States federal government",
+  "caption": "Paul Castellano, c. 1975, government trial exhibit",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Paul_Castellano_GX.jpg",
+  "focus": "50% 30%",
+  "rights": "free"
+ },
+ {
+  "id": "img-john-gotti",
+  "person": "john-gotti",
+  "url": "media/john-gotti.jpg",
+  "source": "photo-john-gotti",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "credit": "FBI New York",
+  "caption": "John Gotti, FBI booking photo, 11 December 1990",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:John_Gotti_FBI_booking_(cropped)_2.jpg",
+  "focus": "50% 20%",
+  "rights": "free"
  }
 ]

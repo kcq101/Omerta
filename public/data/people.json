@@ -32764,7 +32764,7 @@
   "id": "vito-genovese",
   "name": "Vito Genovese",
   "category": "mafia",
-  "image": null,
+  "image": "img-vito-genovese",
   "born": {
    "date": "1897-11-21",
    "place": null,
@@ -32871,7 +32871,7 @@
   "id": "paul-castellano",
   "name": "Paul Castellano",
   "category": "mafia",
-  "image": null,
+  "image": "img-paul-castellano",
   "born": {
    "date": "1915-06-26",
    "place": "new-york",
@@ -32944,7 +32944,7 @@
   "id": "john-gotti",
   "name": "John Gotti",
   "category": "mafia",
-  "image": null,
+  "image": "img-john-gotti",
   "born": {
    "date": "1940-10-27",
    "place": "new-york",
@@ -33030,7 +33030,7 @@
   "id": "stefano-magaddino",
   "name": "Stefano Magaddino",
   "category": "mafia",
-  "image": null,
+  "image": "img-stefano-magaddino",
   "born": {
    "date": "1891-10-10",
    "place": "castellammare-del-golfo",

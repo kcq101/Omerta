@@ -87,3 +87,6 @@ Broad search for the six American Connection dossiers (Wikidata items resolved f
 
 ## Batch 10 (2026-12-10)
 Broad search for 11 new people (Pizza Connection defendants, wave 9). Only Mario Prestifilippo had a photo of the right person (police photograph; recent CC upload, used as fair use). Rejected: museum objects and paintings matched by surname (Lamberti), castles in Ticino (Catalano).
+
+## Batch 11 — American wave 3 (2026-12-10)
+Broad search for Genovese, Castellano, Gotti, Magaddino and Salvatore Catalano. Added 4: Magaddino and Genovese (New York World-Telegram & Sun collection, Library of Congress, public domain), Castellano (government trial exhibit mug shot; the Commons page links a New York Daily News article as its source, so the public-domain status rests on its being a US government record), Gotti (FBI booking photo, 1990). Rejected: castles in Ticino photographed by a namesake (Catalano), the Sparks Steak House entrance (scene, not a person), a mug shot of Peter Magaddino (different person) and a 1921 group photo.
