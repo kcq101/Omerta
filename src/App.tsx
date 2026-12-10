@@ -11,10 +11,11 @@ import { Cases, CasePage } from './pages/Cases';
 import { Timeline, EventPage } from './pages/Timeline';
 import { American } from './pages/American';
 import { EvidenceRoom, SourcePage } from './pages/EvidenceRoom';
+import { Stories } from './pages/Stories';
 const Network = lazy(() => import('./pages/Network')); // Cytoscape is loaded only when the graph is opened
 
 const NAV = [
-  ['/', 'Explore Italy'], ['/organizations', 'Organizations'], ['/people', 'People'], ['/network', 'Family Trees'],
+  ['/', 'Explore Italy'], ['/organizations', 'Organizations'], ['/people', 'People'], ['/stories', 'Life Stories'], ['/network', 'Family Trees'],
   ['/cases', 'Case Files'], ['/timeline', 'Timeline'], ['/american-connection', 'American Connection'], ['/evidence', 'Evidence Room'],
 ] as const;
 
@@ -56,6 +57,7 @@ function Shell() {
             <Route path="/organizations/:id" element={<OrgPage />} />
             <Route path="/people" element={<People />} />
             <Route path="/people/:id" element={<PersonPage />} />
+            <Route path="/stories" element={<Stories />} />
             <Route path="/network" element={<Network />} />
             <Route path="/cases" element={<Cases />} />
             <Route path="/cases/:id" element={<CasePage />} />

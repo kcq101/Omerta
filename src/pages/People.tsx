@@ -4,6 +4,7 @@ import { useGraph } from '../data/store';
 import { Portrait } from '../components/Portrait';
 import { Badge, useEvidence } from '../components/Evidence';
 import { OrgProfile } from '../components/Profile';
+import { StoryNav } from './Stories';
 import { FactList, RelationshipList, EventList, EntityLink } from '../components/bits';
 import { fmtDate, yearOf } from '../data/dates';
 import { CATEGORY_LABEL, CAT_LABEL } from '../data/labels';
@@ -29,7 +30,7 @@ export function People() {
     <div className="page wide">
       <div className="page-head"><div className="kicker">The dossier archive</div>
       <h1>People</h1>
-      <p className="muted" style={{ maxWidth: '72ch', margin: 0 }}>Mafia figures, cooperating witnesses, and the magistrates, officers and victims whose stories are bound up with them. Every photograph is credited, with its licence or public-domain status, under the picture and in the <Link className="link" to="/evidence#photo-credits">photo credits</Link>. Where no photograph of the right person can be found, a neutral placeholder is shown.</p></div>
+      <p className="muted" style={{ maxWidth: '72ch', margin: 0 }}><Link className="link" to="/stories">Read the {g.bio.size} life stories →</Link><br />Mafia figures, cooperating witnesses, and the magistrates, officers and victims whose stories are bound up with them. Every photograph is credited, with its licence or public-domain status, under the picture and in the <Link className="link" to="/evidence#photo-credits">photo credits</Link>. Where no photograph of the right person can be found, a neutral placeholder is shown.</p></div>
       <div className="toolbar">
         <input className="field" placeholder="Filter by name or alias" value={q} onChange={(e) => setQ(e.target.value)} />
         <select className="field" value={cat} onChange={(e) => setCat(e.target.value)}><option value="all">All roles</option>{cats.map((c) => <option key={c} value={c}>{CATEGORY_LABEL[c] ?? c}</option>)}</select>
@@ -120,7 +121,7 @@ export function PersonPage() {
               <ul style={{ margin: '.3rem 0 0', paddingLeft: '1.1rem' }}>{p.conflicts.map((c, i) => <li key={i}>{c}</li>)}</ul></div>
           )}
 
-          {g.bio.get(p.id) && <OrgProfile profile={g.bio.get(p.id)!} name={p.name} heading="Life story" sideToc={false} />}
+          {g.bio.get(p.id) && <><OrgProfile profile={g.bio.get(p.id)!} name={p.name} heading="Life story" sideToc={false} /><StoryNav id={p.id} /></>}
 
           <div className="section-title"><h2>Chronology</h2><span className="small muted">{p.facts.length} entries</span></div>
           {p.facts.length ? <FactList facts={p.facts} title={p.name} /> : <p className="muted">No dated entries yet.</p>}
