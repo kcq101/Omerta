@@ -29,3 +29,13 @@ def save_bio(person, dek, sections, updated='2026-12-10'):
     json.dump(L, open(path, 'w'), ensure_ascii=False, indent=1)
     w = sum(len(p['text'].split()) for s in sections for p in s['paragraphs'])
     print(person, 'life story:', len(sections), 'sections,', w, 'words')
+
+def save_story(event, dek, sections, updated='2026-12-10'):
+    """Full narrative account for an event page; same shape as a profile, keyed by event."""
+    ds.save()
+    path = '/home/user/omerta/public/data/profiles.json'
+    L = json.load(open(path))
+    L = [x for x in L if x.get('event') != event] + [{'event': event, 'dek': dek, 'updated': updated, 'sections': sections}]
+    json.dump(L, open(path, 'w'), ensure_ascii=False, indent=1)
+    w = sum(len(p['text'].split()) for s in sections for p in s['paragraphs'])
+    print(event, 'account:', len(sections), 'sections,', w, 'words')

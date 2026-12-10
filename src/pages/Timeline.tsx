@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { useGraph } from '../data/store';
 import { Badge } from '../components/Evidence';
 import { EntityLink } from '../components/bits';
+import { OrgProfile } from '../components/Profile';
 import { Face } from '../components/Face';
 import { fmtDate, dateLo, yearOf } from '../data/dates';
 import { CLASS_SHORT } from '../data/labels';
@@ -65,6 +66,7 @@ export function EventPage() {
       <p className="lede">{e.summary}</p>
       {e.finding && <div className="notice"><b>Finding:</b> {e.finding}</div>}
       {e.notes && <div className="notice warn" style={{ marginTop: '.6rem' }}><b>Research note:</b> {e.notes}</div>}
+      {g.story.get(e.id) && <OrgProfile profile={g.story.get(e.id)!} name={e.title} heading="The full account" sideToc={false} />}
       {e.participants.length > 0 && <>
         <div className="section-title"><h2>People and their documented roles</h2></div>
         <table className="tbl stack"><tbody>{e.participants.map((p) => (

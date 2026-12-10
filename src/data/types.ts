@@ -41,7 +41,7 @@ export interface Media { id: string; person?: string; url: string; source: strin
 /** Long-form, cited prose about an organization. Each paragraph carries its own evidence and classification. Inline links: {{id|label}} to a person, organization, event or place. */
 export interface ProfileParagraph { text: string; evidence: EvidenceRef[]; classification?: Classification; note?: string }
 export interface ProfileSection { id: string; heading: string; paragraphs: ProfileParagraph[] }
-export interface Profile { org?: string; person?: string; dek?: string; updated: string; sections: ProfileSection[]; furtherReading?: string[] }
+export interface Profile { org?: string; person?: string; event?: string; dek?: string; updated: string; sections: ProfileSection[]; furtherReading?: string[] }
 
 export interface Dataset {
   sources: Source[]; people: Person[]; organizations: Organization[]; locations: Location[]; events: HistEvent[];

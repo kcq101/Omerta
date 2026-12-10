@@ -142,8 +142,8 @@ for (const r of D.relationships) {
 }
 // Case files
 for (const pr of D.profiles) {
-  const w = pr.org ? `profile ${pr.org}` : `life story ${pr.person}`;
-  if (pr.org ? !isOrg(pr.org) : !isPerson(pr.person)) err(`${w}: unknown subject`);
+  const w = pr.org ? `profile ${pr.org}` : pr.event ? `account ${pr.event}` : `life story ${pr.person}`;
+  if (pr.org ? !isOrg(pr.org) : pr.event ? !idx.events.has(pr.event) : !isPerson(pr.person)) err(`${w}: unknown subject`);
   const ids = new Set();
   for (const s of pr.sections) {
     if (ids.has(s.id)) err(`${w}: duplicate section ${s.id}`); ids.add(s.id);
