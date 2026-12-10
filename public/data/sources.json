@@ -10897,5 +10897,65 @@
   "access": "accessed",
   "retrieved": "2026-12-10",
   "notes": "Status recorded on the file page: Public domain. Description: \"Mugshot of Carlo Gambino (August 24, 1902 - October 15, 1976) at 1930's, a mafioso who became boss of the Gambino crime family, that still bears his name today.\". Credit on file page: http://www.freeinfosociety.com.  The identification of the sitter rests on the file page and its use on the person's Wikipedia article, not on an independent archival check."
+ },
+ {
+  "id": "wp-gg-gambino",
+  "title": "Giuseppe Giacomo Gambino — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Giuseppe_Giacomo_Gambino",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-giovanni-inzerillo",
+  "title": "Giovanni Inzerillo — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Giovanni_Inzerillo",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-capizzi",
+  "title": "Benedetto Capizzi — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Benedetto_Capizzi",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-guttadauro",
+  "title": "Giuseppe Guttadauro — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Giuseppe_Guttadauro",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-prestifilippo",
+  "title": "Mario Prestifilippo — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mario_Prestifilippo",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
  }
 ]

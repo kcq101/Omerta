@@ -4492,15 +4492,18 @@
   "type": "boss",
   "from": "giuseppe-giacomo-gambino",
   "to": "san-lorenzo-family",
-  "classification": "official",
+  "classification": "corroborated",
   "evidence": [
    {
-    "source": "wp-biondino",
-    "note": "Cites the Cassation ruling on the Addaura attack."
+    "source": "wp-gg-gambino",
+    "note": "Cites the Caltanissetta custody order, 11 April 1994."
    }
   ],
   "start": null,
-  "end": null,
+  "end": {
+   "date": "1986",
+   "approx": false
+  },
   "role": "Capomandamento",
   "rank": "capomandamento"
  },
@@ -8604,5 +8607,317 @@
   },
   "role": "Underboss",
   "rank": "underboss"
+ },
+ {
+  "id": "member--giuseppe-giacomo-gambino--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giuseppe-giacomo-gambino",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-gg-gambino",
+    "note": "Cites the Caltanissetta custody order, 11 April 1994."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1986",
+   "approx": false
+  },
+  "role": "Seat for San Lorenzo",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "ally--giuseppe-giacomo-gambino--salvatore-riina",
+  "category": "association",
+  "type": "ally",
+  "from": "giuseppe-giacomo-gambino",
+  "to": "salvatore-riina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-gg-gambino",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Riina's deputy from the 1970s; the two often travelled together."
+ },
+ {
+  "id": "co-conspirator--giuseppe-giacomo-gambino--mario-prestifilippo",
+  "category": "association",
+  "type": "co-conspirator",
+  "from": "giuseppe-giacomo-gambino",
+  "to": "mario-prestifilippo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-gg-gambino",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Members of the same Corleonesi \"death squad\" in the Second Mafia War."
+ },
+ {
+  "id": "co-conspirator--giuseppe-giacomo-gambino--vincenzo-puccio",
+  "category": "association",
+  "type": "co-conspirator",
+  "from": "giuseppe-giacomo-gambino",
+  "to": "vincenzo-puccio",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-gg-gambino",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Members of the same Corleonesi \"death squad\" in the Second Mafia War."
+ },
+ {
+  "id": "co-conspirator--giuseppe-giacomo-gambino--giuseppe-lucchese",
+  "category": "association",
+  "type": "co-conspirator",
+  "from": "giuseppe-giacomo-gambino",
+  "to": "giuseppe-lucchese",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-gg-gambino",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Members of the same Corleonesi \"death squad\" in the Second Mafia War."
+ },
+ {
+  "id": "co-conspirator--giuseppe-giacomo-gambino--giuseppe-greco-scarpuzzedda",
+  "category": "association",
+  "type": "co-conspirator",
+  "from": "giuseppe-giacomo-gambino",
+  "to": "giuseppe-greco-scarpuzzedda",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-gg-gambino",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Members of the same Corleonesi \"death squad\" in the Second Mafia War."
+ },
+ {
+  "id": "co-conspirator--giuseppe-giacomo-gambino--antonino-madonia",
+  "category": "association",
+  "type": "co-conspirator",
+  "from": "giuseppe-giacomo-gambino",
+  "to": "antonino-madonia",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-gg-gambino",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Members of the same Corleonesi \"death squad\" in the Second Mafia War."
+ },
+ {
+  "id": "co-conspirator--giuseppe-giacomo-gambino--filippo-marchese",
+  "category": "association",
+  "type": "co-conspirator",
+  "from": "giuseppe-giacomo-gambino",
+  "to": "filippo-marchese",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-gg-gambino",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Members of the same Corleonesi \"death squad\" in the Second Mafia War."
+ },
+ {
+  "id": "parent--salvatore-inzerillo--giovanni-inzerillo",
+  "category": "family",
+  "type": "parent",
+  "from": "salvatore-inzerillo",
+  "to": "giovanni-inzerillo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giovanni-inzerillo",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "boss--benedetto-capizzi--santa-maria-di-gesu",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "benedetto-capizzi",
+  "to": "santa-maria-di-gesu",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-capizzi",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Boss in the Villagrazia area",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--giuseppe-guttadauro--brancaccio-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-guttadauro",
+  "to": "brancaccio-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-guttadauro",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1998",
+   "approx": true
+  },
+  "end": {
+   "date": "2002-11",
+   "approx": false
+  },
+  "role": "Regent of the mandamento",
+  "rank": "regent"
+ },
+ {
+  "id": "succeeded--gaspare-spatuzza--giuseppe-guttadauro",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "gaspare-spatuzza",
+  "to": "giuseppe-guttadauro",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-guttadauro",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1998",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Regent of Brancaccio after Spatuzza's arrest."
+ },
+ {
+  "id": "ally--giuseppe-guttadauro--bernardo-provenzano",
+  "category": "association",
+  "type": "ally",
+  "from": "giuseppe-guttadauro",
+  "to": "bernardo-provenzano",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-guttadauro",
+    "note": "Cites Longrigg, Boss of Bosses (2008), p. 168, reporting Antonino Giuffrè."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "associate--giuseppe-guttadauro--salvatore-cuffaro",
+  "category": "association",
+  "type": "associate",
+  "from": "giuseppe-guttadauro",
+  "to": "salvatore-cuffaro",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-guttadauro",
+    "note": "Cites The Guardian, 3 September 2004."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Recorded describing Mafia funding of Cuffaro's 2001 campaign; Cuffaro was later convicted in the \"moles\" case."
+ },
+ {
+  "id": "boss--mario-prestifilippo--ciaculli-greco",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "mario-prestifilippo",
+  "to": "ciaculli-greco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-prestifilippo",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1985",
+   "approx": true
+  },
+  "end": {
+   "date": "1987-09-29",
+   "approx": false
+  },
+  "role": "Briefly head of the family",
+  "rank": "boss"
+ },
+ {
+  "id": "succeeded--giuseppe-greco-scarpuzzedda--mario-prestifilippo",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "giuseppe-greco-scarpuzzedda",
+  "to": "mario-prestifilippo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-prestifilippo",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1985",
+   "approx": true
+  },
+  "end": null
  }
 ]

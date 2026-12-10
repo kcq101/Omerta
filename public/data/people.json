@@ -6042,11 +6042,12 @@
   "id": "benedetto-capizzi",
   "name": "Benedetto Capizzi",
   "category": "mafia",
-  "role": "Boss of Villagrazia",
+  "role": "Villagrazia boss; nominated to head a rebuilt Commission (2008)",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "santa-maria-di-gesu"
   ],
-  "summary": "Boss of Villagrazia, said to have been chosen to head a new Provincial Commission in 2008.",
+  "summary": "Mafia boss of the Villagrazia area of Palermo. In December 2008 police arrested him with 93 others in Operation Perseo, which they said had stopped an attempt to rebuild the Commission with Capizzi at its head. In 2010 he received 30 years for his part in the murder of the boy Giuseppe Di Matteo. He died in hospital in 2023.",
   "born": {
    "date": "1944-06-28",
    "place": "palermo",
@@ -6075,12 +6076,49 @@
    "circumstances": "Died in Milano."
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "2008-12-16",
+    "text": "Arrested in Operation Perseo; police said he had been nominated to head a new Commission.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-capizzi",
+      "note": "Cites La Repubblica, 16 December 2008; The Independent."
+     }
+    ],
+    "event": "operation-perseo"
+   },
+   {
+    "date": "2010-03-31",
+    "text": "Sentenced to 30 years for his role in the murder of Giuseppe Di Matteo.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-capizzi",
+      "note": "Cites La Repubblica, 31 March 2010."
+     }
+    ],
+    "finding": "30 years' imprisonment.",
+    "event": "murder-di-matteo"
+   },
+   {
+    "date": "2023-09-12",
+    "text": "Died in hospital, aged 79.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-capizzi",
+      "note": "Cites MilanoToday."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His family is placed only as \"Villagrazia area\"; the link to the Santa Maria di Gesù mandamento is not stated in the source"
    ]
   },
   "wikidata": "Q4887218"
@@ -10712,9 +10750,13 @@
   "id": "giovanni-inzerillo",
   "name": "Giovanni Inzerillo",
   "category": "other",
-  "role": "Businessman (suspected links)",
-  "orgs": [],
-  "summary": "Brooklyn-born businessman suspected of links to Cosa Nostra.",
+  "role": "Son of Salvatore Inzerillo; returned from New York to Passo di Rigano",
+  "orgs": [
+   "cosa-nostra",
+   "passo-di-rigano",
+   "american-mafia"
+  ],
+  "summary": "Born in Brooklyn, son of the Passo di Rigano boss Salvatore Inzerillo, who was killed on Riina's orders in 1981. After the Second Mafia War, relatives in the Gambino family arranged refuge in the United States for the surviving Inzerillos, the \"scappati\", on condition they never return to Sicily. He returned in 2000, living in his father's house in Passo di Rigano as a builder, and was arrested in Operation Old Bridge in February 2008.",
   "born": {
    "date": "1972-04-30",
    "place": null,
@@ -10731,12 +10773,48 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1981",
+    "text": "After his father's murder, the family went into exile in the United States under a deal arranged through Gambino relatives, on condition they never return.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giovanni-inzerillo",
+      "note": "Cites DNI Open Source Center, 19 November 2007; Time, 5 November 2007."
+     }
+    ],
+    "event": "second-mafia-war"
+   },
+   {
+    "date": "2000",
+    "text": "Returned to Palermo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giovanni-inzerillo",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "2008-02-07",
+    "text": "Arrested in Operation Old Bridge.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giovanni-inzerillo",
+      "note": "Cites La Repubblica, 7 February 2008."
+     }
+    ],
+    "event": "operation-old-bridge"
+   }
+  ],
   "image": "img-giovanni-inzerillo",
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Outcome of the Old Bridge case for him not given"
    ]
   },
   "wikidata": "Q593262"
@@ -12072,12 +12150,14 @@
   "id": "giuseppe-giacomo-gambino",
   "name": "Giuseppe Giacomo Gambino",
   "category": "mafia",
-  "role": "Palermo mafioso (\"'u tignusu\")",
+  "role": "Capomandamento of San Lorenzo; Commission member; Riina's deputy",
   "orgs": [
    "cosa-nostra",
-   "san-lorenzo-family"
+   "san-lorenzo-family",
+   "commission",
+   "corleonesi"
   ],
-  "summary": "Cosa Nostra member who rose through his friendship with Luciano Leggio and then Salvatore Riina; died in Milan in 1996.",
+  "summary": "Head of the San Lorenzo mandamento, known as \"u tignusu\" (the bald one), who sat on the Commission and was Totò Riina's deputy from the 1970s. In the Second Mafia War he belonged to the Corleonesi \"death squad\" with Prestifilippo, Marchese, Puccio, Lucchese, Pino Greco and Nino Madonia. He was jailed in 1986 and succeeded by Mariano Tullio Troia; he died by suicide in San Vittore prison in Milan in 1996.",
   "born": {
    "date": "1941-05-21",
    "place": "palermo",
@@ -12105,13 +12185,71 @@
    ],
    "circumstances": "Died in Milano."
   },
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "U tignusu",
+    "evidence": [
+     {
+      "source": "wp-gg-gambino"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1981",
+    "text": "Member of the Corleonesi \"death squad\" in the Second Mafia War.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-gg-gambino",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true,
+    "event": "second-mafia-war"
+   },
+   {
+    "date": "1982-11",
+    "text": "Took part in the strangling of Rosario Riccobono, according to the article.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-gg-gambino",
+      "note": "No footnote in the article."
+     }
+    ],
+    "event": "riccobono-massacre"
+   },
+   {
+    "date": "1994-04-11",
+    "text": "Named in a Caltanissetta custody order as head of San Lorenzo and Commission member.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-gg-gambino",
+      "note": "Cites Tribunale di Caltanissetta, GIP, ordinanza di custodia cautelare, 11 April 1994."
+     }
+    ]
+   },
+   {
+    "date": "1996-11-30",
+    "text": "Died by suicide in San Vittore prison, Milan.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-gg-gambino",
+      "note": "Cites Corriere della Sera, 2 December 1996."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Dates of arrest and sentences not given",
+    "Involvement in the Falcone, Borsellino, Lima and Grassi murders is stated without footnote"
    ]
   },
   "wikidata": "Q3770674"
@@ -12154,12 +12292,12 @@
   "id": "giuseppe-guttadauro",
   "name": "Giuseppe Guttadauro",
   "category": "mafia",
-  "role": "Surgeon; Roccella family",
+  "role": "Surgeon; regent of the Brancaccio mandamento",
   "orgs": [
    "cosa-nostra",
    "brancaccio-family"
   ],
-  "summary": "Surgeon and member of the Roccella family, within the Brancaccio-Ciaculli mandamento of Palermo.",
+  "summary": "Palermo surgeon who became regent of the Brancaccio mandamento after Gaspare Spatuzza's arrest in 1998; Antonino Giuffrè described him as an ally of Provenzano against Riina's violent strategy. His villa was a meeting point for mafiosi, professionals and politicians. Bugs in his home recorded talk of political appointments and of Mafia funding for Salvatore Cuffaro's 2001 campaign; the leak of the bug led to the \"moles\" case in which Cuffaro was convicted. Arrested in 2002, he was released in 2012 and arrested again in 2022.",
   "born": {
    "date": "1948-06-18",
    "place": "bagheria",
@@ -12175,12 +12313,70 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1998",
+    "text": "Became regent of Brancaccio after Spatuzza's arrest.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-guttadauro",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "2002-11",
+    "text": "Arrested; a further warrant followed in Operation Ghiaccio on 6 December 2002.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-guttadauro",
+      "note": "Cites La Sicilia, 6 December 2002; ABC News, 7 December 2002."
+     }
+    ]
+   },
+   {
+    "date": "2003",
+    "text": "Learned his home was bugged from a doctor who said Cuffaro had warned him; the leak led to the inquiry into Cuffaro.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-guttadauro",
+      "note": "Cites The Guardian, 3 September 2004; The Independent, 28 June 2003."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "2012-03-02",
+    "text": "Released after serving a sentence of 13 years and four months, with 800 days off for good behaviour.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-guttadauro",
+      "note": "Cites La Repubblica, 3 March 2012."
+     }
+    ]
+   },
+   {
+    "date": "2022-02",
+    "text": "Arrested with his son Mario Carlo and placed under house arrest.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-guttadauro",
+      "note": "Cites PalermoToday."
+     }
+    ]
+   }
+  ],
   "image": "img-giuseppe-guttadauro",
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Court and date of his 13-year sentence not given"
    ]
   },
   "wikidata": "Q3770742",
@@ -14600,11 +14796,13 @@
   "id": "mario-prestifilippo",
   "name": "Mario Prestifilippo",
   "category": "mafia",
-  "role": "Palermo mafioso",
+  "role": "Ciaculli killer; briefly head of the Ciaculli family",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "ciaculli-greco",
+   "corleonesi"
   ],
-  "summary": "Cosa Nostra member killed at Bagheria in September 1987.",
+  "summary": "Hitman of the Corleonesi \"death squad\" under Michele Greco in the Second Mafia War, involved in murders in 1981–82. He briefly led the Ciaculli family after Pino Greco was killed in 1985. A fugitive tried in absentia at the Maxi Trial, he was shot dead by two gunmen in Bagheria in September 1987 while riding a motorbike between hiding places.",
   "born": {
    "date": "1958-12-07",
    "place": "palermo",
@@ -14623,21 +14821,56 @@
    "place": "bagheria",
    "evidence": [
     {
-     "source": "wpit-mario-prestifilippo"
-    },
-    {
-     "source": "wikidata",
-     "locator": "Q3849005"
+     "source": "wp-prestifilippo",
+     "note": "Cites Stille (1995), pp. 200–01."
     }
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1981",
+    "text": "Hitman in the Corleonesi death squad during the Second Mafia War.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-prestifilippo",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true,
+    "event": "second-mafia-war"
+   },
+   {
+    "date": "1985",
+    "text": "Briefly led the Ciaculli family after Giuseppe Greco was killed.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-prestifilippo",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1987-09-29",
+    "text": "Shot dead in Bagheria by two gunmen with a shotgun and an AK-47 while riding a motorbike.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-prestifilippo",
+      "note": "Cites Stille, Excellent Cadavers (1995), pp. 200–01."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth date has no footnote",
+    "Maxi Trial outcome for him not given (he died during the trial)"
    ]
   },
   "wikidata": "Q3849005"

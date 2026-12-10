@@ -1348,6 +1348,11 @@
     "person": "giuseppe-graviano",
     "role": "sentenced to life (2012)",
     "classification": "judicial"
+   },
+   {
+    "person": "benedetto-capizzi",
+    "role": "sentenced to 30 years (2010)",
+    "classification": "judicial"
    }
   ],
   "orgs": [],
@@ -1657,6 +1662,11 @@
    {
     "person": "salvatore-lo-piccolo",
     "role": "survivor (Riccobono's driver)",
+    "classification": "corroborated"
+   },
+   {
+    "person": "giuseppe-giacomo-gambino",
+    "role": "took part, according to the article (no footnote)",
     "classification": "corroborated"
    }
   ],
@@ -3729,6 +3739,11 @@
     "person": "frank-cali",
     "role": "arrested",
     "classification": "corroborated"
+   },
+   {
+    "person": "giovanni-inzerillo",
+    "role": "arrested",
+    "classification": "corroborated"
    }
   ],
   "orgs": [
@@ -3760,6 +3775,37 @@
   ],
   "orgs": [
    "gambino-family"
+  ]
+ },
+ {
+  "id": "operation-perseo",
+  "title": "Operation Perseo",
+  "date": "2008-12-16",
+  "location": "palermo",
+  "type": "arrest",
+  "summary": "Police arrested 94 mafiosi in the Palermo area to stop an attempt to rebuild the Commission, with Benedetto Capizzi nominated to head it. Many of those arrested had recently been released from prison on health grounds. Gaetano Lo Presti killed himself in prison hours after his arrest.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-capizzi",
+    "note": "Cites La Repubblica, 16 December 2008; The Independent, 17 and 18 December (article dated 2009)."
+   }
+  ],
+  "participants": [
+   {
+    "person": "benedetto-capizzi",
+    "role": "arrested; nominated to head the new Commission",
+    "classification": "corroborated"
+   },
+   {
+    "person": "gaetano-lo-presti",
+    "role": "arrested; killed himself in prison",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "commission"
   ]
  }
 ]
