@@ -5984,7 +5984,7 @@
     "event": "murder-boris-giuliano"
    }
   ],
-  "image": null,
+  "image": "img-boris-giuliano",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -7447,7 +7447,7 @@
     "event": "murder-notarbartolo"
    }
   ],
-  "image": null,
+  "image": "img-emanuele-notarbartolo",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -10430,7 +10430,7 @@
     "event": "murder-di-cristina"
    }
   ],
-  "image": null,
+  "image": "img-giuseppe-di-cristina",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -10660,7 +10660,7 @@
     "event": "murder-fava"
    }
   ],
-  "image": null,
+  "image": "img-giuseppe-fava",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -11913,7 +11913,7 @@
     ]
    }
   ],
-  "image": null,
+  "image": "img-joe-petrosino",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -13171,7 +13171,7 @@
     "finding": "Riina acquitted; motive most likely linked to Mattei."
    }
   ],
-  "image": null,
+  "image": "img-mauro-de-mauro",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -14345,7 +14345,7 @@
     ]
    }
   ],
-  "image": null,
+  "image": "img-pietro-scaglione",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -14804,7 +14804,7 @@
     ]
    }
   ],
-  "image": null,
+  "image": "img-rita-atria",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -15109,7 +15109,7 @@
     ]
    }
   ],
-  "image": null,
+  "image": "img-rosario-livatino",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -15680,7 +15680,7 @@
     ]
    }
   ],
-  "image": null,
+  "image": "img-salvatore-cancemi",
   "research": {
    "status": "tertiary-index",
    "gaps": [

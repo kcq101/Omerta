@@ -10,7 +10,7 @@ export function Portrait({ p, caption = false }: { p: Person; caption?: boolean 
       <div className="portrait has-img"><img src={m.url} alt={`${p.name}${m.caption ? `: ${m.caption}` : ''}`} loading="lazy" decoding="async" style={{ objectPosition: m.focus ?? '50% 30%' }} /></div>
       {caption && <figcaption className="photo-credit">
         <details>
-          <summary>{m.caption ? `${m.caption}. ` : ''}<span className="pc-toggle">Photo credit</span></summary>
+          <summary>{m.caption ? `${m.caption.replace(/\.$/, '')}. ` : ''}<span className="pc-toggle">Photo credit</span></summary>
           <div className="pc-body">{m.credit} · {m.licenseUrl ? <a href={m.licenseUrl} target="_blank" rel="noreferrer noopener">{m.license}</a> : m.license} · {m.commonsPage ? <a href={m.commonsPage} target="_blank" rel="noreferrer noopener">source page</a> : 'source on file'}</div>
         </details>
       </figcaption>}

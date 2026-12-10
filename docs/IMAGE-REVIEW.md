@@ -56,3 +56,10 @@ Accepted: Cavataio (L'Ora 1963, PD-Italy), Impastato (1977, PD-Italy, Centro Imp
 | Salvo Lima | Salvo Lima 1968.jpg | PD-Italy | 1968; the uploader's CC licence is not relied on |
 | Leonardo Vitale, Libero Grassi, Piersanti Mattarella, Vito Ciancimino, Gaspare Spatuzza | (see media.json) | Fair use | Undated or post-1976 press photos |
 | Filippo Graviano | none | — | The only candidate was an unrelated stock image of a pistol |
+
+## Review 6 (2026-12-10): wave-2 dossiers
+
+- Free: Emanuele Notarbartolo (before 1893), Joe Petrosino (about 1909).
+- PD-Italy (pre-1976 Italian simple photographs): Mauro De Mauro (before 1970), Pietro Scaglione (before 1971).
+- Fair use: Boris Giuliano, Giuseppe Di Cristina, Giuseppe Fava, Rita Atria, Rosario Livatino, Salvatore Cancemi. Several carry public-domain tags on Commons or it.wikipedia, but their dates are after 1976 or unverified.
+- Rejected: Cancemi file by MartinezEsc21 (untrustworthy licence; the fair-use copy is used instead).
