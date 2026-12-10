@@ -3326,5 +3326,57 @@
   "commonsPage": "https://lespresso.it/c/attualita/2021/2/18/lo-stragista-filippo-graviano-si-dissocia-da-cosa-nostra-perche-vuole-uscire-dal-carcere/11960",
   "focus": "50% 20%",
   "rights": "fair-use"
+ },
+ {
+  "id": "img-alfonso-caruana",
+  "person": "alfonso-caruana",
+  "url": "media/alfonso-caruana.jpg",
+  "source": "photo-alfonso-caruana",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "About The Mafia",
+  "caption": "Press photograph (undated)",
+  "commonsPage": "https://aboutthemafia.com/alfonso-caruana-loses-appeal-in-18-year-prison-sentence",
+  "focus": "40% 30%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-antonietta-bagarella",
+  "person": "antonietta-bagarella",
+  "url": "media/antonietta-bagarella.jpg",
+  "source": "photo-antonietta-bagarella",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "LiveSicilia.it",
+  "caption": "Press photograph in Corleone (undated)",
+  "commonsPage": "https://livesicilia.it/bagarella-riina-processione-corleone/",
+  "focus": "50% 30%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-gaspare-mutolo",
+  "person": "gaspare-mutolo",
+  "url": "media/gaspare-mutolo.jpg",
+  "source": "photo-gaspare-mutolo",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "ilfoglio.it",
+  "caption": "Between two Carabinieri after an arrest (undated, probably 1970s–80s)",
+  "commonsPage": "https://www.ilfoglio.it/giustizia/2022/04/25/news/dopo-gaspare-mutolo-i-pentiti-di-mafia-ancora-da-smascherare--154380",
+  "focus": "50% 30%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-roberto-mazzarella",
+  "person": "roberto-mazzarella",
+  "url": "media/roberto-mazzarella.jpg",
+  "source": "photo-roberto-mazzarella",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "QN",
+  "caption": "Police photograph from his Interior Ministry wanted notice",
+  "commonsPage": "https://www.quotidiano.net/cronaca/catturato-roberto-mazzarella-boss-camorra-x46vxalj",
+  "focus": "50% 30%",
+  "rights": "fair-use"
  }
 ]

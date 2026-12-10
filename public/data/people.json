@@ -915,7 +915,7 @@
     ]
    }
   ],
-  "image": null,
+  "image": "img-antonietta-bagarella",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -3594,7 +3594,7 @@
     ]
    }
   ],
-  "image": null,
+  "image": "img-gaspare-mutolo",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -4540,7 +4540,7 @@
     "finding": "Conviction upheld by the Court of Cassation."
    }
   ],
-  "image": null,
+  "image": "img-alfonso-caruana",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -33162,7 +33162,7 @@
   "id": "roberto-mazzarella",
   "name": "Roberto Mazzarella",
   "category": "mafia",
-  "image": null,
+  "image": "img-roberto-mazzarella",
   "born": null,
   "died": null,
   "aliases": [],
