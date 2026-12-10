@@ -81,3 +81,6 @@ Broad search (find-images-broad run 48505190972: Wikidata P18, every linked Wiki
 
 ## Batch 8 — news lead photos (2026-12-10)
 For full dossiers without any Wikimedia image, hand-picked news articles about each person (scripts/og-targets.json) and fetched their lead image (fetch-og-images workflow). 28 articles → 15 images fetched (several sites block automated fetches); 10 rejected (site logos, scene or crowd photos, a horse-riding stock image, an arrest scene where the subject is unclear). 5 added as small fair-use copies credited to the publication: Raffaele Ganci (L'Unione Sarda), Cosimo Di Lauro (Sky TG24, cropped to him), Giuseppe "Piddu" Madonia (La Sicilia), Leonardo Messina (italyonthisday.com; same photo as on fa.wikipedia), Salvatore Montalto (LiveSicilia).
+
+## Batch 9 — American figures (2026-12-10)
+Broad search for the six American Connection dossiers (Wikidata items resolved from English Wikipedia titles). All six had the Wikidata/lead image of the right person: Luciano (NYPD mug shot 1931, public domain), Maranzano (public domain, author unknown), Bonanno (US federal mug shot, front view cropped), Carlo Gambino (NYPD, 1930s), John Gambino (US federal mug shot 1992) and Frank Cali (fair use; New York Times photo used on English Wikipedia).

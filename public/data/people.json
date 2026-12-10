@@ -31397,7 +31397,7 @@
   "id": "lucky-luciano",
   "name": "Charles \"Lucky\" Luciano",
   "category": "mafia",
-  "image": null,
+  "image": "img-lucky-luciano",
   "born": {
    "date": "1897-11-24",
    "place": "lercara-friddi",
@@ -31547,7 +31547,7 @@
   "id": "salvatore-maranzano",
   "name": "Salvatore Maranzano",
   "category": "mafia",
-  "image": null,
+  "image": "img-salvatore-maranzano",
   "born": {
    "date": "1886-07-31",
    "place": "castellammare-del-golfo",
@@ -31634,7 +31634,7 @@
   "id": "joseph-bonanno",
   "name": "Joseph Bonanno",
   "category": "mafia",
-  "image": null,
+  "image": "img-joseph-bonanno",
   "born": {
    "date": "1905-01-18",
    "place": "castellammare-del-golfo",
@@ -31754,7 +31754,7 @@
   "id": "carlo-gambino",
   "name": "Carlo Gambino",
   "category": "mafia",
-  "image": null,
+  "image": "img-carlo-gambino",
   "born": {
    "date": "1902-08-24",
    "place": "palermo",
@@ -31839,7 +31839,7 @@
   "id": "john-gambino",
   "name": "John Gambino",
   "category": "mafia",
-  "image": null,
+  "image": "img-john-gambino",
   "born": {
    "date": "1940-08-22",
    "place": "palermo",
@@ -31937,7 +31937,7 @@
   "id": "frank-cali",
   "name": "Frank Cali",
   "category": "mafia",
-  "image": null,
+  "image": "img-frank-cali",
   "born": {
    "date": "1965-03-26",
    "place": "new-york",

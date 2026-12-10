@@ -3027,5 +3027,83 @@
   "commonsPage": "https://livesicilia.it/?p=124335",
   "focus": "50% 30%",
   "rights": "fair-use"
+ },
+ {
+  "id": "img-lucky-luciano",
+  "person": "lucky-luciano",
+  "url": "media/lucky-luciano.jpg",
+  "source": "photo-lucky-luciano",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "credit": "New York Police Department",
+  "caption": "NYPD mug shot, 2 February 1931",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Lucky_Luciano_mugshot_1931_(cropped).jpg",
+  "focus": "50% 30%",
+  "rights": "free"
+ },
+ {
+  "id": "img-john-gambino",
+  "person": "john-gambino",
+  "url": "media/john-gambino.jpg",
+  "source": "photo-john-gambino",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "credit": "US federal government",
+  "caption": "US federal mug shot, 17 September 1992",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Giovanni_%E2%80%9EJohn%E2%80%9C_Gambino_(Mugshot).png",
+  "focus": "50% 30%",
+  "rights": "free"
+ },
+ {
+  "id": "img-salvatore-maranzano",
+  "person": "salvatore-maranzano",
+  "url": "media/salvatore-maranzano.jpg",
+  "source": "photo-salvatore-maranzano",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "credit": "Unknown photographer",
+  "caption": "Undated photograph",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Salvatore_Maranzano_(cropped).jpg",
+  "focus": "50% 30%",
+  "rights": "free"
+ },
+ {
+  "id": "img-frank-cali",
+  "person": "frank-cali",
+  "url": "media/frank-cali.jpg",
+  "source": "photo-frank-cali",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "The New York Times",
+  "caption": "Undated photograph (as published by The New York Times)",
+  "commonsPage": "https://en.wikipedia.org/wiki/File:Francescocali.jpg",
+  "focus": "50% 30%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-joseph-bonanno",
+  "person": "joseph-bonanno",
+  "url": "media/joseph-bonanno.jpg",
+  "source": "photo-joseph-bonanno",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "credit": "US federal government",
+  "caption": "US federal mug shot, 21 October 1964 (front view cropped from a front-and-profile pair; date as given on the file page)",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Joseph_Bonanno.jpg",
+  "focus": "50% 35%",
+  "rights": "free"
+ },
+ {
+  "id": "img-carlo-gambino",
+  "person": "carlo-gambino",
+  "url": "media/carlo-gambino.jpg",
+  "source": "photo-carlo-gambino",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "credit": "New York Police Department",
+  "caption": "NYPD photograph, 1930s",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Carlo_Gambino.jpg",
+  "focus": "50% 30%",
+  "rights": "free"
  }
 ]
