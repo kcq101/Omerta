@@ -63,3 +63,9 @@ Accepted: Cavataio (L'Ora 1963, PD-Italy), Impastato (1977, PD-Italy, Centro Imp
 - PD-Italy (pre-1976 Italian simple photographs): Mauro De Mauro (before 1970), Pietro Scaglione (before 1971).
 - Fair use: Boris Giuliano, Giuseppe Di Cristina, Giuseppe Fava, Rita Atria, Rosario Livatino, Salvatore Cancemi. Several carry public-domain tags on Commons or it.wikipedia, but their dates are after 1976 or unverified.
 - Rejected: Cancemi file by MartinezEsc21 (untrustworthy licence; the fair-use copy is used instead).
+
+## Review 7 (2026-12-10): wave-3 dossiers
+
+- PD-Italy: Gerlando Alberti (in court, dated 1970).
+- Fair use: Francesco Di Carlo, Francesco Madonia, Gaetano Fidanzati, Pietro Aglieri.
+- Rejected: Leonardo Messina (only a 2025 "own work" upload by MartinezEsc21). Nothing usable for Raffaele Ganci, Piddu Madonia, Gioacchino La Barbera or Melchiorre Allegra.

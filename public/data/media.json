@@ -700,5 +700,70 @@
   "commonsPage": "https://en.wikipedia.org/wiki/File:Salvatore_Cancemi.jpg",
   "focus": "50% 30%",
   "rights": "fair-use"
+ },
+ {
+  "id": "img-francesco-di-carlo",
+  "person": "francesco-di-carlo",
+  "url": "media/francesco-di-carlo.jpg",
+  "source": "photo-francesco-di-carlo",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "Unknown authorUnknown author",
+  "caption": "Francesco Di Carlo, before 1990.",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Francesco_di_carlo.jpg",
+  "focus": "50% 40%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-francesco-madonia",
+  "person": "francesco-madonia",
+  "url": "media/francesco-madonia.jpg",
+  "source": "photo-francesco-madonia",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "Unknown authorUnknown author",
+  "caption": "Francesco Madonia, police photograph, about 1980.",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Francesco_Madonia.jpg",
+  "focus": "50% 30%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-gaetano-fidanzati",
+  "person": "gaetano-fidanzati",
+  "url": "media/gaetano-fidanzati.jpg",
+  "source": "photo-gaetano-fidanzati",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "Unknown photographer",
+  "caption": "Gaetano Fidanzati, police photograph (date unknown).",
+  "commonsPage": "https://en.wikipedia.org/wiki/File:Gaetano_Fidanzati.jpg",
+  "focus": "50% 30%",
+  "rights": "fair-use"
+ },
+ {
+  "id": "img-gerlando-alberti",
+  "person": "gerlando-alberti",
+  "url": "media/gerlando-alberti.jpg",
+  "source": "photo-gerlando-alberti",
+  "license": "Public domain in Italy (simple photograph, art. 92 L. 633/1941)",
+  "licenseUrl": null,
+  "credit": "SconosciutoUnknown author",
+  "caption": "Gerlando Alberti in court in the 1970s.",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Gerlando_Alberti.png",
+  "focus": "55% 60%",
+  "rights": "pd-italy"
+ },
+ {
+  "id": "img-pietro-aglieri",
+  "person": "pietro-aglieri",
+  "url": "media/pietro-aglieri.jpg",
+  "source": "photo-pietro-aglieri",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "Unknown photographer",
+  "caption": "Pietro Aglieri, police photograph after his 1997 arrest.",
+  "commonsPage": "https://en.wikipedia.org/wiki/File:Pietro_Aglieri_mugshot.jpg",
+  "focus": "50% 30%",
+  "rights": "fair-use"
  }
 ]
