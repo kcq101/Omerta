@@ -4404,11 +4404,12 @@
   "id": "alfonso-caruana",
   "name": "Alfonso Caruana",
   "category": "mafia",
-  "role": "Cuntrera-Caruana clan, Canada",
+  "role": "Cuntrera-Caruana clan trafficker in Canada, Venezuela and Europe",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "cuntrera-caruana-clan"
   ],
-  "summary": "Head of the Canadian branch of the Cuntrera-Caruana clan, sentenced in absentia in Italy in 1997.",
+  "summary": "Member of the Siculiana-origin Cuntrera-Caruana clan, which moved between Montreal, Caracas, Switzerland and England running heroin and later cocaine trafficking and money laundering. Arrested in Ontario in Project Omertà in July 1998, he pleaded guilty in Canada and received 18 years, was extradited to Italy in January 2008 to serve a sentence of nearly 22 years imposed in absentia in 1997, and was convicted again in Italy in 2019.",
   "born": {
    "date": "1946-01-01",
    "place": "castelvetrano",
@@ -4424,15 +4425,133 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1978",
+    "text": "Acquired Canadian citizenship.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-caruana",
+      "note": "Cites ref [3] of the article (National Post)."
+     }
+    ]
+   },
+   {
+    "date": "1981-09-02",
+    "text": "His brother Leonardo was killed, reportedly on Riina's order.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-caruana",
+      "note": "Cites ref [4] of the article (W-FIVE)."
+     }
+    ]
+   },
+   {
+    "date": null,
+    "text": "Francesco Di Carlo, who became a collaborator in 1996, said the Commission had ordered Caruana's death early in the Second Mafia War.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-caruana",
+      "note": "Cites ref [4] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1985",
+    "text": "A heroin pipeline from Thailand through England to Canada, run with Francesco Di Carlo, was dismantled in England; Caruana escaped arrest and moved to Montreal.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-caruana",
+      "note": "Cites ref [1] of the article (Blickman, TNI)."
+     }
+    ]
+   },
+   {
+    "date": "1994-03",
+    "text": "Police seized 5,497 kg of cocaine in Turin (Operation Cartagine) from the network, which had moved about eleven tonnes to Italy in 1991–94.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-caruana",
+      "note": "Cites refs [1] and [5] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1997-07-30",
+    "text": "Sentenced in absentia by the Palermo Court of Appeal to 21 years and 10 months.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-caruana",
+      "note": "Cites refs [1] and [7] of the article."
+     }
+    ],
+    "finding": "21 years 10 months (appeal, Palermo, in absentia)."
+   },
+   {
+    "date": "1998-07",
+    "text": "Arrested by the RCMP at his home in Woodbridge, Ontario, in Project Omertà.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-caruana",
+      "note": "Cites refs [8]–[10] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2000",
+    "text": "Pleaded guilty to importing and trafficking narcotics; 18 years from the Ontario Superior Court.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-caruana",
+      "note": "Cites ref [11] (CBC, 11 November 2000); the article text says February 2000."
+     }
+    ],
+    "finding": "18 years (guilty plea, Ontario Superior Court)."
+   },
+   {
+    "date": "2008-01-29",
+    "text": "Extradited to Italy after the Supreme Court of Canada ended his appeals on 20 December 2007.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-caruana",
+      "note": "Cites refs [7], [13]–[15] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2020-11",
+    "text": "The Court of Cassation dismissed his appeal against a 2019 conviction for running a cocaine-trafficking and money-laundering network between Italy and North America.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-caruana",
+      "note": "Cites ref [16] (Toronto Star); the article says 17 more years, the cited headline 18."
+     }
+    ],
+    "finding": "Conviction upheld by the Court of Cassation."
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth date, birthplace and family background have no footnote",
+    "His headship of the clan's Canadian branch has no footnote"
    ]
   },
-  "wikidata": "Q3611150"
+  "wikidata": "Q3611150",
+  "conflicts": [
+   "Length of the 2019 Italian sentence: 17 years in the article text, 18 years in the cited Toronto Star headline."
+  ]
  },
  {
   "id": "alfredo-agosta",
@@ -6012,12 +6131,12 @@
   "id": "baldassare-di-maggio",
   "name": "Baldassare Di Maggio",
   "category": "cooperator",
-  "role": "San Giuseppe Jato mafioso; cooperating witness",
+  "role": "San Giuseppe Jato mafioso; pentito who led police to Riina",
   "orgs": [
    "cosa-nostra",
    "san-giuseppe-jato"
   ],
-  "summary": "Member of the San Giuseppe Jato family and the Corleonesi who later cooperated with justice; he claimed to have seen Riina greet Andreotti with a kiss.",
+  "summary": "Member of the San Giuseppe Jato family who fell out with the Brusca family and fled Sicily in 1992. Arrested in Novara in January 1993, he became a collaborator and identified Salvatore Riina, who was arrested in Palermo on 15 January 1993. He later testified to a kiss between Riina and Giulio Andreotti, testimony the appeal judges rejected. Back in San Giuseppe Jato in 1995 he waged a vendetta against Giovanni Brusca while under state protection; he was rearrested in 1997 and received life sentences for the 1985 Pizzolungo bombing and for killings committed while a protected witness.",
   "born": {
    "date": "1954-11-19",
    "place": "san-giuseppe-jato",
@@ -6033,12 +6152,107 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1981",
+    "text": "Initiated into the San Giuseppe Jato family, then described as headed by Bernardo Brusca.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-maggio",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1982-11-30",
+    "text": "Described as involved in the killing of Rosario Riccobono and fourteen others.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-maggio",
+      "note": "No footnote in the article."
+     }
+    ],
+    "event": "riccobono-massacre"
+   },
+   {
+    "date": "1985",
+    "text": "Organised the Pizzolungo bomb attack (three dead) with Vincenzo Virga and Salvatore Riina; sentenced to life in 2002, confirmed in 2004.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-di-maggio",
+      "note": "Cites ref [2] of the article."
+     }
+    ],
+    "finding": "Life imprisonment (2002), confirmed 2004."
+   },
+   {
+    "date": "1993-01-08",
+    "text": "Arrested in Novara; became a collaborator.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-maggio",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1993-01-15",
+    "text": "Recognised Riina leaving the via Bernini complex in Palermo, leading to the arrest of Riina and his driver Salvatore Biondino.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-maggio",
+      "note": "Cites refs [3], [4] and [5] of the article."
+     }
+    ],
+    "event": "arrest-riina"
+   },
+   {
+    "date": "1987-09",
+    "text": "Testified that he saw Riina and Giulio Andreotti exchange a kiss of respect at Ignazio Salvo's Palermo home. Andreotti called it slander, and the appeal judges rejected this testimony.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-di-maggio",
+      "note": "Cites refs [6]–[9] and [12] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1997-10-14",
+    "text": "Rearrested after returning to San Giuseppe Jato in 1995 and waging a vendetta against Giovanni Brusca while under state protection.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-di-maggio",
+      "note": "Cites ref [13] of the article; the vendetta itself has no footnote."
+     }
+    ]
+   },
+   {
+    "date": "2002-04",
+    "text": "Life sentence for killings committed while in the witness protection programme.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-di-maggio",
+      "note": "Cites ref [14] of the article."
+     }
+    ],
+    "finding": "Life imprisonment."
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His role as acting head of San Giuseppe Jato has no footnote",
+    "An 11-year sentence in 2001 is mentioned without footnote or charge",
+    "The 1982 involvement has no footnote"
    ]
   },
   "wikidata": "Q3633247"
@@ -11918,11 +12132,12 @@
   "id": "giuseppe-falsone",
   "name": "Giuseppe Falsone",
   "category": "mafia",
-  "role": "Agrigento boss",
+  "role": "Boss of Campobello di Licata and of Agrigento province",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "campobello-di-licata-family"
   ],
-  "summary": "Considered one of the heads of Cosa Nostra in the province of Agrigento; listed among Italy's thirty most dangerous fugitives.",
+  "summary": "Son of Vincenzo Falsone, long the boss of Campobello di Licata. After his father and elder brother were killed by the Stidda in June 1991 he took over the family before turning 21. Backed by Provenzano against Maurizio Di Gati in the 2002 contest for the Agrigento province, he was considered the provincial boss, jointly with Gerlandino Messina. A fugitive from January 1999, he was arrested in Marseille in June 2010 after plastic surgery and with a false French identity.",
   "born": {
    "date": "1970-08-28",
    "place": "campobello-di-licata",
@@ -11938,12 +12153,82 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1991-06-24",
+    "text": "His father Vincenzo and elder brother Angelo were killed by the Stidda; he took over the family before he was 21.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-falsone",
+      "note": "Cites ref [5] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1999-01",
+    "text": "Became a fugitive; on the Interior Ministry's most-wanted list until his arrest.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-falsone",
+      "note": "Cites refs [1] and [5] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2000",
+    "text": "Convicted of mafia association (2000) and of murder (2001).",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-falsone",
+      "note": "Cites ref [5] of the article."
+     }
+    ],
+    "finding": "Convicted; sentence lengths not given in the source."
+   },
+   {
+    "date": "2002-07-14",
+    "text": "A meeting in Santa Margherita di Belice to choose a new Agrigento provincial boss was interrupted by police. Provenzano backed Falsone; Antonino Giuffrè backed Maurizio Di Gati.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-falsone",
+      "note": "Cites refs [6] and [7] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2010-03",
+    "text": "Assets worth €30 million seized; investigators considered him the boss of Agrigento province.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-falsone",
+      "note": "Cites ref [12] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2010-06-25",
+    "text": "Arrested in Marseille.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-falsone",
+      "note": "Cites refs [1] and [12] of the article."
+     }
+    ],
+    "event": "arrest-falsone"
+   }
+  ],
   "image": "img-giuseppe-falsone",
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth date has no footnote in the article",
+    "The murder of Salvatore Ingaglio is undated"
    ]
   },
   "wikidata": "Q568079"

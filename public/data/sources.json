@@ -11118,5 +11118,41 @@
   "access": "accessed",
   "retrieved": "2026-12-10",
   "notes": "Status recorded on the file page: Public domain. Description: \"John Gotti being booked by the FBI New York offices on December 11, 1990\". Credit on file page: https://www.nationalcrimesyndicate.com/wp-content/uploads/2014/07/?C=S;O=A.  The identification of the sitter rests on the file page and its use on the person's Wikipedia article, not on an independent archival check."
+ },
+ {
+  "id": "wp-di-maggio",
+  "title": "Baldassare Di Maggio — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Baldassare_Di_Maggio",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-falsone",
+  "title": "Giuseppe Falsone — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Giuseppe_Falsone",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-caruana",
+  "title": "Alfonso Caruana — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Alfonso_Caruana",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
  }
 ]

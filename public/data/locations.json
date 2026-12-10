@@ -2598,5 +2598,17 @@
   "region": "international",
   "kind": "city",
   "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "siculiana",
+  "name": "Siculiana",
+  "coords": [
+   13.42,
+   37.335
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "within": "agrigento"
  }
 ]

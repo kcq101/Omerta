@@ -1016,5 +1016,39 @@
    }
   ],
   "research": "in-progress"
+ },
+ {
+  "id": "campobello-di-licata-family",
+  "name": "Campobello di Licata family",
+  "nativeName": "Famiglia di Campobello di Licata",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "campobello-di-licata",
+  "summary": "Cosa Nostra family of Campobello di Licata, province of Agrigento, led for years by Vincenzo Falsone and, after his murder in 1991, by his son Giuseppe.",
+  "evidence": [
+   {
+    "source": "wp-falsone",
+    "note": "Cites refs [4] and [5] of the article."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "cuntrera-caruana-clan",
+  "name": "Cuntrera-Caruana clan",
+  "nativeName": "Clan Cuntrera-Caruana",
+  "kind": "clan",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "siculiana",
+  "summary": "Clan of related Caruana and Cuntrera families from Siculiana that moved to Montreal, Caracas and elsewhere and ran international heroin and cocaine trafficking and money laundering.",
+  "evidence": [
+   {
+    "source": "wp-caruana",
+    "note": "Family origins uncited in the article; trafficking cites refs [1] and [5]."
+   }
+  ],
+  "research": "in-progress"
  }
 ]

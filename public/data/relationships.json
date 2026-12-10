@@ -9446,5 +9446,203 @@
   },
   "end": null,
   "notes": "Rotolo reportedly passed a death sentence on Lo Piccolo and his son."
+ },
+ {
+  "id": "member--baldassare-di-maggio--san-giuseppe-jato",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "baldassare-di-maggio",
+  "to": "san-giuseppe-jato",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-maggio",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": false
+  },
+  "end": null,
+  "role": "Member; described (uncited) as acting head while the Bruscas were away",
+  "rank": "member"
+ },
+ {
+  "id": "betrayal--baldassare-di-maggio--salvatore-riina",
+  "category": "association",
+  "type": "betrayal",
+  "from": "baldassare-di-maggio",
+  "to": "salvatore-riina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-maggio",
+    "note": "Cites refs [3]–[5] of the article."
+   }
+  ],
+  "start": {
+   "date": "1993-01-15",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Identified Riina for the Carabinieri."
+ },
+ {
+  "id": "rival--baldassare-di-maggio--giovanni-brusca",
+  "category": "association",
+  "type": "rival",
+  "from": "baldassare-di-maggio",
+  "to": "giovanni-brusca",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-maggio",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1995",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Vendetta after Di Maggio's return to San Giuseppe Jato."
+ },
+ {
+  "id": "co-conspirator--baldassare-di-maggio--vincenzo-virga",
+  "category": "association",
+  "type": "co-conspirator",
+  "from": "baldassare-di-maggio",
+  "to": "vincenzo-virga",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-di-maggio",
+    "note": "Cites ref [2] of the article."
+   }
+  ],
+  "start": {
+   "date": "1985",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Pizzolungo bombing.",
+  "finding": "Di Maggio sentenced to life (2002), confirmed 2004."
+ },
+ {
+  "id": "boss--giuseppe-falsone--campobello-di-licata-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-falsone",
+  "to": "campobello-di-licata-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-falsone",
+    "note": "Cites ref [5] of the article."
+   }
+  ],
+  "start": {
+   "date": "1991",
+   "approx": false
+  },
+  "end": {
+   "date": "2010-06-25",
+   "approx": false
+  },
+  "role": "Boss of the family",
+  "rank": "boss"
+ },
+ {
+  "id": "rival--giuseppe-falsone--maurizio-di-gati",
+  "category": "association",
+  "type": "rival",
+  "from": "giuseppe-falsone",
+  "to": "maurizio-di-gati",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-falsone",
+    "note": "Cites ref [7] of the article."
+   }
+  ],
+  "start": {
+   "date": "2002",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Contest for the Agrigento province."
+ },
+ {
+  "id": "ally--bernardo-provenzano--giuseppe-falsone",
+  "category": "association",
+  "type": "ally",
+  "from": "bernardo-provenzano",
+  "to": "giuseppe-falsone",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-falsone",
+    "note": "Cites ref [7] of the article."
+   }
+  ],
+  "start": {
+   "date": "2002",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Provenzano backed Falsone for the Agrigento province."
+ },
+ {
+  "id": "associate--giuseppe-falsone--gerlandino-messina",
+  "category": "association",
+  "type": "associate",
+  "from": "giuseppe-falsone",
+  "to": "gerlandino-messina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-falsone",
+    "note": "Cites refs [2] and [3] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Described jointly as bosses of Agrigento province."
+ },
+ {
+  "id": "member--alfonso-caruana--cuntrera-caruana-clan",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "alfonso-caruana",
+  "to": "cuntrera-caruana-clan",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-caruana",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Described (uncited) as head of the Canadian branch",
+  "rank": "member"
+ },
+ {
+  "id": "co-conspirator--alfonso-caruana--francesco-di-carlo",
+  "category": "association",
+  "type": "co-conspirator",
+  "from": "alfonso-caruana",
+  "to": "francesco-di-carlo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-caruana",
+    "note": "Cites ref [1] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Heroin pipeline through England, early 1980s."
  }
 ]

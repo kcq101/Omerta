@@ -1263,6 +1263,11 @@
     "person": "salvatore-biondino",
     "role": "arrested with Riina",
     "classification": "corroborated"
+   },
+   {
+    "person": "baldassare-di-maggio",
+    "role": "identified Riina (collaborator)",
+    "classification": "corroborated"
    }
   ],
   "orgs": [
@@ -1706,6 +1711,11 @@
    {
     "person": "giuseppe-giacomo-gambino",
     "role": "took part, according to the article (no footnote)",
+    "classification": "corroborated"
+   },
+   {
+    "person": "baldassare-di-maggio",
+    "role": "described as involved",
     "classification": "corroborated"
    }
   ],
@@ -4031,6 +4041,32 @@
   "orgs": [
    "cosa-nostra",
    "pagliarelli-family"
+  ]
+ },
+ {
+  "id": "arrest-falsone",
+  "title": "Giuseppe Falsone arrested in Marseille",
+  "date": "2010-06-25",
+  "location": null,
+  "type": "arrest",
+  "summary": "Giuseppe Falsone, considered by investigators the Cosa Nostra boss of Agrigento province and a fugitive since January 1999, was arrested in Marseille, France. He had had plastic surgery and carried a false French identity card, but was identified by his fingerprints.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-falsone",
+    "note": "Cites refs [1] and [12] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giuseppe-falsone",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "campobello-di-licata-family"
   ]
  }
 ]
