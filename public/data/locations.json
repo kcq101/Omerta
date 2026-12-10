@@ -2509,5 +2509,17 @@
   "kind": "district",
   "coordsNote": "Approximate centre point for display; not a historical boundary.",
   "within": "palermo"
+ },
+ {
+  "id": "san-giovanni-a-teduccio",
+  "name": "San Giovanni a Teduccio",
+  "coords": [
+   14.307,
+   40.837
+  ],
+  "region": "campania",
+  "kind": "district",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "within": "naples"
  }
 ]

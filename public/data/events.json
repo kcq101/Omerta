@@ -3086,7 +3086,9 @@
    }
   ],
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "nirta-strangio-ndrina",
+   "pelle-vottari-ndrina"
   ],
   "finding": "12 July 2011, Criminal Court of Locri: life sentences for Giovanni Strangio, Gianluca, Francesco and Giuseppe Nirta, Francesco Pelle, Sebastiano Romeo, Francesco and Sebastiano Vottari; three others 9–12 years; three acquitted."
  },
@@ -3403,6 +3405,173 @@
   "orgs": [
    "cosa-nostra",
    "pagliarelli-family"
+  ]
+ },
+ {
+  "id": "san-luca-carnival-1991",
+  "title": "San Luca carnival killings",
+  "date": "1991",
+  "location": "san-luca",
+  "type": "murder",
+  "summary": "A fight at the carnival in San Luca left two young men of the Strangio-Nirta dead and began the San Luca feud between the Nirta-Strangio and the Pelle-Vottari. Four people were killed within an hour in May 1993; a peace imposed with the help of the De Stefanos of Reggio Calabria held for some years, and a truce was called in 2000.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-san-luca-feud",
+    "note": "Cites BBC News, 16 August 2007; Corriere della Sera, 3 May 1993; La Repubblica, 19 August 2007."
+   }
+  ],
+  "participants": [],
+  "orgs": [
+   "nirta-strangio-ndrina",
+   "pelle-vottari-ndrina"
+  ],
+  "approx": true
+ },
+ {
+  "id": "murder-maria-strangio",
+  "title": "Murder of Maria Strangio",
+  "date": "2006-12-25",
+  "location": "san-luca",
+  "type": "murder",
+  "summary": "Pelle-Vottari gunmen attacked the house of Giovanni Luca Nirta in San Luca on Christmas Day and killed his wife, Maria Strangio. The feud had resumed in January 2005 with the killing of Salvatore Favasuli and the reprisals that followed, including the shooting that paralysed Francesco Pelle. At trial, prosecutors said the attack was ordered by Francesco Vottari and instigated by Pelle.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-san-luca-feud",
+    "note": "Cites La Repubblica, 29 February 2012; Antimafia Duemila, 3 June 2011."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giovanni-luca-nirta",
+    "role": "target; his wife was killed",
+    "classification": "corroborated"
+   },
+   {
+    "person": "francesco-vottari",
+    "role": "ordered the attack, according to prosecutors",
+    "classification": "alleged"
+   },
+   {
+    "person": "francesco-pelle",
+    "role": "instigated the attack, according to prosecutors",
+    "classification": "alleged"
+   }
+  ],
+  "orgs": [
+   "nirta-strangio-ndrina",
+   "pelle-vottari-ndrina"
+  ]
+ },
+ {
+  "id": "san-luca-feud-verdict",
+  "title": "San Luca feud and Duisburg verdict",
+  "date": "2011-07-12",
+  "location": "locri",
+  "type": "verdict",
+  "summary": "The criminal court of Locri sentenced eight people to life imprisonment for the San Luca feud and the Duisburg massacre: Giovanni Strangio, Giovanni Luca Nirta, Francesco Nirta, Giuseppe Nirta, Francesco Pelle, Sebastiano Romeo, Francesco Vottari and Sebastiano Vottari. Three others received nine to twelve years and three were acquitted.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-san-luca-feud",
+    "note": "Cites La Repubblica, 12 July 2011; Associated Press, 12 July 2011; Der Spiegel, 12 July 2011."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giovanni-strangio",
+    "role": "sentenced to life imprisonment",
+    "classification": "judicial"
+   },
+   {
+    "person": "giovanni-luca-nirta",
+    "role": "sentenced to life imprisonment",
+    "classification": "judicial"
+   },
+   {
+    "person": "francesco-nirta",
+    "role": "sentenced to life imprisonment",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-nirta",
+    "role": "sentenced to life imprisonment",
+    "classification": "judicial"
+   },
+   {
+    "person": "francesco-pelle",
+    "role": "sentenced to life imprisonment",
+    "classification": "judicial"
+   },
+   {
+    "person": "francesco-vottari",
+    "role": "sentenced to life imprisonment",
+    "classification": "judicial"
+   }
+  ],
+  "orgs": [
+   "nirta-strangio-ndrina",
+   "pelle-vottari-ndrina"
+  ],
+  "finding": "Eight life sentences, three terms of 9–12 years, three acquittals (Locri, first instance)."
+ },
+ {
+  "id": "murder-ciro-nuvoletta",
+  "title": "Attack on Poggio Vallesana",
+  "date": "1984-06-10",
+  "location": "marano-di-napoli",
+  "type": "murder",
+  "summary": "A commando led by Antonio Bardellino attacked the Nuvoletta stronghold at Poggio Vallesana in Marano and killed Ciro Nuvoletta, splitting the Nuova Famiglia. On 26 August 1984 gunmen killed eight people linked to Valentino Gionta, a Nuvoletta ally, in Torre Annunziata.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nuvoletta",
+    "note": "Cites De Stefano, I boss della camorra (2011)."
+   }
+  ],
+  "participants": [
+   {
+    "person": "ciro-nuvoletta",
+    "role": "killed",
+    "classification": "corroborated"
+   },
+   {
+    "person": "antonio-bardellino",
+    "role": "led the attack",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "nuvoletta-clan",
+   "casalesi",
+   "nuova-famiglia"
+  ]
+ },
+ {
+  "id": "torre-annunziata-massacre",
+  "title": "Torre Annunziata massacre",
+  "date": "1984-08-26",
+  "location": "torre-annunziata",
+  "type": "massacre",
+  "summary": "Gunmen killed eight people linked to Valentino Gionta in Torre Annunziata, during the war that followed Bardellino's attack on the Nuvolettas.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nuvoletta",
+    "note": "Cites De Stefano, I boss della camorra (2011)."
+   }
+  ],
+  "participants": [
+   {
+    "person": "valentino-gionta",
+    "role": "his men were targeted",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "nuvoletta-clan",
+   "casalesi"
   ]
  }
 ]

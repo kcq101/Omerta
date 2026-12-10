@@ -10347,5 +10347,41 @@
   "access": "accessed",
   "retrieved": "2026-12-10",
   "notes": "Status recorded on the file page: Public domain. Description: \"Umberto Ammaturo ( prononcé : [umˈbɛrto ammaˈtuːro] ; né à Naples le 21 mai 1941), également connu sous le nom de o pazzo (« le fou ») est un criminel italien et membre de la Camorra napolitaine,\". Credit on file page: http://www.mafieitaliane.it/wp-content/uploads/2016/09/umberto-ammaturo-1-413x346.jpg.  The identification of the sitter rests on the file page and its use on the person's Wikipedia article, not on an independent archival check."
+ },
+ {
+  "id": "wp-san-luca-feud",
+  "title": "San Luca feud — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/San_Luca_feud",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-nuvoletta",
+  "title": "Nuvoletta clan — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nuvoletta_clan",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-mazzarella",
+  "title": "Mazzarella clan — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mazzarella_clan",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
  }
 ]

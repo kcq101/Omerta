@@ -7765,5 +7765,529 @@
   },
   "end": null,
   "notes": "The Vitale clan took over the Partinico mandamento from Geraci in 1991–92."
+ },
+ {
+  "id": "member--giovanni-strangio--nirta-strangio-ndrina",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giovanni-strangio",
+  "to": "nirta-strangio-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-san-luca-feud",
+    "note": "Cites Der Spiegel, 15 and 31 August 2007."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Gunman at Duisburg; cousin of Maria Strangio",
+  "rank": "member"
+ },
+ {
+  "id": "boss--giuseppe-nirta--nirta-strangio-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-nirta",
+  "to": "nirta-strangio-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-san-luca-feud",
+    "note": "Cites ANSA, 23 May 2008."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2008-05-23",
+   "approx": false
+  },
+  "role": "Head of the clan (\"Peppe u versu\")",
+  "rank": "boss"
+ },
+ {
+  "id": "member--giovanni-luca-nirta--nirta-strangio-ndrina",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giovanni-luca-nirta",
+  "to": "nirta-strangio-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-san-luca-feud",
+    "note": "Cites La Repubblica, 29 February 2012."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Described in the article as a Strangio-Nirta boss",
+  "rank": "member"
+ },
+ {
+  "id": "member--francesco-nirta--nirta-strangio-ndrina",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "francesco-nirta",
+  "to": "nirta-strangio-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-san-luca-feud",
+    "note": "Cites La Repubblica, 12 July 2011; Associated Press, 12 July 2011."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "rank": "member"
+ },
+ {
+  "id": "member--francesco-vottari--pelle-vottari-ndrina",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "francesco-vottari",
+  "to": "pelle-vottari-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-san-luca-feud",
+    "note": "Cites La Repubblica, 12 July 2011; Associated Press, 12 July 2011."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Prosecutors said he ordered the Christmas 2006 attack; arrested 12 October 2007",
+  "rank": "boss"
+ },
+ {
+  "id": "member--francesco-pelle--pelle-vottari-ndrina",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "francesco-pelle",
+  "to": "pelle-vottari-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-san-luca-feud",
+    "note": "Cites La Repubblica, 12 July 2011; Associated Press, 12 July 2011."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "\"Ciccio Pakistan\"; paralysed in a 2005–06 attack; prosecutors said he instigated the Christmas 2006 attack",
+  "rank": "member"
+ },
+ {
+  "id": "in-law--antonio-pelle--francesco-vottari",
+  "category": "family",
+  "type": "in-law",
+  "from": "antonio-pelle",
+  "to": "francesco-vottari",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-san-luca-feud",
+    "note": "Cites Gazzetta del Sud, 5 November 2009; Gnosis no. 3, 2007."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Vottari married Antonio Pelle's daughter Maria."
+ },
+ {
+  "id": "rival--giuseppe-nirta--francesco-vottari",
+  "category": "association",
+  "type": "rival",
+  "from": "giuseppe-nirta",
+  "to": "francesco-vottari",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-san-luca-feud"
+   }
+  ],
+  "start": {
+   "date": "1991",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Opposing sides of the San Luca feud."
+ },
+ {
+  "id": "rival--giovanni-strangio--francesco-pelle",
+  "category": "association",
+  "type": "rival",
+  "from": "giovanni-strangio",
+  "to": "francesco-pelle",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-san-luca-feud"
+   }
+  ],
+  "start": {
+   "date": "2006",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Opposing sides of the San Luca feud."
+ },
+ {
+  "id": "relative--giovanni-strangio--giovanni-luca-nirta",
+  "category": "family",
+  "type": "relative",
+  "from": "giovanni-strangio",
+  "to": "giovanni-luca-nirta",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-san-luca-feud",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Strangio was a cousin of Nirta's murdered wife Maria Strangio."
+ },
+ {
+  "id": "boss--lorenzo-nuvoletta--nuvoletta-clan",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "lorenzo-nuvoletta",
+  "to": "nuvoletta-clan",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nuvoletta",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1994-04-07",
+   "approx": false
+  },
+  "role": "Head (\"regent\") of the clan",
+  "rank": "boss"
+ },
+ {
+  "id": "member--lorenzo-nuvoletta--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "lorenzo-nuvoletta",
+  "to": "commission",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-nuvoletta",
+    "note": "Cites napolionline, \"Clan Nuvoletta\"."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Represented Campania, according to Buscetta",
+  "rank": "member"
+ },
+ {
+  "id": "ally--lorenzo-nuvoletta--luciano-leggio",
+  "category": "association",
+  "type": "ally",
+  "from": "lorenzo-nuvoletta",
+  "to": "luciano-leggio",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nuvoletta",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Their telephone calls were intercepted."
+ },
+ {
+  "id": "ally--lorenzo-nuvoletta--michele-greco",
+  "category": "association",
+  "type": "ally",
+  "from": "lorenzo-nuvoletta",
+  "to": "michele-greco",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-nuvoletta",
+    "note": "Cites Behan (2002), p. 111, reporting Antonino Calderone."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "rival--antonio-bardellino--lorenzo-nuvoletta",
+  "category": "association",
+  "type": "rival",
+  "from": "antonio-bardellino",
+  "to": "lorenzo-nuvoletta",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nuvoletta",
+    "note": "Cites De Stefano (2011)."
+   }
+  ],
+  "start": {
+   "date": "1984-06-10",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "sibling--lorenzo-nuvoletta--angelo-nuvoletta",
+  "category": "family",
+  "type": "sibling",
+  "from": "lorenzo-nuvoletta",
+  "to": "angelo-nuvoletta",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nuvoletta"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "sibling--lorenzo-nuvoletta--ciro-nuvoletta",
+  "category": "family",
+  "type": "sibling",
+  "from": "lorenzo-nuvoletta",
+  "to": "ciro-nuvoletta",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nuvoletta"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "sibling--angelo-nuvoletta--ciro-nuvoletta",
+  "category": "family",
+  "type": "sibling",
+  "from": "angelo-nuvoletta",
+  "to": "ciro-nuvoletta",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nuvoletta"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "ally--valentino-gionta--lorenzo-nuvoletta",
+  "category": "association",
+  "type": "ally",
+  "from": "valentino-gionta",
+  "to": "lorenzo-nuvoletta",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nuvoletta",
+    "note": "Cites De Stefano (2011)."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1985",
+   "approx": false
+  },
+  "notes": "Gionta was arrested in Marano in 1985; Giancarlo Siani suggested the Nuvolettas had helped the arrest."
+ },
+ {
+  "id": "member--angelo-nuvoletta--nuvoletta-clan",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "angelo-nuvoletta",
+  "to": "nuvoletta-clan",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nuvoletta",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Managed the clan's finances",
+  "rank": "underboss"
+ },
+ {
+  "id": "founder--ciro-mazzarella--mazzarella-clan",
+  "category": "hierarchy",
+  "type": "founder",
+  "from": "ciro-mazzarella",
+  "to": "mazzarella-clan",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mazzarella",
+    "note": "Cites InterNapoli, 15 April 2019."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Co-founder and boss",
+  "rank": "boss"
+ },
+ {
+  "id": "relative--michele-zaza--ciro-mazzarella",
+  "category": "family",
+  "type": "relative",
+  "from": "michele-zaza",
+  "to": "ciro-mazzarella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mazzarella",
+    "note": "Cites InterNapoli, 15 April 2019."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "succeeded--michele-zaza--ciro-mazzarella",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "michele-zaza",
+  "to": "ciro-mazzarella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mazzarella",
+    "note": "Cites Stylo24, 4 September 2018."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Described as Zaza's \"true heir\" in cigarette smuggling."
+ },
+ {
+  "id": "associate--giuseppe-calderone--ciro-mazzarella",
+  "category": "association",
+  "type": "associate",
+  "from": "giuseppe-calderone",
+  "to": "ciro-mazzarella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mazzarella",
+    "note": "Cites Stylo24, 4 September 2018."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Calderone was reportedly godfather to one of Mazzarella's sons."
+ },
+ {
+  "id": "founder--vincenzo-mazzarella--mazzarella-clan",
+  "category": "hierarchy",
+  "type": "founder",
+  "from": "vincenzo-mazzarella",
+  "to": "mazzarella-clan",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mazzarella"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Co-founder",
+  "rank": "member"
+ },
+ {
+  "id": "sibling--ciro-mazzarella--vincenzo-mazzarella",
+  "category": "family",
+  "type": "sibling",
+  "from": "ciro-mazzarella",
+  "to": "vincenzo-mazzarella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mazzarella"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "founder--gennaro-mazzarella--mazzarella-clan",
+  "category": "hierarchy",
+  "type": "founder",
+  "from": "gennaro-mazzarella",
+  "to": "mazzarella-clan",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mazzarella"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Co-founder",
+  "rank": "member"
+ },
+ {
+  "id": "sibling--ciro-mazzarella--gennaro-mazzarella",
+  "category": "family",
+  "type": "sibling",
+  "from": "ciro-mazzarella",
+  "to": "gennaro-mazzarella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mazzarella"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "sibling--gennaro-mazzarella--vincenzo-mazzarella",
+  "category": "family",
+  "type": "sibling",
+  "from": "gennaro-mazzarella",
+  "to": "vincenzo-mazzarella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mazzarella"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "boss--roberto-mazzarella--mazzarella-clan",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "roberto-mazzarella",
+  "to": "mazzarella-clan",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mazzarella",
+    "note": "Cites The Guardian, 4 April 2026."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2026-04-03",
+   "approx": false
+  },
+  "role": "Head of the clan",
+  "rank": "boss"
  }
 ]

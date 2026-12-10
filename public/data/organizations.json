@@ -807,5 +807,73 @@
    }
   ],
   "research": "in-progress"
+ },
+ {
+  "id": "nirta-strangio-ndrina",
+  "name": "Nirta-Strangio 'ndrina",
+  "nativeName": "'Ndrina Nirta-Strangio",
+  "kind": "family",
+  "parent": "ndrangheta",
+  "region": "calabria",
+  "seat": "san-luca",
+  "summary": "Alliance of Nirta and Strangio families of San Luca, one side of the San Luca feud that began at the 1991 carnival. After Pelle-Vottari gunmen killed Maria Strangio, wife of Giovanni Luca Nirta, on Christmas Day 2006, Nirta-Strangio gunmen carried out the Duisburg massacre of August 2007. Its head Giuseppe Nirta was arrested in May 2008 and his son and successor Paolo in August 2008.",
+  "evidence": [
+   {
+    "source": "wp-san-luca-feud",
+    "note": "Cites BBC News, 16 August 2007; La Repubblica, 29 February 2012; ANSA, 23 May 2008; BBC News, 7 August 2008."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "pelle-vottari-ndrina",
+  "name": "Pelle-Vottari 'ndrina",
+  "nativeName": "'Ndrina Pelle-Vottari-Romeo",
+  "kind": "family",
+  "parent": "ndrangheta",
+  "region": "calabria",
+  "seat": "san-luca",
+  "summary": "Alliance of the Pelle (Vanchelli branch), Vottari and Romeo families of San Luca, the other side of the San Luca feud. Prosecutors said Francesco Vottari ordered, and Francesco Pelle \"Ciccio Pakistan\" instigated, the Christmas 2006 attack that killed Maria Strangio; six Pelle-Romeo men were killed in reprisal at Duisburg in 2007. The Pelle-Gambazza branch of the capo crimine Antonio Pelle stayed out of the feud.",
+  "evidence": [
+   {
+    "source": "wp-san-luca-feud",
+    "note": "Cites Antimafia Duemila, 3 June 2011; Gazzetta del Sud, 5 November 2009."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "nuvoletta-clan",
+  "name": "Nuvoletta clan",
+  "nativeName": "Clan Nuvoletta",
+  "kind": "family",
+  "parent": "camorra",
+  "region": "campania",
+  "seat": "marano-di-napoli",
+  "summary": "Camorra clan of Marano di Napoli, active from the 1960s to the 2000s, built by the brothers Lorenzo, Ciro and Angelo Nuvoletta from cigarette smuggling into an agricultural, construction and hotel empire with legal assets of about US$280 million around 1990. It was the Camorra family closest to Cosa Nostra: Buscetta said Lorenzo Nuvoletta represented Campania on the Commission. Part of the Nuova Famiglia against Cutolo, it later fought Bardellino. Its cell structure of decine and capodecine kept it largely free of informants. The Polverino clan is seen as its successor in Marano.",
+  "evidence": [
+   {
+    "source": "wp-nuvoletta",
+    "note": "Cites Behan, The Camorra (1996), pp. 76–77, 90; Behan, See Naples and Die (2002), pp. 111, 129."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "mazzarella-clan",
+  "name": "Mazzarella clan",
+  "nativeName": "Clan Mazzarella",
+  "kind": "family",
+  "parent": "camorra",
+  "region": "campania",
+  "seat": "san-giovanni-a-teduccio",
+  "summary": "Camorra clan founded in the 1960s by the brothers Ciro, Gennaro and Vincenzo Mazzarella in San Giovanni a Teduccio, Naples, as a branch of the smuggling organisation of their relative Michele Zaza; Ciro broke away by buying his own ships. Allied with the Misso and Sarno clans against the Secondigliano Alliance from the late 1980s until 2008, it fought long wars with the Contini and Rinaldi clans and has operated in Spain, Switzerland and the Dominican Republic. Roberto Mazzarella was described as its head when arrested in April 2026.",
+  "evidence": [
+   {
+    "source": "wp-mazzarella",
+    "note": "Cites InterNapoli, 15 April 2019; Globalist, 8 May 2016; crimeblog.it, 9 May 2015; The Guardian, 4 April 2026."
+   }
+  ],
+  "research": "in-progress"
  }
 ]

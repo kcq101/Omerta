@@ -22339,11 +22339,25 @@
     ],
     "finding": "Life imprisonment, Locri, 12 July 2011.",
     "event": "duisburg-massacre"
+   },
+   {
+    "date": "2011-07-12",
+    "text": "Sentenced to life imprisonment for the Duisburg massacre and the feud.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-san-luca-feud",
+      "note": "Cites La Repubblica, 12 July 2011; Associated Press, 12 July 2011."
+     }
+    ],
+    "finding": "Life imprisonment (Locri, first instance, 12 July 2011).",
+    "event": "san-luca-feud-verdict"
    }
   ],
   "role": "Nirta-Strangio gunman, Duisburg massacre",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "nirta-strangio-ndrina"
   ],
   "summary": "Member of the Nirta-Strangio family of San Luca, arrested near Amsterdam in March 2009 and sentenced to life in 2011 for the Duisburg massacre.",
   "research": {
@@ -22749,7 +22763,8 @@
   "category": "mafia",
   "role": "Camorra boss, Marano (Nuvoletta clan)",
   "orgs": [
-   "camorra"
+   "camorra",
+   "nuvoletta-clan"
   ],
   "summary": "Camorra member from Marano di Napoli; died in Parma in 2013.",
   "born": {
@@ -22779,7 +22794,43 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": null,
+    "text": "The article reports a life sentence as an organiser of the murder of Giancarlo Siani; the judgment has not been consulted.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-nuvoletta",
+      "note": "Cites La Repubblica, 17 May 2001; swissinfo.ch, 21 October 2013."
+     }
+    ],
+    "event": "murder-giancarlo-siani"
+   },
+   {
+    "date": "2001-05",
+    "text": "Arrested, after being on the list of most dangerous fugitives since 1995.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-nuvoletta",
+      "note": "Cites La Repubblica, 17 May 2001."
+     }
+    ]
+   },
+   {
+    "date": null,
+    "text": "The article reports a life sentence as an organiser of the murder of Giancarlo Siani; the judgment has not been consulted.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-nuvoletta",
+      "note": "Cites La Repubblica, 17 May 2001; swissinfo.ch, 21 October 2013."
+     }
+    ],
+    "event": "murder-giancarlo-siani"
+   }
+  ],
   "image": null,
   "research": {
    "status": "index-card",
@@ -24061,9 +24112,10 @@
   "category": "mafia",
   "role": "Co-founder of the Mazzarella clan; cigarette-smuggling boss",
   "orgs": [
-   "camorra"
+   "camorra",
+   "mazzarella-clan"
   ],
-  "summary": "Camorra figure, one of the founders of the Mazzarella clan, regarded as the king of cigarette smuggling; died in 2018.",
+  "summary": "Co-founder of the Mazzarella clan with his brothers Gennaro and Vincenzo, known as \"'o Scellone\". A relative of Michele Zaza, he built his own cigarette-smuggling fleet and is described as Zaza's true heir, with ties to Sicilian mafiosi: the Catania boss Giuseppe Calderone was reportedly godfather to one of his sons. He died in Naples in 2018.",
   "born": {
    "date": "1940-04-02",
    "place": "napoli",
@@ -24091,7 +24143,42 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1992",
+    "text": "Moved to Switzerland and ran the clan's operations from Lugano.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mazzarella",
+      "note": "Cites Limes, 11 March 2000."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "2002",
+    "text": "Arrested in Spain; released in 2006.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mazzarella",
+      "note": "Cites Stylo24, 3 September 2018."
+     }
+    ]
+   },
+   {
+    "date": "2018-09-02",
+    "text": "Died at his villa in Posillipo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mazzarella",
+      "note": "Cites Il Roma."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
    "status": "index-card",
@@ -25419,7 +25506,8 @@
   "category": "mafia",
   "role": "Nirta-Strangio member",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "nirta-strangio-ndrina"
   ],
   "summary": "Member of the Nirta-Strangio family, son of Giuseppe Nirta; among the most dangerous fugitives until his arrest in the Netherlands in 2013.",
   "born": {
@@ -25437,7 +25525,21 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "2011-07-12",
+    "text": "Sentenced to life imprisonment in the San Luca feud and Duisburg trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-san-luca-feud",
+      "note": "Cites La Repubblica, 12 July 2011; Associated Press, 12 July 2011."
+     }
+    ],
+    "finding": "Life imprisonment (Locri, first instance, 12 July 2011).",
+    "event": "san-luca-feud-verdict"
+   }
+  ],
   "image": null,
   "research": {
    "status": "index-card",
@@ -25453,7 +25555,8 @@
   "category": "mafia",
   "role": "Pelle 'ndrina (\"Ciccio Pakistan\")",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "pelle-vottari-ndrina"
   ],
   "summary": "Member of the Pelle 'ndrina, regarded as one of Italy's most dangerous fugitives until his arrest in 2021.",
   "born": {
@@ -25471,7 +25574,33 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "2006-12-25",
+    "text": "Instigated the attack that killed Maria Strangio, according to prosecutors at trial.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-san-luca-feud",
+      "note": "Cites Antimafia Duemila, 3 June 2011."
+     }
+    ],
+    "event": "murder-maria-strangio"
+   },
+   {
+    "date": "2011-07-12",
+    "text": "Sentenced to life imprisonment in the San Luca feud and Duisburg trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-san-luca-feud",
+      "note": "Cites La Repubblica, 12 July 2011; Associated Press, 12 July 2011."
+     }
+    ],
+    "finding": "Life imprisonment (Locri, first instance, 12 July 2011).",
+    "event": "san-luca-feud-verdict"
+   }
+  ],
   "image": "img-francesco-pelle",
   "research": {
    "status": "index-card",
@@ -25487,7 +25616,8 @@
   "category": "mafia",
   "role": "Capobastone of the Vottari 'ndrina (\"Cicciu u frunzu\")",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "pelle-vottari-ndrina"
   ],
   "summary": "Capobastone of the Vottari 'ndrina; a fugitive in 2006–07.",
   "born": {
@@ -25505,7 +25635,33 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "2006-12-25",
+    "text": "Ordered the attack that killed Maria Strangio, according to prosecutors at trial.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-san-luca-feud",
+      "note": "Cites Antimafia Duemila, 3 June 2011."
+     }
+    ],
+    "event": "murder-maria-strangio"
+   },
+   {
+    "date": "2011-07-12",
+    "text": "Sentenced to life imprisonment in the San Luca feud and Duisburg trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-san-luca-feud",
+      "note": "Cites La Repubblica, 12 July 2011; Associated Press, 12 July 2011."
+     }
+    ],
+    "finding": "Life imprisonment (Locri, first instance, 12 July 2011).",
+    "event": "san-luca-feud-verdict"
+   }
+  ],
   "image": "img-francesco-vottari",
   "research": {
    "status": "index-card",
@@ -25837,7 +25993,8 @@
   "category": "mafia",
   "role": "Alleged capobastone of the Nirta Versu, San Luca",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "nirta-strangio-ndrina"
   ],
   "summary": "Alleged capobastone of the Nirta Versu 'ndrina of San Luca since 2005.",
   "born": {
@@ -25855,7 +26012,32 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "2007-08",
+    "text": "Arrested in the round-up after the Duisburg massacre.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-san-luca-feud",
+      "note": "Cites La Repubblica, 30 August 2007."
+     }
+    ]
+   },
+   {
+    "date": "2011-07-12",
+    "text": "Sentenced to life imprisonment in the San Luca feud and Duisburg trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-san-luca-feud",
+      "note": "Cites La Repubblica, 12 July 2011; Associated Press, 12 July 2011."
+     }
+    ],
+    "finding": "Life imprisonment (Locri, first instance, 12 July 2011).",
+    "event": "san-luca-feud-verdict"
+   }
+  ],
   "image": null,
   "research": {
    "status": "index-card",
@@ -26571,7 +26753,8 @@
   "category": "mafia",
   "role": "Capobastone of the Nirta Versu, San Luca (\"U gardianu\")",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "nirta-strangio-ndrina"
   ],
   "summary": "Capobastone of the Nirta Versu 'ndrina of San Luca; died in 2023.",
   "born": {
@@ -26601,7 +26784,32 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "2008-05-23",
+    "text": "Arrested as head of the Strangio-Nirta clan.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-san-luca-feud",
+      "note": "Cites ANSA, 23 May 2008."
+     }
+    ]
+   },
+   {
+    "date": "2011-07-12",
+    "text": "Sentenced to life imprisonment in the San Luca feud and Duisburg trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-san-luca-feud",
+      "note": "Cites La Repubblica, 12 July 2011; Associated Press, 12 July 2011."
+     }
+    ],
+    "finding": "Life imprisonment (Locri, first instance, 12 July 2011).",
+    "event": "san-luca-feud-verdict"
+   }
+  ],
   "image": null,
   "research": {
    "status": "index-card",
@@ -27149,11 +27357,12 @@
   "id": "lorenzo-nuvoletta",
   "name": "Lorenzo Nuvoletta",
   "category": "mafia",
-  "role": "Head of the Nuvoletta clan, Marano",
+  "role": "Head of the Nuvoletta clan; Camorra member of the Sicilian Commission",
   "orgs": [
-   "camorra"
+   "camorra",
+   "nuvoletta-clan"
   ],
-  "summary": "One of the best-known and most powerful Camorra bosses from the 1970s to the early 1990s; died in 1994.",
+  "summary": "Head of the Nuvoletta clan of Marano, heir to a family of landowners and the Camorra boss closest to Cosa Nostra: his calls with Luciano Leggio were intercepted, and Tommaso Buscetta testified that he represented Campania on the Commission. Pasquale Galasso said Riina, Provenzano and Bagarella attended Camorra meetings at the Nuvoletta farmhouse in 1981. He died in 1994 after a long illness.",
   "born": {
    "date": "1931-01-01",
    "place": "marano-di-napoli",
@@ -27181,12 +27390,36 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1981",
+    "text": "Hosted Camorra meetings at his farmhouse attended by Riina, Provenzano and Bagarella, according to Pasquale Galasso.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-nuvoletta",
+      "note": "Cites Behan, See Naples and Die (2002), p. 111."
+     }
+    ]
+   },
+   {
+    "date": "1984",
+    "text": "Represented Campania on the Sicilian Mafia Commission, according to Tommaso Buscetta.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-nuvoletta",
+      "note": "Cites napolionline, \"Clan Nuvoletta\"."
+     }
+    ],
+    "approx": true
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Dates of his time at the head of the clan not given"
    ]
   },
   "wikidata": "Q6680785"
@@ -30969,6 +31202,193 @@
   "research": {
    "status": "tertiary-index",
    "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "ciro-nuvoletta",
+  "name": "Ciro Nuvoletta",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": {
+   "date": "1984-06-10",
+   "place": "marano-di-napoli",
+   "evidence": [
+    {
+     "source": "wp-nuvoletta"
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1984-06-10",
+    "text": "Killed in an attack led by Antonio Bardellino on the Nuvoletta stronghold at Poggio Vallesana.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-nuvoletta",
+      "note": "Cites De Stefano, I boss della camorra (2011)."
+     }
+    ],
+    "event": "murder-ciro-nuvoletta"
+   }
+  ],
+  "role": "Nuvoletta clan; killed by Bardellino's men in 1984",
+  "orgs": [
+   "camorra",
+   "nuvoletta-clan"
+  ],
+  "summary": "Brother of Lorenzo and Angelo Nuvoletta, described as the most violent of the three. He was killed on 10 June 1984 when a commando led by Antonio Bardellino attacked the Nuvoletta stronghold at Poggio Vallesana in Marano.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "vincenzo-mazzarella",
+  "name": "Vincenzo Mazzarella",
+  "category": "mafia",
+  "image": null,
+  "born": {
+   "date": "1956",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wp-mazzarella"
+    }
+   ]
+  },
+  "died": {
+   "date": "2018",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wp-mazzarella",
+     "note": "Cites Voce di Napoli, 5 November 2018."
+    }
+   ]
+  },
+  "aliases": [
+   {
+    "name": "'o Pazzo",
+    "evidence": [
+     {
+      "source": "wp-mazzarella"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "2004-12",
+    "text": "Arrested in Paris.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mazzarella",
+      "note": "Cites Corriere della Sera, 17 December 2004."
+     }
+    ]
+   }
+  ],
+  "role": "Co-founder of the Mazzarella clan (\"'o Pazzo\")",
+  "orgs": [
+   "camorra",
+   "mazzarella-clan"
+  ],
+  "summary": "Youngest of the Mazzarella brothers who founded the clan. He was arrested in Paris in 2004, reportedly dealt in diamonds with African criminals, and died in 2018.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "The article gives conflicting places of death (Milan; in prison)"
+   ]
+  }
+ },
+ {
+  "id": "gennaro-mazzarella",
+  "name": "Gennaro Mazzarella",
+  "category": "mafia",
+  "image": null,
+  "born": {
+   "date": "1949",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wp-mazzarella"
+    }
+   ]
+  },
+  "died": null,
+  "aliases": [
+   {
+    "name": "'o Schizzo",
+    "evidence": [
+     {
+      "source": "wp-mazzarella"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "2025-01",
+    "text": "Arrested in a DDA investigation into extortion at the port of Naples.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mazzarella",
+      "note": "Cites Fanpage, 28 January 2025."
+     }
+    ]
+   }
+  ],
+  "role": "Co-founder of the Mazzarella clan (\"'o Schizzo\")",
+  "orgs": [
+   "camorra",
+   "mazzarella-clan"
+  ],
+  "summary": "One of the three Mazzarella brothers who founded the clan. In January 2025 he was arrested in an investigation into extortion in the port of Naples.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": []
+  }
+ },
+ {
+  "id": "roberto-mazzarella",
+  "name": "Roberto Mazzarella",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "2026-04-03",
+    "text": "Arrested on a murder charge at a resort in Vietri sul Mare.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mazzarella",
+      "note": "Cites The Guardian, Euronews and BBC, 4 April 2026."
+     }
+    ]
+   }
+  ],
+  "role": "Head of the Mazzarella clan until 2026",
+  "orgs": [
+   "camorra",
+   "mazzarella-clan"
+  ],
+  "summary": "Described as head of the Mazzarella clan when he was arrested on a murder charge at a resort in Vietri sul Mare on 3 April 2026.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Relationship to the founding brothers not stated",
     "Birth date and place not yet taken from a source"
    ]
   }
