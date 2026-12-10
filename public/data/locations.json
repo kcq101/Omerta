@@ -2622,5 +2622,16 @@
   "kind": "town",
   "coordsNote": "Approximate centre point for display; not a historical boundary.",
   "within": "catania"
+ },
+ {
+  "id": "bay-shore-ny",
+  "name": "Bay Shore, New York",
+  "coords": [
+   -73.2454,
+   40.7251
+  ],
+  "region": "international",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
  }
 ]

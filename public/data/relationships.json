@@ -10206,5 +10206,202 @@
   },
   "role": "Described as head of a Porto Empedocle clan",
   "rank": "boss"
+ },
+ {
+  "id": "founder--joseph-profaci--colombo-family",
+  "category": "hierarchy",
+  "type": "founder",
+  "from": "joseph-profaci",
+  "to": "colombo-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-profaci",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1928",
+   "approx": false
+  },
+  "end": null,
+  "role": "Founder"
+ },
+ {
+  "id": "boss--joseph-profaci--colombo-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "joseph-profaci",
+  "to": "colombo-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-profaci",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1928",
+   "approx": false
+  },
+  "end": {
+   "date": "1962-06-06",
+   "approx": false
+  },
+  "role": "Boss",
+  "rank": "boss"
+ },
+ {
+  "id": "member--joseph-profaci--american-commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "joseph-profaci",
+  "to": "american-commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-profaci",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1931",
+   "approx": false
+  },
+  "end": {
+   "date": "1962-06-06",
+   "approx": false
+  },
+  "role": "Member of the Commission",
+  "rank": "member"
+ },
+ {
+  "id": "associate--joseph-profaci--antonio-cottone",
+  "category": "association",
+  "type": "associate",
+  "from": "joseph-profaci",
+  "to": "antonio-cottone",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cottone",
+    "note": "Paragraph-level citation, ref [16]."
+   }
+  ],
+  "start": {
+   "date": "1947",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Profaci visited Cottone in Villabate in 1947; recorded talking with him about orange exports in 1956."
+ },
+ {
+  "id": "deputy--albert-anastasia--gambino-family",
+  "category": "hierarchy",
+  "type": "deputy",
+  "from": "albert-anastasia",
+  "to": "gambino-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-anastasia",
+    "note": "Cites ref [32] of the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1951-04-19",
+   "approx": false
+  },
+  "role": "Nominal underboss of the Mangano family",
+  "rank": "underboss"
+ },
+ {
+  "id": "boss--albert-anastasia--gambino-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "albert-anastasia",
+  "to": "gambino-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-anastasia",
+    "note": "Cites ref [35] of the article."
+   }
+  ],
+  "start": {
+   "date": "1951",
+   "approx": false
+  },
+  "end": {
+   "date": "1957-10-25",
+   "approx": false
+  },
+  "role": "Boss",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--frank-costello--genovese-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "frank-costello",
+  "to": "genovese-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-costello",
+    "note": "Cites ref [33] of the article."
+   }
+  ],
+  "start": {
+   "date": "1937",
+   "approx": false
+  },
+  "end": {
+   "date": "1957-05-02",
+   "approx": false
+  },
+  "role": "Acting boss",
+  "rank": "regent"
+ },
+ {
+  "id": "succeeded--lucky-luciano--frank-costello",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "lucky-luciano",
+  "to": "frank-costello",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-costello",
+    "note": "Cites ref [33] of the article."
+   }
+  ],
+  "start": {
+   "date": "1937",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Acting boss while Luciano was imprisoned."
+ },
+ {
+  "id": "succeeded--frank-costello--vito-genovese",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "frank-costello",
+  "to": "vito-genovese",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-genovese",
+    "note": "Cites ref [58] of the article."
+   }
+  ],
+  "start": {
+   "date": "1957",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Genovese took over after Costello was shot."
  }
 ]

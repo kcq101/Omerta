@@ -3767,6 +3767,11 @@
     "person": "stefano-magaddino",
     "role": "attended",
     "classification": "corroborated"
+   },
+   {
+    "person": "joseph-profaci",
+    "role": "detained",
+    "classification": "corroborated"
    }
   ],
   "orgs": [
@@ -4180,6 +4185,65 @@
   "orgs": [
    "cosa-nostra",
    "porto-empedocle-family"
+  ]
+ },
+ {
+  "id": "shooting-costello",
+  "title": "Frank Costello shot and wounded",
+  "date": "1957-05-02",
+  "location": "new-york",
+  "type": "attack",
+  "summary": "Frank Costello, acting boss of the Luciano family, was shot and wounded outside his Manhattan apartment building by Vincent Gigante. Costello then gave up power to Vito Genovese and retired. Gigante was acquitted of attempted murder.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-costello",
+    "note": "Cites refs [40] and [41]; the retirement sentence has no footnote."
+   },
+   {
+    "source": "wp-genovese",
+    "note": "Cites ref [58] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "frank-costello",
+    "role": "wounded",
+    "classification": "corroborated"
+   },
+   {
+    "person": "vito-genovese",
+    "role": "took over as boss",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "genovese-family"
+  ]
+ },
+ {
+  "id": "murder-anastasia",
+  "title": "Murder of Albert Anastasia",
+  "date": "1957-10-25",
+  "location": "new-york",
+  "type": "murder",
+  "summary": "Albert Anastasia, boss of the family later called Gambino, was shot dead in the barber shop of the Park Sheraton Hotel in Manhattan. The article says he was killed on the orders of Vito Genovese and Carlo Gambino, but that claim has no footnote and the body treats it as speculation.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-anastasia",
+    "note": "Cites ref [46] of the article for the shooting."
+   }
+  ],
+  "participants": [
+   {
+    "person": "albert-anastasia",
+    "role": "killed",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "gambino-family"
   ]
  }
 ]

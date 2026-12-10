@@ -33892,7 +33892,8 @@
       "source": "wp-genovese",
       "note": "Cites ref [58] of the article."
      }
-    ]
+    ],
+    "event": "shooting-costello"
    },
    {
     "date": "1957-11-14",
@@ -34194,6 +34195,353 @@
    "status": "tertiary-index",
    "gaps": [
     "Exact kinship with Bonanno differs between the infobox and the text"
+   ]
+  }
+ },
+ {
+  "id": "joseph-profaci",
+  "name": "Joseph Profaci",
+  "category": "mafia",
+  "image": null,
+  "born": {
+   "date": "1897-10-02",
+   "place": "villabate",
+   "evidence": [
+    {
+     "source": "wp-profaci",
+     "note": "No footnote in the article."
+    }
+   ]
+  },
+  "died": {
+   "date": "1962-06-06",
+   "place": "bay-shore-ny",
+   "evidence": [
+    {
+     "source": "wp-profaci",
+     "note": "Cites ref [6] of the article."
+    }
+   ]
+  },
+  "aliases": [
+   {
+    "name": "Giuseppe Profaci",
+    "evidence": [
+     {
+      "source": "wp-profaci"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1920",
+    "text": "One year in a Palermo prison for theft.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-profaci",
+      "note": "Cites refs [1] and [2] of the article."
+     }
+    ],
+    "finding": "One year for theft (Palermo)."
+   },
+   {
+    "date": "1947",
+    "text": "Returned to Villabate to visit Antonio Cottone.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cottone",
+      "note": "Paragraph-level citation, ref [16] of the Cottone article."
+     }
+    ]
+   },
+   {
+    "date": "1957-11-14",
+    "text": "Among the more than 60 men detained after the Apalachin meeting.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-profaci",
+      "note": "No footnote in the article."
+     }
+    ],
+    "event": "apalachin-meeting"
+   },
+   {
+    "date": "1960-11-28",
+    "text": "The federal appeals court overturned the January 1960 conspiracy convictions of Profaci and 21 others.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-profaci",
+      "note": "Cites ref [12] of the article; the January conviction has no footnote."
+     }
+    ],
+    "finding": "Convictions overturned on appeal (28 November 1960)."
+   },
+   {
+    "date": "1961-02-27",
+    "text": "The Gallo brothers kidnapped four Profaci men, starting a war that cost nine murders and three disappearances.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-profaci",
+      "note": "Cites refs [13] and [16] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1962-06-06",
+    "text": "Died of liver cancer at South Side Hospital, Bay Shore, New York.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-profaci",
+      "note": "Cites ref [6] of the article."
+     }
+    ]
+   }
+  ],
+  "role": "Founder and boss of the family later called Colombo (1928–1962)",
+  "orgs": [
+   "american-mafia",
+   "colombo-family",
+   "american-commission"
+  ],
+  "summary": "Born in Villabate, near Palermo, he served a year in a Palermo prison for theft in 1920 before emigrating to New York. He led the Brooklyn family later named after Joseph Colombo from its founding until his death in 1962, a reign marked at the end by the Gallo brothers' revolt. He was among those stopped at the 1957 Apalachin meeting; his 1960 conspiracy conviction was overturned on appeal. His brother-in-law Joseph Magliocco succeeded him and was forced out by the Commission in 1963.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Founding in 1928 and recognition in 1931 have no footnote",
+    "The order for the 1961 Gioielli killing is attributed to him without a footnote"
+   ]
+  }
+ },
+ {
+  "id": "albert-anastasia",
+  "name": "Albert Anastasia",
+  "category": "mafia",
+  "image": null,
+  "born": {
+   "date": "1902-09-26",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wp-anastasia",
+     "note": "Born in Parghelia, Calabria, per the body (refs [4], [5]); the infobox says Tropea."
+    }
+   ]
+  },
+  "died": {
+   "date": "1957-10-25",
+   "place": "new-york",
+   "evidence": [
+    {
+     "source": "wp-anastasia",
+     "note": "Cites ref [46]."
+    }
+   ]
+  },
+  "aliases": [
+   {
+    "name": "Umberto Anastasio (birth name)",
+    "evidence": [
+     {
+      "source": "wp-anastasia"
+     }
+    ]
+   },
+   {
+    "name": "The Mad Hatter",
+    "evidence": [
+     {
+      "source": "wp-anastasia"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1919",
+    "text": "Entered the United States illegally after deserting a freighter.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-anastasia",
+      "note": "Cites ref [7] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1923-06-06",
+    "text": "Two years in prison for firearm possession.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-anastasia",
+      "note": "Cites ref [7] of the article."
+     }
+    ],
+    "finding": "Two years for possession of a firearm."
+   },
+   {
+    "date": "1951-04-19",
+    "text": "Vincent Mangano went missing; the Commission confirmed Anastasia as boss of the family.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-anastasia",
+      "note": "Cites refs [33]–[35]; that Anastasia had Mangano killed is only \"widely assumed\"."
+     }
+    ]
+   },
+   {
+    "date": "1955-06-03",
+    "text": "One year in federal prison and a $20,000 fine after pleading guilty to tax evasion.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-anastasia",
+      "note": "Cites refs [40] and [41] of the article."
+     }
+    ],
+    "finding": "Guilty plea; one year and $20,000 fine."
+   },
+   {
+    "date": "1957-10-25",
+    "text": "Shot dead in the barber shop of the Park Sheraton Hotel, Manhattan.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-anastasia",
+      "note": "Cites ref [46] of the article."
+     }
+    ],
+    "event": "murder-anastasia"
+   }
+  ],
+  "role": "Boss of the family later called Gambino (1951–1957)",
+  "orgs": [
+   "american-mafia",
+   "gambino-family",
+   "american-commission"
+  ],
+  "summary": "Calabrian-born (as Umberto Anastasio) leader of the Murder, Inc. enforcers, nicknamed \"the Mad Hatter\". Nominal underboss of the Mangano family, he became boss in 1951 after Vincent Mangano disappeared, a disappearance widely assumed to be his doing but never proven. He served time for gun possession and, in 1955, for tax evasion. He was shot dead in the barber shop of the Park Sheraton Hotel on 25 October 1957.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "The 1921 murder conviction (later retried) has no inline footnote",
+    "That Genovese and Carlo Gambino ordered his murder has no footnote"
+   ]
+  }
+ },
+ {
+  "id": "frank-costello",
+  "name": "Frank Costello",
+  "category": "mafia",
+  "image": null,
+  "born": {
+   "date": "1891-01-26",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wp-costello",
+     "note": "Born in Lauropoli, Cassano allo Ionio, Calabria (cites ref [1])."
+    }
+   ]
+  },
+  "died": {
+   "date": "1973-02-18",
+   "place": "new-york",
+   "evidence": [
+    {
+     "source": "wp-costello",
+     "note": "Cites ref [6]."
+    }
+   ]
+  },
+  "aliases": [
+   {
+    "name": "Francesco Castiglia (birth name)",
+    "evidence": [
+     {
+      "source": "wp-costello"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1937",
+    "text": "Appointed acting boss by Luciano after Genovese fled to Italy.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-costello",
+      "note": "Cites ref [33] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1951",
+    "text": "Sentenced to 18 months for contempt after refusing to answer the Senate (Kefauver) committee's questions.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-costello",
+      "note": "Cites ref [6]; the year comes from the uncited infobox."
+     }
+    ],
+    "finding": "18 months for contempt of the Senate."
+   },
+   {
+    "date": "1952",
+    "text": "Indicted for evading $73,417 in income tax; five years and a $20,000 fine.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-costello",
+      "note": "Cites ref [6] of the article."
+     }
+    ],
+    "finding": "Five years and $20,000 fine for tax evasion."
+   },
+   {
+    "date": "1957-05-02",
+    "text": "Shot and wounded by Vincent Gigante outside his apartment building; Gigante was acquitted of attempted murder.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-costello",
+      "note": "Cites refs [40] and [41] of the article."
+     }
+    ],
+    "event": "shooting-costello"
+   },
+   {
+    "date": "1973-02-18",
+    "text": "Died at Doctors Hospital, New York, after a heart attack.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-costello",
+      "note": "Cites ref [6] of the article."
+     }
+    ]
+   }
+  ],
+  "role": "Acting boss of the Luciano family (1937–1957)",
+  "orgs": [
+   "american-mafia",
+   "genovese-family"
+  ],
+  "summary": "Born Francesco Castiglia in Lauropoli, Calabria, he was brought to East Harlem as a child. Luciano made him acting boss in 1937 after Genovese fled to Italy. He was sentenced to 18 months for contempt after refusing to answer the Kefauver Committee, and to five years for tax evasion. Shot and wounded by Vincent Gigante in May 1957, he gave up power to Genovese and retired; he died in 1973.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "His retirement after the shooting has no footnote"
    ]
   }
  }
