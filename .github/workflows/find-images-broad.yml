@@ -1,0 +1,32 @@
+name: Find image candidates (broad)
+# Wikidata P18 + every linked Wikipedia edition + Commons name search, for people with no photo.
+# Review list only: results go to image-candidates-broad-<shard> branches and are never merged automatically.
+on:
+  workflow_dispatch:
+    inputs:
+      people:
+        description: 'Comma-separated person ids (optional)'
+        default: ''
+permissions:
+  contents: write
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0, 1, 2, 3] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/find-images-broad.mjs
+        env: { PEOPLE: '${{ inputs.people }}', SHARD: '${{ matrix.shard }}', SHARDS: '4' }
+      - name: Publish candidates
+        run: |
+          git config user.name "omerta-bot"; git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan image-candidates-broad-${{ matrix.shard }}
+          git rm -rq --cached .
+          git add candidates-broad
+          git commit -qm "Broad image candidates, shard ${{ matrix.shard }}, $(date -u +%F)"
+          git push -f origin image-candidates-broad-${{ matrix.shard }}
