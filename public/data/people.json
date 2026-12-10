@@ -1811,7 +1811,7 @@
     "event": "murder-dalla-chiesa"
    }
   ],
-  "image": null,
+  "image": "img-bernardo-brusca",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -1960,7 +1960,7 @@
     "event": "arrest-messina-denaro"
    }
   ],
-  "image": null,
+  "image": "img-matteo-messina-denaro",
   "research": {
    "status": "tertiary-index",
    "gaps": []
@@ -2016,7 +2016,7 @@
     ]
    }
   ],
-  "image": null,
+  "image": "img-francesco-messina-denaro",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -2138,7 +2138,7 @@
     ]
    }
   ],
-  "image": null,
+  "image": "img-salvatore-contorno",
   "research": {
    "status": "tertiary-index",
    "gaps": []
@@ -2260,7 +2260,7 @@
     "finding": "Acquittal, definitive in 2011."
    }
   ],
-  "image": null,
+  "image": "img-giuseppe-calo",
   "research": {
    "status": "tertiary-index",
    "gaps": []
@@ -2355,7 +2355,7 @@
     "event": "murder-dalla-chiesa"
    }
   ],
-  "image": null,
+  "image": "img-giuseppe-greco-scarpuzzedda",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -2488,7 +2488,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-francesca-morvillo",
   "research": {
    "status": "tertiary-index",
    "gaps": [

@@ -32,3 +32,12 @@ No further acceptances. The candidates were:
 - Unrelated files.
 
 Where a non-free photograph exists on Wikipedia, the dossier links to it instead of copying it.
+
+## Review 3 (2026-12-10): PD-Italy and fair use
+
+Kevin widened the policy: pre-1976 Italian "simple photographs" (public domain in Italy, art. 92 L. 633/1941) are allowed, and where no free image exists, a small low-resolution credited copy may be shown as fair use (non-commercial site, a handful of readers; removed on request). `media.json` records the basis in `rights` (`pd-italy` or `fair-use`).
+
+Accepted as PD-Italy: Michele Navarra (died 1958), Stefano Bontade (apparently 1960s).
+Accepted as fair use: Leoluca Bagarella, Giovanni Brusca, Gaetano Badalamenti, Bernardo Brusca, Matteo Messina Denaro (cropped to the photograph; the age-progressed identikit half is not shown), Francesco Messina Denaro, Giuseppe Calò, Giuseppe "Pino" Greco, Francesca Morvillo, Salvatore Contorno. Several of these carry "public domain" or "own work" tags on their file pages that are implausible for post-1976 or press photographs; OMERTÀ does not rely on those tags.
+
+Rejected: Calogero Bagarella (sole source is a 2025 "own work" upload; identity cannot be checked), Salvatore "Ciaschiteddu" Greco (only photos of Michele Greco found), Giuseppe Di Matteo (only a distant photo on horseback; face not identifiable), Antonietta Bagarella and Santino Di Matteo (nothing found).
