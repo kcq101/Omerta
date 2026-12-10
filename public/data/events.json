@@ -1397,6 +1397,11 @@
     "person": "domenico-raccuglia",
     "role": "sentenced to life",
     "classification": "judicial"
+   },
+   {
+    "person": "luigi-putrone",
+    "role": "linked (sources: Prague Post, Corriere della Sera)",
+    "classification": "corroborated"
    }
   ],
   "orgs": [],
@@ -4149,6 +4154,32 @@
   ],
   "orgs": [
    "cosa-nostra"
+  ]
+ },
+ {
+  "id": "arrest-putrone",
+  "title": "Luigi Putrone arrested in the Czech Republic",
+  "date": "2005-08-12",
+  "location": null,
+  "type": "arrest",
+  "summary": "Luigi Putrone of Porto Empedocle, on the run since 1998 and probably living in the Czech Republic under a stolen Italian passport, was arrested in Ústí nad Labem with an accomplice.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-putrone",
+    "note": "Cites refs [4]–[7] of the article (BBC, La Repubblica, RaiNews24)."
+   }
+  ],
+  "participants": [
+   {
+    "person": "luigi-putrone",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "porto-empedocle-family"
   ]
  }
 ]

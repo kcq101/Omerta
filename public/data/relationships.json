@@ -10130,5 +10130,81 @@
   },
   "end": null,
   "notes": "Under investigation for Ilardo's murder; not a verdict."
+ },
+ {
+  "id": "boss--calogero-conti--ramacca-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "calogero-conti",
+  "to": "ramacca-family",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-conti",
+    "note": "Calderone and Di Carlo, as cited in refs [1] and [2]."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Head of the family; deputy provincial representative for Catania",
+  "rank": "boss"
+ },
+ {
+  "id": "associate--calogero-conti--luciano-leggio",
+  "category": "association",
+  "type": "associate",
+  "from": "calogero-conti",
+  "to": "luciano-leggio",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-conti",
+    "note": "Cites refs [1]–[3] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Said to have helped Leggio hide."
+ },
+ {
+  "id": "betrayal--antonino-calderone--calogero-conti",
+  "category": "association",
+  "type": "betrayal",
+  "from": "antonino-calderone",
+  "to": "calogero-conti",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-conti",
+    "note": "Cites refs [1] and [2] of the article."
+   }
+  ],
+  "start": {
+   "date": "1987-04",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Calderone described Conti's role to Falcone."
+ },
+ {
+  "id": "boss--luigi-putrone--porto-empedocle-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "luigi-putrone",
+  "to": "porto-empedocle-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-putrone",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2005-08-12",
+   "approx": false
+  },
+  "role": "Described as head of a Porto Empedocle clan",
+  "rank": "boss"
  }
 ]

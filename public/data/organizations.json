@@ -1084,5 +1084,22 @@
    }
   ],
   "research": "in-progress"
+ },
+ {
+  "id": "ramacca-family",
+  "name": "Ramacca family",
+  "nativeName": "Famiglia di Ramacca",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "ramacca",
+  "summary": "Cosa Nostra family of Ramacca, province of Catania, headed for decades by Calogero Conti according to the collaborators Antonino Calderone and Francesco Di Carlo.",
+  "evidence": [
+   {
+    "source": "wp-conti",
+    "note": "Cites refs [1] and [2] of the article."
+   }
+  ],
+  "research": "in-progress"
  }
 ]

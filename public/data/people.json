@@ -7007,11 +7007,12 @@
   "id": "calogero-conti",
   "name": "Calogero Conti",
   "category": "mafia",
-  "role": "Boss of the Ramacca family",
+  "role": "Head of the Ramacca family; Corleonesi ally in Catania province",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "ramacca-family"
   ],
-  "summary": "Known as \"Zu Liddu\"; historically identified as head of the Mafia family of Ramacca, in the province of Catania.",
+  "summary": "Head of the Ramacca family and deputy representative of Cosa Nostra for the province of Catania, according to the collaborators Antonino Calderone and Francesco Di Carlo. Calderone stressed his ties to the Corleonesi; Conti was said to have helped Luciano Leggio hide in the Ramacca countryside and to have initiated Francesco La Rocca. Arrested with his son in the Criminalpool operation, he died at home in Ramacca in September 2020.",
   "born": {
    "date": "1924",
    "place": "ramacca",
@@ -7039,17 +7040,63 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1987-04",
+    "text": "Antonino Calderone, testifying in Marseille before Giovanni Falcone, described Conti's ties to the Corleonesi.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-conti",
+      "note": "No footnote on the sentence; paragraph cites refs [1] and [2]."
+     }
+    ]
+   },
+   {
+    "date": null,
+    "text": "Arrested with his son Francesco in Ramacca in the Criminalpool operation (160 warrants across Sicily), a year after Calderone's testimony.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-conti",
+      "note": "Cites refs [1]–[3] of the article."
+     }
+    ]
+   },
+   {
+    "date": null,
+    "text": "Said to have helped Luciano Leggio hide in the Ramacca countryside.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-conti",
+      "note": "Cites refs [1]–[3] of the article; hearsay."
+     }
+    ]
+   },
+   {
+    "date": "2020-09-04",
+    "text": "Died of natural causes at home in Ramacca, aged 95; the police chief banned a public funeral.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-conti",
+      "note": "Cites refs [2] and [6] of the article; ref [1] gives his age as 96."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth year (1924) has no footnote",
+    "The article gives no convictions"
    ]
   },
   "wikidata": "Q134590435",
   "conflicts": [
-   "Wikidata gives only the year 2020 for his death; the English Wikipedia article gives 4 September 2020."
+   "Age at death: 95 in the article, 96 in the Meridionews headline it cites."
   ]
  },
  {
@@ -15156,11 +15203,12 @@
   "id": "luigi-putrone",
   "name": "Luigi Putrone",
   "category": "mafia",
-  "role": "Porto Empedocle boss",
+  "role": "Porto Empedocle clan boss; fugitive in Prague, then pentito",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "porto-empedocle-family"
   ],
-  "summary": "Former mafioso considered head of a powerful clan based in Porto Empedocle.",
+  "summary": "Described as head of a powerful Porto Empedocle clan. He went on the run in 1998 and probably lived in the Czech Republic under the name \"Umberto Bonfiglio\" until his arrest in Ústí nad Labem in August 2005. He is linked to the kidnapping and murder of 13-year-old Giuseppe Di Matteo. Extradited to Italy, he decided to collaborate with prosecutors in September 2006.",
   "born": {
    "date": "1960-09-08",
    "place": null,
@@ -15175,13 +15223,80 @@
    ]
   },
   "died": null,
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "Umberto Bonfiglio (false identity)",
+    "evidence": [
+     {
+      "source": "wp-putrone"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1998",
+    "text": "Went on the run.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-putrone",
+      "note": "Cites ref [2] of the article (The Prague Post)."
+     }
+    ]
+   },
+   {
+    "date": null,
+    "text": "Linked to the kidnapping and murder of Giuseppe Di Matteo, son of the collaborator Santino Di Matteo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-putrone",
+      "note": "Cites refs [2] and [3] of the article."
+     }
+    ],
+    "event": "murder-di-matteo"
+   },
+   {
+    "date": "2001-07",
+    "text": "Received life imprisonment in absentia, and 18 years for extortion in April 2004, according to the article (no footnote; judgments not consulted).",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-putrone",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "2005-08-12",
+    "text": "Arrested in Ústí nad Labem, Czech Republic, with an accomplice.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-putrone",
+      "note": "Cites refs [4]–[7] of the article."
+     }
+    ],
+    "event": "arrest-putrone"
+   },
+   {
+    "date": "2006-09",
+    "text": "Decided to become a collaborator of justice.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-putrone",
+      "note": "Cites ref [8] of the article (Agrigentonotizie)."
+     }
+    ]
+   }
+  ],
   "image": "img-luigi-putrone",
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His role as clan head, his convictions and his extradition have no footnote"
    ]
   },
   "wikidata": "Q6700114"
