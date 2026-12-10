@@ -1,5 +1,13 @@
 name: Find image candidates
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      it_only:
+        description: 'Run only the PD-Italy / Italian Wikipedia pass'
+        default: 'false'
+      people:
+        description: 'Comma-separated person ids (optional)'
+        default: ''
 permissions:
   contents: write
 jobs:
@@ -10,8 +18,12 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node scripts/find-images.mjs
+        if: ${{ inputs.it_only != 'true' }}
       - run: node scripts/find-images-wide.mjs
+        if: ${{ inputs.it_only != 'true' }}
       - run: node scripts/find-images-it.mjs
+        env: { PEOPLE: '${{ inputs.people }}' }
+      - run: mkdir -p candidates candidates-wide && touch candidates/.keep candidates-wide/.keep
       - name: Publish candidates to the image-candidates branch (review only; never merged automatically)
         run: |
           git config user.name "omerta-bot"; git config user.email "actions@users.noreply.github.com"
