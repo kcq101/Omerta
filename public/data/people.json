@@ -4601,11 +4601,12 @@
   "id": "andrea-manciaracina",
   "name": "Andrea Manciaracina",
   "category": "mafia",
-  "role": "Mazara del Vallo mafioso",
+  "role": "Regent of the Mazara del Vallo mandamento",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "mazara-family"
   ],
-  "summary": "Mafioso of Mazara del Vallo who became acting head of the mandamento after Mariano Agate's arrest in 1992.",
+  "summary": "Mazara del Vallo mafioso who, after Mariano Agate's arrest in 1992, became regent of the mandamento jointly with Vincenzo Sinacori. He is named among the small directorate Bernardo Provenzano set up after Riina's arrest. A meeting with Giulio Andreotti in 1985 at a Mazara hotel became an issue in Andreotti's trial; Andreotti said he did not know who Manciaracina was, and was definitively cleared in 2004. Manciaracina, on the list of the 30 most dangerous fugitives, was arrested in January 2003.",
   "born": {
    "date": "1962-04-07",
    "place": null,
@@ -4621,12 +4622,58 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1985-08-19",
+    "text": "Met Giulio Andreotti, then Foreign Minister, at the Hotel Hopps in Mazara del Vallo. Andreotti first denied the meeting, then said he did not know Manciaracina's position.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-manciaracina",
+      "note": "Cites refs [1] and [2] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1992",
+    "text": "Became regent of the Mazara del Vallo mandamento after Mariano Agate's arrest, sharing the post with Vincenzo Sinacori (who turned pentito in 1996).",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-manciaracina",
+      "note": "Cites ref [1] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1995",
+    "text": "Named as a member of the directorate of about four to seven bosses that Provenzano set up after Riina's arrest.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-manciaracina",
+      "note": "Cites refs [4] (Reuters, 2006) and [5] (Oliva & Palazzolo) of the article."
+     }
+    ]
+   },
+   {
+    "date": "2003-01-31",
+    "text": "Arrested with Natale Bonafede; he was on the Interior Ministry's list of the 30 most dangerous fugitives.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-manciaracina",
+      "note": "Cites ref [6] of the article (La Repubblica)."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth date, initiation (1985 or 1986) and fugitive status since 1991 have no footnote",
+    "The article reports no conviction"
    ]
   },
   "wikidata": "Q4755164",
@@ -5734,11 +5781,12 @@
   "id": "antonio-cottone",
   "name": "Antonio Cottone",
   "category": "mafia",
-  "role": "Boss of Villabate",
+  "role": "Boss of Villabate, \"U Patre Nostru\"; killed in 1956",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "villabate-family"
   ],
-  "summary": "Head of the historical Cottone clan of Villabate, killed in August 1956.",
+  "summary": "Boss of Villabate, the town the Profaci family came from, known as \"U Patre Nostru\". Named as a Villabate boss as early as 1937 by the informant Melchiorre Allegra, he was made mayor of Villabate by the Allied military government after 1943, controlled the \"Mafia of the Gardens\" and Palermo's meat supply, and introduced Luciano Leggio to the market. His daughter married Salvatore \"the Senator\" Greco. He was machine-gunned outside his villa on 22 August 1956, during the struggle over the new Palermo wholesale market.",
   "born": {
    "date": "1904",
    "place": "villabate",
@@ -5765,13 +5813,78 @@
     }
    ]
   },
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "U Patre Nostru",
+    "evidence": [
+     {
+      "source": "wp-cottone"
+     }
+    ]
+   },
+   {
+    "name": "Nino Cottone",
+    "evidence": [
+     {
+      "source": "wp-cottone"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1937",
+    "text": "The Cottone clan was named as the Mafia bosses of Villabate by the informant Melchiorre Allegra.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-cottone",
+      "note": "Cites ref [2] (Allegra's statement, published in L'Ora in 1962)."
+     }
+    ]
+   },
+   {
+    "date": "1943",
+    "text": "Made mayor of Villabate by the Allied Military Government after Operation Husky.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cottone",
+      "note": "Cites ref [4] of the article (Dickie)."
+     }
+    ]
+   },
+   {
+    "date": null,
+    "text": "Boss of the \"Mafia of the Gardens\", which protected fruit traders and citrus growers; ran Palermo's meat supply, sourced from the cattle thief Luciano Leggio.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cottone",
+      "note": "Cites refs [6] (Time, 1956) and [7] (Oliva & Palazzolo) of the article."
+     }
+    ]
+   },
+   {
+    "date": "1956-08-22",
+    "text": "Hit by six bullets from machine-gun fire as he returned to his summer villa in Villabate; motive unclear, probably the wholesale market struggle.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-cottone",
+      "note": "Cites refs [13]–[15] of the article (Time; La Stampa, 23–24 August 1956)."
+     }
+    ],
+    "event": "murder-cottone"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth year (1904 or 1905) has no footnote",
+    "His work for the Profacis in New York and deportation have no footnote",
+    "Heroin trafficking is speculative in the article"
    ]
   },
   "wikidata": "Q4776546"
@@ -17202,11 +17315,12 @@
   "id": "pietro-tagliavia",
   "name": "Pietro Tagliavia",
   "category": "mafia",
-  "role": "Palermo mafioso",
+  "role": "Young Brancaccio mafioso of the Corso dei Mille",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "brancaccio-family"
   ],
-  "summary": "Considered one of the up-and-coming leaders of Cosa Nostra in Palermo.",
+  "summary": "Son of Francesco Tagliavia, a Corso dei Mille mafioso serving life sentences, and grandson of another. Arrested with his grandfather in 1997 in an investigation that also caught his mother, Giuseppa Sansone, who carried messages between prison and the Graviano brothers' Brancaccio. Rearrested in Rome in 2005 and described as \"one of the colonels of Graviano\", he received eight years for extortion, confirmed on appeal in 2008, and was named among the up-and-coming young bosses with Gianni Nicchi and Salvo Riina.",
   "born": {
    "date": "1978",
    "place": null,
@@ -17222,12 +17336,59 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1997-07-01",
+    "text": "Arrested with his grandfather; his mother was arrested on 19 July 1997.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-tagliavia",
+      "note": "Cites refs [8] and [10] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2005-02-22",
+    "text": "Arrested again in Rome; described as \"one of the colonels of Graviano\".",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-tagliavia",
+      "note": "Cites refs [11]–[13] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2008-01-23",
+    "text": "Eight-year sentence for extortion confirmed on appeal.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-tagliavia",
+      "note": "Cites ref [14] of the article."
+     }
+    ],
+    "finding": "Eight years for extortion (appeal)."
+   },
+   {
+    "date": null,
+    "text": "Named, with Gianni Nicchi and Salvo Riina, among the up-and-coming young Mafia bosses; prosecutor Antonio Ingroia thought him still too young to lead.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-tagliavia",
+      "note": "Cites refs [1], [15] and [17] of the article."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth year (1978) has no footnote",
+    "The 7 June 2000 sentencing has no footnote"
    ]
   },
   "wikidata": "Q7193042"
@@ -18241,11 +18402,12 @@
   "id": "rosario-naimo",
   "name": "Rosario Naimo",
   "category": "mafia",
-  "role": "Sicilian–American go-between",
+  "role": "Palermo man of honour who led the Sicilian Mafia in the US",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "san-lorenzo-family"
   ],
-  "summary": "Palermo mafioso known as \"Saro\", seen as an important go-between for the Sicilian and American Mafia.",
+  "summary": "Man of honour of the Tommaso Natale-Cardillo family (later part of San Lorenzo) who moved to the United States in 1968. A 2006 New Jersey State Commission of Investigation report described him as head of the Sicilian Mafia in the US; Riina reportedly called him \"more powerful than the President of the United States\". He was named as guarantor of the agreement that let the exiled Inzerillos return to Sicily. Arrested in Palermo in October 2010, he reportedly revealed where and how journalist Mauro De Mauro was killed in 1970.",
   "born": {
    "date": "1945-08-18",
    "place": "palermo",
@@ -18261,12 +18423,81 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1968",
+    "text": "Moved to the United States (Detroit).",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-naimo",
+      "note": "Cites ref [2] of the article (La Repubblica, 14 January 2011)."
+     }
+    ]
+   },
+   {
+    "date": "1988-01",
+    "text": "His name was mentioned in connection with the seizure of 600 kg of cocaine from the ship \"Big John\" off Castellammare del Golfo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-naimo",
+      "note": "Cites refs [1] and [8] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2006",
+    "text": "A New Jersey State Commission of Investigation report described him as head of the Sicilian Mafia in the US, succeeding Francesco Gambino.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-naimo",
+      "note": "Cites ref [3] of the article."
+     }
+    ]
+   },
+   {
+    "date": null,
+    "text": "Appointed guarantor of the agreement allowing the Inzerillos, exiled to the US after the Second Mafia War, to return to Sicily.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-naimo",
+      "note": "Cites ref [7] of the article (La Repubblica, 12 July 2007)."
+     }
+    ]
+   },
+   {
+    "date": "2010-10-27",
+    "text": "Arrested in Palermo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-naimo",
+      "note": "Cites ref [9] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2011",
+    "text": "Reportedly revealed where and how Mauro De Mauro was killed in September 1970.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-naimo",
+      "note": "Cites ref [2] of the article."
+     }
+    ],
+    "event": "disappearance-de-mauro"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birth date, 1965 initiation and his collaboration after arrest have no footnote",
+    "No convictions are given in the article"
    ]
   },
   "wikidata": "Q7367406"
@@ -19598,12 +19829,12 @@
   "id": "santo-mazzei",
   "name": "Santo Mazzei",
   "category": "mafia",
-  "role": "Catania mafioso (\"'u carcagnusu\")",
+  "role": "Catania boss allied with the Corleonesi (\"'u carcagnusu\")",
   "orgs": [
    "cosa-nostra",
    "catania-family"
   ],
-  "summary": "Catania mafioso known for a failed attempt in the early 1990s to overthrow Nitto Santapaola's leadership of the Catania family.",
+  "summary": "Catania mafioso, born in 1953 and first affiliated with the Cursoti clan, who allied himself with the Corleonesi against Nitto Santapaola's leadership in Catania. He was reportedly initiated as a man of honour in the early 1990s, while a fugitive, at a ceremony attended by Leoluca Bagarella, Giovanni Brusca and Antonino Gioè. Captured in November 1992, he is serving a life sentence under the 41-bis regime.",
   "born": {
    "date": "1953",
    "place": null,
@@ -19618,13 +19849,69 @@
    ]
   },
   "died": null,
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "'u carcagnusu",
+    "evidence": [
+     {
+      "source": "wp-mazzei"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1990",
+    "text": "Reportedly initiated into Cosa Nostra in the early 1990s while a fugitive, at a ceremony said to have been attended by Leoluca Bagarella, Giovanni Brusca and Antonino Gioè.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-mazzei",
+      "note": "Cites refs [3]–[6] of the article; \"allegedly\"."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1992-11",
+    "text": "Captured at a checkpoint on the roads of Etna, armed and with an associate.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mazzei",
+      "note": "Cites refs [7] and [8] of the article."
+     }
+    ]
+   },
+   {
+    "date": null,
+    "text": "Serving a life sentence under the 41-bis regime.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-mazzei",
+      "note": "Cites refs [1], [7] and [8] of the article."
+     }
+    ],
+    "finding": "Life imprisonment (the article does not name the trial)."
+   },
+   {
+    "date": "2020-04",
+    "text": "His request for release on health grounds during COVID-19 was refused by the Reggio Emilia court.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-mazzei",
+      "note": "Cites refs [3] and [7] of the article."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Birthplace not given; nickname and the \"failed coup\" against Santapaola have no inline footnote"
    ]
   },
   "wikidata": "Q134527237"

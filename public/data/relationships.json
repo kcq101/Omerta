@@ -3807,12 +3807,16 @@
   "classification": "corroborated",
   "evidence": [
    {
-    "source": "wpen-santo-mazzei"
+    "source": "wp-mazzei",
+    "note": "Cites refs [3]–[6] of the article."
    }
   ],
-  "start": null,
+  "start": {
+   "date": "1990",
+   "approx": true
+  },
   "end": null,
-  "role": "Member; attempted to overthrow Santapaola",
+  "role": "Head of his own Catania group allied with the Corleonesi",
   "rank": "member"
  },
  {
@@ -9703,5 +9707,209 @@
   "end": null,
   "role": "Described as a one-time boss in Trabia",
   "rank": "member"
+ },
+ {
+  "id": "boss--andrea-manciaracina--mazara-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "andrea-manciaracina",
+  "to": "mazara-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-manciaracina",
+    "note": "Cites ref [1] of the article."
+   }
+  ],
+  "start": {
+   "date": "1992",
+   "approx": false
+  },
+  "end": {
+   "date": "2003-01-31",
+   "approx": false
+  },
+  "role": "Regent of the mandamento (jointly with Vincenzo Sinacori)",
+  "rank": "regent"
+ },
+ {
+  "id": "succeeded--mariano-agate--andrea-manciaracina",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "mariano-agate",
+  "to": "andrea-manciaracina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-manciaracina",
+    "note": "Cites ref [1] of the article."
+   }
+  ],
+  "start": {
+   "date": "1992",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Regent after Agate's arrest."
+ },
+ {
+  "id": "associate--bernardo-provenzano--andrea-manciaracina",
+  "category": "association",
+  "type": "associate",
+  "from": "bernardo-provenzano",
+  "to": "andrea-manciaracina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-manciaracina",
+    "note": "Cites refs [4] and [5] of the article."
+   }
+  ],
+  "start": {
+   "date": "1995",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Member of Provenzano's directorate."
+ },
+ {
+  "id": "ally--santo-mazzei--leoluca-bagarella",
+  "category": "association",
+  "type": "ally",
+  "from": "santo-mazzei",
+  "to": "leoluca-bagarella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mazzei",
+    "note": "Cites refs [2], [7] and [8] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Alliance with the Corleonesi against the Santapaola-Ercolano family."
+ },
+ {
+  "id": "rival--santo-mazzei--benedetto-santapaola",
+  "category": "association",
+  "type": "rival",
+  "from": "santo-mazzei",
+  "to": "benedetto-santapaola",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mazzei",
+    "note": "Cites refs [7] and [8] of the article."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "member--rosario-naimo--san-lorenzo-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "rosario-naimo",
+  "to": "san-lorenzo-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-naimo",
+    "note": "Cites ref [1] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Man of honour of the Tommaso Natale-Cardillo family",
+  "rank": "member"
+ },
+ {
+  "id": "associate--salvatore-riina--rosario-naimo",
+  "category": "association",
+  "type": "associate",
+  "from": "salvatore-riina",
+  "to": "rosario-naimo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-naimo",
+    "note": "Cites ref [4] of the article."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "member--pietro-tagliavia--brancaccio-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "pietro-tagliavia",
+  "to": "brancaccio-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-tagliavia",
+    "note": "Cites refs [11]–[13] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Described as one of the Gravianos' \"colonels\"",
+  "rank": "member"
+ },
+ {
+  "id": "associate--pietro-tagliavia--giovanni-nicchi",
+  "category": "association",
+  "type": "associate",
+  "from": "pietro-tagliavia",
+  "to": "giovanni-nicchi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-tagliavia",
+    "note": "Cites refs [1] and [15] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Named together among the young bosses."
+ },
+ {
+  "id": "boss--antonio-cottone--villabate-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "antonio-cottone",
+  "to": "villabate-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cottone",
+    "note": "Cites refs [2] and [3] of the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1956-08-22",
+   "approx": false
+  },
+  "role": "Boss of Villabate",
+  "rank": "boss"
+ },
+ {
+  "id": "associate--antonio-cottone--luciano-leggio",
+  "category": "association",
+  "type": "associate",
+  "from": "antonio-cottone",
+  "to": "luciano-leggio",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cottone",
+    "note": "Cites ref [7] of the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Introduced Leggio to the Palermo meat market."
  }
 ]

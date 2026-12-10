@@ -2368,6 +2368,11 @@
     "person": "pietro-scaglione",
     "role": "chief prosecutor; reportedly the last person to see him",
     "classification": "corroborated"
+   },
+   {
+    "person": "rosario-naimo",
+    "role": "reportedly described the killing",
+    "classification": "testimony"
    }
   ],
   "orgs": [
@@ -4093,6 +4098,32 @@
   "orgs": [
    "cosa-nostra",
    "porto-empedocle-family"
+  ]
+ },
+ {
+  "id": "murder-cottone",
+  "title": "Murder of Antonio Cottone",
+  "date": "1956-08-22",
+  "location": "villabate",
+  "type": "murder",
+  "summary": "Antonio Cottone, boss of Villabate, was hit by machine-gun fire as he returned to his summer villa. The next day Angelo Galatolo of Acquasanta was killed. The motive was probably the struggle over protection at Palermo's new wholesale market.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cottone",
+    "note": "Cites refs [13]–[15] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "antonio-cottone",
+    "role": "victim",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "villabate-family"
   ]
  }
 ]
