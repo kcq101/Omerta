@@ -64,7 +64,7 @@ for f in sys.argv[1:]:
             if o['diedPlace']: died.pop('circumstances',None)
         if o.get('diedNote') and died: died['circumstances']=o['diedNote']
         pid=o.get('id',sl)
-        obj={'id':pid,'name':p['name'],'category':cat,'role':role,'orgs':orgl,'summary':summary,'born':born,'died':died,'aliases':[],'facts':[],'image':None,
+        obj={'id':pid,'name':o.get('name',p['name']),'category':cat,'role':role,'orgs':orgl,'summary':summary,'born':born,'died':died,'aliases':[],'facts':[],'image':None,
              'research':{'status':'index-card','gaps':['Index card: only the essentials are recorded so far']},'wikidata':p['qid']}
         if o.get('conflicts'): obj['conflicts']=o['conflicts']
         ds.upsert('people',obj); n+=1

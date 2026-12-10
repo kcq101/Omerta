@@ -268,10 +268,15 @@
   "region": "apulia",
   "seat": "lecce",
   "color": "#4a4f6d",
-  "structure": "unresearched",
-  "summary": "Not yet researched. This organisation is scheduled for Phase 4. No people, relationships or events have been entered.",
-  "evidence": [],
-  "research": "not-started"
+  "structure": "societies",
+  "summary": "Apulian organisation founded in prison in the early 1980s by Giuseppe \"Pino\" Rogoli of Mesagne, to counter Raffaele Cutolo's NCO in Apulia and its prisons. Its rituals and ranks were modelled on the 'Ndrangheta, whose Bellocco capobastone sanctioned Rogoli as its head; its charter is dated 1 May 1983. Never a single cohesive body, it split into rival groups and, after defections and mass arrests in the early 2000s, ceased to exist as one organisation.",
+  "evidence": [
+   {
+    "source": "wp-scu",
+    "note": "Cites Massari (2014), pp. 101–116; ROS Carabinieri report (1993), pp. 51–56; Paoli, Oxford Handbook of Organized Crime (2014)."
+   }
+  ],
+  "research": "in-progress"
  },
  {
   "id": "acquasanta-family",
@@ -655,6 +660,78 @@
    {
     "source": "wp-piromalli",
     "note": "Cites Paoli, Mafia Brotherhoods (2003), pp. 49, 60, 218; ANSA, 1 February 2008."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "pesce-ndrina",
+  "name": "Pesce 'ndrina",
+  "nativeName": "'Ndrina Pesce",
+  "kind": "family",
+  "parent": "ndrangheta",
+  "region": "calabria",
+  "seat": "rosarno",
+  "summary": "Family of Rosarno on the Gioia Tauro plain, founded in the 1950s, with a presence in Milan. Allied with the Bellocco, it controlled public contracts at the Gioia Tauro container terminal. The cooperation of Giuseppina Pesce led to Operation All Inside in 2010 and the conviction of its leaders in 2011.",
+  "evidence": [
+   {
+    "source": "wp-pesce",
+    "note": "Cites Gazzetta del Sud, 24 November 2010; Lloyd's List, 21 February 2008; Gazzetta del Sud, 21 September 2011."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "bellocco-ndrina",
+  "name": "Bellocco 'ndrina",
+  "nativeName": "'Ndrina Bellocco",
+  "kind": "family",
+  "parent": "ndrangheta",
+  "region": "calabria",
+  "seat": "rosarno",
+  "summary": "Family of Rosarno, allied with the Pesce, with whom it controlled public contracts at the Gioia Tauro container terminal. Its capobastone Umberto Bellocco sanctioned the founding of the Sacra Corona Unita.",
+  "evidence": [
+   {
+    "source": "wp-pesce",
+    "note": "Cites Lloyd's List, 21 February 2008."
+   },
+   {
+    "source": "wp-scu",
+    "note": "Cites La Gazzetta del Mezzogiorno, 9 July 2018."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "commisso-ndrina",
+  "name": "Commisso 'ndrina",
+  "nativeName": "'Ndrina Commisso",
+  "kind": "family",
+  "parent": "ndrangheta",
+  "region": "calabria",
+  "seat": "siderno",
+  "summary": "Family of Siderno in the Locride, with a branch in the Toronto area known as the Siderno Group. It took over the Siderno locale after Antonio Macrì was killed in 1975 and won a feud with the Costa family (1987–91) that left 28 Costa and 8 Commisso dead.",
+  "evidence": [
+   {
+    "source": "wp-commisso",
+    "note": "Cites National Post, 30 July 2005; Edwards & Auger (2012)."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "mancuso-ndrina",
+  "name": "Mancuso 'ndrina",
+  "nativeName": "'Ndrina Mancuso",
+  "kind": "family",
+  "parent": "ndrangheta",
+  "region": "calabria",
+  "seat": "limbadi",
+  "summary": "Family of Limbadi and Nicotera in Vibo Valentia province, split into several branches. Investigations from 2014 identified Luigi Mancuso as the leading figure of the Tyrrhenian mandamento; he was rearrested in Operation Rinascita-Scott in December 2019. Nicotera's council was dissolved in 2010 over the clan's influence.",
+  "evidence": [
+   {
+    "source": "wp-mancuso",
+    "note": "Cites the DIA report, 2nd half 2010, p. 188; Corriere della Calabria, 21 December 2019; La Repubblica, 19 December 2019."
    }
   ],
   "research": "in-progress"

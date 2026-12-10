@@ -3195,5 +3195,153 @@
   "orgs": [
    "ndrangheta"
   ]
+ },
+ {
+  "id": "founding-scu",
+  "title": "Founding of the Sacra Corona Unita",
+  "date": "1983-05-01",
+  "location": "trani",
+  "type": "organizational",
+  "summary": "The charter of the Sacra Corona Unita, seized in 1984 in the cell of its founder Giuseppe Rogoli, is dated 1 May 1983. One account says Rogoli laid its foundations on Christmas night 1981 in Trani prison, with the blessing of the 'Ndrangheta boss Umberto Bellocco.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-scu",
+    "note": "Cites the ROS Carabinieri report (1993), pp. 51–56; La Gazzetta del Mezzogiorno, 9 July 2018."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giuseppe-rogoli",
+    "role": "founder",
+    "classification": "corroborated"
+   },
+   {
+    "person": "umberto-bellocco",
+    "role": "sanctioned Rogoli as head",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "sacra-corona-unita",
+   "ndrangheta"
+  ]
+ },
+ {
+  "id": "operation-all-inside",
+  "title": "Operation All Inside",
+  "date": "2010-04-28",
+  "location": "rosarno",
+  "type": "arrest",
+  "summary": "Police arrested 30 people for Mafia association in an operation against the Pesce 'ndrina of Rosarno, built on the cooperation of Giuseppina Pesce. About €190 million in clan assets were seized in April 2011.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-pesce",
+    "note": "Cites The Guardian, 29 April 2010; The Daily Telegraph, 21 April 2011."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giuseppina-pesce",
+    "role": "cooperating witness",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "ndrangheta",
+   "pesce-ndrina"
+  ]
+ },
+ {
+  "id": "all-inside-verdict",
+  "title": "All Inside trial verdict",
+  "date": "2011-09-20",
+  "location": "rosarno",
+  "type": "verdict",
+  "summary": "Eleven members of the Pesce 'ndrina were convicted; Vincenzo and Francesco Pesce each received 20 years.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-pesce",
+    "note": "Cites Gazzetta del Sud, 21 September 2011."
+   }
+  ],
+  "participants": [
+   {
+    "person": "vincenzo-pesce",
+    "role": "sentenced to 20 years",
+    "classification": "judicial"
+   },
+   {
+    "person": "francesco-pesce",
+    "role": "sentenced to 20 years",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppina-pesce",
+    "role": "witness",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "ndrangheta",
+   "pesce-ndrina"
+  ],
+  "finding": "Eleven convictions; 20 years each for Vincenzo and Francesco Pesce (first instance; court not named in the source).",
+  "notes": "Location shown is the family's home town; the court is not named in the source."
+ },
+ {
+  "id": "commisso-costa-feud",
+  "title": "Commisso–Costa feud",
+  "date": "1987-01",
+  "location": "siderno",
+  "type": "war",
+  "summary": "The Costa 'ndrina challenged the Commisso for control of Siderno. The feud began with the murder of Luciano Costa in January 1987 and ended in 1991 with the Commisso victorious; official tallies count 28 Costa and 8 Commisso dead.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-commisso",
+    "note": "Cites National Post, 30 July 2005; Ourwindsor.ca, 18 February 2016."
+   }
+  ],
+  "participants": [
+   {
+    "person": "cosimo-commisso",
+    "role": "head of the winning side",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "ndrangheta",
+   "commisso-ndrina"
+  ],
+  "endDate": "1991"
+ },
+ {
+  "id": "rinascita-scott",
+  "title": "Operation Rinascita-Scott",
+  "date": "2019-12-19",
+  "location": "vibo-valentia",
+  "type": "arrest",
+  "summary": "Mass operation against the 'Ndrangheta of Vibo Valentia province. Luigi Mancuso was rearrested; investigators found he had been reuniting the Mancuso family and acting as a peacemaker in the area since 2012.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mancuso",
+    "note": "Cites La Repubblica, 19 December 2019."
+   }
+  ],
+  "participants": [
+   {
+    "person": "luigi-mancuso",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "ndrangheta",
+   "mancuso-ndrina"
+  ]
  }
 ]

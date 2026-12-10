@@ -22702,7 +22702,8 @@
   "category": "mafia",
   "role": "Capobastone of Siderno (\"u zzi Ntoni\")",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "commisso-ndrina"
   ],
   "summary": "'Ndrangheta capobastone and head of the Macrì cosca, who controlled the Locride in the 1950s; died in Siderno in January 1975.",
   "born": {
@@ -25412,7 +25413,8 @@
   "category": "mafia",
   "role": "Capobastone of the Bellocco 'ndrina, Rosarno",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "bellocco-ndrina"
   ],
   "summary": "Capobastone of the Bellocco 'ndrina of Rosarno.",
   "born": {
@@ -26214,15 +26216,15 @@
   "id": "giuseppe-rogoli",
   "name": "Giuseppe Rogoli",
   "category": "mafia",
-  "role": "Founder of the Sacra Corona Unita (\"Azzarone\")",
+  "role": "Founder and supreme head of the Sacra Corona Unita (\"Pino\")",
   "orgs": [
    "sacra-corona-unita",
    "ndrangheta"
   ],
-  "summary": "One of the founders of the Sacra Corona Unita in Apulia and a high-ranking 'Ndrangheta affiliate.",
+  "summary": "Tiler from Mesagne who founded the Sacra Corona Unita while in prison for a 1980 bank robbery and murder in Giovinazzo. Affiliated to the 'Ndrangheta in prison, he was sanctioned as supreme head by the Bellocco capobastone Umberto Bellocco.",
   "born": {
    "date": "1946-08-13",
-   "place": null,
+   "place": "mesagne",
    "evidence": [
     {
      "source": "wpit-giuseppe-rogoli"
@@ -26236,13 +26238,35 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1981-12-25",
+    "text": "Laid the foundations of the Sacra Corona Unita in Trani prison, according to one account.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-scu",
+      "note": "Cites La Gazzetta del Mezzogiorno, 9 July 2018."
+     }
+    ]
+   },
+   {
+    "date": "1983-05-01",
+    "text": "Date of the SCU charter later seized in his cell.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-scu",
+      "note": "Cites the ROS Carabinieri report (1993), pp. 51–56."
+     }
+    ],
+    "event": "founding-scu"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
-   "gaps": [
-    "Index card: only the essentials are recorded so far"
-   ]
+   "status": "tertiary-index",
+   "gaps": []
   },
   "wikidata": "Q3108133"
  },
@@ -26378,7 +26402,8 @@
   "category": "mafia",
   "role": "Capobastone of the Bellocco 'ndrina (\"Lupu solitariu\")",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "bellocco-ndrina"
   ],
   "summary": "Former capobastone of the Bellocco 'ndrina of Rosarno, once among Italy's 30 most dangerous fugitives.",
   "born": {
@@ -26456,12 +26481,13 @@
   "wikidata": "Q3778920"
  },
  {
-  "id": "il-mago-del-bastone",
-  "name": "Il mago del bastone",
+  "id": "antonio-commisso",
+  "name": "Antonio Commisso",
   "category": "mafia",
   "role": "Head of the Commisso cosca (\"l'Avvocato\")",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "commisso-ndrina"
   ],
   "summary": "Former head of the Commisso cosca, who took over after the arrest of his cousin Cosimo Commisso; arrested in 1999.",
   "born": {
@@ -26469,7 +26495,7 @@
    "place": "siderno",
    "evidence": [
     {
-     "source": "wpit-il-mago-del-bastone"
+     "source": "wpit-antonio-commisso"
     },
     {
      "source": "wikidata",
@@ -26479,13 +26505,35 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "2004-04-15",
+    "text": "Definitively convicted of Mafia association and arms trafficking; sentenced to 7 years and 10 months.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-commisso",
+      "note": "Cites National Post, 30 July 2005."
+     }
+    ],
+    "finding": "7 years 10 months, final."
+   },
+   {
+    "date": "2005-06-28",
+    "text": "Arrested in Woodbridge, Ontario, on an extradition warrant.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-commisso",
+      "note": "Cites La Repubblica and ANSA, 28 June 2005."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
-   "gaps": [
-    "Index card: only the essentials are recorded so far"
-   ]
+   "status": "tertiary-index",
+   "gaps": []
   },
   "wikidata": "Q3619445"
  },
@@ -26731,11 +26779,12 @@
   "id": "luigi-mancuso",
   "name": "Luigi Mancuso",
   "category": "mafia",
-  "role": "Boss of the locale of Limbadi and the Mancuso 'ndrina (\"U Signurino\")",
+  "role": "Head of the Limbadi locale and the Mancuso 'ndrina (\"U Signurino\")",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "mancuso-ndrina"
   ],
-  "summary": "Boss of the locale of Limbadi and of the Mancuso 'ndrina.",
+  "summary": "Considered the top figure of the Limbadi locale and, according to investigations from 2014, of the Tyrrhenian mandamento. Arrested in 1993 and released early in 2012, he spent the following years reuniting his family and acting as a peacemaker in Vibo Valentia, before his rearrest in Operation Rinascita-Scott in December 2019.",
   "born": {
    "date": "1954",
    "place": "limbadi",
@@ -26751,13 +26800,46 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1993-06",
+    "text": "Arrested.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mancuso",
+      "note": "Cites Quotidiano del Sud, 21 July 2012."
+     }
+    ]
+   },
+   {
+    "date": "2012-07",
+    "text": "Released eleven years early.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mancuso",
+      "note": "Cites Quotidiano del Sud, 21 July 2012."
+     }
+    ]
+   },
+   {
+    "date": "2019-12-19",
+    "text": "Rearrested in Operation Rinascita-Scott.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mancuso",
+      "note": "Cites La Repubblica, 19 December 2019."
+     }
+    ],
+    "event": "rinascita-scott"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
-   "gaps": [
-    "Index card: only the essentials are recorded so far"
-   ]
+   "status": "tertiary-index",
+   "gaps": []
   },
   "wikidata": "Q124734312"
  },
@@ -29569,7 +29651,8 @@
   "category": "mafia",
   "role": "Head of the Bellocco cosca (\"Assu i mazzi\")",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "bellocco-ndrina"
   ],
   "summary": "Head of the Bellocco cosca until the 1990s; died in 2022.",
   "born": {
@@ -29850,11 +29933,12 @@
   "id": "vincenzo-pesce",
   "name": "Vincenzo Pesce",
   "category": "mafia",
-  "role": "Pesce 'ndrina, Rosarno (\"u pacciu\")",
+  "role": "Pesce 'ndrina; power behind the 2009 capo crimine (\"u pacciu\")",
   "orgs": [
-   "ndrangheta"
+   "ndrangheta",
+   "pesce-ndrina"
   ],
-  "summary": "'Ndrangheta member of the Pesce 'ndrina of Rosarno.",
+  "summary": "Rosarno figure of the Pesce 'ndrina. Police say he was the power behind Domenico Oppedisano's election as capo crimine in 2009, having threatened to take about 30 locali into a separate organisation if Giuseppe Pelle got the post. Sentenced to 20 years in the All Inside trial in 2011.",
   "born": {
    "date": "1959-05-27",
    "place": "rosarno",
@@ -29870,13 +29954,40 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "2009",
+    "text": "Threatened to form a breakaway organisation of about 30 locali if Giuseppe Pelle became capo crimine, helping make Domenico Oppedisano capo crimine.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-pesce",
+      "note": "Cites Gazzetta del Sud, 9 March 2011; Corriere della Sera, 8 March 2012."
+     },
+     {
+      "source": "wp-oppedisano",
+      "note": "Cites Gazzetta del Sud, 21 September 2011."
+     }
+    ]
+   },
+   {
+    "date": "2011-09-20",
+    "text": "Sentenced to 20 years at the All Inside trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-pesce",
+      "note": "Cites Gazzetta del Sud, 21 September 2011."
+     }
+    ],
+    "finding": "20 years' imprisonment (first instance).",
+    "event": "all-inside-verdict"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
-   "gaps": [
-    "Index card: only the essentials are recorded so far"
-   ]
+   "status": "tertiary-index",
+   "gaps": []
   },
   "wikidata": "Q7932255"
  },
@@ -29925,5 +30036,333 @@
    ]
   },
   "wikidata": "Q4015459"
+ },
+ {
+  "id": "giuseppe-pesce-1923",
+  "name": "Giuseppe Pesce (1923)",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": {
+   "date": "1992",
+   "place": null,
+   "evidence": [
+    {
+     "source": "wp-pesce",
+     "note": "Cites Gazzetta del Sud, 24 November 2010."
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1992",
+    "text": "Died; his cousin Antonino and brother Salvatore took over.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-pesce",
+      "note": "Cites Gazzetta del Sud, 24 November 2010."
+     }
+    ]
+   }
+  ],
+  "role": "Historic boss of the Pesce 'ndrina",
+  "orgs": [
+   "ndrangheta",
+   "pesce-ndrina"
+  ],
+  "summary": "Historic boss who moved the Pesce family from serving the big landowners of Rosarno to an entrepreneurial model.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "antonino-pesce",
+  "name": "Antonino Pesce",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1993-02",
+    "text": "Arrested.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-pesce",
+      "note": "Cites Gazzetta del Sud, 24 November 2010."
+     }
+    ]
+   }
+  ],
+  "role": "Head of the Pesce 'ndrina after 1992",
+  "orgs": [
+   "ndrangheta",
+   "pesce-ndrina"
+  ],
+  "summary": "Cousin of Giuseppe Pesce who led the family after 1992 and was arrested in February 1993; father of Francesco Pesce.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "salvatore-pesce",
+  "name": "Salvatore Pesce",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "2005-11-30",
+    "text": "Arrested on international drug-trafficking charges.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-pesce",
+      "note": "Cites La Repubblica, 30 November 2005."
+     }
+    ]
+   }
+  ],
+  "role": "Co-head of the Pesce 'ndrina after 1992",
+  "orgs": [
+   "ndrangheta",
+   "pesce-ndrina"
+  ],
+  "summary": "Brother of Giuseppe Pesce who co-led the family after 1992; arrested for international drug trafficking in 2005. Father of the cooperating witness Giuseppina Pesce.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "francesco-pesce",
+  "name": "Francesco Pesce",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [
+   {
+    "name": "Cicciu testuni",
+    "evidence": [
+     {
+      "source": "wp-pesce"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "2011-08-09",
+    "text": "Arrested near the port of Gioia Tauro.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-pesce",
+      "note": "Cites La Repubblica, 9 August 2011."
+     }
+    ]
+   },
+   {
+    "date": "2011-09-20",
+    "text": "Sentenced to 20 years at the All Inside trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-pesce",
+      "note": "Cites Gazzetta del Sud, 21 September 2011."
+     }
+    ],
+    "finding": "20 years' imprisonment (first instance).",
+    "event": "all-inside-verdict"
+   }
+  ],
+  "role": "Head of the Pesce 'ndrina (\"Cicciu testuni\")",
+  "orgs": [
+   "ndrangheta",
+   "pesce-ndrina"
+  ],
+  "summary": "Son of Antonino Pesce who took command after the arrests of his father and Salvatore Pesce. Arrested near Gioia Tauro port in August 2011 and sentenced to 20 years in the All Inside trial.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "giuseppina-pesce",
+  "name": "Giuseppina Pesce",
+  "category": "cooperator",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "2011-09-20",
+    "text": "Her testimony was an important element at the All Inside trial.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-pesce",
+      "note": "Cites Gazzetta del Sud, 21 September 2011; The Daily Telegraph, 21 April 2011."
+     }
+    ],
+    "event": "all-inside-verdict"
+   }
+  ],
+  "role": "Cooperating witness; daughter of Salvatore Pesce",
+  "orgs": [
+   "ndrangheta",
+   "pesce-ndrina"
+  ],
+  "summary": "Daughter of Salvatore Pesce who became a cooperating witness. Her statements underpinned Operation All Inside and were central at the trial; she then entered witness protection with her children.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "cosimo-commisso",
+  "name": "Cosimo Commisso",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [
+   {
+    "name": "Quagghia",
+    "evidence": [
+     {
+      "source": "wp-commisso"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1982",
+    "text": "Sentenced in Canada to 21 years in a case built on the informant Cecil Kirby.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-commisso",
+      "note": "Cites Schneider (2009), p. 329; Edwards & Auger (2012), p. 121."
+     }
+    ],
+    "finding": "21 years (Canada)."
+   },
+   {
+    "date": "1993",
+    "text": "Arrested over five murders and three attempted murders committed in 1989–91 during the Costa feud.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-commisso",
+      "note": "Cites Toronto Sun, 31 January 2020."
+     }
+    ]
+   },
+   {
+    "date": "1998",
+    "text": "Sentenced to life.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-commisso",
+      "note": "Cites Toronto Sun, 31 January 2020."
+     }
+    ],
+    "finding": "Life imprisonment (later overturned)."
+   },
+   {
+    "date": "2019-01-09",
+    "text": "The Naples Court of Appeal acquitted him on review and ordered his release.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-commisso",
+      "note": "Cites La Riviera Online, 11 January 2019."
+     }
+    ],
+    "finding": "Acquitted on review, Naples Court of Appeal."
+   },
+   {
+    "date": "2020-01-30",
+    "text": "The Court of Cassation made his acquittal for the murders final.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-commisso",
+      "note": "Cites Gazzetta del Sud, 30 January 2020."
+     }
+    ],
+    "finding": "Acquittal made final by the Court of Cassation."
+   }
+  ],
+  "role": "Head of the Siderno locale (\"Quagghia\")",
+  "orgs": [
+   "ndrangheta",
+   "commisso-ndrina"
+  ],
+  "summary": "Took command of the Siderno locale shortly after Antonio Macrì's killing in 1975. Convicted in Canada in 1982, he was later sentenced to life in Italy for murders during the Costa feud, but was acquitted on review in 2019, a ruling made final by the Court of Cassation in 2020.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
+ },
+ {
+  "id": "pantaleone-mancuso-scarpuni",
+  "name": "Pantaleone Mancuso (\"Scarpuni\")",
+  "category": "mafia",
+  "image": null,
+  "born": null,
+  "died": null,
+  "aliases": [],
+  "facts": [
+   {
+    "date": "2020-10",
+    "text": "The Court of Cassation upheld his life sentence.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-mancuso",
+      "note": "Cites Il Vibonese, 31 October 2020."
+     }
+    ],
+    "finding": "Life imprisonment, upheld by the Court of Cassation."
+   }
+  ],
+  "role": "Mancuso 'ndrina; life sentence upheld 2020",
+  "orgs": [
+   "ndrangheta",
+   "mancuso-ndrina"
+  ],
+  "summary": "Member of the Mancuso family, son of \"Don Turi\", who led its armed wing. Held under 41-bis; the Court of Cassation upheld his life sentence in October 2020.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "Birth date and place not yet taken from a source"
+   ]
+  }
  }
 ]

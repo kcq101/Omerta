@@ -2463,5 +2463,27 @@
   "region": "campania",
   "kind": "town",
   "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "mesagne",
+  "name": "Mesagne",
+  "coords": [
+   17.8092,
+   40.5578
+  ],
+  "region": "apulia",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "trani",
+  "name": "Trani",
+  "coords": [
+   16.4097,
+   41.2772
+  ],
+  "region": "apulia",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
  }
 ]

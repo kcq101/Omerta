@@ -6439,5 +6439,457 @@
   "start": null,
   "end": null,
   "notes": "Giorgi is Romeo's son-in-law."
+ },
+ {
+  "id": "founder--giuseppe-rogoli--sacra-corona-unita",
+  "category": "hierarchy",
+  "type": "founder",
+  "from": "giuseppe-rogoli",
+  "to": "sacra-corona-unita",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-scu",
+    "note": "Cites the ROS Carabinieri report (1993), pp. 51–56."
+   }
+  ],
+  "start": {
+   "date": "1983-05-01",
+   "approx": false
+  },
+  "end": null,
+  "role": "Founder and supreme head",
+  "rank": "head"
+ },
+ {
+  "id": "mentor--umberto-bellocco--giuseppe-rogoli",
+  "category": "association",
+  "type": "mentor",
+  "from": "umberto-bellocco",
+  "to": "giuseppe-rogoli",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-scu",
+    "note": "Cites La Gazzetta del Mezzogiorno, 9 July 2018."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Bellocco affiliated Rogoli to the 'Ndrangheta in prison and sanctioned him as head of the SCU."
+ },
+ {
+  "id": "boss--giuseppe-pesce-1923--pesce-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-pesce-1923",
+  "to": "pesce-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-pesce",
+    "note": "Cites Gazzetta del Sud, 24 November 2010."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1992",
+   "approx": false
+  },
+  "role": "Historic boss",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--antonino-pesce--pesce-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "antonino-pesce",
+  "to": "pesce-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-pesce",
+    "note": "Cites Gazzetta del Sud, 24 November 2010."
+   }
+  ],
+  "start": {
+   "date": "1992",
+   "approx": false
+  },
+  "end": {
+   "date": "1993-02",
+   "approx": false
+  },
+  "role": "Head after 1992",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--salvatore-pesce--pesce-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "salvatore-pesce",
+  "to": "pesce-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-pesce",
+    "note": "Cites Gazzetta del Sud, 24 November 2010."
+   }
+  ],
+  "start": {
+   "date": "1992",
+   "approx": false
+  },
+  "end": {
+   "date": "2005-11-30",
+   "approx": false
+  },
+  "role": "Co-head after 1992",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--francesco-pesce--pesce-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "francesco-pesce",
+  "to": "pesce-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-pesce",
+    "note": "Cites La Repubblica, 9 August 2011."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2011-08-09",
+   "approx": false
+  },
+  "role": "Head after his father's and uncle's arrests",
+  "rank": "regent"
+ },
+ {
+  "id": "member--vincenzo-pesce--pesce-ndrina",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "vincenzo-pesce",
+  "to": "pesce-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-pesce"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member",
+  "rank": "member"
+ },
+ {
+  "id": "member--giuseppina-pesce--pesce-ndrina",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giuseppina-pesce",
+  "to": "pesce-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-pesce"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Daughter of Salvatore; cooperating witness",
+  "rank": "member"
+ },
+ {
+  "id": "parent--antonino-pesce--francesco-pesce",
+  "category": "family",
+  "type": "parent",
+  "from": "antonino-pesce",
+  "to": "francesco-pesce",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-pesce"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "parent--salvatore-pesce--giuseppina-pesce",
+  "category": "family",
+  "type": "parent",
+  "from": "salvatore-pesce",
+  "to": "giuseppina-pesce",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-pesce"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "sibling--giuseppe-pesce-1923--salvatore-pesce",
+  "category": "family",
+  "type": "sibling",
+  "from": "giuseppe-pesce-1923",
+  "to": "salvatore-pesce",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-pesce"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "cousin--giuseppe-pesce-1923--antonino-pesce",
+  "category": "family",
+  "type": "cousin",
+  "from": "giuseppe-pesce-1923",
+  "to": "antonino-pesce",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-pesce"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "betrayal--giuseppina-pesce--francesco-pesce",
+  "category": "association",
+  "type": "betrayal",
+  "from": "giuseppina-pesce",
+  "to": "francesco-pesce",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-pesce",
+    "note": "Cites The Daily Telegraph, 21 April 2011."
+   }
+  ],
+  "start": {
+   "date": "2010",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Her cooperation led to Operation All Inside."
+ },
+ {
+  "id": "ally--vincenzo-pesce--domenico-oppedisano",
+  "category": "association",
+  "type": "ally",
+  "from": "vincenzo-pesce",
+  "to": "domenico-oppedisano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-oppedisano",
+    "note": "Cites Gazzetta del Sud, 21 September 2011."
+   }
+  ],
+  "start": {
+   "date": "2009",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Police say he was the power behind Oppedisano."
+ },
+ {
+  "id": "boss--umberto-bellocco--bellocco-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "umberto-bellocco",
+  "to": "bellocco-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-umberto-bellocco"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Head until the 1990s",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--gregorio-bellocco--bellocco-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "gregorio-bellocco",
+  "to": "bellocco-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-gregorio-bellocco"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Capobastone",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--giuseppe-bellocco--bellocco-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-bellocco",
+  "to": "bellocco-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-giuseppe-bellocco"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Capobastone",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--cosimo-commisso--commisso-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "cosimo-commisso",
+  "to": "commisso-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-commisso",
+    "note": "Cites National Post, 30 July 2005."
+   }
+  ],
+  "start": {
+   "date": "1975",
+   "approx": true
+  },
+  "end": {
+   "date": "1993",
+   "approx": false
+  },
+  "role": "Head of the Siderno locale",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--antonio-commisso--commisso-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "antonio-commisso",
+  "to": "commisso-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-commisso",
+    "note": "Cites National Post, 30 July 2005."
+   }
+  ],
+  "start": {
+   "date": "1991",
+   "approx": true
+  },
+  "end": null,
+  "role": "Acting boss",
+  "rank": "regent"
+ },
+ {
+  "id": "boss--antonio-macri--commisso-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "antonio-macri",
+  "to": "commisso-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-commisso",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1975-01-20",
+   "approx": false
+  },
+  "role": "Undisputed Siderno boss before the Commisso",
+  "rank": "boss"
+ },
+ {
+  "id": "cousin--cosimo-commisso--antonio-commisso",
+  "category": "family",
+  "type": "cousin",
+  "from": "cosimo-commisso",
+  "to": "antonio-commisso",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-commisso"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "succeeded--antonio-macri--cosimo-commisso",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "antonio-macri",
+  "to": "cosimo-commisso",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-commisso",
+    "note": "Cites National Post, 30 July 2005."
+   }
+  ],
+  "start": {
+   "date": "1975",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Macrì's nephew Vincenzo briefly succeeded him first."
+ },
+ {
+  "id": "boss--luigi-mancuso--mancuso-ndrina",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "luigi-mancuso",
+  "to": "mancuso-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mancuso",
+    "note": "Cites Corriere della Calabria, 21 December 2019."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Head of the Limbadi locale",
+  "rank": "boss"
+ },
+ {
+  "id": "member--pantaleone-mancuso-scarpuni--mancuso-ndrina",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "pantaleone-mancuso-scarpuni",
+  "to": "mancuso-ndrina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mancuso"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Armed wing",
+  "rank": "capodecina"
  }
 ]
