@@ -3921,16 +3921,19 @@
   "classification": "corroborated",
   "evidence": [
    {
-    "source": "wp-filippo-graviano",
-    "note": "No footnote in the article."
+    "source": "wp-lucchese",
+    "note": "Footnote broken; treated as unsourced."
    }
   ],
-  "start": null,
-  "end": {
-   "date": "1990",
+  "start": {
+   "date": "1989-05-11",
    "approx": false
   },
-  "role": "Boss until his arrest",
+  "end": {
+   "date": "1990-04-01",
+   "approx": false
+  },
+  "role": "Capomandamento of Ciaculli–Brancaccio",
   "rank": "capomandamento"
  },
  {
@@ -4872,10 +4875,17 @@
    {
     "source": "wp-geraci",
     "note": "No footnote in the article."
+   },
+   {
+    "source": "wp-giusy-vitale",
+    "note": "End date: the Vitale clan took over the mandamento from Geraci in 1991–92 (cites Principato, Narcomafie, October 2005)."
    }
   ],
   "start": null,
-  "end": null,
+  "end": {
+   "date": "1992",
+   "approx": true
+  },
   "role": "Boss of the historic Partinico family",
   "rank": "capomandamento"
  },
@@ -7305,5 +7315,455 @@
    "date": "2001-01",
    "approx": false
   }
+ },
+ {
+  "id": "boss--vito-vitale--partinico-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "vito-vitale",
+  "to": "partinico-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-vito-vitale",
+    "note": "Cites La Repubblica, \"Storia di Fardazza\"."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1998-04-14",
+   "approx": false
+  },
+  "role": "Head of the family after his brother Leonardo's arrest",
+  "rank": "boss"
+ },
+ {
+  "id": "ally--vito-vitale--leoluca-bagarella",
+  "category": "association",
+  "type": "ally",
+  "from": "vito-vitale",
+  "to": "leoluca-bagarella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-vito-vitale",
+    "note": "Cites La Repubblica, \"Storia di Fardazza\"."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "rival--vito-vitale--nene-geraci",
+  "category": "association",
+  "type": "rival",
+  "from": "vito-vitale",
+  "to": "nene-geraci",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-vito-vitale",
+    "note": "Cites La Sicilia, 4 June 2005; La Repubblica, 13 February 2008."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Struggle for control of Partinico; the Geracis were loyal to Provenzano, the Vitales backed by Riina and Bagarella."
+ },
+ {
+  "id": "rival--vito-vitale--bernardo-provenzano",
+  "category": "association",
+  "type": "rival",
+  "from": "vito-vitale",
+  "to": "bernardo-provenzano",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-vito-vitale",
+    "note": "Cites ANSA, 6 April 2005."
+   }
+  ],
+  "start": {
+   "date": "1998",
+   "approx": false
+  },
+  "end": null,
+  "notes": "According to Giusy Vitale, the \"young turks\" told Provenzano to \"go home and take care of your family\"."
+ },
+ {
+  "id": "ally--domenico-raccuglia--vito-vitale",
+  "category": "association",
+  "type": "ally",
+  "from": "domenico-raccuglia",
+  "to": "vito-vitale",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-vito-vitale",
+    "note": "Cites Giornale di Sicilia, 5 October 2005."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Raccuglia sided with the Vitale clan."
+ },
+ {
+  "id": "boss--giusy-vitale--partinico-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giusy-vitale",
+  "to": "partinico-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giusy-vitale",
+    "note": "Cites The Independent on Sunday, 3 July 2005; Narcomafie, October 2005."
+   }
+  ],
+  "start": {
+   "date": "1998-04",
+   "approx": false
+  },
+  "end": {
+   "date": "1998-06",
+   "approx": false
+  },
+  "role": "Regent for her imprisoned brothers",
+  "rank": "regent"
+ },
+ {
+  "id": "sibling--giusy-vitale--vito-vitale",
+  "category": "family",
+  "type": "sibling",
+  "from": "giusy-vitale",
+  "to": "vito-vitale",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giusy-vitale"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "betrayal--giusy-vitale--vito-vitale",
+  "category": "association",
+  "type": "betrayal",
+  "from": "giusy-vitale",
+  "to": "vito-vitale",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giusy-vitale",
+    "note": "Cites The Daily Telegraph, 17 April 2005."
+   }
+  ],
+  "start": {
+   "date": "2005-02",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Testified against her family as a state witness."
+ },
+ {
+  "id": "associate--giusy-vitale--leoluca-bagarella",
+  "category": "association",
+  "type": "associate",
+  "from": "giusy-vitale",
+  "to": "leoluca-bagarella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giusy-vitale",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "The court said she contacted Bagarella and Brusca."
+ },
+ {
+  "id": "associate--giusy-vitale--giovanni-brusca",
+  "category": "association",
+  "type": "associate",
+  "from": "giusy-vitale",
+  "to": "giovanni-brusca",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giusy-vitale",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "The court said she contacted Bagarella and Brusca."
+ },
+ {
+  "id": "boss--mariano-tullio-troia--san-lorenzo-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "mariano-tullio-troia",
+  "to": "san-lorenzo-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-troia",
+    "note": "Cites La Repubblica, 15 September 1998."
+   }
+  ],
+  "start": {
+   "date": "1986",
+   "approx": true
+  },
+  "end": {
+   "date": "1998-09-15",
+   "approx": false
+  },
+  "role": "Capomandamento",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "member--mariano-tullio-troia--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "mariano-tullio-troia",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-troia",
+    "note": "Cites Caltanissetta custody order, 11 April 1994."
+   }
+  ],
+  "start": {
+   "date": "1986",
+   "approx": true
+  },
+  "end": {
+   "date": "1998-09-15",
+   "approx": false
+  },
+  "role": "Seat for San Lorenzo",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "succeeded--giuseppe-giacomo-gambino--mariano-tullio-troia",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "giuseppe-giacomo-gambino",
+  "to": "mariano-tullio-troia",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-troia",
+    "note": "Cites La Repubblica, 15 September 1998."
+   }
+  ],
+  "start": {
+   "date": "1986",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Head of the San Lorenzo mandamento."
+ },
+ {
+  "id": "ally--mariano-tullio-troia--salvatore-riina",
+  "category": "association",
+  "type": "ally",
+  "from": "mariano-tullio-troia",
+  "to": "salvatore-riina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-troia",
+    "note": "Cites La Repubblica, 15 September 1998."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "One of Riina's most trusted lieutenants."
+ },
+ {
+  "id": "associate--mariano-tullio-troia--vito-roberto-palazzolo",
+  "category": "association",
+  "type": "associate",
+  "from": "mariano-tullio-troia",
+  "to": "vito-roberto-palazzolo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-troia",
+    "note": "Cites Palermo draft judgement, 5 July 2006; Corriere della Sera, 5 July 1998."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "deputy--giuseppe-lucchese--brancaccio-family",
+  "category": "hierarchy",
+  "type": "deputy",
+  "from": "giuseppe-lucchese",
+  "to": "brancaccio-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-lucchese",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1985",
+   "approx": true
+  },
+  "end": {
+   "date": "1989-05-11",
+   "approx": false
+  },
+  "role": "Substitute for Vincenzo Puccio",
+  "rank": "underboss"
+ },
+ {
+  "id": "betrayal--giuseppe-lucchese--giuseppe-greco-scarpuzzedda",
+  "category": "association",
+  "type": "betrayal",
+  "from": "giuseppe-lucchese",
+  "to": "giuseppe-greco-scarpuzzedda",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-lucchese",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1985",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Killed him with Vincenzo Puccio."
+ },
+ {
+  "id": "co-conspirator--giuseppe-lucchese--vincenzo-puccio",
+  "category": "association",
+  "type": "co-conspirator",
+  "from": "giuseppe-lucchese",
+  "to": "vincenzo-puccio",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-lucchese",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1985",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "succeeded--vincenzo-puccio--giuseppe-lucchese",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "vincenzo-puccio",
+  "to": "giuseppe-lucchese",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-lucchese",
+    "note": "Footnote broken; treated as unsourced."
+   }
+  ],
+  "start": {
+   "date": "1989-05-11",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Head of the Ciaculli–Brancaccio mandamento."
+ },
+ {
+  "id": "boss--giuseppe-farinella--san-mauro-castelverde-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-farinella",
+  "to": "san-mauro-castelverde-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-farinella",
+    "note": "Cites the DIA report, first half of 2000."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1992-03-21",
+   "approx": false
+  },
+  "role": "Boss; capomandamento of Gangi–San Mauro Castelverde",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "member--giuseppe-farinella--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giuseppe-farinella",
+  "to": "commission",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-farinella",
+    "note": "Cites the appeal judgment Riina + 7 (Francese murder)."
+   }
+  ],
+  "start": {
+   "date": "1978",
+   "approx": true
+  },
+  "end": {
+   "date": "1992-03-21",
+   "approx": false
+  },
+  "role": "Seat for the Madonie",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "ally--giuseppe-farinella--salvatore-riina",
+  "category": "association",
+  "type": "ally",
+  "from": "giuseppe-farinella",
+  "to": "salvatore-riina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-farinella",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Close to the Corleonesi and supported them in the Second Mafia War."
+ },
+ {
+  "id": "succeeded--nene-geraci--vito-vitale",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "nene-geraci",
+  "to": "vito-vitale",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giusy-vitale",
+    "note": "Cites Principato, Narcomafie, October 2005."
+   }
+  ],
+  "start": {
+   "date": "1992",
+   "approx": true
+  },
+  "end": null,
+  "notes": "The Vitale clan took over the Partinico mandamento from Geraci in 1991–92."
  }
 ]

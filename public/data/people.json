@@ -11707,11 +11707,13 @@
   "id": "giuseppe-farinella",
   "name": "Giuseppe Farinella",
   "category": "mafia",
-  "role": "Madonie mafioso (\"Don Peppino\")",
+  "role": "Capomandamento of Gangi–San Mauro Castelverde; Commission member",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "san-mauro-castelverde-family",
+   "commission"
   ],
-  "summary": "Cosa Nostra mafioso from San Mauro Castelverde; died in Parma in September 2017.",
+  "summary": "Son of Mariano Farinella, already a known criminal at the time of Mori's campaign, he was boss of San Mauro Castelverde and capomandamento of the Gangi–San Mauro Castelverde area in the Madonie, with influence into the province of Messina. Pentiti placed him on the Commission from the late 1970s; he backed the Corleonesi but his remote family played no active part in the Second Mafia War. He reportedly forbade his men to extort local shopkeepers. Arrested in 1992, he died in prison custody in Parma in 2017.",
   "born": {
    "date": "1925-12-24",
    "place": "san-mauro-castelverde",
@@ -11739,12 +11741,69 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1978",
+    "text": "Member of the Commission from the late 1970s, according to Salvatore Cancemi, Francesco Di Carlo and Giovanni Brusca.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-farinella",
+      "note": "Cites the appeal judgment Riina + 7 (Francese murder)."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1992-03-21",
+    "text": "Arrested.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-farinella",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1993-01-10",
+    "text": "Received nine years in the Madonie Mafia trial, as boss of the area (first instance, as reported by Corriere della Sera; judgment not consulted).",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-farinella",
+      "note": "Cites Corriere della Sera, 10 January 1993."
+     }
+    ]
+   },
+   {
+    "date": null,
+    "text": "The article reports life sentences, as a Commission member, for the murders of Falcone and Borsellino; no court or date is given, and the judgments have not been consulted.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-farinella",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "2017-09-05",
+    "text": "Died in Parma, aged 91.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-farinella",
+      "note": "No footnote in the article."
+     }
+    ]
+   }
+  ],
   "image": "img-giuseppe-farinella",
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Court and date of the Capaci and Via D'Amelio sentences not given"
    ]
   },
   "wikidata": "Q5565406"
@@ -12268,12 +12327,13 @@
   "id": "giuseppe-lucchese",
   "name": "Giuseppe Lucchese",
   "category": "mafia",
-  "role": "Palermo mafioso (\"Lucchiseddu\")",
+  "role": "Capomandamento of Ciaculli–Brancaccio; Corleonesi hitman",
   "orgs": [
    "cosa-nostra",
-   "brancaccio-family"
+   "brancaccio-family",
+   "corleonesi"
   ],
-  "summary": "Palermo mafioso.",
+  "summary": "Brancaccio mafioso nicknamed \"Lucchiseddu\" and \"Eyes of ice\", one of the Corleonesi's favoured killers in the Second Mafia War. With Vincenzo Puccio he killed his own boss Pino Greco \"Scarpuzzedda\" in 1985, became Puccio's substitute and, after Puccio's murder in 1989, head of the Ciaculli–Brancaccio mandamento. Arrested in 1990, he received life sentences, including for the murders of General Dalla Chiesa and Pio La Torre; La Repubblica in 1993 credited him with some 50 murders.",
   "born": {
    "date": "1958-09-02",
    "place": "palermo",
@@ -12288,28 +12348,116 @@
    ]
   },
   "died": null,
-  "aliases": [],
+  "aliases": [
+   {
+    "name": "Lucchiseddu",
+    "evidence": [
+     {
+      "source": "wp-lucchese"
+     }
+    ]
+   },
+   {
+    "name": "Occhi di ghiaccio",
+    "evidence": [
+     {
+      "source": "wp-lucchese"
+     }
+    ]
+   }
+  ],
   "facts": [
    {
+    "date": "1985",
+    "text": "Killed his boss Giuseppe \"Pino\" Greco with Vincenzo Puccio, and became Puccio's deputy.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-lucchese",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true
+   },
+   {
     "date": "1987-12-16",
-    "text": "Sentenced to life in absentia at the first-instance Maxi Trial verdict.",
+    "text": "Sentenced to life in absentia at the Maxi Trial.",
     "classification": "judicial",
     "evidence": [
      {
-      "source": "wp-maxi-trial",
-      "note": "Cites the list of the 19 life sentences in The New York Times, 17 December 1987."
+      "source": "wp-lucchese",
+      "note": "Cites La Repubblica, 17 December 1987."
      }
     ],
-    "finding": "Life imprisonment, Corte d'Assise di Palermo, 16 December 1987 (first instance).",
+    "finding": "Life imprisonment in absentia (Maxi Trial, first instance).",
     "event": "maxi-trial-verdict"
+   },
+   {
+    "date": "1989-05-11",
+    "text": "Became capomandamento of Ciaculli–Brancaccio after Puccio's murder.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-lucchese",
+      "note": "The footnote on this sentence points to an unrelated web page; treated as unsourced."
+     }
+    ]
+   },
+   {
+    "date": "1990-04-01",
+    "text": "Arrested.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-lucchese",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1993-03-11",
+    "text": "Accused of about 50 murders.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-lucchese",
+      "note": "Cites La Repubblica, 11 March 1993."
+     }
+    ]
+   },
+   {
+    "date": "2006-05-12",
+    "text": "Court of Cassation confirmed his life sentence for the murder of Carlo Alberto Dalla Chiesa.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-lucchese",
+      "note": "Cites La Sicilia, 12 May 2006 (dead link)."
+     }
+    ],
+    "finding": "Life imprisonment confirmed by the Court of Cassation.",
+    "event": "murder-dalla-chiesa"
+   },
+   {
+    "date": "2007-04-28",
+    "text": "Sentenced to life for the murder of Pio La Torre.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-lucchese",
+      "note": "Cites La Sicilia, 28 April 2007 (dead link)."
+     }
+    ],
+    "finding": "Life imprisonment.",
+    "event": "murder-la-torre"
    }
   ],
   "image": "img-giuseppe-lucchese",
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far",
-    "Appeal and Cassation outcomes of the Maxi Trial not yet recorded for this person"
+    "The source for his succession as capomandamento is a broken citation",
+    "Suspected role in the Bontade and Inzerillo murders is unsourced"
    ]
   },
   "wikidata": "Q373363"
@@ -12842,11 +12990,12 @@
   "id": "giusy-vitale",
   "name": "Giusy Vitale",
   "category": "mafia",
-  "role": "Partinico clan leader",
+  "role": "Regent of the Partinico mandamento; later a pentita",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "partinico-family"
   ],
-  "summary": "Sister of the Vitale brothers of Partinico; she took command of the clan while her brothers were in prison or fugitives.",
+  "summary": "Sister of the Partinico bosses Leonardo, Michele and Vito Vitale, she kept the clan running for her brothers, passing their messages and taking part in their decisions. After Vito's arrest in April 1998 she became regent of the mandamento, a position the court said had \"never [been] seen involving a woman\". Arrested in June 1998 and again in 2003, she became a state witness in February 2005; her brother Leonardo publicly disowned her.",
   "born": {
    "date": "1972",
    "place": "partinico",
@@ -12862,12 +13011,68 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1998-04",
+    "text": "Became regent of the Partinico mandamento after Vito's arrest, though she could not attend Mafia meetings.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giusy-vitale",
+      "note": "Cites The Independent on Sunday, 3 July 2005; Principato, Narcomafie, October 2005."
+     }
+    ]
+   },
+   {
+    "date": "1998-06",
+    "text": "Arrested.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giusy-vitale",
+      "note": "Cites BBC News, 26 June 1998."
+     }
+    ]
+   },
+   {
+    "date": "2002-12",
+    "text": "Released; arrested again in March 2003 for ordering a murder.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giusy-vitale",
+      "note": "Cites Principato, Narcomafie, October 2005."
+     }
+    ]
+   },
+   {
+    "date": "2005-02",
+    "text": "Became a state witness while in prison, \"for the good of my children\".",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giusy-vitale",
+      "note": "Cites Corriere della Sera, 26 March 2005; The Daily Telegraph, 17 April 2005; La Repubblica, 8 April 2005."
+     }
+    ]
+   },
+   {
+    "date": "2005-07",
+    "text": "Testified about her life in the family and her role as its head.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-giusy-vitale",
+      "note": "Cites The Independent on Sunday, 3 July 2005."
+     }
+    ]
+   }
+  ],
   "image": "img-giusy-vitale",
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Her six-year sentence is reported without a footnote or court"
    ]
   },
   "wikidata": "Q5565563"
@@ -14141,11 +14346,14 @@
   "id": "mariano-tullio-troia",
   "name": "Mariano Tullio Troia",
   "category": "mafia",
-  "role": "Palermo mafioso",
+  "role": "Capomandamento of San Lorenzo; Commission member",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "san-lorenzo-family",
+   "commission",
+   "corleonesi"
   ],
-  "summary": "Cosa Nostra mafioso on the list of Italy's thirty most dangerous fugitives from 1992 until his arrest in Palermo in September 1998.",
+  "summary": "Son of the San Lorenzo boss Mariano Troia, he rose quietly in Cosa Nostra and became one of Totò Riina's most trusted lieutenants, succeeding Giuseppe Giacomo Gambino as head of the San Lorenzo mandamento and its seat on the Commission after 1986. His former driver Alberto Lo Cicero turned informant in 1992 and said the Commission met at Troia's villa. A fugitive from 1992, he was found in Tommaso Natale in September 1998, held responsible for some 40 murders, and died in prison in 2010.",
   "born": {
    "date": "1933-09-03",
    "place": "palermo",
@@ -14174,12 +14382,93 @@
    "circumstances": "Died in Viterbo."
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1986",
+    "text": "Succeeded Giuseppe Giacomo Gambino, jailed that year, as head of San Lorenzo and member of the Commission.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-troia",
+      "note": "Cites La Repubblica, 15 September 1998; Caltanissetta custody order, 11 April 1994."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1987",
+    "text": "Named as a backer of the killings of Mario Prestifilippo (1987) and Giovanni Fici (1988).",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-troia",
+      "note": "Cites La Repubblica, 15 September 1998."
+     }
+    ]
+   },
+   {
+    "date": "1992-08",
+    "text": "His former driver Alberto Lo Cicero became an informant.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-troia",
+      "note": "Cites La Repubblica, 15 September 1998; Corriere della Sera, 13 March 1993."
+     }
+    ]
+   },
+   {
+    "date": "1992-10",
+    "text": "Indicted for the murder of Salvo Lima.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-troia",
+      "note": "No footnote in the article."
+     }
+    ],
+    "event": "murder-lima"
+   },
+   {
+    "date": "1994-04-11",
+    "text": "Named in a Caltanissetta custody order over Commission decisions.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-troia",
+      "note": "Cites Tribunale di Caltanissetta, GIP, ordinanza di custodia cautelare, 11 April 1994."
+     }
+    ]
+   },
+   {
+    "date": "1998-09-15",
+    "text": "Arrested in a house in Tommaso Natale after six years on the run; reported to have taken part in or ordered some 40 murders.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-troia",
+      "note": "Cites La Repubblica, 15 September 1998; Corriere della Sera, 16 September 1998."
+     }
+    ]
+   },
+   {
+    "date": "2010-03-27",
+    "text": "Died in the prison hospital of Viterbo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-troia",
+      "note": "Cites Antimafia Duemila, 7 April 2010."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Outcome of the Lima indictment not given",
+    "South Africa sojourn rests on a 1998 Western Cape police briefing reported by the Mail & Guardian"
    ]
   },
   "wikidata": "Q6762410"
@@ -20197,11 +20486,13 @@
   "id": "vito-vitale",
   "name": "Vito Vitale",
   "category": "mafia",
-  "role": "Partinico boss (\"Fardazza\")",
+  "role": "Boss of Partinico; Corleonesi killer",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "partinico-family",
+   "corleonesi"
   ],
-  "summary": "Cosa Nostra mafioso from Partinico.",
+  "summary": "Youngest of three Vitale brothers of Partinico, he became head of the family after his brother Leonardo's arrest, rising through his skill as a killer and his ties to Leoluca Bagarella; he was once described as Riina's heir. He took part in the kidnapping of the boy Giuseppe Di Matteo, and the Vitales fought the Geraci family, loyal to Provenzano, for control of Partinico. He was arrested on 14 April 1998.",
   "born": {
    "date": "1959-06-20",
    "place": "partinico",
@@ -20216,13 +20507,81 @@
    ]
   },
   "died": null,
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "Fardazza",
+    "evidence": [
+     {
+      "source": "wp-vito-vitale"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1985-05-18",
+    "text": "Arrest warrant issued for arms trafficking.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-vito-vitale",
+      "note": "Cites La Repubblica, \"Storia di Fardazza, il killer di Cosa Nostra\"."
+     }
+    ]
+   },
+   {
+    "date": "1993",
+    "text": "Took part in the kidnapping of Giuseppe Di Matteo, held for 26 months to make his father retract his testimony.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-vito-vitale",
+      "note": "Cites Jamieson, The Antimafia (2000), p. 217."
+     }
+    ],
+    "approx": true,
+    "event": "kidnapping-di-matteo"
+   },
+   {
+    "date": "1998",
+    "text": "Named by his sister, the pentita Giusy Vitale, as one of the \"young turks\" (with Brusca, Raccuglia and Messina Denaro) who wanted to set Provenzano aside.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-vito-vitale",
+      "note": "Cites La Sicilia, 4 June 2005; ANSA, 6 April 2005."
+     }
+    ]
+   },
+   {
+    "date": "1998-04-14",
+    "text": "Arrested; relatives, including his wife, assaulted police during his transfer to prison.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-vito-vitale",
+      "note": "Cites La Repubblica, 14 and 15 April 1998; New York Times, 15 April 1998."
+     }
+    ]
+   },
+   {
+    "date": null,
+    "text": "The article reports a life sentence for murder in the Di Matteo case; no court or date is given, and the judgment has not been consulted.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-vito-vitale",
+      "note": "No footnote in the article."
+     }
+    ]
+   }
+  ],
   "image": "img-vito-vitale",
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Trial, court and date of the life sentence not given",
+    "His formal rank (capomandamento or family head) is not stated in the cited text"
    ]
   },
   "wikidata": "Q16193424"

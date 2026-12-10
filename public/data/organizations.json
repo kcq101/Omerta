@@ -790,5 +790,22 @@
    }
   ],
   "research": "in-progress"
+ },
+ {
+  "id": "san-mauro-castelverde-family",
+  "name": "San Mauro Castelverde family",
+  "nativeName": "Famiglia di San Mauro Castelverde",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "san-mauro-castelverde",
+  "summary": "Family of San Mauro Castelverde in the Madonie mountains, head of the Gangi–San Mauro Castelverde mandamento, whose influence reached into the province of Messina. Led for decades by Giuseppe Farinella, a Commission member close to the Corleonesi.",
+  "evidence": [
+   {
+    "source": "wp-farinella",
+    "note": "Cites the DIA report for the first half of 2000."
+   }
+  ],
+  "research": "in-progress"
  }
 ]

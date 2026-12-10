@@ -512,6 +512,11 @@
     "person": "nene-geraci",
     "role": "convicted (Commission)",
     "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-lucchese",
+    "role": "life sentence confirmed 2006",
+    "classification": "judicial"
    }
   ],
   "orgs": [],
@@ -942,11 +947,6 @@
     "classification": "judicial"
    },
    {
-    "person": "giuseppe-lucchese",
-    "role": "sentenced to life in absentia",
-    "classification": "judicial"
-   },
-   {
     "person": "pietro-vernengo",
     "role": "sentenced to life in absentia",
     "classification": "judicial"
@@ -965,6 +965,11 @@
    {
     "person": "antonio-salamone",
     "role": "sentenced to 22 years",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-lucchese",
+    "role": "sentenced to life in absentia",
     "classification": "judicial"
    }
   ],
@@ -1258,6 +1263,11 @@
    {
     "person": "santino-di-matteo",
     "role": "father; cooperating witness",
+    "classification": "corroborated"
+   },
+   {
+    "person": "vito-vitale",
+    "role": "took part in the kidnapping",
     "classification": "corroborated"
    }
   ],
@@ -1601,6 +1611,11 @@
    {
     "person": "giuseppe-calo",
     "role": "instigator (life, 1995)",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-lucchese",
+    "role": "sentenced to life 2007",
     "classification": "judicial"
    }
   ],
@@ -2050,6 +2065,11 @@
     "person": "michelangelo-la-barbera",
     "role": "convicted",
     "classification": "judicial"
+   },
+   {
+    "person": "mariano-tullio-troia",
+    "role": "indicted (outcome not given)",
+    "classification": "alleged"
    }
   ],
   "orgs": [
