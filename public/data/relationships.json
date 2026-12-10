@@ -6891,5 +6891,419 @@
   "end": null,
   "role": "Armed wing",
   "rank": "capodecina"
+ },
+ {
+  "id": "boss--filippo-marchese--corso-dei-mille-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "filippo-marchese",
+  "to": "corso-dei-mille-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-filippo-marchese",
+    "note": "Cites the Dell'Utri ruling, 11 December 2004."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1982-09",
+   "approx": false
+  },
+  "role": "Boss",
+  "rank": "boss"
+ },
+ {
+  "id": "member--vincenzo-sinagra--corso-dei-mille-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "vincenzo-sinagra",
+  "to": "corso-dei-mille-family",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-filippo-marchese",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": false
+  },
+  "end": {
+   "date": "1982-08-11",
+   "approx": false
+  },
+  "role": "Worked in the room of death; later an informant",
+  "rank": "soldier"
+ },
+ {
+  "id": "betrayal--vincenzo-sinagra--filippo-marchese",
+  "category": "association",
+  "type": "betrayal",
+  "from": "vincenzo-sinagra",
+  "to": "filippo-marchese",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-filippo-marchese",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1982",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Sinagra testified at the Maxi Trial."
+ },
+ {
+  "id": "betrayal--salvatore-montalto--filippo-marchese",
+  "category": "association",
+  "type": "betrayal",
+  "from": "salvatore-montalto",
+  "to": "filippo-marchese",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-filippo-marchese",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1982-09",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Lured him to the warehouse where he was killed."
+ },
+ {
+  "id": "relative--filippo-marchese--giuseppe-marchese",
+  "category": "family",
+  "type": "relative",
+  "from": "filippo-marchese",
+  "to": "giuseppe-marchese",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-filippo-marchese"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Uncle and nephew."
+ },
+ {
+  "id": "betrayal--giuseppe-marchese--vincenzo-puccio",
+  "category": "association",
+  "type": "betrayal",
+  "from": "giuseppe-marchese",
+  "to": "vincenzo-puccio",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-filippo-marchese",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1989",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Killed Puccio in prison on Riina's orders."
+ },
+ {
+  "id": "boss--antonio-salamone--san-giuseppe-jato",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "antonio-salamone",
+  "to": "san-giuseppe-jato",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-salamone",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Head; Bernardo Brusca stood in for him",
+  "rank": "boss"
+ },
+ {
+  "id": "member--antonio-salamone--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "antonio-salamone",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-salamone",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1958",
+   "approx": true
+  },
+  "end": null,
+  "role": "Member of the first Commission",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "ally--antonio-salamone--tommaso-buscetta",
+  "category": "association",
+  "type": "ally",
+  "from": "antonio-salamone",
+  "to": "tommaso-buscetta",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-salamone",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Close friends."
+ },
+ {
+  "id": "ally--antonio-salamone--stefano-bontade",
+  "category": "association",
+  "type": "ally",
+  "from": "antonio-salamone",
+  "to": "stefano-bontade",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-salamone",
+    "note": "Cites Shawcross & Young (1987), pp. 139–44."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1981-04-23",
+   "approx": false
+  }
+ },
+ {
+  "id": "in-law--antonio-salamone--salvatore-greco-the-engineer",
+  "category": "family",
+  "type": "in-law",
+  "from": "antonio-salamone",
+  "to": "salvatore-greco-the-engineer",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-salamone"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Salamone's second wife was the Engineer's sister."
+ },
+ {
+  "id": "boss--antonio-rotolo--pagliarelli-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "antonio-rotolo",
+  "to": "pagliarelli-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-motisi",
+    "note": "Cites Giornale di Sicilia, 17 February 2009."
+   }
+  ],
+  "start": {
+   "date": "2002",
+   "approx": false
+  },
+  "end": {
+   "date": "2006-06-20",
+   "approx": false
+  },
+  "role": "Capomandamento",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "deputy--antonio-rotolo--pagliarelli-family",
+  "category": "hierarchy",
+  "type": "deputy",
+  "from": "antonio-rotolo",
+  "to": "pagliarelli-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-rotolo",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2002",
+   "approx": false
+  },
+  "role": "Underboss to Matteo Motisi",
+  "rank": "underboss"
+ },
+ {
+  "id": "rival--antonio-rotolo--salvatore-lo-piccolo",
+  "category": "association",
+  "type": "rival",
+  "from": "antonio-rotolo",
+  "to": "salvatore-lo-piccolo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-rotolo",
+    "note": "Cites The Guardian, 21 June 2006; The Independent, 21 June 2006."
+   }
+  ],
+  "start": {
+   "date": "2006",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Rivalry over the return of the Inzerillo family."
+ },
+ {
+  "id": "ally--antonio-rotolo--bernardo-provenzano",
+  "category": "association",
+  "type": "ally",
+  "from": "antonio-rotolo",
+  "to": "bernardo-provenzano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-rotolo",
+    "note": "Cites The Guardian, 21 June 2006."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2006-04-11",
+   "approx": false
+  },
+  "notes": "One of Provenzano's two deputies in Palermo."
+ },
+ {
+  "id": "associate--antonio-rotolo--antonino-cina",
+  "category": "association",
+  "type": "associate",
+  "from": "antonio-rotolo",
+  "to": "antonino-cina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-rotolo"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Right-hand man; part of a Palermo triumvirate with Rotolo and Francesco Bonura."
+ },
+ {
+  "id": "boss--giovanni-motisi--pagliarelli-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giovanni-motisi",
+  "to": "pagliarelli-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-motisi",
+    "note": "Cites La Repubblica, 28 August 2003."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2002",
+   "approx": false
+  },
+  "role": "Capomandamento, after his uncle Matteo",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "succeeded--giovanni-motisi--antonio-rotolo",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "giovanni-motisi",
+  "to": "antonio-rotolo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-motisi",
+    "note": "Cites Giornale di Sicilia, 17 February 2009."
+   }
+  ],
+  "start": {
+   "date": "2002",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "boss--benedetto-spera--belmonte-mezzagno-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "benedetto-spera",
+  "to": "belmonte-mezzagno-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-spera",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2001-01",
+   "approx": false
+  },
+  "role": "Boss and capomandamento",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "member--benedetto-spera--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "benedetto-spera",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-spera",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2001-01",
+   "approx": false
+  },
+  "role": "Capomandamento, Belmonte Mezzagno",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "ally--benedetto-spera--bernardo-provenzano",
+  "category": "association",
+  "type": "ally",
+  "from": "benedetto-spera",
+  "to": "bernardo-provenzano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-spera",
+    "note": "Cites BBC News, 30 January 2001."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2001-01",
+   "approx": false
+  }
  }
 ]

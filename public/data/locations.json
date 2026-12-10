@@ -2485,5 +2485,29 @@
   "region": "apulia",
   "kind": "town",
   "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "corso-dei-mille",
+  "name": "Corso dei Mille",
+  "coords": [
+   13.379,
+   38.105
+  ],
+  "region": "sicily",
+  "kind": "district",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "within": "palermo"
+ },
+ {
+  "id": "pagliarelli",
+  "name": "Pagliarelli",
+  "coords": [
+   13.333,
+   38.096
+  ],
+  "region": "sicily",
+  "kind": "district",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "within": "palermo"
  }
 ]

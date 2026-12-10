@@ -712,6 +712,11 @@
     "person": "giuseppe-calo",
     "role": "arrested",
     "classification": "official"
+   },
+   {
+    "person": "antonio-rotolo",
+    "role": "arrested with Calò",
+    "classification": "corroborated"
    }
   ],
   "orgs": [],
@@ -955,6 +960,11 @@
    {
     "person": "gaetano-fidanzati",
     "role": "sentenced to 12 years",
+    "classification": "judicial"
+   },
+   {
+    "person": "antonio-salamone",
+    "role": "sentenced to 22 years",
     "classification": "judicial"
    }
   ],
@@ -3342,6 +3352,37 @@
   "orgs": [
    "ndrangheta",
    "mancuso-ndrina"
+  ]
+ },
+ {
+  "id": "operation-gotha",
+  "title": "Operation Gotha",
+  "date": "2006-06-20",
+  "location": "palermo",
+  "type": "arrest",
+  "summary": "Police executed 52 warrants against the leadership of Palermo's Cosa Nostra, two months after Bernardo Provenzano's arrest. Antonino Rotolo, one of Provenzano's deputies in Palermo, was among those arrested; wiretaps showed his plans against the Lo Piccolos over the return of the Inzerillo family.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-rotolo",
+    "note": "Cites ITALY Magazine; The Guardian and Corriere della Sera, 21 June 2006."
+   }
+  ],
+  "participants": [
+   {
+    "person": "antonio-rotolo",
+    "role": "arrested",
+    "classification": "corroborated"
+   },
+   {
+    "person": "antonino-cina",
+    "role": "arrested; part of Rotolo's triumvirate",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "pagliarelli-family"
   ]
  }
 ]

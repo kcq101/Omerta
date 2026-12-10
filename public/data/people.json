@@ -5700,13 +5700,15 @@
  },
  {
   "id": "antonio-rotolo",
-  "name": "Antonio Rotolo",
+  "name": "Antonino Rotolo",
   "category": "mafia",
-  "role": "Capomandamento of Pagliarelli",
+  "role": "Capomandamento of Pagliarelli; Provenzano's deputy in Palermo",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "pagliarelli-family",
+   "corleonesi"
   ],
-  "summary": "Pagliarelli boss, named with Lo Piccolo as one of Provenzano's deputies in Palermo; arrested in 2006.",
+  "summary": "Pagliarelli mafioso, once Matteo Motisi's underboss, whom the pentito Giuseppe Marchese named as Santo Inzerillo's killer in 1981. Arrested with Pippo Calò in 1985, he later obtained house arrest by feigning illness and ran the Pagliarelli mandamento from it. Provenzano's messages named him and Salvatore Lo Piccolo as his deputies in Palermo; he was arrested in Operation Gotha in June 2006 amid a rivalry with the Lo Piccolos over the return of the Inzerillos.",
   "born": {
    "date": "1946-01-03",
    "place": "palermo",
@@ -5721,14 +5723,82 @@
    ]
   },
   "died": null,
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "Nino Rotolo",
+    "evidence": [
+     {
+      "source": "wp-rotolo"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1981-05-26",
+    "text": "Strangled Santo Inzerillo, according to the pentito Giuseppe Marchese.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-rotolo",
+      "note": "Cites La Stampa, 20 June 2006."
+     }
+    ],
+    "event": "second-mafia-war"
+   },
+   {
+    "date": "1985-05-31",
+    "text": "Arrested with Giuseppe Calò at Calò's villa near Rome.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-rotolo",
+      "note": "No footnote in the article."
+     }
+    ],
+    "event": "arrest-calo"
+   },
+   {
+    "date": "2006-04-11",
+    "text": "After Provenzano's arrest, his messages identified Rotolo and Lo Piccolo as his deputies in Palermo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-rotolo",
+      "note": "Cites The Guardian, 21 June 2006."
+     }
+    ],
+    "event": "arrest-provenzano"
+   },
+   {
+    "date": "2006-06-20",
+    "text": "Arrested in Operation Gotha.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-rotolo",
+      "note": "Cites ITALY Magazine."
+     }
+    ],
+    "event": "operation-gotha"
+   },
+   {
+    "date": "2008-01-21",
+    "text": "Sentenced to 20 years, reduced to 13 years and 2 months under an abbreviated procedure.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-rotolo",
+      "note": "Cites La Repubblica, 21 January 2008."
+     }
+    ],
+    "finding": "13 years 2 months (abbreviated trial)."
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
-   "gaps": [
-    "Index card: only the essentials are recorded so far"
-   ]
+   "status": "tertiary-index",
+   "gaps": []
   },
   "wikidata": "Q4776938"
  },
@@ -5736,13 +5806,13 @@
   "id": "antonio-salamone",
   "name": "Antonio Salamone",
   "category": "mafia",
-  "role": "Boss of San Giuseppe Jato",
+  "role": "Boss of San Giuseppe Jato; member of the first Commission",
   "orgs": [
    "cosa-nostra",
    "san-giuseppe-jato",
    "commission"
   ],
-  "summary": "Member of the first Commission and head of the San Giuseppe Jato family; died in São Paulo in 1998.",
+  "summary": "Head of the San Giuseppe Jato family and a member of the first Commission, with Bernardo Brusca as his stand-in. After the Ciaculli bomb he moved to Brazil, then New York, where he ran pizzerias with Giuseppe Ganci, and back to São Paulo. A friend of Buscetta and Bontade, he was sentenced to 22 years at the Maxi Trial, left Italy in 1989 and died in São Paulo in 1998 without being extradited.",
   "born": {
    "date": "1918-12-12",
    "place": "san-giuseppe-jato",
@@ -5771,12 +5841,73 @@
    "circumstances": "Died in San Paolo."
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1963",
+    "text": "Moved to São Paulo after the Ciaculli massacre.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-salamone",
+      "note": "No footnote in the article."
+     }
+    ],
+    "event": "ciaculli-massacre"
+   },
+   {
+    "date": "1968",
+    "text": "Acquitted at the first Trial of the 114.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-salamone",
+      "note": "No footnote in the article."
+     }
+    ],
+    "finding": "Acquitted.",
+    "event": "trial-of-the-114"
+   },
+   {
+    "date": "1982",
+    "text": "Reappeared publicly and returned to his place of internal exile at Sacile.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-salamone",
+      "note": "Cites Stille, Excellent Cadavers (1995), p. 117."
+     }
+    ]
+   },
+   {
+    "date": "1987-12-16",
+    "text": "Sentenced to 22 years at the Maxi Trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-salamone",
+      "note": "Paragraph cites Sterling, Octopus (1990), pp. 291–92; Stille (1995), p. 251."
+     }
+    ],
+    "finding": "22 years' imprisonment (Maxi Trial, first instance).",
+    "event": "maxi-trial-verdict"
+   },
+   {
+    "date": "1993-04-16",
+    "text": "Arrested in São Paulo; Brazil did not extradite him.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-salamone",
+      "note": "Cites Supremo Tribunal Federal, March 2006."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His Commission seat and Pizza Connection role rest on unfootnoted text or secondary sources not yet consulted"
    ]
   },
   "wikidata": "Q4776956"
@@ -5958,11 +6089,14 @@
   "id": "benedetto-spera",
   "name": "Benedetto Spera",
   "category": "mafia",
-  "role": "Boss of Belmonte Mezzagno",
+  "role": "Boss of Belmonte Mezzagno; Commission member",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "belmonte-mezzagno-family",
+   "commission",
+   "corleonesi"
   ],
-  "summary": "Trusted associate of Provenzano; a fugitive from 1994 until his arrest in January 2001.",
+  "summary": "Boss of the Belmonte Mezzagno family and mandamento, a Commission member allied with the Corleonesi and one of Provenzano's most trusted advisers, part of the directorate Provenzano set up after 1995. He was sentenced to life in absentia for the 1992 bombings and was arrested in January 2001 at a farmhouse in Mezzojuso, where he was due to meet Provenzano.",
   "born": {
    "date": "1934-07-01",
    "place": "belmonte-mezzagno",
@@ -5978,15 +6112,42 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1995",
+    "text": "Joined the directorate set up by Provenzano to run Cosa Nostra.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-spera",
+      "note": "Cites Reuters, 12 April 2006; Oliva & Palazzolo, L'altra mafia (2001)."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "2001-01",
+    "text": "Arrested at a farmhouse in Mezzojuso, where he was due to meet Provenzano.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-spera",
+      "note": "Cites BBC News and La Repubblica, 30 January 2001."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His life sentences for the 1992 bombings are stated without a footnote or date"
    ]
   },
-  "wikidata": "Q816848"
+  "wikidata": "Q816848",
+  "conflicts": [
+   "Arrest date: the article text gives 20 January 2001; the cited reports are dated 30 January 2001."
+  ]
  },
  {
   "id": "beppe-alfano",
@@ -8304,11 +8465,13 @@
   "id": "filippo-marchese",
   "name": "Filippo Marchese",
   "category": "mafia",
-  "role": "Boss of Corso dei Mille, Palermo",
+  "role": "Boss of Corso dei Mille; ran the \"room of death\"",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "corso-dei-mille-family",
+   "corleonesi"
   ],
-  "summary": "Head of the Corso dei Mille family in Palermo, nicknamed \"Milinciana\"; suspected of dozens of murders. Died in September 1982.",
+  "summary": "Boss of the Corso dei Mille family, closely tied to the Grecos of Ciaculli, who ran the \"room of death\" near Piazza Sant'Erasmo where about 100 people were killed for the Corleonesi in the Second Mafia War. The informant Vincenzo Sinagra, who worked for him there, later testified at the Maxi Trial. Marchese was himself strangled in September 1982 on Riina's orders; the Maxi Trial sentenced him to life in absentia in 1987, unaware he was dead.",
   "born": {
    "date": "1938-09-11",
    "place": "palermo",
@@ -8336,12 +8499,49 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1981",
+    "text": "Ran the \"room of death\" on Piazza Sant'Erasmo, where about 100 people were killed during the Second Mafia War.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-filippo-marchese",
+      "note": "Cites La Repubblica, 20 October 1984."
+     }
+    ],
+    "event": "second-mafia-war"
+   },
+   {
+    "date": "1982-09",
+    "text": "Lured to a warehouse by Salvatore Montalto and strangled by Pino Greco, Giuseppe Giacomo Gambino and others on Riina's orders, according to the pentito Salvatore Cucuzza.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-filippo-marchese",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1987-12-16",
+    "text": "Sentenced to life in absentia at the Maxi Trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-filippo-marchese",
+      "note": "Cites Reuters, 25 May 1988; La Repubblica, 17 December 1987."
+     }
+    ],
+    "finding": "Life imprisonment in absentia (Maxi Trial, first instance).",
+    "event": "maxi-trial-verdict"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The date of death (10 September 1982) comes from Wikidata; the article says only \"September 1982\""
    ]
   },
   "wikidata": "Q1413934"
@@ -10626,11 +10826,13 @@
   "id": "giovanni-motisi",
   "name": "Giovanni Motisi",
   "category": "mafia",
-  "role": "Head of the Motisi clan",
+  "role": "Pagliarelli boss; fugitive since 1998",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "pagliarelli-family",
+   "corleonesi"
   ],
-  "summary": "Cosa Nostra member and head of the Motisi clan, known as \"'U Pacchiuni\"; listed in 2023 at the top of Italy's most-wanted fugitives.",
+  "summary": "Rose as one of Totò Riina's killers and later grew close to Provenzano. He succeeded his uncle Matteo Motisi at the head of the clan and the Pagliarelli mandamento, and was sentenced to life for the 1985 murder of police officer Beppe Montana. A fugitive since 1998, he was replaced at Pagliarelli by Antonino Rotolo in 2002.",
   "born": {
    "date": "1959-01-01",
    "place": "palermo",
@@ -10646,12 +10848,58 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1985-07-28",
+    "text": "Police officer Beppe Montana was murdered; Motisi was later sentenced to life for it.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-motisi",
+      "note": "Cites Giornale di Sicilia, 17 February 2009."
+     }
+    ],
+    "finding": "Life imprisonment (Montana murder; date of sentence not given)."
+   },
+   {
+    "date": "1998",
+    "text": "Became a fugitive and was placed on the Interior Ministry's most-wanted list.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-motisi",
+      "note": "Cites the Interior Ministry most-wanted list."
+     }
+    ]
+   },
+   {
+    "date": "1999-12-10",
+    "text": "Wanted internationally.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-motisi",
+      "note": "Cites PalermoToday, 29 April 2018."
+     }
+    ]
+   },
+   {
+    "date": "2001-03",
+    "text": "Escaped an attempt to arrest him.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-motisi",
+      "note": "Cites La Repubblica, 24 March 2001."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Still a fugitive according to the article"
    ]
   },
   "wikidata": "Q3767796"
@@ -19293,7 +19541,8 @@
   "category": "cooperator",
   "role": "Maxi Trial witness",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "corso-dei-mille-family"
   ],
   "summary": "Mafioso and one of the collaborators of justice at the heart of the first Maxi Trial.",
   "born": {

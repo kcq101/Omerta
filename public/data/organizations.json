@@ -735,5 +735,60 @@
    }
   ],
   "research": "in-progress"
+ },
+ {
+  "id": "corso-dei-mille-family",
+  "name": "Corso dei Mille family",
+  "nativeName": "Famiglia di Corso dei Mille",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "corso-dei-mille",
+  "summary": "Family of the Corso dei Mille district of Palermo, called by La Repubblica in 1984 \"the most ferocious of the clans\". Under Filippo Marchese it ran the \"room of death\" on Piazza Sant'Erasmo, where about 100 people were killed for the Corleonesi during the Second Mafia War.",
+  "evidence": [
+   {
+    "source": "wp-filippo-marchese",
+    "note": "Cites La Repubblica, 20 October 1984; the Dell'Utri ruling, 11 December 2004."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "pagliarelli-family",
+  "name": "Pagliarelli family",
+  "nativeName": "Famiglia di Pagliarelli",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "pagliarelli",
+  "summary": "Family and mandamento of the Pagliarelli district of Palermo, traditionally controlled by the Motisi. Buscetta named it as one of the three Palermo families that dominated heroin trafficking around 1980. Antonino Rotolo led the mandamento from 2002 until Operation Gotha in 2006.",
+  "evidence": [
+   {
+    "source": "wp-rotolo",
+    "note": "Cites Paoli, Mafia Brotherhoods (2003); Giornale di Sicilia, 17 February 2009."
+   },
+   {
+    "source": "wp-motisi",
+    "note": "Cites Giornale di Sicilia, 17 February 2009."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "belmonte-mezzagno-family",
+  "name": "Belmonte Mezzagno family",
+  "nativeName": "Famiglia di Belmonte Mezzagno",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "belmonte-mezzagno",
+  "summary": "Family and mandamento of Belmonte Mezzagno, south of Palermo, led by Benedetto Spera, a Commission member allied with the Corleonesi and later one of Provenzano's trusted men.",
+  "evidence": [
+   {
+    "source": "wp-spera",
+    "note": "No footnote in the article."
+   }
+  ],
+  "research": "in-progress"
  }
 ]
