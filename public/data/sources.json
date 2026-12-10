@@ -11892,5 +11892,29 @@
   "access": "accessed",
   "retrieved": "2026-12-10",
   "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-michele-zagaria",
+  "title": "Michele Zagaria — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Michele_Zagaria",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-paolo-di-lauro",
+  "title": "Paolo Di Lauro — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Paolo_Di_Lauro",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
  }
 ]
