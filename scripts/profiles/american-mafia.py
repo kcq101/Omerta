@@ -1,0 +1,50 @@
+# Long-form profile: the American Mafia.
+import sys; sys.path.insert(0, '/home/user/omerta/scripts/profiles')
+from _prof import *
+src('wp-american-mafia', 'American Mafia', 'American_Mafia')
+A_ = 'wp-american-mafia'
+def a(note): return ev(A_, note=note)
+sections = [
+S('what', 'What it is',
+ P("The American Mafia grew out of Sicilian and southern Italian emigration to the United States and became, in the twentieth century, a nationwide network of \"families\" each holding its own territory: five in New York and, by mid-century, 26 sanctioned by a national Commission. Its structure was fixed in 1931 by {{salvatore-maranzano|Salvatore Maranzano}}: a boss, an underboss, a consigliere, capos each leading a crew of soldiers, and around them associates of any background who could never become members. Members, \"made men\", had to be of Italian descent; the rule was loosened over the years and restored in 2000 to require two Italian parents.",
+   a('Cites refs [29], [44], [52], [86]–[89] and [95]–[97]. The descriptions of individual ranks have no footnote.')),
+ P("It kept Sicilian forms. Initiation borrowed from nineteenth-century Sicilian confraternities and Masonic lodges: a pricked finger, a burning saint's card and an oath. Omertà, the refusal to cooperate with the authorities, was its first rule. Until a member said so publicly in 1963, the organisation's existence was routinely doubted.",
+   a('Cites refs [90]–[94] and [131]–[135].')),
+),
+S('origins', 'Black Hand, Prohibition and the Castellammarese War',
+ P("Around 1900 Italian neighbourhoods were plagued by \"Black Hand\" extortion letters, often mistaken for the Mafia itself. The first known mafioso in the United States, Giuseppe Esposito, was arrested in New Orleans in 1881 and extradited to Italy. In 1890 the New Orleans police chief David Hennessy was murdered; whether Italians killed him or were framed is still unclear, and on 14 March 1891, after an acquittal, a mob lynched eleven of the nineteen defendants. In New York the Italian-born detective {{joe-petrosino|Joe Petrosino}} made his name fighting extortion and was {{murder-petrosino|murdered in Palermo}} in 1909 while investigating the Mafia's Sicilian roots.",
+   a('Cites refs [29] and [36]–[39].'),
+   ev('wp-petrosino', note='Cites The New York Times, 14 March and 13 May 1909; Purcell (2000); Dash, The First Family (2009).')),
+ P("Prohibition turned neighbourhood gangs into rich organisations: bootlegging dwarfed the traditional rackets, and gangs hijacked each other's shipments and sold \"protection\". In New York two Sicilian factions under Joe Masseria and Maranzano fought the {{castellammarese-war|Castellammarese War}}. Masseria was killed in 1931; Maranzano divided the city into five families and made himself \"boss of all bosses\", and was {{murder-maranzano|murdered}} within months on the orders of {{lucky-luciano|Lucky Luciano}}, who replaced the title with a {{american-commission|Commission}} in which the most powerful bosses had equal votes.",
+   a('Cites refs [29], [45]–[51]. ')),
+),
+S('money', 'How it made money',
+ P("After Prohibition ended in 1933 the families diversified into illegal gambling, loan-sharking, extortion, drug trafficking, fencing and, most profitably, labour racketeering. Control of unions such as the Teamsters and the longshoremen's ILA opened the doors to construction, demolition, waste management, trucking, the waterfront and the garment industry, as well as to union pension funds and to rigged bids.",
+   a('Cites refs [29], [53] and [54].')),
+ P("Las Vegas casinos built with Teamsters pension loans were skimmed for sums estimated in the hundreds of millions of dollars; Havana's casinos were a Mafia investment until Castro banned American capital; a single gasoline-tax fraud is said to have stolen more than 290 million dollars. Sicilian mafiosi imported heroin through pizzerias worth an estimated 1.65 billion dollars, the trade prosecuted in the {{pizza-connection-trial|Pizza Connection}} case.",
+   a('Cites refs [55], [56], [59], [60], [62]–[65].')),
+),
+S('exposure', 'From Kefauver to Valachi',
+ P("In 1951 a Senate committee chaired by Estes Kefauver concluded that a \"sinister criminal organization\" known as the Mafia operated across the country; the hearings were televised, and {{frank-costello|Frank Costello}}'s refusal to answer earned him a contempt sentence. On 14 November 1957 state police raided a meeting of about a hundred mobsters at {{apalachin-meeting|Apalachin}}, New York, and detained more than sixty bosses, confirming a national conspiracy that J. Edgar Hoover had refused to acknowledge.",
+   a('Cites refs [29], [115]–[124].'),
+   ev('wp-costello', note='Cites ref [6] of the Costello article.')),
+ P("In October 1963 Joe Valachi, who believed {{vito-genovese|Vito Genovese}} had marked him for death, testified before a Senate subcommittee: the first public description of the organisation by a member. He made \"cosa nostra\" a household term.",
+   a('Cites refs [125]–[135].'), c='testimony'),
+),
+S('law', 'RICO and the fall of the bosses',
+ P("The Racketeer Influenced and Corrupt Organizations Act of 1970 let prosecutors target a criminal enterprise as a whole. Between 1981 and 1992, 23 bosses were convicted under RICO, and over a thousand family members by 1990. In the Commission Trial, the leaders of New York's families were indicted on 25 February 1985; {{paul-castellano|Paul Castellano}} was {{murder-castellano|murdered}} before the verdict, and eight defendants were convicted on 19 November 1986.",
+   a('Cites refs [29], [54], [67] and [136]–[145].'), c='judicial', note='The Commission Trial convictions are judicial (US District Court, S.D.N.Y., 19 November 1986).'),
+ P("Defections followed. {{john-gotti|John Gotti}}'s underboss Sammy Gravano testified against him, and Gotti was {{gotti-verdict|sentenced to life}} in 1992; the Bonanno boss Joseph Massino, convicted in 2004, began cooperating with prosecutors. In January 2011, 127 defendants were indicted in what was described as the largest operation against the Mafia in American history. Today the Mafia's strength is largely confined to the Northeast and Chicago, and it increasingly hires other gangs for its dirty work.",
+   a('Cites refs [44], [68]–[85] and [147]–[150].')),
+),
+S('image', 'Italian-Americans and the image of the Mafia',
+ P("The Mafia's image has weighed on Italian-Americans for more than a century, from the New Orleans lynching of 1891 onward. In 1970 the Colombo boss {{joseph-colombo|Joseph Colombo}} founded the Italian-American Civil Rights League to protest at what he presented as the stereotyping of Italian-Americans; he was {{shooting-colombo|shot at one of its rallies}} in June 1971.",
+   ev('wp-colombo', note='The founding of the League has no footnote; the shooting cites ref [1].'),
+   a('Cites refs [37]–[39] for the lynching.')),
+ P("Popular culture turned the Mafia into a myth. Mario Puzo's novel The Godfather (1969) and Francis Ford Coppola's films are credited with \"significantly romanticising the Mafia\"; earlier, Scarface (1932) had been loosely based on Al Capone. HBO's The Sopranos, Netflix documentaries such as Fear City, and an entire subgenre of \"mafioso rap\" have kept the image alive.",
+   a('Cites refs [32], [151]–[161].')),
+),
+]
+save_profile('american-mafia',
+ 'How Sicilian emigrants built a nationwide crime network in the United States, made fortunes from Prohibition, unions and casinos, and were brought down by informers and the RICO Act.',
+ sections)
