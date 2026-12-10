@@ -9259,5 +9259,192 @@
   },
   "end": null,
   "notes": "Bonanno's 1964 disappearance was allegedly carried out by Magaddino's men."
+ },
+ {
+  "id": "boss--domenico-raccuglia--altofonte-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "domenico-raccuglia",
+  "to": "altofonte-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-raccuglia",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2009-11-15",
+   "approx": false
+  },
+  "role": "Boss of the family",
+  "rank": "boss"
+ },
+ {
+  "id": "succeeded--giovanni-brusca--domenico-raccuglia",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "giovanni-brusca",
+  "to": "domenico-raccuglia",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-raccuglia",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Considered Brusca's heir."
+ },
+ {
+  "id": "rival--domenico-raccuglia--bernardo-provenzano",
+  "category": "association",
+  "type": "rival",
+  "from": "domenico-raccuglia",
+  "to": "bernardo-provenzano",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-raccuglia",
+    "note": "Cites refs [8] and [9] of the article."
+   }
+  ],
+  "start": {
+   "date": "1998",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "boss--giovanni-nicchi--pagliarelli-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giovanni-nicchi",
+  "to": "pagliarelli-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nicchi",
+    "note": "Cites La Repubblica and Reuters, 6 November 2007."
+   }
+  ],
+  "start": {
+   "date": "2006-06-20",
+   "approx": false
+  },
+  "end": {
+   "date": "2009-12-05",
+   "approx": false
+  },
+  "role": "Regent of the mandamento",
+  "rank": "regent"
+ },
+ {
+  "id": "mentor--antonio-rotolo--giovanni-nicchi",
+  "category": "association",
+  "type": "mentor",
+  "from": "antonio-rotolo",
+  "to": "giovanni-nicchi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nicchi",
+    "note": "Cites Agrigentoweb, 25 June 2007 (police recording)."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Rotolo called Nicchi his godson."
+ },
+ {
+  "id": "succeeded--antonio-rotolo--giovanni-nicchi",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "antonio-rotolo",
+  "to": "giovanni-nicchi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nicchi",
+    "note": "Cites La Repubblica and Reuters, 6 November 2007."
+   }
+  ],
+  "start": {
+   "date": "2006-06-20",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Regent of Pagliarelli after Rotolo's arrest."
+ },
+ {
+  "id": "member--antonino-mandala--villabate-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "antonino-mandala",
+  "to": "villabate-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mandala",
+    "note": "Tagged \"citation needed\" in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Described as head of the Villabate district",
+  "rank": "member"
+ },
+ {
+  "id": "ally--antonino-mandala--bernardo-provenzano",
+  "category": "association",
+  "type": "ally",
+  "from": "antonino-mandala",
+  "to": "bernardo-provenzano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-mandala",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "parent--salvatore-lo-piccolo--sandro-lo-piccolo",
+  "category": "family",
+  "type": "parent",
+  "from": "salvatore-lo-piccolo",
+  "to": "sandro-lo-piccolo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-lo-piccolo"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "rival--antonio-rotolo--sandro-lo-piccolo",
+  "category": "association",
+  "type": "rival",
+  "from": "antonio-rotolo",
+  "to": "sandro-lo-piccolo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-lo-piccolo",
+    "note": "Cites ref [15] of the article."
+   }
+  ],
+  "start": {
+   "date": "2006",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Rotolo reportedly passed a death sentence on Lo Piccolo and his son."
  }
 ]

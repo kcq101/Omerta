@@ -5360,11 +5360,12 @@
   "id": "antonino-mandala",
   "name": "Antonino Mandalà",
   "category": "mafia",
-  "role": "Capomandamento of Villabate",
+  "role": "Villabate mafioso and politician (\"the Lawyer\")",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "villabate-family"
   ],
-  "summary": "Mafioso and politician regarded as head of the Villabate mandamento and a protector of Provenzano.",
+  "summary": "Villabate law graduate and insurance broker, described as head of the Villabate district and a supporter of Provenzano. A Christian Democrat activist, he founded the first Forza Italia club in Villabate in 1994. Arrested for mafia association in 1998 and again in the 2005 \"Grande Mandamento\" operation against Provenzano's network, he received eight years, confirmed on appeal in 2011.",
   "born": {
    "date": "1939-03-25",
    "place": "villabate",
@@ -5380,12 +5381,60 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1998-06-06",
+    "text": "Arrested for mafia association with the Forza Italia deputy Gaspare Giudice; released about two years later when custody terms expired.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mandala",
+      "note": "Cites ref [1] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2005-01-25",
+    "text": "Arrested in Operation \"Grande Mandamento\", in which 82 supporters of Provenzano were arrested.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-mandala",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "2007-04-27",
+    "text": "Sentenced at first instance to eight years.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-mandala",
+      "note": "Cites ref [5] of the article."
+     }
+    ],
+    "finding": "Eight years (first instance)."
+   },
+   {
+    "date": "2011-09-28",
+    "text": "Palermo Court of Appeal sentenced him to eight years.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-mandala",
+      "note": "Cites ref [2] of the article."
+     }
+    ],
+    "finding": "Eight years (appeal, Palermo)."
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His role as head of Villabate is tagged \"citation needed\" in the article",
+    "Political activity (DC, Forza Italia) is unsourced in the article"
    ]
   },
   "wikidata": "Q16527317"
@@ -7546,11 +7595,13 @@
   "id": "domenico-raccuglia",
   "name": "Domenico Raccuglia",
   "category": "mafia",
-  "role": "Boss of Altofonte",
+  "role": "Boss of Altofonte; Brusca's heir",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "altofonte-family",
+   "san-giuseppe-jato"
   ],
-  "summary": "Mafia boss of Altofonte, nicknamed \"U vitirinariu\" (the vet).",
+  "summary": "Boss of the Altofonte family in the San Giuseppe Jato–Partinico mandamento, nicknamed \"u vitirinariu\" and considered Giovanni Brusca's heir. In 1998 he was among the younger bosses who wanted to act without Provenzano, and he backed the Vitales in Partinico. He received life sentences for the 1994 murder of Girolamo La Barbera, father of the pentito Gioacchino La Barbera, for a series of 1990s murders and for the Di Matteo kidnapping and murder. A fugitive from 1996, he was arrested in Calatafimi in November 2009.",
   "born": {
    "date": "1964-10-27",
    "place": "altofonte",
@@ -7565,13 +7616,72 @@
    ]
   },
   "died": null,
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "'u vitirinariu",
+    "evidence": [
+     {
+      "source": "wp-raccuglia"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1998",
+    "text": "Named, with Brusca, Vito Vitale and Messina Denaro, among younger bosses who wanted to act without Provenzano's consent.",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-raccuglia",
+      "note": "Cites refs [8] and [9] of the article."
+     }
+    ]
+   },
+   {
+    "date": "2004",
+    "text": "Second life sentence, for a series of 1990s murders.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-raccuglia",
+      "note": "Cites ref [6] of the article."
+     }
+    ],
+    "finding": "Life imprisonment."
+   },
+   {
+    "date": null,
+    "text": "Life sentence for the kidnapping and murder of Giuseppe Di Matteo.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-raccuglia",
+      "note": "Cites ref [7] of the article."
+     }
+    ],
+    "finding": "Life imprisonment.",
+    "event": "murder-di-matteo"
+   },
+   {
+    "date": "2009-11-15",
+    "text": "Arrested in Calatafimi after about fifteen years on the run.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-raccuglia",
+      "note": "Cites refs [2], [16] and [17] of the article."
+     }
+    ],
+    "event": "arrest-raccuglia"
+   }
+  ],
   "image": "img-domenico-raccuglia",
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The life sentence for the Girolamo La Barbera murder has no footnote",
+    "Dates of the Di Matteo sentence not given"
    ]
   },
   "wikidata": "Q3713203"
@@ -10986,11 +11096,12 @@
   "id": "giovanni-nicchi",
   "name": "Giovanni Nicchi",
   "category": "mafia",
-  "role": "Palermo mafioso",
+  "role": "Regent of the Pagliarelli mandamento; Rotolo's godson",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "pagliarelli-family"
   ],
-  "summary": "Turin-born mafioso wanted from 2006 to 2009 and listed among Italy's thirty most dangerous fugitives.",
+  "summary": "Turin-born son of the mafioso Luigi Nicchi and godson of Antonino Rotolo, who called him \"as if he was my son\". After Rotolo's arrest in Operation Gotha in June 2006, which Nicchi escaped, he was considered regent of the Pagliarelli mandamento and one of the new powers of Palermo's Cosa Nostra. Sentenced in absentia to 18 years in 2008, he was arrested in Palermo in December 2009.",
   "born": {
    "date": "1981-02-16",
    "place": null,
@@ -11006,14 +11117,70 @@
    "circumstances": "Born in Torino."
   },
   "died": null,
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "Gianni Nicchi",
+    "evidence": [
+     {
+      "source": "wp-nicchi"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "2006-06-20",
+    "text": "Escaped arrest in Operation Gotha and became a fugitive.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-nicchi",
+      "note": "Cites the Operation Gotha indictment."
+     }
+    ],
+    "event": "operation-gotha"
+   },
+   {
+    "date": "2008-01-21",
+    "text": "Sentenced in absentia by the Palermo court to 18 years under the abbreviated procedure.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-nicchi",
+      "note": "Cites La Repubblica, 21 January 2008; AP, 5 December 2009."
+     }
+    ],
+    "finding": "18 years (abbreviated procedure, Palermo)."
+   },
+   {
+    "date": "2008-02-07",
+    "text": "Indicted in Operation Old Bridge.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-nicchi",
+      "note": "Cites La Repubblica, 7 February 2008."
+     }
+    ],
+    "event": "operation-old-bridge"
+   },
+   {
+    "date": "2009-12-05",
+    "text": "Arrested in Palermo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-nicchi",
+      "note": "Cites La Repubblica and BBC News, 5 December 2009."
+     }
+    ],
+    "event": "arrest-nicchi"
+   }
+  ],
   "image": "img-giovanni-nicchi",
   "research": {
-   "status": "index-card",
-   "gaps": [
-    "Index card: only the essentials are recorded so far"
-   ]
+   "status": "tertiary-index",
+   "gaps": []
   },
   "wikidata": "Q3767818"
  },
@@ -18932,7 +19099,8 @@
   "category": "mafia",
   "role": "Son of Salvatore Lo Piccolo",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "san-lorenzo-family"
   ],
   "summary": "Palermo mafioso, son of boss Salvatore Lo Piccolo.",
   "born": {
@@ -18950,7 +19118,20 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "2007-11-05",
+    "text": "Arrested with his father at a villa in Giardinello, with Gaspare Pulizzi and Andrea Adamo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-lo-piccolo",
+      "note": "Cites refs [19] and [20] of the article."
+     }
+    ],
+    "event": "arrest-lo-piccolo"
+   }
+  ],
   "image": null,
   "research": {
    "status": "index-card",

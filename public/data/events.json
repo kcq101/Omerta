@@ -1387,6 +1387,11 @@
     "person": "benedetto-capizzi",
     "role": "sentenced to 30 years (2010)",
     "classification": "judicial"
+   },
+   {
+    "person": "domenico-raccuglia",
+    "role": "sentenced to life",
+    "classification": "judicial"
    }
   ],
   "orgs": [],
@@ -1961,6 +1966,16 @@
   "participants": [
    {
     "person": "salvatore-lo-piccolo",
+    "role": "arrested",
+    "classification": "corroborated"
+   },
+   {
+    "person": "sandro-lo-piccolo",
+    "role": "arrested with his father",
+    "classification": "corroborated"
+   },
+   {
+    "person": "gaspare-pulizzi",
     "role": "arrested",
     "classification": "corroborated"
    }
@@ -3449,6 +3464,11 @@
     "person": "antonino-cina",
     "role": "arrested; part of Rotolo's triumvirate",
     "classification": "corroborated"
+   },
+   {
+    "person": "giovanni-nicchi",
+    "role": "escaped arrest",
+    "classification": "corroborated"
    }
   ],
   "orgs": [
@@ -3960,5 +3980,57 @@
    "gambino-family"
   ],
   "finding": "Guilty on all counts (US District Court, E.D.N.Y., 2 April 1992); life imprisonment without parole and a $250,000 fine (23 June 1992)."
+ },
+ {
+  "id": "arrest-raccuglia",
+  "title": "Domenico Raccuglia arrested",
+  "date": "2009-11-15",
+  "location": null,
+  "type": "arrest",
+  "summary": "Domenico Raccuglia, boss of Altofonte and on the most-wanted list since 1996, was arrested in Calatafimi, province of Trapani, after about fifteen years on the run.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-raccuglia",
+    "note": "Cites refs [2], [16] and [17] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "domenico-raccuglia",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "altofonte-family"
+  ]
+ },
+ {
+  "id": "arrest-nicchi",
+  "title": "Gianni Nicchi arrested",
+  "date": "2009-12-05",
+  "location": "palermo",
+  "type": "arrest",
+  "summary": "Gianni Nicchi, regent of the Pagliarelli mandamento and a fugitive since escaping Operation Gotha in 2006, was arrested in Palermo.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nicchi",
+    "note": "Cites La Repubblica and BBC News, 5 December 2009."
+   }
+  ],
+  "participants": [
+   {
+    "person": "giovanni-nicchi",
+    "role": "arrested",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "pagliarelli-family"
+  ]
  }
 ]

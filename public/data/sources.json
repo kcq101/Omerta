@@ -11030,5 +11030,41 @@
   "access": "accessed",
   "retrieved": "2026-12-10",
   "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-raccuglia",
+  "title": "Domenico Raccuglia — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Domenico_Raccuglia",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-nicchi",
+  "title": "Gianni Nicchi — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gianni_Nicchi",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "wp-mandala",
+  "title": "Antonino Mandalà — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Antonino_Mandal%C3%A0",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
  }
 ]
