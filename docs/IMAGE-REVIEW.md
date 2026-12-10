@@ -22,3 +22,13 @@ Policy (owner's decision, 10 Dec 2026): show only images whose licence can be ve
 | dalla Chiesa (alternative) | Generale-dei-carabinieri-…jpg | Commons metadata is empty. |
 
 Files that exist only on English or Italian Wikipedia (non-free "fair use" uploads, such as the mugshots of Bontade and Pino Greco) are not used, because their licence does not cover this site.
+
+## Review 2: wider Commons search, 10 December 2026
+
+No further acceptances. The candidates were:
+- The same doubtful "own work" uploads as in review 1.
+- Crime-scene photographs of Stefano Bontade's body, rejected as unsuitable for a portrait and mostly carrying doubtful CC claims.
+- A 1952 group photo that includes Gaetano Badalamenti (public domain). The image is too small to identify him reliably, so it is kept for a possible event record.
+- Unrelated files.
+
+Where a non-free photograph exists on Wikipedia, the dossier links to it instead of copying it.

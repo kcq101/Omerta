@@ -699,7 +699,12 @@
   },
   "conflicts": [
    "Giuseppe Letizia's age is given as 11 in the Navarra article and as 12 in the Rizzotto article."
-  ]
+  ],
+  "externalImage": {
+   "url": "https://en.wikipedia.org/wiki/Michele_Navarra",
+   "label": "Wikipedia",
+   "note": "A photograph appears in this article under a non-free (fair-use) licence that does not extend to this site."
+  }
  },
  {
   "id": "leoluca-bagarella",
@@ -818,7 +823,12 @@
   },
   "conflicts": [
    "The year of Vincenzina Marchese's death is given as 1995 in the article's infobox, but the cited la Repubblica report is dated 17 January 1996. Her death is reported only through pentito Toni Calvaruso's account (attributed testimony)."
-  ]
+  ],
+  "externalImage": {
+   "url": "https://en.wikipedia.org/wiki/Leoluca_Bagarella",
+   "label": "Wikipedia",
+   "note": "A photograph appears in this article under a non-free (fair-use) licence that does not extend to this site."
+  }
  },
  {
   "id": "calogero-bagarella",
@@ -1326,7 +1336,12 @@
     "No judicial finding on his murder located yet"
    ]
   },
-  "fullName": "Stefano Bontade (also Bontate)"
+  "fullName": "Stefano Bontade (also Bontate)",
+  "externalImage": {
+   "url": "https://en.wikipedia.org/wiki/Stefano_Bontade",
+   "label": "Wikipedia",
+   "note": "A photograph appears in this article under a non-free (fair-use) licence that does not extend to this site."
+  }
  },
  {
   "id": "salvatore-inzerillo",
@@ -1720,6 +1735,11 @@
   "research": {
    "status": "tertiary-index",
    "gaps": []
+  },
+  "externalImage": {
+   "url": "https://en.wikipedia.org/wiki/Giovanni_Brusca",
+   "label": "Wikipedia",
+   "note": "A photograph appears in this article under a non-free (fair-use) licence that does not extend to this site."
   }
  },
  {
@@ -1944,6 +1964,11 @@
   "research": {
    "status": "tertiary-index",
    "gaps": []
+  },
+  "externalImage": {
+   "url": "https://en.wikipedia.org/wiki/Matteo_Messina_Denaro",
+   "label": "Wikipedia",
+   "note": "A photograph appears in this article under a non-free (fair-use) licence that does not extend to this site. It is a police identikit (composite drawing), not a photograph."
   }
  },
  {
@@ -2239,6 +2264,11 @@
   "research": {
    "status": "tertiary-index",
    "gaps": []
+  },
+  "externalImage": {
+   "url": "https://en.wikipedia.org/wiki/Giuseppe_Cal%C3%B2",
+   "label": "Wikipedia",
+   "note": "A photograph appears in this article under a non-free (fair-use) licence that does not extend to this site."
   }
  },
  {
@@ -2332,6 +2362,11 @@
     "Birth and death dates not established in sources consulted",
     "The 'uncle' relationship to Michele Greco is reported in a single source and is not yet represented as a family link"
    ]
+  },
+  "externalImage": {
+   "url": "https://en.wikipedia.org/wiki/Giuseppe_Greco",
+   "label": "Wikipedia",
+   "note": "A photograph appears in this article under a non-free (fair-use) licence that does not extend to this site."
   }
  },
  {

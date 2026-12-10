@@ -13,7 +13,7 @@ export interface LifeEvent { date: PartialDate | null; place: string | null; evi
 export interface Person {
   id: string; name: string; fullName?: string; category: string; role: string; orgs: string[]; summary: string;
   born: LifeEvent | null; died: LifeEvent | null; aliases: Alias[]; facts: Fact[]; image: string | null;
-  research: { status: string; gaps: string[] }; conflicts?: string[];
+  research: { status: string; gaps: string[] }; conflicts?: string[]; externalImage?: { url: string; label: string; note: string };
 }
 export interface Organization {
   id: string; name: string; nativeName?: string; kind: string; parent?: string; region: string; seat?: string; color?: string;
