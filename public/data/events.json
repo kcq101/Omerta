@@ -412,6 +412,11 @@
     "person": "bernardo-provenzano",
     "role": "leader of the winning faction",
     "classification": "corroborated"
+   },
+   {
+    "person": "antonino-madonia",
+    "role": "killer, per the article",
+    "classification": "alleged"
    }
   ],
   "orgs": [
@@ -502,6 +507,11 @@
     "role": "convicted",
     "classification": "judicial",
     "note": "Life sentence; confessed in 1996."
+   },
+   {
+    "person": "nene-geraci",
+    "role": "convicted (Commission)",
+    "classification": "judicial"
    }
   ],
   "orgs": [],
@@ -562,6 +572,11 @@
     "role": "convicted",
     "classification": "judicial",
     "note": "Life sentence, June 2002."
+   },
+   {
+    "person": "nene-geraci",
+    "role": "convicted",
+    "classification": "judicial"
    }
   ],
   "orgs": [],
@@ -1077,6 +1092,16 @@
     "role": "convicted",
     "classification": "judicial",
     "note": "Life sentence."
+   },
+   {
+    "person": "nene-geraci",
+    "role": "convicted",
+    "classification": "judicial"
+   },
+   {
+    "person": "michelangelo-la-barbera",
+    "role": "convicted",
+    "classification": "judicial"
    }
   ],
   "orgs": [
@@ -1148,6 +1173,11 @@
     "role": "convicted",
     "classification": "judicial",
     "note": "Life sentence (Borsellino-bis)."
+   },
+   {
+    "person": "michelangelo-la-barbera",
+    "role": "convicted",
+    "classification": "judicial"
    }
   ],
   "orgs": [
@@ -1501,6 +1531,11 @@
     "person": "leoluca-bagarella",
     "role": "accused as killer; acquitted",
     "classification": "alleged"
+   },
+   {
+    "person": "nene-geraci",
+    "role": "convicted (Commission)",
+    "classification": "judicial"
    }
   ],
   "orgs": [
@@ -2000,6 +2035,11 @@
     "role": "convicted",
     "classification": "judicial",
     "note": "Life sentence."
+   },
+   {
+    "person": "michelangelo-la-barbera",
+    "role": "convicted",
+    "classification": "judicial"
    }
   ],
   "orgs": [
@@ -2038,6 +2078,11 @@
     "role": "Commission member who ordered the murder",
     "classification": "judicial",
     "note": "Life sentence, 12 April 1995."
+   },
+   {
+    "person": "nene-geraci",
+    "role": "convicted (Commission)",
+    "classification": "judicial"
    }
   ],
   "orgs": [
@@ -2516,6 +2561,21 @@
     "person": "calcedonio-di-pisa",
     "role": "first victim",
     "classification": "corroborated"
+   },
+   {
+    "person": "cesare-manzella",
+    "role": "killed by car bomb, April 1963",
+    "classification": "corroborated"
+   },
+   {
+    "person": "pietro-torretta",
+    "role": "sided with the La Barberas",
+    "classification": "corroborated"
+   },
+   {
+    "person": "salvatore-greco-the-engineer",
+    "role": "Greco leader",
+    "classification": "corroborated"
    }
   ],
   "orgs": [
@@ -2581,6 +2641,79 @@
   ],
   "orgs": [
    "cosa-nostra"
+  ]
+ },
+ {
+  "id": "trial-of-the-114",
+  "title": "Trial of the 114 (Catanzaro)",
+  "date": "1968-12-22",
+  "location": "catanzaro",
+  "type": "verdict",
+  "summary": "Mass trial in Catanzaro of mafiosi indicted after the First Mafia War and the Ciaculli bomb, on the investigation of judge Cesare Terranova. Most defendants were acquitted or received light sentences; Pietro Torretta (27 years) and Angelo La Barbera (22 years) were among the few given heavy terms.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-torretta",
+    "note": "Cites The New York Times, 24 December 1968; Dickie, Cosa Nostra (2004), p. 325."
+   },
+   {
+    "source": "wp-angelo-la-barbera",
+    "note": "Cites The New York Times, 24 December 1968."
+   }
+  ],
+  "participants": [
+   {
+    "person": "pietro-torretta",
+    "role": "sentenced to 27 years",
+    "classification": "judicial"
+   },
+   {
+    "person": "angelo-la-barbera",
+    "role": "sentenced to 22 years",
+    "classification": "judicial"
+   },
+   {
+    "person": "salvatore-greco-the-engineer",
+    "role": "10-year term in absentia reported without a footnote",
+    "classification": "corroborated",
+    "note": "No footnote in the article."
+   },
+   {
+    "person": "cesare-terranova",
+    "role": "investigating judge",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "finding": "Sentences reported by The New York Times, 24 December 1968.",
+  "approx": true
+ },
+ {
+  "id": "murder-manzella",
+  "title": "Murder of Cesare Manzella",
+  "date": "1963-04-26",
+  "location": "cinisi",
+  "type": "murder",
+  "summary": "Cesare Manzella, head of the Cinisi family and an ally of the Grecos, was killed by a car bomb on his estate during the First Mafia War.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-manzella",
+    "note": "Cites Lewis, The Honoured Society; Dickie, Cosa Nostra (2004)."
+   }
+  ],
+  "participants": [
+   {
+    "person": "cesare-manzella",
+    "role": "victim",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "cosa-nostra",
+   "cinisi"
   ]
  }
 ]

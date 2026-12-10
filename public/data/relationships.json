@@ -4557,5 +4557,410 @@
   },
   "end": null,
   "notes": "Took over Cinisi after Badalamenti's expulsion."
+ },
+ {
+  "id": "ally--pietro-torretta--angelo-la-barbera",
+  "category": "association",
+  "type": "ally",
+  "from": "pietro-torretta",
+  "to": "angelo-la-barbera",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-torretta",
+    "note": "Cites Servadio (1976), p. 179."
+   }
+  ],
+  "start": {
+   "date": "1962",
+   "approx": false
+  },
+  "end": {
+   "date": "1963",
+   "approx": false
+  }
+ },
+ {
+  "id": "associate--tommaso-buscetta--pietro-torretta",
+  "category": "association",
+  "type": "associate",
+  "from": "tommaso-buscetta",
+  "to": "pietro-torretta",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-torretta",
+    "note": "Cites Dickie (2004), p. 314."
+   }
+  ],
+  "start": {
+   "date": "1963",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "deputy--gaetano-badalamenti--cinisi",
+  "category": "hierarchy",
+  "type": "deputy",
+  "from": "gaetano-badalamenti",
+  "to": "cinisi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-manzella",
+    "note": "Cites Shawcross & Young, Men of Honour (1987)."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1963-04-26",
+   "approx": false
+  },
+  "role": "Deputy to Cesare Manzella",
+  "rank": "underboss"
+ },
+ {
+  "id": "member--cesare-manzella--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "cesare-manzella",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-manzella",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1958",
+   "approx": true
+  },
+  "end": {
+   "date": "1963-04-26",
+   "approx": false
+  },
+  "role": "Member of the first Commission",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "consigliere--gaetano-riina--corleonesi",
+  "category": "hierarchy",
+  "type": "consigliere",
+  "from": "gaetano-riina",
+  "to": "corleonesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-gaetano-riina",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1982",
+   "approx": false
+  },
+  "end": null,
+  "role": "Consigliere",
+  "rank": "consigliere"
+ },
+ {
+  "id": "sibling--gaetano-riina--salvatore-riina",
+  "category": "family",
+  "type": "sibling",
+  "from": "gaetano-riina",
+  "to": "salvatore-riina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-gaetano-riina",
+    "note": "Cites swissinfo.ch and The Telegraph, 1 July 2011."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "associate--gaetano-riina--mariano-agate",
+  "category": "association",
+  "type": "associate",
+  "from": "gaetano-riina",
+  "to": "mariano-agate",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-gaetano-riina",
+    "note": "Cites La Repubblica, 6 July 1993."
+   }
+  ],
+  "start": {
+   "date": "1975",
+   "approx": true
+  },
+  "end": null
+ },
+ {
+  "id": "boss--vincenzo-virga--trapani-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "vincenzo-virga",
+  "to": "trapani-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-virga",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1982",
+   "approx": false
+  },
+  "end": {
+   "date": "2001-02-21",
+   "approx": false
+  },
+  "role": "Boss and capomandamento",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "boss--salvatore-minore--trapani-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "salvatore-minore",
+  "to": "trapani-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-virga",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1982-11-20",
+   "approx": false
+  },
+  "role": "Boss",
+  "rank": "boss"
+ },
+ {
+  "id": "succeeded--salvatore-minore--vincenzo-virga",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "salvatore-minore",
+  "to": "vincenzo-virga",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-virga",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1982",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Virga took over Trapani after Minore's murder."
+ },
+ {
+  "id": "ally--vincenzo-virga--bernardo-provenzano",
+  "category": "association",
+  "type": "ally",
+  "from": "vincenzo-virga",
+  "to": "bernardo-provenzano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-virga",
+    "note": "Cites La Repubblica, 21 February 2001."
+   }
+  ],
+  "start": {
+   "date": "1993",
+   "approx": true
+  },
+  "end": null
+ },
+ {
+  "id": "cousin--salvatore-greco-ciaschiteddu--salvatore-greco-the-engineer",
+  "category": "family",
+  "type": "cousin",
+  "from": "salvatore-greco-ciaschiteddu",
+  "to": "salvatore-greco-the-engineer",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-greco-engineer"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "member--salvatore-greco-the-engineer--ciaculli-greco",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "salvatore-greco-the-engineer",
+  "to": "ciaculli-greco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-greco-engineer",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Leader alongside his cousin",
+  "rank": "member"
+ },
+ {
+  "id": "boss--salvatore-montalto--villabate-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "salvatore-montalto",
+  "to": "villabate-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-montalto",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": true
+  },
+  "end": {
+   "date": "1982-11-07",
+   "approx": false
+  },
+  "role": "Capomandamento",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "betrayal--salvatore-montalto--salvatore-inzerillo",
+  "category": "association",
+  "type": "betrayal",
+  "from": "salvatore-montalto",
+  "to": "salvatore-inzerillo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-montalto",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Inzerillo's right-hand man who switched to the Corleonesi."
+ },
+ {
+  "id": "boss--nene-geraci--partinico-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "nene-geraci",
+  "to": "partinico-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-geraci",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Boss of the historic Partinico family",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "member--nene-geraci--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "nene-geraci",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-geraci",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1975",
+   "approx": true
+  },
+  "end": null,
+  "role": "Capomandamento, Partinico",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "boss--antonino-madonia--resuttana-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "antonino-madonia",
+  "to": "resuttana-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nino-madonia",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1988",
+   "approx": true
+  },
+  "end": {
+   "date": "1989-12",
+   "approx": false
+  },
+  "role": "Regent for his imprisoned father",
+  "rank": "regent"
+ },
+ {
+  "id": "parent--francesco-madonia--antonino-madonia",
+  "category": "family",
+  "type": "parent",
+  "from": "francesco-madonia",
+  "to": "antonino-madonia",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-nino-madonia"
+   },
+   {
+    "source": "wp-francesco-madonia"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "boss--michelangelo-la-barbera--passo-di-rigano",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "michelangelo-la-barbera",
+  "to": "passo-di-rigano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-michelangelo-la-barbera",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1994-12-04",
+   "approx": false
+  },
+  "role": "Capomandamento, Passo di Rigano–Boccadifalco, after his cousin Salvatore Buscemi",
+  "rank": "capomandamento"
  }
 ]

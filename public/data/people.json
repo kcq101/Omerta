@@ -5253,12 +5253,13 @@
   "id": "antonino-madonia",
   "name": "Antonino Madonia",
   "category": "mafia",
-  "role": "Boss of Resuttana",
+  "role": "Regent of Resuttana; Corleonesi killer",
   "orgs": [
    "cosa-nostra",
-   "commission"
+   "resuttana-family",
+   "corleonesi"
   ],
-  "summary": "Eldest son of Francesco Madonia; head of the Resuttana family, with seven life sentences for murders.",
+  "summary": "Eldest son of Francesco Madonia and one of the killers Totò Riina relied on in the Second Mafia War. Sentenced to 15 years at the Maxi Trial, he was released after a year and made regent of Resuttana for his imprisoned father. Arrested again in December 1989 with a ledger of about 150 businesses paying protection money, he has since received several life sentences, most recently in 2021 for the 1989 murder of police officer Antonino Agostino and his wife.",
   "born": {
    "date": "1952-09-14",
    "place": "palermo",
@@ -5274,12 +5275,83 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1971",
+    "text": "Arrested with his father after about 400 sticks of dynamite were found on the family estate.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-nino-madonia",
+      "note": "Cites PalermoToday, 16 March 2020; La Repubblica, 29 May 1992."
+     }
+    ]
+   },
+   {
+    "date": "1981",
+    "text": "Named as responsible for the killings of Stefano Bontade, Salvatore Inzerillo and Rosario Riccobono in the Second Mafia War.",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-nino-madonia",
+      "note": "Cites L'Unità, 10 March 1993, p. 9."
+     }
+    ],
+    "event": "second-mafia-war"
+   },
+   {
+    "date": "1987-05",
+    "text": "Arrested with his father and brother Giuseppe.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-nino-madonia",
+      "note": "Cites La Repubblica, 31 December 1989."
+     }
+    ]
+   },
+   {
+    "date": "1988",
+    "text": "Released; Riina made him regent of the Resuttana mandamento in place of his father.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-nino-madonia",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1989-12",
+    "text": "Arrested in Via Mariano D'Amelio with an extortion ledger listing about 150 businesses.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-nino-madonia",
+      "note": "Cites Stille, Excellent Cadavers, pp. 346–47; La Repubblica, 10 April 1993."
+     }
+    ]
+   },
+   {
+    "date": "2021-03-19",
+    "text": "Sentenced to life by the Palermo GUP for the 1989 murders of police officer Antonino Agostino and his wife Ida Castelluccio.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-nino-madonia",
+      "note": "Cites Il Fatto Quotidiano and AGI, 19 March 2021."
+     }
+    ],
+    "finding": "Life imprisonment, GUP of Palermo (abbreviated trial)."
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The article says he received seven life sentences, without a footnote",
+    "His roles in the dalla Chiesa, Chinnici and Cassarà murders are listed without footnotes; the Mattarella attribution was never tried"
    ]
   },
   "wikidata": "Q3619083"
@@ -6904,12 +6976,13 @@
   "id": "cesare-manzella",
   "name": "Cesare Manzella",
   "category": "mafia",
-  "role": "Boss in post-war Cinisi",
+  "role": "Boss of Cinisi; member of the first Commission",
   "orgs": [
    "cosa-nostra",
-   "cinisi"
+   "cinisi",
+   "commission"
   ],
-  "summary": "One of the post-war Mafia bosses of Cinisi; killed in April 1963 by a bomb in an Alfa Romeo Giulietta.",
+  "summary": "Head of the Cinisi family, with Gaetano Badalamenti as his deputy, and a member of the first Commission. Expelled from the United States in 1947, he was also president of Catholic Action in Cinisi. A co-financer of the heroin shipment at the root of the First Mafia War, he was killed by a car bomb in April 1963. He was an uncle by marriage of Peppino Impastato.",
   "born": {
    "date": "1897-12-18",
    "place": "cinisi",
@@ -6937,12 +7010,60 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1947",
+    "text": "Expelled by US authorities.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-manzella",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1958",
+    "text": "Member of the first Commission.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-manzella",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1962",
+    "text": "Co-financed, with the Grecos and the La Barberas, the heroin shipment whose disputed weight led to the First Mafia War.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-manzella",
+      "note": "No footnote in the article."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1963-04-26",
+    "text": "Killed by a car bomb.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-manzella",
+      "note": "Cites Lewis, The Honoured Society; Dickie, Cosa Nostra (2004)."
+     }
+    ],
+    "event": "murder-manzella"
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Page numbers for Shawcross & Young, Lewis and Dickie are not stated"
    ]
   },
   "wikidata": "Q3665465"
@@ -9375,11 +9496,13 @@
   "id": "gaetano-riina",
   "name": "Gaetano Riina",
   "category": "mafia",
-  "role": "Corleone mafioso (\"Zu Tano\")",
+  "role": "Brother of Totò Riina; Corleonesi consigliere",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "corleonesi",
+   "mazara-family"
   ],
-  "summary": "Cosa Nostra mafioso, younger brother of Totò Riina; died at Mazara del Vallo in February 2024.",
+  "summary": "Elder brother of Totò Riina, injured as a boy in the 1943 explosion that killed their father and younger brother. From the 1970s he lived in Mazara del Vallo as a partner of Mariano Agate; in 1985 judge Alberto Giacomelli ordered his villa there confiscated, and Giacomelli was murdered in 1988. Arrested in 2011 for Mafia association, he was released to house arrest in 2021 and died in Mazara in 2024.",
   "born": {
    "date": "1933-11-05",
    "place": "corleone",
@@ -9407,12 +9530,79 @@
    ]
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1943",
+    "text": "Injured in a bomb explosion that killed his father Giovanni and brother Francesco.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-gaetano-riina",
+      "note": "Cites Virgilio.it, 24 February 2024."
+     }
+    ]
+   },
+   {
+    "date": "1982",
+    "text": "Appointed consigliere of the Corleonesi.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-gaetano-riina",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1985-01-28",
+    "text": "Judge Alberto Giacomelli ordered the confiscation of his villa and land in Mazara del Vallo.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-gaetano-riina",
+      "note": "Cites La Repubblica, 10 September 2009; RaiNews, 19 July 2017."
+     }
+    ]
+   },
+   {
+    "date": "2011-07-01",
+    "text": "Arrested with two grandsons after two years of Carabinieri wiretaps, accused of Mafia association.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-gaetano-riina",
+      "note": "Cites UPI and La Repubblica, 1 July 2011."
+     }
+    ]
+   },
+   {
+    "date": "2021-04-21",
+    "text": "Released to house arrest in Trapani province.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-gaetano-riina",
+      "note": "Cites TG24 Sky; PalermoToday, 21 April 2021."
+     }
+    ]
+   },
+   {
+    "date": "2024-02-22",
+    "text": "Died in Mazara del Vallo, aged 90.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-gaetano-riina",
+      "note": "No footnote in the article."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The court and length of his Mafia-association sentence are not given"
    ]
   },
   "wikidata": "Q26972573"
@@ -14365,12 +14555,14 @@
   "id": "michelangelo-la-barbera",
   "name": "Michelangelo La Barbera",
   "category": "mafia",
-  "role": "Commission member",
+  "role": "Capomandamento of Passo di Rigano–Boccadifalco; Commission member",
   "orgs": [
    "cosa-nostra",
-   "commission"
+   "passo-di-rigano",
+   "commission",
+   "corleonesi"
   ],
-  "summary": "Palermo mafioso, member of Cosa Nostra's provincial Commission.",
+  "summary": "Boccadifalco mafioso who sided with the Corleonesi in the Second Mafia War with his cousin Salvatore Buscemi, then succeeded him at the head of the Passo di Rigano–Boccadifalco mandamento and on the Commission. Arrested in December 1994, he received life sentences for the Capaci bombing, the murder of Salvo Lima, Via D'Amelio and the 1983 killing of Carabinieri captain Mario D'Aleo. He was acquitted of the Pecorelli murder.",
   "born": {
    "date": "1943-09-10",
    "place": "palermo",
@@ -14386,12 +14578,99 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1981",
+    "text": "Sided with the Corleonesi; with his cousin Salvatore Buscemi he killed Calogero Di Maggio and Santo Inzerillo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-michelangelo-la-barbera",
+      "note": "Cites La Repubblica, 6 October 2002."
+     }
+    ],
+    "event": "second-mafia-war"
+   },
+   {
+    "date": "1994-12-04",
+    "text": "Arrested after eight months on the run.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-michelangelo-la-barbera",
+      "note": "Cites La Repubblica, 4 December 1994."
+     }
+    ]
+   },
+   {
+    "date": "1997-09-26",
+    "text": "Sentenced to life for the Capaci bombing.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-michelangelo-la-barbera",
+      "note": "Cites La Repubblica, 27 September 1997; Fondazione Falcone."
+     }
+    ],
+    "finding": "Life imprisonment (Capaci, first instance).",
+    "event": "capaci-bombing"
+   },
+   {
+    "date": "1998-07-15",
+    "text": "Sentenced to life for the murder of Salvo Lima.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-michelangelo-la-barbera",
+      "note": "Cites Corriere della Sera, 16 July 1998."
+     }
+    ],
+    "finding": "Life imprisonment (Lima murder).",
+    "event": "murder-lima"
+   },
+   {
+    "date": "1999-12",
+    "text": "Sentenced to life in the Borsellino ter trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-michelangelo-la-barbera",
+      "note": "Cites La Repubblica, 9 December 1999."
+     }
+    ],
+    "finding": "Life imprisonment (Via D'Amelio, Borsellino ter).",
+    "event": "via-damelio-bombing"
+   },
+   {
+    "date": "2002-11-17",
+    "text": "Acquitted of being one of the gunmen in the 1979 murder of journalist Mino Pecorelli.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-michelangelo-la-barbera",
+      "note": "Cites La Repubblica, 17 November 2002; Corriere della Sera, 18 November 2002."
+     }
+    ],
+    "finding": "Acquitted (Pecorelli murder)."
+   },
+   {
+    "date": "2005-04-20",
+    "text": "The Court of Cassation made final his life sentence in the \"Tempesta\" trial, covering the 1983 murder of Captain Mario D'Aleo and two Carabinieri.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-michelangelo-la-barbera",
+      "note": "Cites La Repubblica, 21 April 2005."
+     }
+    ],
+    "finding": "Life imprisonment, final (Court of Cassation)."
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His Commission seat and role in the 1991–92 decisions have no footnote"
    ]
   },
   "wikidata": "Q116687563"
@@ -14565,13 +14844,16 @@
  },
  {
   "id": "nene-geraci",
-  "name": "Nenè Geraci",
+  "name": "Antonino \"Nenè\" Geraci",
   "category": "mafia",
-  "role": "Historic boss of Partinico (\"Nenè\")",
+  "role": "Boss of Partinico; Commission member (\"il vecchio\")",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "partinico-family",
+   "commission",
+   "corleonesi"
   ],
-  "summary": "The historic Mafia boss of Partinico, also known as \"the old man\".",
+  "summary": "Patriarch of the Partinico family and a Commission member from the mid-1970s, allied with the Corleonesi; Buscetta said he looked after Totò Riina while Riina was a fugitive in Partinico. In 1995–2002 he received a string of life sentences as a Commission member, for the murders of dalla Chiesa, Mattarella, La Torre, Terranova and Chinnici and for the Capaci bombing. He died at home in Partinico in 2007.",
   "born": {
    "date": "1917-01-02",
    "place": "partinico",
@@ -14598,13 +14880,99 @@
     }
    ]
   },
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "il vecchio",
+    "evidence": [
+     {
+      "source": "wp-geraci"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1995-03-18",
+    "text": "Sentenced to life, with other Commission members, for the murders of Carlo Alberto dalla Chiesa, Boris Giuliano and Paolo Giaccone and the circonvallazione massacre.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-geraci",
+      "note": "Cites Corriere della Sera, 18 March 1995."
+     }
+    ],
+    "finding": "Life imprisonment.",
+    "event": "murder-dalla-chiesa"
+   },
+   {
+    "date": "1995-04-12",
+    "text": "Sentenced to life for the political murders of Piersanti Mattarella, Pio La Torre and Michele Reina.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-geraci",
+      "note": "Cites La Repubblica, 13 April 1995."
+     }
+    ],
+    "finding": "Life imprisonment.",
+    "event": "murder-mattarella"
+   },
+   {
+    "date": "1997-06",
+    "text": "Sentenced to life for the murder of Cesare Terranova.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-geraci",
+      "note": "Cites Corriere della Sera, 4 June 1997."
+     }
+    ],
+    "finding": "Life imprisonment.",
+    "event": "murder-terranova"
+   },
+   {
+    "date": "1997-09-26",
+    "text": "Sentenced to life for the Capaci bombing.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-geraci",
+      "note": "Cites La Repubblica, 27 September 1997; Fondazione Falcone."
+     }
+    ],
+    "finding": "Life imprisonment (Capaci, first instance).",
+    "event": "capaci-bombing"
+   },
+   {
+    "date": "2002-06",
+    "text": "Sentenced to life by the Caltanissetta Corte d'Assise for the Chinnici bombing; confirmed on appeal and by the Cassation in November 2003.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-geraci",
+      "note": "Cites La Repubblica, 26 June 2002 and 22 November 2003; Adnkronos, 21 November 2003."
+     }
+    ],
+    "finding": "Life imprisonment, final November 2003.",
+    "event": "murder-chinnici"
+   },
+   {
+    "date": "2007-02-06",
+    "text": "Died at home in Partinico, aged 90.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-geraci",
+      "note": "Cites La Repubblica, February 2007."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Commission seat (mid-1970s) and the Riina hideout claim have no footnote"
    ]
   },
   "wikidata": "Q541885"
@@ -15501,11 +15869,11 @@
   "id": "pietro-torretta",
   "name": "Pietro Torretta",
   "category": "mafia",
-  "role": "Palermo mafioso",
+  "role": "Palermo boss of the \"new Mafia\"",
   "orgs": [
    "cosa-nostra"
   ],
-  "summary": "Mafioso who was a protagonist of the First Mafia War; died on Asinara in October 1975.",
+  "summary": "Palermo mafioso, probably the son of a mafioso named in the 1898–1900 Sangiorgi reports, and once a member of Salvatore Giuliano's band. In the First Mafia War he sided with the La Barbera brothers against the Grecos and was first suspected of the Ciaculli car bomb, later attributed to Michele Cavataio. Arrested in 1964, he received one of the few heavy sentences at the 1968 Catanzaro trial and died in custody on Asinara in 1975.",
   "born": {
    "date": "1912-11-14",
    "place": "palermo",
@@ -15534,12 +15902,94 @@
    "circumstances": "Died in Asinara."
   },
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1948",
+    "text": "First arrested, for extortion; released for lack of evidence.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-torretta",
+      "note": "Cites The New York Times, 10 February 1964."
+     }
+    ]
+   },
+   {
+    "date": "1963",
+    "text": "Sided with the La Barbera brothers in the First Mafia War; he and Tommaso Buscetta ambushed two enemies at his house.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-torretta",
+      "note": "Cites Dickie, Cosa Nostra (2004), p. 314."
+     }
+    ],
+    "event": "first-mafia-war"
+   },
+   {
+    "date": "1964-02-09",
+    "text": "Arrested.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-torretta",
+      "note": "Cites The New York Times, 10 February 1964."
+     }
+    ]
+   },
+   {
+    "date": "1967",
+    "text": "Charged with 14 killings in the indictment of 121 defendants.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-torretta",
+      "note": "Cites The New York Times, 17 November 1967."
+     }
+    ],
+    "approx": true
+   },
+   {
+    "date": "1968-12",
+    "text": "Sentenced to 27 years at the Catanzaro trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-torretta",
+      "note": "Cites The New York Times, 24 December 1968."
+     }
+    ],
+    "finding": "27 years' imprisonment, Catanzaro (first instance).",
+    "event": "trial-of-the-114"
+   },
+   {
+    "date": "1970",
+    "text": "Released on bail pending appeal and sent into internal exile at Cittadella.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-torretta",
+      "note": "Cites The New York Times, 11 June 1970."
+     }
+    ]
+   },
+   {
+    "date": "1975-10-03",
+    "text": "Died of kidney failure on Asinara.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-torretta",
+      "note": "Cites La Stampa, 4 October 1975; ABC, 7 October 1975."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "The article does not name his family or post"
    ]
   },
   "wikidata": "Q2916717"
@@ -17064,11 +17514,12 @@
   "id": "salvatore-greco-the-engineer",
   "name": "Salvatore Greco \"The Engineer\"",
   "category": "mafia",
-  "role": "Palermo mafioso (\"l'ingegnere\")",
+  "role": "Ciaculli Greco; fugitive since 1963 (\"the Engineer\")",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "ciaculli-greco"
   ],
-  "summary": "Sicilian Mafia member known as \"the Engineer\" or \"Totò the tall\".",
+  "summary": "Cousin of Salvatore \"Ciaschiteddu\" Greco and one of the Greco leaders in the First Mafia War. After the Ciaculli car bomb of 1963 he went on the run and was never caught: sentenced in his absence at Catanzaro in 1968, he never served time, and police in 2001 overheard a boss saying he was still alive. His date of death is unknown.",
   "born": {
    "date": "1924-05-12",
    "place": null,
@@ -17083,13 +17534,88 @@
    ]
   },
   "died": null,
-  "aliases": [],
-  "facts": [],
+  "aliases": [
+   {
+    "name": "l'ingegnere",
+    "evidence": [
+     {
+      "source": "wp-greco-engineer"
+     }
+    ]
+   },
+   {
+    "name": "Totò il lungo",
+    "evidence": [
+     {
+      "source": "wp-greco-engineer"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "date": "1946",
+    "text": "His father Pietro Greco was killed in a feud between Greco factions in Ciaculli and Croceverde Giardini.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-greco-engineer",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1952",
+    "text": "A six-kilogram heroin load sent to him by Frank Coppola was intercepted at Alcamo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-greco-engineer",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1963",
+    "text": "Went on the run after the Ciaculli car bomb and remained a fugitive.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-greco-engineer",
+      "note": "No footnote in the article."
+     }
+    ],
+    "event": "ciaculli-massacre"
+   },
+   {
+    "date": "1968",
+    "text": "The article reports a 10-year term imposed in his absence at the Catanzaro trial, without a footnote; he never served it.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-greco-engineer",
+      "note": "No footnote in the article."
+     }
+    ],
+    "event": "trial-of-the-114"
+   },
+   {
+    "date": "2001",
+    "text": "Police overheard boss Giuseppe Guttadauro suggesting he was still alive.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-greco-engineer",
+      "note": "Cites La Repubblica, 2 April 2003."
+     }
+    ]
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "Death unknown; Interpol placed him in Lebanon, other sources in Venezuela"
    ]
   },
   "wikidata": "Q7406659"
@@ -17215,7 +17741,8 @@
   "category": "mafia",
   "role": "Mafioso (\"Totò\")",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "trapani-family"
   ],
   "summary": "Cosa Nostra mafioso; died in Palermo in November 1982.",
   "born": {
@@ -17263,11 +17790,13 @@
   "id": "salvatore-montalto",
   "name": "Salvatore Montalto",
   "category": "mafia",
-  "role": "Head of the Villabate mandamento",
+  "role": "Capomandamento of Villabate",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "villabate-family",
+   "corleonesi"
   ],
-  "summary": "Head of the Villabate mandamento after the Mafia war of the early 1980s.",
+  "summary": "Villabate mafioso who started as Salvatore Inzerillo's right-hand man and switched to the Corleonesi, taking part in killing Inzerillo and his brother Santo. Head of the Villabate mandamento from the early 1980s, he was blamed for the \"triangle of death\" killings of August 1982 and was arrested that November in a raid led by Ninni Cassarà. He was released with terminal cancer shortly before he died in 2012.",
   "born": {
    "date": "1936-04-03",
    "place": "villabate",
@@ -17298,25 +17827,56 @@
   "aliases": [],
   "facts": [
    {
-    "date": "1987-12-16",
-    "text": "Sentenced to life at the first-instance Maxi Trial verdict.",
-    "classification": "judicial",
+    "date": "1981",
+    "text": "Switched from Inzerillo to the Corleonesi in the Second Mafia War.",
+    "classification": "corroborated",
     "evidence": [
      {
-      "source": "wp-maxi-trial",
-      "note": "Cites the list of the 19 life sentences in The New York Times, 17 December 1987."
+      "source": "wp-montalto",
+      "note": "No footnote in the article."
      }
     ],
-    "finding": "Life imprisonment, Corte d'Assise di Palermo, 16 December 1987 (first instance).",
-    "event": "maxi-trial-verdict"
+    "event": "second-mafia-war"
+   },
+   {
+    "date": "1982-08",
+    "text": "Carried out three murders in the \"triangle of death\" (Altavilla Milicia, Casteldaccia, Bagheria).",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-montalto",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1982-11-07",
+    "text": "Arrested in a raid led by Ninni Cassarà.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-montalto",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "2012-04-04",
+    "text": "Died in Milan, days after release from prison on health grounds.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-montalto",
+      "note": "Cites 19luglio1992.org (Pippo Giordano); La Repubblica, 10 April 2012."
+     }
+    ]
    }
   ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far",
-    "Appeal and Cassation outcomes of the Maxi Trial not yet recorded for this person"
+    "The Italian article is largely unfootnoted; his Maxi Trial life sentence is recorded from the Maxi Trial article"
    ]
   },
   "wikidata": "Q3946145"
@@ -18765,11 +19325,12 @@
   "id": "vincenzo-virga",
   "name": "Vincenzo Virga",
   "category": "mafia",
-  "role": "Trapani mafioso",
+  "role": "Boss of the Trapani mandamento",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "trapani-family"
   ],
-  "summary": "Cosa Nostra mafioso from the Trapani area.",
+  "summary": "Took over the Trapani family and mandamento in 1982 after Salvatore Minore was murdered. One of Bernardo Provenzano's trusted men after Riina's arrest, he was a fugitive from 1994 until his capture near Trapani in 2001. He was convicted of ordering the 1985 Pizzolungo bombing, which killed a mother and her twin sons.",
   "born": {
    "date": "1936-09-11",
    "place": null,
@@ -18786,12 +19347,59 @@
   },
   "died": null,
   "aliases": [],
-  "facts": [],
+  "facts": [
+   {
+    "date": "1982",
+    "text": "Became boss of the Trapani family and mandamento after Salvatore Minore's murder.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-virga",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1994",
+    "text": "Became a fugitive, sought for the murders of judge Alberto Giacomelli and journalist Mauro Rostagno; he was later acquitted of both.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-virga",
+      "note": "Cites CNN, 21 February 2001; La Repubblica, 10 September 2009."
+     }
+    ]
+   },
+   {
+    "date": "2001-02-21",
+    "text": "Arrested in a remote cottage near Trapani.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-virga",
+      "note": "Cites La Repubblica, 21 February 2001; BBC News, 22 February 2001."
+     }
+    ]
+   },
+   {
+    "date": "2002",
+    "text": "Convicted, with Totò Riina and Balduccio Di Maggio, of ordering the 1985 Pizzolungo bombing; the sentence was confirmed in 2004.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-virga",
+      "note": "Cites La Repubblica, 30 May 2004."
+     }
+    ],
+    "finding": "Convicted of ordering the Pizzolungo bombing; confirmed 2004 (court not named in the source)."
+   }
+  ],
   "image": null,
   "research": {
-   "status": "index-card",
+   "status": "tertiary-index",
    "gaps": [
-    "Index card: only the essentials are recorded so far"
+    "His life sentence is stated without date or footnote",
+    "His membership of Provenzano's directorate is cited to Oliva & Palazzolo (2001) without a date"
    ]
   },
   "wikidata": "Q1421788",

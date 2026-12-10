@@ -252,7 +252,7 @@ input.field:focus, select.field:focus { outline: 1px solid var(--burgundy); bord
    Dossiers
    ========================================================================== */
 .dossier { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 2.6rem; }
-@media (max-width: 860px) { .dossier { grid-template-columns: 1fr; gap: 1.6rem; } }
+@media (max-width: 860px) { .dossier { grid-template-columns: minmax(0, 1fr); gap: 1.6rem; } }
 .folder { background: var(--parchment); color: var(--ink); padding: 1.1rem 1.1rem 1.3rem; box-shadow: var(--shadow-2); position: relative; border: 1px solid rgba(41,39,32,.18); margin-top: 14px; }
 .folder::before { content: ''; position: absolute; top: -14px; left: -1px; width: 130px; height: 14px; background: var(--parchment); border: 1px solid rgba(41,39,32,.18); border-bottom: 0; clip-path: polygon(0 0, 88% 0, 100% 100%, 0 100%); }
 .folder::after { content: ''; position: absolute; inset: 0; background-image: var(--grain); opacity: .22; pointer-events: none; mix-blend-mode: multiply; }
@@ -279,7 +279,7 @@ input.field:focus, select.field:focus { outline: 1px solid var(--burgundy); bord
 .section-title h2 { margin: 0; font-size: 1.4rem; }
 .section-title h3 { margin: 0; font-family: var(--sans); font-size: .74rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); }
 .dossier-head { border-bottom: 3px double var(--rule-strong); padding-bottom: 1rem; margin-bottom: .4rem; }
-.dossier-head h1 { margin-bottom: .15em; }
+.dossier-head h1 { margin-bottom: .15em; overflow-wrap: anywhere; }
 .fullname { font-family: var(--serif); font-style: italic; color: var(--ink-2); font-size: 1.1rem; margin: 0 0 .5rem; }
 .alias { font-family: var(--serif); font-style: italic; font-size: 1.05rem; color: var(--ink); border-bottom: 1px dotted var(--ink-3); }
 .alias:hover { color: var(--burgundy); border-bottom-color: var(--burgundy); }
@@ -461,3 +461,7 @@ table.tbl td { border-bottom: 1px solid var(--rule); padding: .6rem .5rem; verti
   .seat { width: 100px; } .seat .face { width: 60px; height: 60px; }
 }
 .ranks li b { display: inline; font-size: 1rem; }
+@media (max-width: 600px) {
+  table.tbl td { padding: .5rem .3rem; overflow-wrap: anywhere; }
+  table.tbl td .badge { white-space: normal; text-align: left; }
+}

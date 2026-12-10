@@ -1393,5 +1393,16 @@
   "kind": "district",
   "coordsNote": "Approximate centre point for display; not a historical boundary.",
   "within": "palermo"
+ },
+ {
+  "id": "catanzaro",
+  "name": "Catanzaro",
+  "coords": [
+   16.5946,
+   38.9098
+  ],
+  "region": "calabria",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
  }
 ]

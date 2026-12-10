@@ -27,3 +27,10 @@ export const TIER_LABEL = { primary: 'Primary', secondary: 'Secondary', tertiary
 export const CATEGORY_LABEL: Record<string, string> = {
   mafia: 'Mafia figure', cooperator: 'Cooperating witness', magistrate: 'Magistrate', 'law-enforcement': 'Law enforcement', victim: 'Victim', family: 'Family member', official: 'Official', other: 'Other',
 };
+
+/** "Antonino "Nenè" Geraci" → "AG": first and last name, skipping quoted nicknames. */
+export function initialsOf(name: string): string {
+  const w = name.split(/\s+/).filter((x) => /^[\p{L}]/u.test(x));
+  if (!w.length) return '';
+  return (w.length === 1 ? w[0][0] : w[0][0] + w[w.length - 1][0]).toUpperCase();
+}

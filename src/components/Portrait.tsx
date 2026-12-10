@@ -1,4 +1,5 @@
 import type { Person } from '../data/types';
+import { initialsOf } from '../data/labels';
 import { useGraph } from '../data/store';
 
 /** Shows an authentic archival image only when one with recorded provenance and rights exists; otherwise a neutral placeholder. */
@@ -16,7 +17,7 @@ export function Portrait({ p, caption = false }: { p: Person; caption?: boolean 
       </figcaption>}
     </figure>
   );
-  const initials = p.name.split(' ').map((w) => w[0]).slice(0, 2).join('');
+  const initials = initialsOf(p.name);
   return (
     <div className="portrait" aria-label="No photograph on file">
       <div className="ph">

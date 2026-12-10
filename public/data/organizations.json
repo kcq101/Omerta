@@ -454,5 +454,56 @@
    }
   ],
   "research": "in-progress"
+ },
+ {
+  "id": "villabate-family",
+  "name": "Villabate family",
+  "nativeName": "Famiglia di Villabate",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "villabate",
+  "summary": "Family of Villabate, east of Palermo. Salvatore Montalto, once Salvatore Inzerillo's right-hand man, became head of its mandamento in the early 1980s after switching to the Corleonesi.",
+  "evidence": [
+   {
+    "source": "wp-montalto",
+    "note": "No footnote in the article."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "partinico-family",
+  "name": "Partinico family",
+  "nativeName": "Famiglia di Partinico",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "partinico",
+  "summary": "Historic family of Partinico, west of Palermo, led for decades by Antonino \"Nenè\" Geraci, a Commission member from the mid-1970s and an ally of the Corleonesi.",
+  "evidence": [
+   {
+    "source": "wp-geraci",
+    "note": "No footnote in the article."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "trapani-family",
+  "name": "Trapani family",
+  "nativeName": "Famiglia di Trapani",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "trapani",
+  "summary": "Family and mandamento of the city of Trapani. Vincenzo Virga took it over in 1982 after the murder of Salvatore Minore.",
+  "evidence": [
+   {
+    "source": "wp-virga",
+    "note": "No footnote in the article."
+   }
+  ],
+  "research": "in-progress"
  }
 ]
