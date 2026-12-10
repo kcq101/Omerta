@@ -8,7 +8,7 @@ def m(n): return ev('wp-mancuso', note=n)
 def cm(n): return ev('wp-commisso', note=n)
 def be(n): return ev('wp-bellocco', note=n)
 
-save_profile('mancuso-ndrina', "Vibo Valentia's dominant clan, called the richest in Europe, with a cocaine route through West Africa.", [
+save_profile('mancuso-ndrina', "Vibo Valentia's dominant clan, called the most financially powerful in Europe, with a cocaine route through West Africa.", [
 S('who', 'Limbadi and Nicotera',
  P("The Mancuso 'ndrina formed in the 1970s in {{limbadi|Limbadi}} and {{nicotera|Nicotera}} and is considered the most influential clan in the province of Vibo Valentia. Through its alliances with the Piromalli of Gioia Tauro and the Pesce of Rosarno it reaches into the province of Reggio Calabria. It has a presence north of Milan, in Monza, Novara and the Brianza towns, and abroad in Togo, which it has made a logistics centre for cocaine. One pentito said the Limbadi locale was recognised by the Crimine at a meeting at Polsi, which put the other Vibo locali in second place.",
    m('Cites refs [1]–[6], [15].')),

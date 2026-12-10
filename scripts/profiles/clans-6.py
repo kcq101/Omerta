@@ -8,7 +8,7 @@ def mz(n): return ev('wp-mazzarella', note=n)
 def gi(n): return ev('wp-giuliano-clan', note=n)
 def sl(n): return ev('wp-san-luca-feud', note=n)
 
-save_profile('mazzarella-clan', "From the cigarette boats of the Bay of Naples to the city's longest-running clan.", [
+save_profile('mazzarella-clan', "From the cigarette boats of the Bay of Naples to one of the city's most enduring clans.", [
 S('who', 'Kings of contraband',
  P("The Mazzarella clan was founded in the 1960s by the brothers {{ciro-mazzarella|Ciro \"'o Scellone\"}}, {{gennaro-mazzarella|Gennaro}} and {{vincenzo-mazzarella|Vincenzo Mazzarella}} of {{san-giovanni-a-teduccio|San Giovanni a Teduccio}}, as a branch of the clan of their relative {{michele-zaza|Michele Zaza}}. It smuggled cigarettes along the Neapolitan coast, from Santa Lucia to Posillipo and from Bagnoli to Pozzuoli. Ciro bought small ships and built his own smuggling operation, which let the family break away from the Zazas; by the 1970s the press called them the kings of cigarette smuggling. A parliamentary commission in 1996 put the trade's turnover at 200 billion lire, with a net profit of over 6 billion lire a month.",
    mz('Cites refs [2], [3].')),
@@ -25,7 +25,7 @@ S('reach', 'Reach',
 ),
 ])
 
-save_profile('giuliano-clan', "The royal family of Forcella: contraband, the lottery, and Maradona in a golden bathtub.", [
+save_profile('giuliano-clan', "The clan of Forcella and its \"king\": contraband, the lottery, and Maradona in a golden bathtub.", [
 S('who', 'Forcella',
  P("The Giuliano clan grew up in {{forcella|Forcella}}, the old heart of Naples. It was founded in the early 1950s by Pio Vittorio Giuliano, \"'o padrino\", one of the richest cigarette smugglers in the city: at its height the trade alone brought in more than 200 million lire a week. He had eleven children. From the 1970s to the mid-1980s it was the most powerful Camorra group in Naples. In the mid-1970s his son {{luigi-giuliano|Luigi}}, \"'O rre\", the king, took over and led the clan for nearly thirty years.",
    gi('Cites refs [2]–[5]; the eleven children have no footnote.')),

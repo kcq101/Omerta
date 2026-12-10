@@ -44,7 +44,7 @@ S('money', 'Business and reach',
 ),
 ])
 
-save_profile('nuvoletta-clan', "The Camorra clan that sat on the Sicilian Commission: farms, horses, concrete, and the murder of a young reporter.", [
+save_profile('nuvoletta-clan', "The Camorra clan that, by one account, sat on the Sicilian Commission: farms, horses, concrete, and the murder of a young reporter.", [
 S('who', 'A Camorra corporation',
  P("The Nuvoletta clan was based in {{marano-di-napoli|Marano di Napoli}}, north of Naples, and ran itself like a large corporation. In the 1960s the brothers {{ciro-nuvoletta|Ciro}}, {{lorenzo-nuvoletta|Lorenzo}} and {{angelo-nuvoletta|Angelo Nuvoletta}} started in cigarette smuggling, then became big landowners by milking state funds meant for small farmers and defrauding the Italian state and the European Economic Community. By the 1980s they had an international holding company in farming, cleaning contracts, construction, drugs, horse breeding and hotels, with legal assets estimated at US$280 million around 1990.",
    nv('Cites refs [1]–[4].')),

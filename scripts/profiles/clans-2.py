@@ -34,7 +34,7 @@ S('after', 'After Gotti',
 ),
 ])
 
-save_profile('genovese-family', "\"The Ivy League of the underworld\": the oldest, richest and most secretive of the Five Families.", [
+save_profile('genovese-family', "\"The Ivy League of the underworld\": the richest and most secretive of the Five Families.", [
 S('roots', 'The first family',
  P("The Genovese family grew out of the Morello gang of East Harlem, described as the first Mafia family in New York. Giuseppe Morello came from Corleone in 1892; with Ignazio \"the Wolf\" Lupo he ran a counterfeiting ring until both were jailed in 1910. Under Joe Masseria the family built a Prohibition bootlegging business and recruited {{lucky-luciano|Lucky Luciano}}, {{frank-costello|Frank Costello}}, {{vito-genovese|Vito Genovese}} and {{albert-anastasia|Albert Anastasia}}. In 1931 Luciano had Masseria killed and then {{murder-maranzano|Salvatore Maranzano}}, and set up the Commission to settle disputes between families.",
    n('Cites refs [19]–[37].')),
@@ -55,7 +55,7 @@ S('reputation', 'Reputation',
 ),
 ])
 
-save_profile('bonanno-family', "The Castellammarese family: small, brutal, infiltrated by \"Donnie Brasco\", and the first to see its boss turn witness.", [
+save_profile('bonanno-family', "The Castellammarese family: small, brutal, infiltrated by \"Donnie Brasco\", and the first whose sitting boss turned witness.", [
 S('roots', 'Castellammare in Brooklyn',
  P("The family's roots are in {{castellammare-del-golfo|Castellammare del Golfo}}, where the Bonanno brothers led a clan. Its first New York boss was {{salvatore-maranzano|Salvatore Maranzano}}, who won the {{castellammarese-war|Castellammarese War}} and was killed in 1931. Luciano gave most of his operations to {{joseph-bonanno|Joseph Bonanno}}, at 26 the youngest Mafia leader in the country. Bonanno moved the family into gambling, loansharking and narcotics, extended it into California, Arizona and Canada, and limited membership to Castellammarese Sicilians, which made it one of the most tightly knit families. By the 1960s it had interests in the Fulton Fish Market, the Garment District and Kennedy Airport, and it worked with the Sicilian Mafia to import heroin.",
    b('Cites refs [2], [14], [15], [21]–[32].')),

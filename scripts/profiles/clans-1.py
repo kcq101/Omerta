@@ -39,7 +39,7 @@ S('fall', 'Arrest, split and decline',
 ),
 ])
 
-save_profile('casalesi', "The Camorra's builders: cement, waste and buffalo country, run from the towns north of Naples.", [
+save_profile('casalesi', "The Camorra's builders: cement, waste, milk and cocaine, run from the towns north of Naples.", [
 S('who', 'A confederation in the Terra di Lavoro',
  P("The Casalesi are a confederation of Camorra clans in the province of Caserta, based in {{casal-di-principe|Casal di Principe}} and San Cipriano d'Aversa. They are counted among the most powerful Camorra groups. Unlike the street clans of Naples, they specialised in construction and kept a lower profile than the clans that lived on drug dealing. Their founder was {{antonio-bardellino|Antonio Bardellino}}, in the 1970s.",
    k('Cites ref [1]; the infobox gives the founder and decade.')),

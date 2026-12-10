@@ -8,7 +8,7 @@ def pi(n): return ev('wp-piromalli', note=n)
 def ds_(n): return ev('wp-de-stefano', note=n)
 def pe(n): return ev('wp-pesce', note=n)
 
-save_profile('piromalli-ndrina', "The clan of Gioia Tauro, which turned a steelworks that was never built and Italy's biggest port into a business.", [
+save_profile('piromalli-ndrina', "The clan of Gioia Tauro, which turned a steelworks that was never built and the Mediterranean's biggest container terminal into a business.", [
 S('who', 'Gioia Tauro',
  P("The Piromalli are one of the most powerful 'ndrine, based in {{gioia-tauro|Gioia Tauro}} on Calabria's Tyrrhenian coast and allied with the related Molè family; together they are often called the Piromalli–Molè clan, with more than 200 members. The clan rose under the brothers {{girolamo-piromalli|Girolamo \"Mommo\"}} and {{giuseppe-piromalli-1921|Giuseppe \"Peppe\" Piromalli}}. From the early 1960s to the mid-1970s Mommo sat in a triumvirate with {{antonio-macri|Antonio Macrì}} of Siderno and {{domenico-tripodo|Domenico Tripodo}} of Reggio Calabria whose advice the other clans followed without argument. According to several pentiti, the Piromalli and the Nirta of San Luca later took turns holding the post of capo crimine. Relatives of the clan long sat on Gioia Tauro's town council.",
    pi('Cites refs [1]–[9].')),
