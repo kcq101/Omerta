@@ -445,5 +445,500 @@
   "region": "tuscany",
   "kind": "city",
   "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "sciacca",
+  "name": "Sciacca",
+  "coords": [
+   13.0889,
+   37.5092
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "barrafranca",
+  "name": "Barrafranca",
+  "coords": [
+   14.2,
+   37.3667
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "pozzallo",
+  "name": "Pozzallo",
+  "coords": [
+   14.8467,
+   36.7303
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "villagrazia-di-carini",
+  "name": "Villagrazia di Carini",
+  "coords": [
+   13.181,
+   38.1553
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "nicosia",
+  "name": "Nicosia",
+  "coords": [
+   14.4,
+   37.75
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "termini-imerese",
+  "name": "Termini Imerese",
+  "coords": [
+   13.7,
+   37.9833
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "villabate",
+  "name": "Villabate",
+  "coords": [
+   13.45,
+   38.0833
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "canicatti",
+  "name": "Canicattì",
+  "coords": [
+   13.8511,
+   37.36
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "messina",
+  "name": "Messina",
+  "coords": [
+   15.5542,
+   38.1936
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "siracusa",
+  "name": "Siracusa",
+  "coords": [
+   15.2875,
+   37.0692
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "erice",
+  "name": "Erice",
+  "coords": [
+   12.5875,
+   38.0375
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "belmonte-mezzagno",
+  "name": "Belmonte Mezzagno",
+  "coords": [
+   13.3833,
+   38.05
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "barcellona-pozzo-di-gotto",
+  "name": "Barcellona Pozzo di Gotto",
+  "coords": [
+   15.2167,
+   38.15
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "santa-flavia",
+  "name": "Santa Flavia",
+  "coords": [
+   13.5333,
+   38.0833
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "piazza-armerina",
+  "name": "Piazza Armerina",
+  "coords": [
+   14.3667,
+   37.3833
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "cerda",
+  "name": "Cerda",
+  "coords": [
+   13.8167,
+   37.9
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "favara",
+  "name": "Favara",
+  "coords": [
+   13.6631,
+   37.3186
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "ramacca",
+  "name": "Ramacca",
+  "coords": [
+   14.7,
+   37.3833
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "villarosa",
+  "name": "Villarosa",
+  "coords": [
+   14.1667,
+   37.5833
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "prizzi",
+  "name": "Prizzi",
+  "coords": [
+   13.4312,
+   37.7215
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "villalba",
+  "name": "Villalba",
+  "coords": [
+   13.8333,
+   37.65
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "sutera",
+  "name": "Sutera",
+  "coords": [
+   13.7353,
+   37.5244
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "ribera",
+  "name": "Ribera",
+  "coords": [
+   13.265,
+   37.4994
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "resuttano",
+  "name": "Resuttano",
+  "coords": [
+   14.0333,
+   37.6833
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "gela",
+  "name": "Gela",
+  "coords": [
+   14.25,
+   37.0667
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "villapriolo",
+  "name": "Villapriolo",
+  "coords": [
+   14.1939,
+   37.63
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "monreale",
+  "name": "Monreale",
+  "coords": [
+   13.2889,
+   38.0817
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "trabia",
+  "name": "Trabia",
+  "coords": [
+   13.65,
+   38
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "petralia-soprana",
+  "name": "Petralia Soprana",
+  "coords": [
+   14.1,
+   37.8
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "lentini",
+  "name": "Lentini",
+  "coords": [
+   15,
+   37.2833
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "piana-degli-albanesi",
+  "name": "Piana degli Albanesi",
+  "coords": [
+   13.2833,
+   38
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "riesi",
+  "name": "Riesi",
+  "coords": [
+   14.0833,
+   37.2833
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "castellammare-del-golfo",
+  "name": "Castellammare del Golfo",
+  "coords": [
+   12.8806,
+   38.0264
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "san-michele-di-ganzaria",
+  "name": "San Michele di Ganzaria",
+  "coords": [
+   14.4333,
+   37.2833
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "mazara-del-vallo",
+  "name": "Mazara del Vallo",
+  "coords": [
+   12.5875,
+   37.6517
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "porto-empedocle",
+  "name": "Porto Empedocle",
+  "coords": [
+   13.5272,
+   37.2944
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "valderice",
+  "name": "Valderice",
+  "coords": [
+   12.6167,
+   38.05
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "sicilia",
+  "name": "Sicilia",
+  "coords": [
+   14.0167,
+   37.6
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "partinico",
+  "name": "Partinico",
+  "coords": [
+   13.1167,
+   38.05
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "ragusa",
+  "name": "Ragusa",
+  "coords": [
+   14.7306,
+   36.925
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "gangi",
+  "name": "Gangi",
+  "coords": [
+   14.2058,
+   37.7972
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "poggioreale",
+  "name": "Poggioreale",
+  "coords": [
+   13.0367,
+   37.765
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "paterno",
+  "name": "Paternò",
+  "coords": [
+   14.9,
+   37.5667
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "balestrate",
+  "name": "Balestrate",
+  "coords": [
+   13.0072,
+   38.0513
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "lucca-sicula",
+  "name": "Lucca Sicula",
+  "coords": [
+   13.3078,
+   37.5806
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Coordinates from Wikidata; centre point for display only."
  }
 ]

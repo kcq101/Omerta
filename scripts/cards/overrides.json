@@ -1,0 +1,86 @@
+{
+ "andrea-manciaracina": {
+  "born": "1962-04-07",
+  "conflicts": [
+   "Wikidata gives a birth year of 1945; the Wikipedia article gives 7 April 1962. The article's date is used."
+  ]
+ },
+ "antonino-matranga": {
+  "born": "1905-03-25"
+ },
+ "calogero-conti": {
+  "died": "2020-09-04",
+  "conflicts": [
+   "Wikidata gives only the year 2020 for his death; the English Wikipedia article gives 4 September 2020."
+  ]
+ },
+ "claudio-traina": {
+  "born": "1965-09-02",
+  "conflicts": [
+   "Wikidata gives a birth date of 19 March 1965; the Italian Wikipedia article gives 2 September 1965. The article's date is used."
+  ]
+ },
+ "domenico-geraci": {
+  "bornPlace": "caccamo",
+  "conflicts": [
+   "Wikidata gives Palermo as birthplace; the Italian Wikipedia article gives Caccamo. The article is used."
+  ]
+ },
+ "filippo-marchese": {
+  "died": "1982-09-10"
+ },
+ "diego-rosmini": {},
+ "emanuele-d-agostino": {
+  "noDied": true
+ },
+ "emanuele-piazza": {
+  "diedNote": "Body never found."
+ },
+ "francesco-cuccia": {
+  "born": "1876-09-26"
+ },
+ "francesco-sassano": {
+  "born": "1915-01-02",
+  "died": "1946-03-25"
+ },
+ "giorgio-gennaro": {
+  "died": "1916-02-16"
+ },
+ "giovanbattista-vitale": {
+  "born": "1925-06-08"
+ },
+ "giovanni-lizzio": {
+  "born": "1947-06-24",
+  "conflicts": [
+   "Wikidata gives a birth year of 1945; the Italian Wikipedia article gives 24 June 1947. The article's date is used."
+  ]
+ },
+ "francesco-onorato": {
+  "born": "1960-11-16"
+ },
+ "gioacchino-pennino": {
+  "born": "1938-03-01"
+ },
+ "giuliano-guazzelli": {
+  "born": "1934-04-06",
+  "conflicts": [
+   "Wikidata gives 6 April 1933; the Italian Wikipedia article gives 6 April 1934. The article's date is used."
+  ]
+ },
+ "giuseppe-calderone": {
+  "died": "1978-09-13",
+  "conflicts": [
+   "Wikidata gives 8 September 1978 as date of death; the Italian Wikipedia article gives 13 September 1978. The article's date is used."
+  ]
+ },
+ "giovanni-orcel": {
+  "died": "1920-10-14",
+  "conflicts": [
+   "Wikidata gives 15 October 1920 as date of death; the Italian Wikipedia article gives 14 October 1920."
+  ]
+ },
+ "gaetano-costa-1916": {},
+ "francesco-la-rocca-1938": {
+  "id": "francesco-la-rocca"
+ }
+}
