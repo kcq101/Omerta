@@ -5,9 +5,11 @@ import { readFileSync, writeFileSync } from 'node:fs';
 const UA = 'OMERTA-historical-atlas/0.1 (research harvest; https://github.com/kcq101/omerta)';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const getJ = async (u) => { for (let i = 0; i < 6; i++) { await sleep(800); const r = await fetch(u, { headers: { 'User-Agent': UA } }); if (r.ok) return r.json(); await sleep(5000 * (i + 1)); } throw new Error('failed ' + u); };
-const { people } = JSON.parse(readFileSync('harvest/categories-sicily.json', 'utf8'));
+const SET = process.env.HARVEST_SET || 'sicily';
+const { people } = JSON.parse(readFileSync(`harvest/categories-${SET}.json`, 'utf8'));
 const inSicily = (c) => c && c[0] >= 12.3 && c[0] <= 15.7 && c[1] >= 36.5 && c[1] <= 38.35;
-const pick = people.filter((p) => {
+const SOUTH = /camorr|ndrangh|sacra corona|calabr|napol|campan|pugli|salent/;
+const pick = SET === 'south' ? people.filter((p) => SOUTH.test(`${p.descIt ?? ''} ${p.descEn ?? ''} ${p.cats.join(' ')}`.toLowerCase())) : people.filter((p) => {
   const cats = p.cats.join(' '); const desc = `${p.descIt ?? ''} ${p.descEn ?? ''}`.toLowerCase();
   if (cats.includes('Vittime di Cosa nostra') || cats.includes('Victims of the Sicilian Mafia')) return true;
   if (/camorr|ndrangh|sacra corona|statunitens|american/.test(desc + cats.toLowerCase()) && !/cosa nostra|sicil/.test(desc)) return false;
@@ -28,4 +30,4 @@ for (const lang of ['it', 'en']) {
     console.log(lang, i);
   }
 }
-writeFileSync('harvest/intros-sicily.json', JSON.stringify({ generated: new Date().toISOString(), count: pick.length, people: pick }, null, 1));
+writeFileSync(`harvest/intros-${SET}.json`, JSON.stringify({ generated: new Date().toISOString(), count: pick.length, people: pick }, null, 1));

@@ -1,5 +1,8 @@
 name: Harvest Wikidata candidates
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      set: { description: 'sicily or south (Camorra, Ndrangheta, SCU)', default: 'sicily' }
 permissions:
   contents: write
 jobs:
@@ -9,14 +12,17 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: node scripts/harvest-wikidata.mjs
+      - if: inputs.set == 'sicily'
+        run: node scripts/harvest-wikidata.mjs
       - run: node scripts/harvest-categories.mjs
+        env: { HARVEST_SET: '${{ inputs.set }}' }
       - run: node scripts/harvest-intros.mjs
+        env: { HARVEST_SET: '${{ inputs.set }}' }
       - name: Publish to the harvest branch (review only; never merged automatically)
         run: |
           git config user.name "omerta-bot"; git config user.email "actions@users.noreply.github.com"
-          git checkout --orphan harvest
+          git checkout --orphan harvest-${{ inputs.set }}
           git rm -rq --cached .
           git add harvest
           git commit -qm "Wikidata harvest $(date -u +%F)"
-          git push -f origin harvest
+          git push -f origin harvest-${{ inputs.set }}

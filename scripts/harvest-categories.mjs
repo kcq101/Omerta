@@ -6,7 +6,14 @@ const UA = 'OMERTA-historical-atlas/0.1 (research harvest; https://github.com/kc
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const getJ = async (u) => { for (let i = 0; i < 6; i++) { await sleep(700); const r = await fetch(u, { headers: { 'User-Agent': UA } }); if (r.ok) return r.json(); await sleep(5000 * (i + 1)); } throw new Error('failed ' + u); };
 mkdirSync('harvest', { recursive: true });
-const ROOTS = { it: ['Categoria:Mafiosi italiani', 'Categoria:Collaboratori di giustizia', 'Categoria:Vittime di Cosa nostra'], en: ['Category:Sicilian mafiosi', 'Category:Pentiti', 'Category:Victims of the Sicilian Mafia'] };
+const SET = process.env.HARVEST_SET || 'sicily';
+const ROOT_SETS = {
+  sicily: { it: ['Categoria:Mafiosi italiani', 'Categoria:Collaboratori di giustizia', 'Categoria:Vittime di Cosa nostra'], en: ['Category:Sicilian mafiosi', 'Category:Pentiti', 'Category:Victims of the Sicilian Mafia'] },
+  // Camorra, 'Ndrangheta and Sacra Corona Unita: members, cooperating witnesses and victims. Missing categories simply return nothing.
+  south: { it: ['Categoria:Camorristi', "Categoria:'Ndranghetisti", 'Categoria:Membri della Sacra Corona Unita', 'Categoria:Vittime della camorra', "Categoria:Vittime della 'ndrangheta", 'Categoria:Collaboratori di giustizia'],
+           en: ['Category:Camorristi', "Category:'Ndranghetisti", 'Category:Sacra Corona Unita members', 'Category:Victims of the Camorra', "Category:Victims of the 'Ndrangheta", 'Category:Pentiti'] },
+};
+const ROOTS = ROOT_SETS[SET];
 const members = new Map(); // key lang:title -> {lang,title,cats:Set}
 for (const [lang, roots] of Object.entries(ROOTS)) {
   const api = `https://${lang}.wikipedia.org/w/api.php?format=json&action=query`;
@@ -64,5 +71,5 @@ for (let i = 0; i < pids.length; i += 50) {
 }
 const out = [...byQ.values()].filter((e) => e.human).map((e) => ({ ...e, birthPlace: places[e.birthPlaceQ] ?? null, deathPlace: places[e.deathPlaceQ] ?? null }));
 out.sort((a, b) => (a.it ?? a.en ?? '').localeCompare(b.it ?? b.en ?? ''));
-writeFileSync('harvest/categories-sicily.json', JSON.stringify({ generated: new Date().toISOString(), roots: ROOTS, count: out.length, people: out }, null, 1));
+writeFileSync(`harvest/categories-${SET}.json`, JSON.stringify({ generated: new Date().toISOString(), roots: ROOTS, count: out.length, people: out }, null, 1));
 console.log('people:', out.length);
