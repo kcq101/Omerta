@@ -21,6 +21,8 @@ function ScrollTop() { const { pathname } = useLocation(); useEffect(() => { win
 
 function Shell() {
   const [search, setSearch] = useState(false);
+  const loc = useLocation();
+  useEffect(() => setSearch(false), [loc.pathname]);
   useEffect(() => {
     const k = (e: KeyboardEvent) => { if ((e.key === 'k' && (e.metaKey || e.ctrlKey)) || (e.key === '/' && !(e.target as HTMLElement).closest('input'))) { e.preventDefault(); setSearch(true); } };
     window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k);

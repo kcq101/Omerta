@@ -26,7 +26,7 @@ export function ExploreItaly() {
   const [types, setTypes] = useState<Set<string>>(new Set());
   const svgRef = useRef<SVGSVGElement>(null); const gRef = useRef<SVGGElement>(null);
   const zoomRef = useRef<ZoomBehavior<SVGSVGElement, unknown>>();
-  const [k, setK] = useState(1);
+  const [k, setK] = useState(1); const [filtersOpen, setFiltersOpen] = useState(false);
 
   useEffect(() => {
     Promise.all(['regions', 'provinces'].map((n) => fetch(`${import.meta.env.BASE_URL}geo/${n}.topo.json`).then((r) => r.json()))).then(([r, p]) => {
@@ -109,11 +109,11 @@ export function ExploreItaly() {
                   : k < 2 ? <text key={slug} className="region-label" x={x} y={y} textAnchor="middle">{f.properties.reg_name.split(/[-/]/)[0]}</text> : null;
               })}
               {markers.map(({ l, n }) => {
-                const [x, y] = project(l.coords); const r = (2.4 + Math.sqrt(n) * 1.6) / Math.sqrt(k);
+                const [x, y] = project(l.coords); const r = (2.6 + Math.sqrt(n) * 1.7) / Math.pow(k, 0.8);
                 return (
                   <g key={l.id} className={`marker ${place === l.id ? 'sel' : ''}`} transform={`translate(${x},${y})`} onClick={(e) => { e.stopPropagation(); nav(`/explore/place/${l.id}`); }}>
                     <circle className="halo" r={r * 2.2} /><circle className="dot" r={r} />
-                    {(k > 2.5 || n >= 6) && <text x={r + 3 / k} y={3 / k} style={{ fontSize: 8 / Math.sqrt(k) }}>{l.name}</text>}
+                    {(k > 2.5 || n >= 6) && <text x={r + 3 / k} y={3.5 / k} style={{ fontSize: 11 / k, strokeWidth: 3 / k }}>{l.name}</text>}
                     <title>{l.name}: {n} event{n === 1 ? '' : 's'}</title>
                   </g>
                 );
@@ -121,8 +121,9 @@ export function ExploreItaly() {
             </>}
           </g>
         </svg>
-        <div className="map-controls">
+        <div className={`map-controls ${filtersOpen ? 'open' : ''}`}>
           <div className="row">
+            <button className="chip filters-toggle" onClick={() => setFiltersOpen(!filtersOpen)}>{filtersOpen ? 'Hide' : 'Event types'}{types.size ? ` (${types.size})` : ''}</button>
             <select className="field" value={org} onChange={(e) => setOrg(e.target.value)} aria-label="Organization">
               <option value="all">All organizations</option>
               {g.organizations.filter((o) => o.kind === 'organization' || o.kind === 'faction').map((o) => <option key={o.id} value={o.id} disabled={o.research === 'not-started'}>{o.name}{o.research === 'not-started' ? ' (not yet researched)' : ''}</option>)}
@@ -130,7 +131,7 @@ export function ExploreItaly() {
             <select className="field" value={from} onChange={(e) => setFrom(+e.target.value)} aria-label="From decade">{decades.map((d) => <option key={d} value={d}>from {d}s</option>)}</select>
             <select className="field" value={to} onChange={(e) => setTo(+e.target.value)} aria-label="To decade">{decades.map((d) => <option key={d} value={d + 9}>to {d}s</option>)}<option value={2030}>to present</option></select>
           </div>
-          <div className="row">{EVENT_TYPES.map((t) => <button key={t} className={`chip ${types.has(t) ? 'on' : ''}`} onClick={() => toggleType(t)}>{t}</button>)}</div>
+          <div className="row types">{EVENT_TYPES.map((t) => <button key={t} className={`chip ${types.has(t) ? 'on' : ''}`} onClick={() => toggleType(t)}>{t}</button>)}</div>
         </div>
         <div className="zoom-btns"><button onClick={() => zoomBy(1.6)} aria-label="Zoom in">+</button><button onClick={() => zoomBy(1 / 1.6)} aria-label="Zoom out">−</button><button onClick={() => nav('/')} aria-label="Reset">⌂</button></div>
         <div className="map-legend">Administrative boundaries are present-day ISTAT regions (2026). They are not historical criminal territories. Markers show places tied to documented events; their size reflects the number of events matching your filters.</div>

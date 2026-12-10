@@ -105,16 +105,16 @@ input.field:focus, select.field:focus { outline: 1px solid var(--gold); }
 .map-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 380px; height: calc(100vh - 57px); }
 .map-stage { position: relative; overflow: hidden; background: radial-gradient(ellipse at 40% 45%, #1b1917 0%, #0f0e0d 70%); }
 .map-stage svg { width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
-.region { fill: #2a2522; stroke: #4a423c; stroke-width: .6; transition: fill .25s; cursor: pointer; }
+.region { fill: #2a2522; stroke: #4a423c; stroke-width: .8; vector-effect: non-scaling-stroke; transition: fill .25s; cursor: pointer; }
 .region:hover { fill: #352e2a; }
 .region.active { fill: #3d2a28; }
 .region.org { fill: #33231f; }
-.province { fill: none; stroke: #3a3430; stroke-width: .25; pointer-events: none; }
+.province { fill: none; stroke: #3a3430; stroke-width: .5; vector-effect: non-scaling-stroke; pointer-events: none; }
 .sea-label { fill: #4a4440; font-family: var(--serif); font-style: italic; letter-spacing: .3em; font-size: 13px; pointer-events: none; }
 .region-label { fill: #8b8178; font-family: var(--mono); font-size: 7px; letter-spacing: .2em; text-transform: uppercase; pointer-events: none; }
 .org-label { font-family: var(--serif); font-size: 15px; font-style: italic; pointer-events: none; paint-order: stroke; stroke: #0f0e0d; stroke-width: 3px; }
 .marker { cursor: pointer; }
-.marker circle.dot { fill: var(--blood-2); stroke: #0f0e0d; stroke-width: 1; }
+.marker circle.dot { fill: var(--blood-2); stroke: #0f0e0d; stroke-width: 1; vector-effect: non-scaling-stroke; }
 .marker circle.halo { fill: rgba(178,58,58,.18); }
 .marker text { fill: var(--paper); font-family: var(--mono); font-size: 8px; letter-spacing: .06em; pointer-events: none; paint-order: stroke; stroke: #0f0e0d; stroke-width: 2.5px; }
 .marker:hover circle.dot, .marker.sel circle.dot { fill: var(--gold); }
@@ -218,3 +218,13 @@ table.tbl td { border-bottom: 1px solid var(--line); padding: .55rem .5rem; vert
 .loading { display: grid; place-items: center; height: 100vh; font-family: var(--mono); letter-spacing: .3em; color: var(--muted); font-size: .8rem; }
 
 @media (max-width: 1500px) { .brand i { display: none; } }
+
+@media (max-width: 900px) {
+  .map-controls .row.types { display: none; }
+  .map-controls.open .row.types { display: flex; }
+  .filters-toggle { display: inline-flex !important; }
+  .folder .portrait { max-width: 220px; margin: 0 auto; }
+  .mugs { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: .8rem; }
+  .timebar .yr { font-size: 1.2rem; }
+}
+.filters-toggle { display: none !important; }

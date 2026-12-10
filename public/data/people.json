@@ -939,14 +939,14 @@
   },
   "died": {
    "date": "2000-04-02",
-   "place": "new-york",
+   "place": null,
    "evidence": [
     {
      "source": "wp-buscetta",
      "note": "Cites The Irish Times and BBC News."
     }
    ],
-   "circumstances": "Died of cancer in Florida while living under a false identity. The place is shown approximately, because the source names only Florida."
+   "circumstances": "Died of cancer in Florida, United States, while living under a false identity. The city is not stated in the source consulted."
   },
   "aliases": [
    {
