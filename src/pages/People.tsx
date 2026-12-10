@@ -8,6 +8,8 @@ import { fmtDate, yearOf } from '../data/dates';
 import { CATEGORY_LABEL, CAT_LABEL } from '../data/labels';
 import type { RelCategory } from '../data/types';
 
+const surnameKey = (n: string) => { const w = n.replace(/\([^)]*\)/g, '').replace(/["“”][^"“”]*["“”]/g, '').trim().split(/\s+/); return (w[w.length - 1] ?? '') + ' ' + n; };
+
 export function People() {
   const g = useGraph();
   const [q, setQ] = useState(''); const [cat, setCat] = useState('all'); const [org, setOrg] = useState('all'); const [sort, setSort] = useState('name'); const [photo, setPhoto] = useState(false);
@@ -15,7 +17,7 @@ export function People() {
     const s = q.trim().toLowerCase();
     return g.people.filter((p) => (cat === 'all' || p.category === cat) && (org === 'all' || p.orgs.includes(org)) && (!photo || !!p.image)
       && (!s || [p.name, p.fullName, p.role, ...p.aliases.map((a) => a.name)].join(' ').toLowerCase().includes(s)))
-      .sort((a, b) => sort === 'born' ? (a.born?.date ?? '9999').localeCompare(b.born?.date ?? '9999') : a.name.split(' ').slice(-1)[0].localeCompare(b.name.split(' ').slice(-1)[0]));
+      .sort((a, b) => sort === 'born' ? (a.born?.date ?? '9999').localeCompare(b.born?.date ?? '9999') : surnameKey(a.name).localeCompare(surnameKey(b.name)));
   }, [g, q, cat, org, sort, photo]);
   const cats = [...new Set(g.people.map((p) => p.category))];
   const [page, setPage] = useState(0);

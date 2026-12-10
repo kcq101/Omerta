@@ -69,3 +69,6 @@ Accepted: Cavataio (L'Ora 1963, PD-Italy), Impastato (1977, PD-Italy, Centro Imp
 - PD-Italy: Gerlando Alberti (in court, dated 1970).
 - Fair use: Francesco Di Carlo, Francesco Madonia, Gaetano Fidanzati, Pietro Aglieri.
 - Rejected: Leonardo Messina (only a 2025 "own work" upload by MartinezEsc21). Nothing usable for Raffaele Ganci, Piddu Madonia, Gioacchino La Barbera or Melchiorre Allegra.
+
+## Batch 5 — index cards (2026-12-10)
+Search over 265 Sicilian index cards (find-images run 48486600266). 183 had files on their Wikipedia articles; 99 matched the person's name; 8 rejected after visual review (crowd or arrest scenes where the sitter is unclear: Salamone, Capizzi, Arena, Parisi; group/family photo: Dulcetta; non-portraits: Palmeri street inauguration, Panepinto monument; Sindona shown with a co-defendant). 91 added: 19 pd-italy (person died or photo dated before 1976), 3 free (Cuffaro CC BY-SA by Civa61; Famà CC BY-SA by Flavia Famà; Cascio Ferro US Treasury 1902), 69 fair use. Recent CC uploads of older press/police photos (e.g. Filippo and Giuseppe Marchese, Giuseppe Calderone, Aparo, Fragalà) are treated as fair use, not relying on the uploader's licence.
