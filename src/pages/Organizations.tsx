@@ -24,7 +24,7 @@ export function Organizations() {
       <div className="kicker">Organizations</div>
       <h1>Four organizations, not one model</h1>
       </div>
-      <p className="muted" style={{ maxWidth: '70ch' }}>Cosa Nostra, the Camorra, the 'Ndrangheta and the Sacra Corona Unita developed differently and are organised differently. Each is represented in its own terms. Only Cosa Nostra has been researched so far.</p>
+      <p className="muted" style={{ maxWidth: '70ch' }}>Cosa Nostra, the Camorra, the 'Ndrangheta and the Sacra Corona Unita developed differently and are organised differently. Each is represented in its own terms. Cosa Nostra has been researched furthest; the others are in progress.</p>
       <div className="grid cols-2" style={{ marginTop: '1.5rem' }}>
         {top.map((o) => {
           const subs = g.organizations.filter((x) => x.parent === o.id);

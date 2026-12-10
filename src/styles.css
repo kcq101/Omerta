@@ -114,7 +114,9 @@ main { flex: 1; }
   .brand { text-align: left; }
   .search-btn { min-width: 0; padding: .45rem .6rem; }
   .search-btn .lbl, .search-btn kbd { display: none; }
-  .nav { justify-content: flex-start; gap: 0; padding: .2rem 0 .3rem; }
+  .nav { justify-content: flex-start; gap: 0; padding: .2rem 0 .3rem; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+    mask-image: linear-gradient(to right, #000 88%, transparent); -webkit-mask-image: linear-gradient(to right, #000 88%, transparent); }
+  .nav::-webkit-scrollbar { display: none; }
   .nav a { font-size: .72rem; padding: .42rem .5rem; letter-spacing: .05em; }
   .nav a + a::before { display: none; }
   .nav a.active::after { left: .5rem; right: .5rem; }

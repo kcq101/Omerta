@@ -23,7 +23,7 @@ export function American() {
         <h1>The American Connection</h1>
         <p className="lede">How the Sicilian Mafia and the Italian-American Mafia were tied together: by emigration from the same towns, by kinship, by meetings, and by the heroin trade. Shared ancestry or origin is never treated as evidence of a criminal relationship; every link shown is its own sourced record.</p>
       </div>
-      <div className="notice">Research in progress. This first wave covers the founding of the American Mafia (1930–31), the Five Families and their Commission, and the documented Sicilian ties of the Bonanno and Gambino families. Most entries still rest on English Wikipedia and the sources it cites; FBI and US court records are next.</div>
+      <div className="notice">Research in progress. Most entries rest on English Wikipedia and the sources it cites; FBI files and US court records have not yet been consulted directly.</div>
 
       <div className="section-title"><h2>How the American Mafia is organised</h2><Badge c="corroborated" short rec={{ title: 'The American Commission', evidence: g.org.get('american-commission')?.evidence ?? [] }} /></div>
       <div className="pyramid">

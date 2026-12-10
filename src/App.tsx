@@ -25,6 +25,7 @@ function Shell() {
   const [search, setSearch] = useState(false);
   const loc = useLocation();
   useEffect(() => setSearch(false), [loc.pathname]);
+  useEffect(() => { const a = document.querySelector<HTMLElement>('.nav a.active'); const n = a?.parentElement; if (a && n) n.scrollLeft = a.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; }, [loc.pathname]);
   useEffect(() => {
     const k = (e: KeyboardEvent) => { if ((e.key === 'k' && (e.metaKey || e.ctrlKey)) || (e.key === '/' && !(e.target as HTMLElement).closest('input'))) { e.preventDefault(); setSearch(true); } };
     window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k);

@@ -130,10 +130,11 @@ export function ExploreItaly() {
               {geo.regions.map((f) => {
                 const slug = REGION_SLUG[f.properties.reg_istat_code_num]; const o = orgRegions.get(slug);
                 const [x, y] = path.centroid(f); const fs = tf * 17 / Math.sqrt(k);
-                const dy = slug === 'apulia' ? -30 : slug === 'calabria' ? 10 : slug === 'sicily' ? 26 : 0;
+                const dy = slug === 'apulia' ? (narrow ? 22 : -30) : slug === 'calabria' ? 10 : slug === 'sicily' ? 26 : 0;
+                const dx = slug === 'apulia' && narrow ? 22 : 0;
                 return o ? <g key={slug}>
-                    <text className={`org-label ${o.research === 'not-started' ? 'pending' : ''} ${slug === selRegionSlug ? 'active' : ''}`} x={x} y={y + dy} textAnchor="middle" style={{ opacity: k > 3 ? 0.5 : 1, fontSize: fs, strokeWidth: 3 / Math.sqrt(k) }}>{o.name}</text>
-                    <text className="org-sub" x={x} y={y + dy + fs * 0.85} textAnchor="middle" style={{ fontSize: tf * 7 / Math.sqrt(k), strokeWidth: 2.5 / Math.sqrt(k) }}>{o.research === 'not-started' ? 'not yet researched' : REGION_IT[slug] ?? ''}</text>
+                    <text className={`org-label ${o.research === 'not-started' ? 'pending' : ''} ${slug === selRegionSlug ? 'active' : ''}`} x={x + dx} y={y + dy} textAnchor="middle" style={{ opacity: k > 3 ? 0.5 : 1, fontSize: fs, strokeWidth: 3 / Math.sqrt(k) }}>{narrow && o.name.includes(' ') && slug === 'apulia' ? o.name.split(/ (?=\S+$)/).map((t, i) => <tspan key={i} x={x + dx} dy={i ? fs * 0.95 : 0}>{t}</tspan>) : o.name}</text>
+                    <text className="org-sub" x={x + dx} y={y + dy + fs * (narrow && slug === 'apulia' ? 1.8 : 0.85)} textAnchor="middle" style={{ fontSize: tf * 7 / Math.sqrt(k), strokeWidth: 2.5 / Math.sqrt(k) }}>{o.research === 'not-started' ? 'not yet researched' : REGION_IT[slug] ?? ''}</text>
                   </g>
                   : k < 2 ? <text key={slug} className="region-label" x={x} y={y} textAnchor="middle">{f.properties.reg_name.split(/[-/]/)[0]}</text> : null;
               })}

@@ -28,7 +28,7 @@ export function Timeline() {
     <div className="page">
       <div className="page-head"><div className="kicker">Power timeline</div>
       <h1>Timeline</h1>
-      <p className="muted" style={{ margin: 0 }}>{g.events.length} documented events, 1948–2023. Dates are shown only as precisely as the sources allow. A month or a year means the exact day is not established.</p></div>
+      <p className="muted" style={{ margin: 0 }}>{g.events.length} documented events, {Math.min(...g.events.map((e) => +e.date.slice(0, 4)))}–{Math.max(...g.events.map((e) => +e.date.slice(0, 4)))}{life ? ', with births and deaths' : ''}. Dates are shown only as precisely as the sources allow. A month or a year means the exact day is not established.</p></div>
       <div className="toolbar">
         {allTypes.map((t) => <button key={t} className={`chip ${types.has(t) ? 'on' : ''}`} onClick={() => setTypes((s) => { const n = new Set(s); if (n.has(t)) n.delete(t); else n.add(t); return n; })}>{t}</button>)}
         <button className={`chip ${life ? 'on' : ''}`} onClick={() => setLife(!life)}>births & deaths</button>
