@@ -20766,7 +20766,7 @@
   "id": "raffaele-cutolo",
   "name": "Raffaele Cutolo",
   "category": "mafia",
-  "image": null,
+  "image": "img-raffaele-cutolo",
   "born": {
    "date": "1941-11-04",
    "place": "ottaviano",
@@ -20977,7 +20977,7 @@
   "id": "vincenzo-casillo",
   "name": "Vincenzo Casillo",
   "category": "mafia",
-  "image": null,
+  "image": "img-vincenzo-casillo",
   "born": {
    "date": "1942-07-08",
    "place": "san-giuseppe-vesuviano",
@@ -21039,7 +21039,7 @@
   "id": "pasquale-barra",
   "name": "Pasquale Barra",
   "category": "cooperator",
-  "image": null,
+  "image": "img-pasquale-barra",
   "born": {
    "date": "1942-01-18",
    "place": "ottaviano",
@@ -21085,7 +21085,7 @@
   "id": "carmine-alfieri",
   "name": "Carmine Alfieri",
   "category": "mafia",
-  "image": null,
+  "image": "img-carmine-alfieri",
   "born": {
    "date": "1943-02-18",
    "place": "saviano",
@@ -21118,7 +21118,7 @@
   "id": "antonio-bardellino",
   "name": "Antonio Bardellino",
   "category": "mafia",
-  "image": null,
+  "image": "img-antonio-bardellino",
   "born": {
    "date": "1945-05-04",
    "place": "san-cipriano-d-aversa",
@@ -21305,7 +21305,7 @@
   "id": "francesco-bidognetti",
   "name": "Francesco Bidognetti",
   "category": "mafia",
-  "image": null,
+  "image": "img-francesco-bidognetti",
   "born": {
    "date": "1951-01-29",
    "place": "casal-di-principe",
@@ -21355,7 +21355,7 @@
   "id": "antonio-iovine",
   "name": "Antonio Iovine",
   "category": "mafia",
-  "image": null,
+  "image": "img-antonio-iovine",
   "born": {
    "date": "1964-09-20",
    "place": "san-cipriano-d-aversa",
@@ -21413,7 +21413,7 @@
   "id": "michele-zagaria",
   "name": "Michele Zagaria",
   "category": "mafia",
-  "image": null,
+  "image": "img-michele-zagaria",
   "born": {
    "date": "1958-05-21",
    "place": "san-cipriano-d-aversa",
@@ -21521,7 +21521,7 @@
   "id": "maria-licciardi",
   "name": "Maria Licciardi",
   "category": "mafia",
-  "image": null,
+  "image": "img-maria-licciardi",
   "born": {
    "date": "1951-03-24",
    "place": "naples",
@@ -21681,7 +21681,7 @@
   "id": "paolo-di-lauro",
   "name": "Paolo Di Lauro",
   "category": "mafia",
-  "image": null,
+  "image": "img-paolo-di-lauro",
   "born": {
    "date": "1953-08-26",
    "place": "naples",
@@ -21824,7 +21824,7 @@
   "id": "marco-di-lauro",
   "name": "Marco Di Lauro",
   "category": "mafia",
-  "image": null,
+  "image": "img-marco-di-lauro",
   "born": {
    "date": "1980-06-16",
    "place": "naples",
@@ -21881,7 +21881,7 @@
   "id": "paolo-de-stefano",
   "name": "Paolo De Stefano",
   "category": "mafia",
-  "image": null,
+  "image": "img-paolo-de-stefano",
   "born": {
    "date": "1943-01-24",
    "place": "reggio-calabria",
@@ -22024,7 +22024,7 @@
   "id": "girolamo-piromalli",
   "name": "Girolamo Piromalli",
   "category": "mafia",
-  "image": null,
+  "image": "img-girolamo-piromalli",
   "born": {
    "date": "1918-10-07",
    "place": "gioia-tauro",
@@ -22243,7 +22243,7 @@
   "id": "antonio-pelle",
   "name": "Antonio Pelle",
   "category": "mafia",
-  "image": null,
+  "image": "img-antonio-pelle",
   "born": {
    "date": "1932-03-01",
    "place": "san-luca",
@@ -22299,7 +22299,7 @@
   "id": "giovanni-strangio",
   "name": "Giovanni Strangio",
   "category": "mafia",
-  "image": null,
+  "image": "img-giovanni-strangio",
   "born": {
    "date": "1979-01-03",
    "place": "siderno",
@@ -22356,7 +22356,7 @@
   "id": "domenico-tripodo",
   "name": "Domenico Tripodo",
   "category": "mafia",
-  "image": null,
+  "image": "img-domenico-tripodo",
   "born": {
    "date": "1923-01-01",
    "place": "reggio-calabria",
@@ -22641,7 +22641,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-alberto-beneduce",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -23342,7 +23342,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-antonio-macri",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -23543,7 +23543,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-antonio-spavone",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -23635,7 +23635,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-assunta-maresca",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -23713,7 +23713,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-augusto-la-torre",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -23966,7 +23966,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-cesare-pagano",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -24470,7 +24470,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-domenico-condello",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -24560,7 +24560,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-domenico-libri",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -25096,7 +25096,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-francesco-barbaro",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -25324,7 +25324,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-francesco-matrone",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -25358,7 +25358,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-francesco-mazzaferro",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -25404,7 +25404,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-francesco-mercuri",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -25472,7 +25472,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-francesco-pelle",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -25506,7 +25506,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-francesco-vottari",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -25938,7 +25938,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-giovanni-tegano",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -26041,7 +26041,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-giuseppe-bellocco",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -26167,7 +26167,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-giuseppe-coluccio",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -26408,7 +26408,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-giuseppe-flachi",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -26442,7 +26442,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-giuseppe-giorgi",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -26556,7 +26556,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-giuseppe-morabito",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -26951,7 +26951,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-giuseppe-setola",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -27340,7 +27340,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-luigi-esposito",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -27558,7 +27558,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-luigi-vollaro",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -27604,7 +27604,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-luigi-vrenna",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -27778,7 +27778,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-mario-caterino",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -28122,7 +28122,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-michele-zaza",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -28168,7 +28168,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-natale-iamonte",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -28580,7 +28580,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-pasquale-galasso",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -28682,7 +28682,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-pasquale-russo",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -28717,7 +28717,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-pasquale-scotti",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -28763,7 +28763,7 @@
   },
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-pasquale-simonetti",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -28831,7 +28831,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-pietro-criaco",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -28911,7 +28911,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-raffaele-amato",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -28946,7 +28946,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-raffaele-diana",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -29092,7 +29092,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-renato-cinquegranella",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -29574,7 +29574,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-salvatore-lo-russo",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -29652,7 +29652,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-salvatore-pelle",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -29686,7 +29686,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-salvatore-russo",
   "research": {
    "status": "index-card",
    "gaps": [
@@ -30244,7 +30244,7 @@
   "died": null,
   "aliases": [],
   "facts": [],
-  "image": null,
+  "image": "img-umberto-ammaturo",
   "research": {
    "status": "index-card",
    "gaps": [
