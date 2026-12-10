@@ -33,6 +33,6 @@ npm run build      # static site in dist/
 
 `public/data/*.json` is the archive. Edit a record, run `npm run validate`, then publish. The app loads the data at runtime, so no rebuild is needed for corrections. See `docs/ASSESSMENT.md` for the schema, the evidence rules and the roadmap.
 
-## Deploy (Firebase Hosting)
+## Deploy
 
-`firebase.json` is included. After a one-time `firebase login` and `firebase use <project-id>`: `npm run build && firebase deploy --only hosting`.
+Every push to `main` is validated, tested, built and published to GitHub Pages by `.github/workflows/pages.yml` (repository Settings → Pages → Source: GitHub Actions). Live site: https://kcq101.github.io/omerta/

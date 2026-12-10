@@ -37,6 +37,8 @@ The main tension is with the requests for imagery and population targets. Authen
 
 Adding them now would introduce cost exposure, security rules and a second source of truth before the experience itself is finished. `firebase.json` is already in the repo, and deployment needs one-time sign-in by the owner. **Recommendation:** Firebase Hosting now, and Firestore later only for an editorial workflow.
 
+**Decision (10 Dec 2026):** the owner chose GitHub Pages and no user accounts, because this is a project shared among friends. Firebase is not used. Deployment runs through GitHub Actions on every push to `main`.
+
 ## 4. The knowledge graph and source infrastructure
 
 - **Every relationship is its own record.** Each has a category (family / hierarchy / association / succession), a type, start and end dates with an approximate flag, a classification, evidence, notes and an optional `dispute`. Competing accounts are stored as parallel records, each marked disputed. An example is who succeeded Riina.
