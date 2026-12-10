@@ -10,24 +10,25 @@ import type { RelCategory } from '../data/types';
 
 export function People() {
   const g = useGraph();
-  const [q, setQ] = useState(''); const [cat, setCat] = useState('all'); const [org, setOrg] = useState('all'); const [sort, setSort] = useState('name');
+  const [q, setQ] = useState(''); const [cat, setCat] = useState('all'); const [org, setOrg] = useState('all'); const [sort, setSort] = useState('name'); const [photo, setPhoto] = useState(false);
   const list = useMemo(() => {
     const s = q.trim().toLowerCase();
-    return g.people.filter((p) => (cat === 'all' || p.category === cat) && (org === 'all' || p.orgs.includes(org))
+    return g.people.filter((p) => (cat === 'all' || p.category === cat) && (org === 'all' || p.orgs.includes(org)) && (!photo || !!p.image)
       && (!s || [p.name, p.fullName, p.role, ...p.aliases.map((a) => a.name)].join(' ').toLowerCase().includes(s)))
       .sort((a, b) => sort === 'born' ? (a.born?.date ?? '9999').localeCompare(b.born?.date ?? '9999') : a.name.split(' ').slice(-1)[0].localeCompare(b.name.split(' ').slice(-1)[0]));
-  }, [g, q, cat, org, sort]);
+  }, [g, q, cat, org, sort, photo]);
   const cats = [...new Set(g.people.map((p) => p.category))];
   return (
     <div className="page wide">
       <div className="kicker">The dossier archive</div>
       <h1>People</h1>
-      <p className="muted" style={{ maxWidth: '70ch' }}>Mafia figures, cooperating witnesses, and the magistrates, officers and victims whose stories are bound up with them. No photograph appears unless its provenance and usage rights are recorded. At present none are, so every portrait is a neutral placeholder.</p>
+      <p className="muted" style={{ maxWidth: '70ch' }}>Mafia figures, cooperating witnesses, and the magistrates, officers and victims whose stories are bound up with them. A photograph appears only when its licence and provenance are recorded: public-domain or openly licensed files from Wikimedia Commons, each credited on the dossier. Where no such image exists, a neutral placeholder is shown.</p>
       <div className="toolbar">
         <input className="field" placeholder="Filter by name or alias" value={q} onChange={(e) => setQ(e.target.value)} />
         <select className="field" value={cat} onChange={(e) => setCat(e.target.value)}><option value="all">All roles</option>{cats.map((c) => <option key={c} value={c}>{CATEGORY_LABEL[c] ?? c}</option>)}</select>
         <select className="field" value={org} onChange={(e) => setOrg(e.target.value)}><option value="all">All affiliations</option>{g.organizations.filter((o) => g.peopleOfOrg.has(o.id)).map((o) => <option key={o.id} value={o.id}>{o.name}</option>)}</select>
         <select className="field" value={sort} onChange={(e) => setSort(e.target.value)}><option value="name">Sort: surname</option><option value="born">Sort: birth</option></select>
+        <button className={`chip ${photo ? 'on' : ''}`} onClick={() => setPhoto(!photo)}>With photograph ({g.people.filter((x) => x.image).length})</button>
         <span className="small muted">{list.length} records</span>
       </div>
       <div className="mugs">
@@ -68,7 +69,7 @@ export function PersonPage() {
       <div className="dossier" style={{ marginTop: '1rem' }}>
         <div>
           <div className="folder">
-            <Portrait p={p} />
+            <Portrait p={p} caption />
             <div className="kicker" style={{ marginTop: '.8rem' }}>File no. {p.id.toUpperCase().replace(/-/g, '·')}</div>
             <dl className="dl">
               <dt>Born</dt><dd>{life('born')}</dd>

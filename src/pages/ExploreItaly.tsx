@@ -9,6 +9,7 @@ import type { FeatureCollection, Feature, Geometry } from 'geojson';
 import { useGraph } from '../data/store';
 import { fmtDate, yearOf } from '../data/dates';
 import { EventList } from '../components/bits';
+import { Face } from '../components/Face';
 import type { HistEvent } from '../data/types';
 
 const W = 800, H = 920;
@@ -209,8 +210,8 @@ function PlacePanel({ id, pass }: { id: string; pass: (e: HistEvent) => boolean 
       {subs.length > 0 && <p className="small muted">Includes: {subs.map((s) => s.name).join(', ')}.</p>}
       {(born.length > 0 || died.length > 0) && <><div className="section-title"><h3>People</h3></div>
         <ul className="list">
-          {born.map((p) => <li key={`b${p.id}`}><Link to={`/people/${p.id}`}><span className="t">{p.name}</span><span className="d">born {fmtDate(p.born?.date)}</span></Link></li>)}
-          {died.map((p) => <li key={`d${p.id}`}><Link to={`/people/${p.id}`}><span className="t">{p.name}</span><span className="d">died {fmtDate(p.died?.date)}</span></Link></li>)}
+          {born.map((p) => <li key={`b${p.id}`}><Link to={`/people/${p.id}`}><span className="t who"><Face id={p.id} />{p.name}</span><span className="d">born {fmtDate(p.born?.date)}</span></Link></li>)}
+          {died.map((p) => <li key={`d${p.id}`}><Link to={`/people/${p.id}`}><span className="t who"><Face id={p.id} />{p.name}</span><span className="d">died {fmtDate(p.died?.date)}</span></Link></li>)}
         </ul></>}
       {cases.length > 0 && <><div className="section-title"><h3>Case files</h3></div>
         <ul className="list">{cases.map((c) => <li key={c.id}><Link to={`/cases/${c.id}`}><span className="t">{c.title}</span></Link></li>)}</ul></>}

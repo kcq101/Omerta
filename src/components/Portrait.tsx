@@ -2,13 +2,16 @@ import type { Person } from '../data/types';
 import { useGraph } from '../data/store';
 
 /** Shows an authentic archival image only when one with recorded provenance and rights exists; otherwise a neutral placeholder. */
-export function Portrait({ p }: { p: Person }) {
+export function Portrait({ p, caption = false }: { p: Person; caption?: boolean }) {
   const g = useGraph();
   const m = p.image ? g.mediaById.get(p.image) : null;
   if (m) return (
     <figure style={{ margin: 0 }}>
-      <div className="portrait"><img src={m.url} alt={`${p.name}${m.caption ? `: ${m.caption}` : ''}`} loading="lazy" /></div>
-      <figcaption className="small" style={{ color: '#6b5d4b', marginTop: '.3rem' }}>{m.credit} · {m.license}</figcaption>
+      <div className="portrait has-img"><img src={m.url} alt={`${p.name}${m.caption ? `: ${m.caption}` : ''}`} loading="lazy" decoding="async" style={{ objectPosition: m.focus ?? '50% 30%' }} /></div>
+      {caption && <figcaption className="photo-credit">
+        {m.caption && <div>{m.caption}.</div>}
+        <div>{m.credit} · {m.licenseUrl ? <a href={m.licenseUrl} target="_blank" rel="noreferrer noopener">{m.license}</a> : m.license} · {m.commonsPage ? <a href={m.commonsPage} target="_blank" rel="noreferrer noopener">Wikimedia Commons</a> : 'source on file'}</div>
+      </figcaption>}
     </figure>
   );
   const initials = p.name.split(' ').map((w) => w[0]).slice(0, 2).join('');

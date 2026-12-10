@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { useGraph } from '../data/store';
 import { Badge } from '../components/Evidence';
 import { EntityLink } from '../components/bits';
+import { Face } from '../components/Face';
 import { fmtDate, dateLo, yearOf } from '../data/dates';
 import { CLASS_SHORT } from '../data/labels';
 
@@ -67,7 +68,7 @@ export function EventPage() {
       {e.participants.length > 0 && <>
         <div className="section-title"><h2>People and their documented roles</h2></div>
         <table className="tbl"><tbody>{e.participants.map((p) => (
-          <tr key={p.person}><td><EntityLink id={p.person} /></td><td className="small">{p.role}{p.note && <div className="muted">{p.note}</div>}</td>
+          <tr key={p.person}><td><span className="who"><Face id={p.person} /><EntityLink id={p.person} /></span></td><td className="small">{p.role}{p.note && <div className="muted">{p.note}</div>}</td>
             <td style={{ textAlign: 'right' }}><Badge c={p.classification} short rec={{ title: `${g.name(p.person)}: ${p.role}`, subtitle: e.title, evidence: p.evidence ?? e.evidence, finding: p.classification === 'judicial' ? e.finding : undefined, notes: p.note }} /></td></tr>
         ))}</tbody></table>
         <p className="small muted">A role shown as “alleged” has not been established by a court or by corroborated sources. It is reported, not proven.</p>

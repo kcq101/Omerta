@@ -45,7 +45,7 @@ export default function Network() {
     const cy = cytoscape({
       container: ref.current, minZoom: 0.15, maxZoom: 3,
       elements: [
-        ...[...nodes].map((id) => ({ data: { id, label: g.name(id), kind: g.person.has(id) ? 'person' : 'org', cat: g.person.get(id)?.category ?? 'org' } })),
+        ...[...nodes].map((id) => { const m = g.person.get(id)?.image ? g.mediaById.get(g.person.get(id)!.image!) : null; return { data: { id, label: g.name(id), kind: g.person.has(id) ? 'person' : 'org', cat: g.person.get(id)?.category ?? 'org', ...(m ? { img: m.url, focus: m.focus ?? '50% 30%' } : {}) }, classes: m ? 'photo' : '' }; }),
         ...scopeRels.map((r) => ({ data: { id: r.id, source: r.from, target: r.to, cat: r.category, cls: r.classification, label: r.category === 'hierarchy' ? (r.role ?? '') : (REL_LABEL[r.type] ?? r.type) } })),
       ],
       style: [
@@ -53,6 +53,7 @@ export default function Network() {
         { selector: 'node[cat="mafia"]', style: { 'background-color': '#5a2522', 'border-color': '#b23a3a' } },
         { selector: 'node[cat="cooperator"]', style: { 'background-color': '#4b3a5a', 'border-color': '#9a6fb0' } },
         { selector: 'node[cat="magistrate"], node[cat="law-enforcement"]', style: { 'background-color': '#2c3a48', 'border-color': '#5b7fa6' } },
+        { selector: 'node.photo', style: { 'background-image': 'data(img)', 'background-fit': 'cover', 'background-image-containment': 'inside', width: 34, height: 34, 'border-width': 2, 'background-position-y': '30%' } as cytoscape.Css.Node },
         { selector: 'node[kind="org"]', style: { shape: 'round-rectangle', width: (n: cytoscape.NodeSingular) => String(n.data('label')).length * 6.2 + 14, height: 22, 'background-color': '#1d1a18', 'border-color': '#c9a96e', 'text-valign': 'center', 'text-margin-y': 0, color: '#c9a96e', 'font-family': 'Cormorant Garamond, serif', 'font-size': 13 } },
         { selector: 'edge', style: { width: 1.6, 'curve-style': 'bezier', 'line-color': '#7d8fa3', opacity: 0.85, 'target-arrow-shape': 'none', label: '', 'font-size': 8, color: '#9a9086', 'text-rotation': 'autorotate', 'text-outline-color': '#0f0e0d', 'text-outline-width': 2 } },
         ...CATS.map((c) => ({ selector: `edge[cat="${c}"]`, style: { 'line-color': CAT_COLOR[c], 'target-arrow-color': CAT_COLOR[c] } })),
