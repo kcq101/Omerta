@@ -2668,5 +2668,27 @@
   "region": "campania",
   "kind": "town",
   "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "newburgh-ny",
+  "name": "Newburgh, New York",
+  "coords": [
+   -74.0104,
+   41.5034
+  ],
+  "region": "international",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "montreal",
+  "name": "Montreal",
+  "coords": [
+   -73.5674,
+   45.5019
+  ],
+  "region": "international",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
  }
 ]

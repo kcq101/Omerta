@@ -10685,5 +10685,113 @@
   "start": null,
   "end": null,
   "notes": "Both described as having succeeded their fathers at the head of Ionic-side clans."
+ },
+ {
+  "id": "consigliere--carmine-galante--bonanno-family",
+  "category": "hierarchy",
+  "type": "consigliere",
+  "from": "carmine-galante",
+  "to": "bonanno-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-galante",
+    "note": "Cites ref [12] of the article."
+   }
+  ],
+  "start": {
+   "date": "1957",
+   "approx": true
+  },
+  "end": null,
+  "role": "Consigliere",
+  "rank": "consigliere"
+ },
+ {
+  "id": "boss--carmine-galante--bonanno-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "carmine-galante",
+  "to": "bonanno-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-galante",
+    "note": "Cites ref [23] of the article."
+   }
+  ],
+  "start": {
+   "date": "1976",
+   "approx": false
+  },
+  "end": {
+   "date": "1979-07-12",
+   "approx": false
+  },
+  "role": "Acting, then de facto boss",
+  "rank": "regent"
+ },
+ {
+  "id": "associate--joseph-bonanno--carmine-galante",
+  "category": "association",
+  "type": "associate",
+  "from": "joseph-bonanno",
+  "to": "carmine-galante",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-galante",
+    "note": "Cites ref [12] of the article."
+   }
+  ],
+  "start": {
+   "date": "1957",
+   "approx": false
+  },
+  "end": null
+ },
+ {
+  "id": "boss--joseph-colombo--colombo-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "joseph-colombo",
+  "to": "colombo-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-colombo",
+    "note": "Cites ref [13]; the 1964–1971 range is uncited."
+   }
+  ],
+  "start": {
+   "date": "1964",
+   "approx": true
+  },
+  "end": {
+   "date": "1971-06-28",
+   "approx": false
+  },
+  "role": "Boss",
+  "rank": "boss"
+ },
+ {
+  "id": "betrayal--joseph-colombo--joseph-bonanno",
+  "category": "association",
+  "type": "betrayal",
+  "from": "joseph-colombo",
+  "to": "joseph-bonanno",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-colombo",
+    "note": "Cites refs [12] and [13] of the article."
+   }
+  ],
+  "start": {
+   "date": "1963",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Colombo revealed the Bonanno–Magliocco plot."
  }
 ]

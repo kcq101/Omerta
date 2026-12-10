@@ -4381,5 +4381,86 @@
    "ndrangheta",
    "pelle-vottari-ndrina"
   ]
+ },
+ {
+  "id": "palermo-meeting-1957",
+  "title": "Bonanno–Galante meeting at the Grand Hotel et des Palmes",
+  "date": "1957-10",
+  "location": "palermo",
+  "type": "meeting",
+  "summary": "In October 1957 Joseph Bonanno and Carmine Galante, then his consigliere, held a meeting at the Grand Hotel et des Palmes in Palermo with Sicilian mafiosi. The article on Galante gives no list of the Sicilian participants.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-galante",
+    "note": "Cites ref [12] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "carmine-galante",
+    "role": "attended",
+    "classification": "corroborated"
+   },
+   {
+    "person": "joseph-bonanno",
+    "role": "attended",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "bonanno-family",
+   "cosa-nostra"
+  ]
+ },
+ {
+  "id": "murder-galante",
+  "title": "Murder of Carmine Galante",
+  "date": "1979-07-12",
+  "location": "new-york",
+  "type": "murder",
+  "summary": "Carmine Galante, de facto boss of the Bonanno family, was shot dead on the patio of Joe and Mary's restaurant in Bushwick, Brooklyn. The killing is described as ordered by the Commission; Anthony Indelicato received forty years in the Commission Trial in January 1987.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-galante",
+    "note": "Cites refs [2], [28], [29] and [32] of the article; the description of the scene is partly uncited."
+   }
+  ],
+  "participants": [
+   {
+    "person": "carmine-galante",
+    "role": "killed",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "bonanno-family"
+  ]
+ },
+ {
+  "id": "shooting-colombo",
+  "title": "Joseph Colombo shot at a Columbus Circle rally",
+  "date": "1971-06-28",
+  "location": "new-york",
+  "type": "attack",
+  "summary": "Joseph Colombo, boss of the Colombo family and founder of the Italian-American Civil Rights League, was shot three times in the head and neck by Jerome A. Johnson. He never recovered and died in 1978.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-colombo",
+    "note": "Cites ref [1] of the article."
+   }
+  ],
+  "participants": [
+   {
+    "person": "joseph-colombo",
+    "role": "shot",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "colombo-family"
+  ]
  }
 ]

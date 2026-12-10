@@ -34841,5 +34841,192 @@
     "His retirement after the shooting has no footnote"
    ]
   }
+ },
+ {
+  "id": "carmine-galante",
+  "name": "Carmine Galante",
+  "category": "mafia",
+  "image": null,
+  "born": {
+   "date": "1910-02-21",
+   "place": "new-york",
+   "evidence": [
+    {
+     "source": "wp-galante",
+     "note": "Born in East Harlem; no footnote."
+    }
+   ]
+  },
+  "died": {
+   "date": "1979-07-12",
+   "place": "new-york",
+   "evidence": [
+    {
+     "source": "wp-galante",
+     "note": "Cites refs [28] and [29]."
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1956-04",
+    "text": "Deported from Canada after organising rackets in Montreal.",
+    "classification": "official",
+    "evidence": [
+     {
+      "source": "wp-galante",
+      "note": "Cites refs [10] and [11] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1957-10",
+    "text": "As consigliere, held a meeting with Joseph Bonanno at the Grand Hotel et des Palmes in Palermo.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-galante",
+      "note": "Cites ref [12] of the article."
+     }
+    ],
+    "event": "palermo-meeting-1957"
+   },
+   {
+    "date": "1962-07-10",
+    "text": "Sentenced to twenty years and a $20,000 fine after conviction at his second narcotics trial.",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-galante",
+      "note": "Cites refs [17] and [18] of the article."
+     }
+    ],
+    "finding": "Twenty years and $20,000 fine (federal narcotics case)."
+   },
+   {
+    "date": "1976",
+    "text": "Became acting and then de facto boss after Philip Rastelli was imprisoned.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-galante",
+      "note": "Cites ref [23] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1979-07-12",
+    "text": "Shot dead at Joe and Mary's restaurant, Bushwick, Brooklyn.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-galante",
+      "note": "Cites refs [28] and [29] of the article."
+     }
+    ],
+    "event": "murder-galante"
+   }
+  ],
+  "role": "De facto boss of the Bonanno family (1976–1979)",
+  "orgs": [
+   "american-mafia",
+   "bonanno-family"
+  ],
+  "summary": "Bonanno family figure born in East Harlem to parents from Castellammare del Golfo. As Joseph Bonanno's consigliere he went with him to a meeting at the Grand Hotel et des Palmes in Palermo in October 1957. Deported from Canada in 1956 after organising rackets in Montreal, he was sentenced in 1962 to twenty years for narcotics. After Philip Rastelli was imprisoned he became de facto boss, relying on Sicilian-born \"zips\", and was shot dead in a Brooklyn restaurant in July 1979.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "His use of Sicilian \"zips\" from Castellammare del Golfo has no inline footnote",
+    "The Commission order for his murder is cited only in the lead"
+   ]
+  }
+ },
+ {
+  "id": "joseph-colombo",
+  "name": "Joseph Colombo",
+  "category": "mafia",
+  "image": null,
+  "born": {
+   "date": "1923-06-16",
+   "place": "new-york",
+   "evidence": [
+    {
+     "source": "wp-colombo",
+     "note": "Born in Brooklyn (cites ref [1])."
+    }
+   ]
+  },
+  "died": {
+   "date": "1978-05-22",
+   "place": "newburgh-ny",
+   "evidence": [
+    {
+     "source": "wp-colombo",
+     "note": "Cites ref [1]."
+    }
+   ]
+  },
+  "aliases": [],
+  "facts": [
+   {
+    "date": "1963",
+    "text": "Revealed the Bonanno–Magliocco plot and was awarded the Profaci family.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-colombo",
+      "note": "Cites refs [12] and [13] of the article."
+     }
+    ]
+   },
+   {
+    "date": "1970-04",
+    "text": "Founded the Italian-American Civil Rights League.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-colombo",
+      "note": "No footnote in the article."
+     }
+    ]
+   },
+   {
+    "date": "1971-06-28",
+    "text": "Shot three times in the head and neck by Jerome A. Johnson.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-colombo",
+      "note": "Cites ref [1] of the article."
+     }
+    ],
+    "event": "shooting-colombo"
+   },
+   {
+    "date": "1978-05-22",
+    "text": "Died of cardiac arrest resulting from his injuries at St Luke's Hospital, Newburgh, New York.",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-colombo",
+      "note": "Cites ref [1] of the article."
+     }
+    ]
+   }
+  ],
+  "role": "Boss of the Colombo family (1964–1971)",
+  "orgs": [
+   "american-mafia",
+   "colombo-family",
+   "american-commission"
+  ],
+  "summary": "Brooklyn-born member of the Profaci family who was given the family as a reward after he revealed the 1963 Bonanno–Magliocco plot against other Commission bosses; the family is named after him. In 1970 he founded the Italian-American Civil Rights League. On 28 June 1971 he was shot three times by Jerome A. Johnson and died of his injuries in 1978.",
+  "research": {
+   "status": "tertiary-index",
+   "gaps": [
+    "His start as boss (1964) comes from an uncited succession table"
+   ]
+  }
  }
 ]

@@ -7,7 +7,7 @@ import { Face } from '../components/Face';
 
 // Figures whose documented links run between Sicily and the United States. Each card links to a dossier;
 // the link itself is shown on the dossier as its own sourced record.
-const BRIDGE = ['salvatore-maranzano', 'lucky-luciano', 'vito-genovese', 'joseph-profaci', 'albert-anastasia', 'frank-costello', 'joseph-bonanno', 'stefano-magaddino', 'carlo-gambino', 'john-gambino', 'frank-cali',
+const BRIDGE = ['salvatore-maranzano', 'lucky-luciano', 'vito-genovese', 'joseph-profaci', 'albert-anastasia', 'frank-costello', 'joseph-bonanno', 'carmine-galante', 'stefano-magaddino', 'carlo-gambino', 'john-gambino', 'frank-cali',
   'salvatore-inzerillo', 'gaetano-badalamenti', 'salvatore-catalano', 'tommaso-buscetta', 'michele-sindona', 'vito-cascio-ferro', 'joe-petrosino'];
 
 export function American() {
