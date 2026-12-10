@@ -5155,7 +5155,8 @@
   "category": "mafia",
   "role": "Head of Resuttana until 1963",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "resuttana-family"
   ],
   "summary": "Landowner enriched by building speculation; head of the Resuttana cosca until 1963.",
   "born": {
@@ -6001,7 +6002,8 @@
   "role": "Boss of the Noce family, Palermo",
   "orgs": [
    "cosa-nostra",
-   "commission"
+   "commission",
+   "noce-family"
   ],
   "summary": "Head of the Noce family in Palermo and a member of the first Commission; killed in December 1962.",
   "born": {
@@ -8105,7 +8107,8 @@
   "category": "cooperator",
   "role": "Altofonte boss; cooperating witness from 1996",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "altofonte-family"
   ],
   "summary": "Altofonte mafioso who became head of his family in the 1970s, was expelled from Cosa Nostra in 1982 and moved to England, where he was convicted in 1987 of heroin trafficking. Francesco Marino Mannoia accused him of killing the banker Roberto Calvi; he denied it, while admitting Calò had approached him. He began cooperating in 1996 and testified about politicians and the De Mauro case. He died in Paris in 2020.",
   "born": {
@@ -8474,7 +8477,8 @@
   "role": "Boss of Resuttana; Commission member",
   "orgs": [
    "cosa-nostra",
-   "commission"
+   "commission",
+   "resuttana-family"
   ],
   "summary": "Head of the Resuttana family in Palermo, who joined the Commission in 1978 and backed the Corleonesi throughout the Second Mafia War; his sons took part in its killings. Arrested in 1987, he was sentenced to life at the Maxi Trial and later for the murders of Captain Emanuele Basile, Rocco Chinnici and Libero Grassi. He died in a prison hospital in 2007.",
   "born": {
@@ -9639,7 +9643,8 @@
   "category": "cooperator",
   "role": "Altofonte mafioso; cooperating witness from 1993",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "altofonte-family"
   ],
   "summary": "Altofonte mafioso who became regent of his family in 1986. Arrested in March 1993 after police taped him planning bombings, he began cooperating that November and confessed to his part in the Capaci bombing, following Falcone's car and keeping in contact with the bomb team. In 1994 his father was murdered and the killing staged as a suicide.",
   "born": {
@@ -15402,7 +15407,8 @@
   "orgs": [
    "cosa-nostra",
    "commission",
-   "corleonesi"
+   "corleonesi",
+   "noce-family"
   ],
   "summary": "Butcher from Palermo's Noce district, described in a 1994 court order as Totò Riina's right-hand man. He sided with the Corleonesi in the Second Mafia War and took over the Noce after killing his own boss, Salvatore Scaglione. Arrested in 1993 after five years on the run, he received life sentences for the murders of General dalla Chiesa and Rocco Chinnici. His son Calogero later became a cooperating witness. He died in 2022.",
   "born": {
@@ -15920,7 +15926,8 @@
   "role": "Corleone mafioso",
   "orgs": [
    "cosa-nostra",
-   "corleonesi"
+   "corleonesi",
+   "corleone-family"
   ],
   "summary": "Considered head of the Corleonesi clan; arrested in 2015.",
   "born": {
@@ -16901,7 +16908,8 @@
   "category": "mafia",
   "role": "Boss of the Noce family (\"u pugile\")",
   "orgs": [
-   "cosa-nostra"
+   "cosa-nostra",
+   "noce-family"
   ],
   "summary": "Boss of the Noce family of Palermo, nicknamed \"the boxer\"; disappeared at San Giuseppe Jato on 30 November 1982.",
   "born": {

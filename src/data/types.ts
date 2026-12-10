@@ -30,6 +30,8 @@ export interface Relationship {
   id: string; category: RelCategory; type: string; from: string; to: string; classification: Classification; evidence: EvidenceRef[];
   start: { date: PartialDate; approx: boolean } | null; end: { date: PartialDate; approx: boolean } | null;
   role?: string; org?: string; notes?: string; dispute?: string; finding?: string;
+  /** Position held, for hierarchy links: boss, capomandamento, regent, underboss, consigliere, capodecina, soldier, member (rank not documented), head, secretary, triumvir. */
+  rank?: string;
 }
 export interface CaseSection { heading: string; body: string; evidence: EvidenceRef[]; note?: string }
 export interface CaseFile { id: string; title: string; dek: string; people: string[]; events: string[]; locations: string[]; orgs: string[]; sections: CaseSection[] }

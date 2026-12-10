@@ -5221,5 +5221,17 @@
   "access": "accessed",
   "retrieved": "2026-12-10",
   "notes": "Status recorded on the file page: Fair use of copyrighted material in the context of Pietro Aglieri. Description: \"\". Credit on file page: Speciale Sentenza \"Strage Falcone\".  The identification of the sitter rests on the file page and its use on the person's Wikipedia article, not on an independent archival check."
+ },
+ {
+  "id": "wp-sicilian-mafia",
+  "title": "Sicilian Mafia — Wikipedia (English)",
+  "kind": "reference",
+  "tier": "tertiary",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sicilian_Mafia",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
  }
 ]

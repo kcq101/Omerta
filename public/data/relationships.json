@@ -208,7 +208,8 @@
    "date": "1958-08-02",
    "approx": false
   },
-  "role": "Head"
+  "role": "Head",
+  "rank": "boss"
  },
  {
   "id": "boss--luciano-leggio--corleone-family",
@@ -234,7 +235,8 @@
    "approx": false
   },
   "role": "Head",
-  "notes": "End date marks his capture. Riina was effective head of the Corleonesi from then on; whether Leggio kept a formal title from prison is not established."
+  "notes": "End date marks his capture. Riina was effective head of the Corleonesi from then on; whether Leggio kept a formal title from prison is not established.",
+  "rank": "boss"
  },
  {
   "id": "boss--salvatore-riina--corleonesi",
@@ -258,7 +260,8 @@
   },
   "end": null,
   "role": "Effective head",
-  "dispute": "The end of his leadership is disputed. Some sources treat his 15 January 1993 arrest as the end, with Bagarella or Provenzano taking over. At his death in 2017, prosecutors Franco Roberti and Alfonso Sabella still considered him head of Cosa Nostra."
+  "dispute": "The end of his leadership is disputed. Some sources treat his 15 January 1993 arrest as the end, with Bagarella or Provenzano taking over. At his death in 2017, prosecutors Franco Roberti and Alfonso Sabella still considered him head of Cosa Nostra.",
+  "rank": "boss"
  },
  {
   "id": "deputy--bernardo-provenzano--corleonesi",
@@ -282,7 +285,8 @@
    "approx": true
   },
   "role": "Second-in-command",
-  "notes": "End date set at Riina's arrest; not stated explicitly in the source."
+  "notes": "End date set at Riina's arrest; not stated explicitly in the source.",
+  "rank": "underboss"
  },
  {
   "id": "boss--leoluca-bagarella--corleonesi",
@@ -308,7 +312,8 @@
    "approx": false
   },
   "role": "Head (believed)",
-  "notes": "Described as 'believed to have taken over'. Provenzano is also described as co-running the mandamento with Bagarella from 1993, per Giovanni Brusca."
+  "notes": "Described as 'believed to have taken over'. Provenzano is also described as co-running the mandamento with Bagarella from 1993, per Giovanni Brusca.",
+  "rank": "boss"
  },
  {
   "id": "boss--bernardo-provenzano--cosa-nostra",
@@ -331,7 +336,8 @@
    "date": "2006-04-11",
    "approx": false
   },
-  "role": "Leading figure"
+  "role": "Leading figure",
+  "rank": "boss"
  },
  {
   "id": "secretary--salvatore-greco-ciaschiteddu--commission",
@@ -357,7 +363,8 @@
    "approx": false
   },
   "role": "First secretary",
-  "notes": "Based on Buscetta's account. The Commission was dissolved after the Ciaculli massacre."
+  "notes": "Based on Buscetta's account. The Commission was dissolved after the Ciaculli massacre.",
+  "rank": "secretary"
  },
  {
   "id": "triumvir--gaetano-badalamenti",
@@ -384,7 +391,8 @@
    "approx": false
   },
   "role": "Triumvir",
-  "notes": "Riina substituted for Leggio."
+  "notes": "Riina substituted for Leggio.",
+  "rank": "triumvir"
  },
  {
   "id": "triumvir--stefano-bontade",
@@ -411,7 +419,8 @@
    "approx": false
   },
   "role": "Triumvir",
-  "notes": "Riina substituted for Leggio."
+  "notes": "Riina substituted for Leggio.",
+  "rank": "triumvir"
  },
  {
   "id": "triumvir--luciano-leggio",
@@ -438,7 +447,8 @@
    "approx": false
   },
   "role": "Triumvir",
-  "notes": "Riina substituted for Leggio."
+  "notes": "Riina substituted for Leggio.",
+  "rank": "triumvir"
  },
  {
   "id": "head--gaetano-badalamenti--commission",
@@ -464,7 +474,8 @@
    "approx": false
   },
   "role": "Head",
-  "dispute": "Expulsion dated 1978 in most sources consulted, and 1977 in the Corleonesi article."
+  "dispute": "Expulsion dated 1978 in most sources consulted, and 1977 in the Corleonesi article.",
+  "rank": "head"
  },
  {
   "id": "head--michele-greco--commission",
@@ -490,7 +501,8 @@
    "approx": true
   },
   "role": "Head",
-  "notes": "The end date is not established in the sources consulted. He was arrested on 20 Feb 1986."
+  "notes": "The end date is not established in the sources consulted. He was arrested on 20 Feb 1986.",
+  "rank": "head"
  },
  {
   "id": "boss--stefano-bontade--santa-maria-di-gesu",
@@ -513,7 +525,8 @@
    "date": "1981-04-23",
    "approx": false
   },
-  "role": "Head"
+  "role": "Head",
+  "rank": "boss"
  },
  {
   "id": "member--salvatore-contorno--santa-maria-di-gesu",
@@ -536,7 +549,8 @@
    "approx": false
   },
   "role": "Member",
-  "notes": "The end date is not established. He began cooperating in October 1984."
+  "notes": "The end date is not established. He began cooperating in October 1984.",
+  "rank": "member"
  },
  {
   "id": "boss--salvatore-inzerillo--passo-di-rigano",
@@ -556,7 +570,8 @@
    "approx": false
   },
   "role": "Head",
-  "notes": "Start date not established."
+  "notes": "Start date not established.",
+  "rank": "boss"
  },
  {
   "id": "member--salvatore-inzerillo--commission",
@@ -578,7 +593,8 @@
    "date": "1981-05-11",
    "approx": false
   },
-  "role": "Commission member"
+  "role": "Commission member",
+  "rank": "capomandamento"
  },
  {
   "id": "boss--giuseppe-calo--porta-nuova",
@@ -598,7 +614,8 @@
   },
   "end": null,
   "role": "Head",
-  "notes": "The end date is not established. He was arrested in March 1985."
+  "notes": "The end date is not established. He was arrested in March 1985.",
+  "rank": "boss"
  },
  {
   "id": "member--giuseppe-calo--commission",
@@ -620,7 +637,8 @@
    "approx": false
   },
   "end": null,
-  "role": "Capo mandamento, Porta Nuova"
+  "role": "Capo mandamento, Porta Nuova",
+  "rank": "capomandamento"
  },
  {
   "id": "member--tommaso-buscetta--porta-nuova",
@@ -640,7 +658,8 @@
    "approx": false
   },
   "role": "Member of the Porta Nuova mandamento",
-  "notes": "Dates of membership not established. He began cooperating with justice on 16 July 1984."
+  "notes": "Dates of membership not established. He began cooperating with justice on 16 July 1984.",
+  "rank": "member"
  },
  {
   "id": "boss--gaetano-badalamenti--cinisi",
@@ -660,7 +679,8 @@
   },
   "end": null,
   "role": "Head",
-  "notes": "Later replaced by his cousin Antonio Badalamenti; the year is not stated."
+  "notes": "Later replaced by his cousin Antonio Badalamenti; the year is not stated.",
+  "rank": "boss"
  },
  {
   "id": "boss--michele-greco--ciaculli-greco",
@@ -677,7 +697,8 @@
   "start": null,
   "end": null,
   "role": "Head of the Croceverde Giardini mandamento",
-  "notes": "Start date not established."
+  "notes": "Start date not established.",
+  "rank": "capomandamento"
  },
  {
   "id": "boss--salvatore-greco-ciaschiteddu--ciaculli-greco",
@@ -697,7 +718,8 @@
    "approx": true
   },
   "role": "Clan head",
-  "notes": "He fled to Venezuela after 1963."
+  "notes": "He fled to Venezuela after 1963.",
+  "rank": "boss"
  },
  {
   "id": "member--bernardo-brusca--commission",
@@ -717,7 +739,8 @@
    "approx": true
   },
   "end": null,
-  "role": "Capo mandamento, San Giuseppe Jato"
+  "role": "Capo mandamento, San Giuseppe Jato",
+  "rank": "capomandamento"
  },
  {
   "id": "boss--bernardo-brusca--san-giuseppe-jato",
@@ -733,7 +756,8 @@
   ],
   "start": null,
   "end": null,
-  "role": "Capo mandamento"
+  "role": "Capo mandamento",
+  "rank": "capomandamento"
  },
  {
   "id": "member--giovanni-brusca--san-giuseppe-jato",
@@ -752,7 +776,8 @@
    "date": "1996-05-20",
    "approx": false
   },
-  "role": "Member"
+  "role": "Member",
+  "rank": "member"
  },
  {
   "id": "member--salvatore-riina--commission",
@@ -772,7 +797,8 @@
    "approx": true
   },
   "end": null,
-  "role": "Representative, Corleone"
+  "role": "Representative, Corleone",
+  "rank": "capomandamento"
  },
  {
   "id": "member--bernardo-provenzano--commission",
@@ -792,7 +818,8 @@
    "approx": true
   },
   "end": null,
-  "role": "Representative, Corleone"
+  "role": "Representative, Corleone",
+  "rank": "capomandamento"
  },
  {
   "id": "boss--francesco-messina-denaro--castelvetrano",
@@ -811,7 +838,8 @@
    "date": "1998-11",
    "approx": false
   },
-  "role": "Capo mandamento"
+  "role": "Capo mandamento",
+  "rank": "capomandamento"
  },
  {
   "id": "boss--matteo-messina-denaro--castelvetrano",
@@ -834,7 +862,8 @@
    "date": "2023-01-16",
    "approx": false
   },
-  "role": "Leader, province of Trapani"
+  "role": "Leader, province of Trapani",
+  "rank": "boss"
  },
  {
   "id": "member--giuseppe-greco-scarpuzzedda--ciaculli-greco",
@@ -851,7 +880,8 @@
   ],
   "start": null,
   "end": null,
-  "role": "Member"
+  "role": "Member",
+  "rank": "member"
  },
  {
   "id": "head--antonino-caponnetto--antimafia-pool",
@@ -1559,7 +1589,8 @@
    "date": "1969-12-10",
    "approx": false
   },
-  "role": "Boss"
+  "role": "Boss",
+  "rank": "boss"
  },
  {
   "id": "member--michele-cavataio--commission",
@@ -1575,7 +1606,8 @@
   ],
   "start": null,
   "end": null,
-  "role": "Member of the first Commission"
+  "role": "Member of the first Commission",
+  "rank": "capomandamento"
  },
  {
   "id": "rival--michele-cavataio--salvatore-greco-ciaschiteddu",
@@ -1739,7 +1771,8 @@
    "approx": false
   },
   "role": "Boss",
-  "finding": "Stated in the Tribunale di Palermo judgment in the Lima trial, 15 July 1998."
+  "finding": "Stated in the Tribunale di Palermo judgment in the Lima trial, 15 July 1998.",
+  "rank": "boss"
  },
  {
   "id": "member--rosario-riccobono--commission",
@@ -1761,7 +1794,8 @@
    "date": "1982-11-30",
    "approx": false
   },
-  "role": "Capo mandamento for Partanna"
+  "role": "Capo mandamento for Partanna",
+  "rank": "capomandamento"
  },
  {
   "id": "ally--rosario-riccobono--salvatore-riina",
@@ -1829,7 +1863,8 @@
    "date": "1992",
    "approx": false
   },
-  "role": "Soldier; Riccobono's right-hand man"
+  "role": "Soldier; Riccobono's right-hand man",
+  "rank": "soldier"
  },
  {
   "id": "associate--gaspare-mutolo--rosario-riccobono",
@@ -1916,7 +1951,8 @@
    "date": "1981",
    "approx": false
   },
-  "role": "Soldier; heroin chemist"
+  "role": "Soldier; heroin chemist",
+  "rank": "soldier"
  },
  {
   "id": "associate--francesco-marino-mannoia--stefano-bontade",
@@ -1974,7 +2010,8 @@
    "approx": true
   },
   "end": null,
-  "role": "Boss"
+  "role": "Boss",
+  "rank": "boss"
  },
  {
   "id": "ally--benedetto-santapaola--salvatore-riina",
@@ -2041,7 +2078,8 @@
    "approx": false
   },
   "role": "Boss, with his brother Filippo",
-  "finding": "Described in the custody order of the Tribunale di Caltanissetta, 11 April 1994."
+  "finding": "Described in the custody order of the Tribunale di Caltanissetta, 11 April 1994.",
+  "rank": "regent"
  },
  {
   "id": "associate--giuseppe-graviano--matteo-messina-denaro",
@@ -2082,7 +2120,8 @@
    "date": "1982-11",
    "approx": false
   },
-  "role": "Riccobono's driver"
+  "role": "Riccobono's driver",
+  "rank": "member"
  },
  {
   "id": "boss--salvatore-lo-piccolo--san-lorenzo-family",
@@ -2104,7 +2143,8 @@
    "date": "2007-11-05",
    "approx": false
   },
-  "role": "Capomandamento"
+  "role": "Capomandamento",
+  "rank": "capomandamento"
  },
  {
   "id": "associate--salvatore-lo-piccolo--bernardo-provenzano",
@@ -2144,7 +2184,8 @@
    "date": "2002-04-16",
    "approx": false
   },
-  "role": "Capomandamento"
+  "role": "Capomandamento",
+  "rank": "capomandamento"
  },
  {
   "id": "associate--antonino-giuffre--bernardo-provenzano",
@@ -2225,7 +2266,8 @@
    "date": "1994-01-27",
    "approx": false
   },
-  "role": "Co-regent with his brother"
+  "role": "Co-regent with his brother",
+  "rank": "regent"
  },
  {
   "id": "succeeded--giuseppe-lucchese--filippo-graviano--brancaccio-family",
@@ -2264,7 +2306,8 @@
   "end": {
    "date": "1997-07",
    "approx": false
-  }
+  },
+  "rank": "member"
  },
  {
   "id": "associate--gaspare-spatuzza--giuseppe-graviano",
@@ -2480,7 +2523,8 @@
    }
   ],
   "start": null,
-  "end": null
+  "end": null,
+  "rank": "member"
  },
  {
   "id": "boss--cesare-manzella--cinisi",
@@ -2498,7 +2542,8 @@
   "end": {
    "date": "1963-04-26",
    "approx": false
-  }
+  },
+  "rank": "boss"
  },
  {
   "id": "succeeded--cesare-manzella--gaetano-badalamenti--cinisi",
@@ -2744,7 +2789,8 @@
   "end": {
    "date": "1993-07-22",
    "approx": false
-  }
+  },
+  "rank": "boss"
  },
  {
   "id": "succeeded--giuseppe-calo--salvatore-cancemi",
@@ -2977,7 +3023,8 @@
   "end": {
    "date": "1997-06-06",
    "approx": false
-  }
+  },
+  "rank": "boss"
  },
  {
   "id": "ally--pietro-aglieri--bernardo-provenzano",
@@ -3092,7 +3139,9 @@
    }
   ],
   "start": null,
-  "end": null
+  "end": null,
+  "role": "Member under Calò",
+  "rank": "member"
  },
  {
   "id": "associate--gerlando-alberti--tommaso-buscetta",
@@ -3188,5 +3237,825 @@
   },
   "end": null,
   "notes": "Testified about Brusca's role at Capaci."
+ },
+ {
+  "id": "member--calcedonio-di-pisa--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "calcedonio-di-pisa",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-calcedonio-di-pisa"
+   }
+  ],
+  "start": {
+   "date": "1958",
+   "approx": true
+  },
+  "end": {
+   "date": "1962-12-26",
+   "approx": false
+  },
+  "role": "Member of the first Commission",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "member--francesco-madonia--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "francesco-madonia",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-francesco-madonia",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1978",
+   "approx": false
+  },
+  "end": {
+   "date": "1987",
+   "approx": false
+  },
+  "role": "Capomandamento, Resuttana",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "member--raffaele-ganci--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "raffaele-ganci",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-raffaele-ganci",
+    "note": "Cites Paoli (2003), p. 54."
+   }
+  ],
+  "start": {
+   "date": "1983",
+   "approx": false
+  },
+  "end": {
+   "date": "1993-06-10",
+   "approx": false
+  },
+  "role": "Capomandamento, Noce",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "member--salvatore-cancemi--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "salvatore-cancemi",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-cancemi",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1985",
+   "approx": false
+  },
+  "end": {
+   "date": "1993-07-22",
+   "approx": false
+  },
+  "role": "Capomandamento, Porta Nuova (replacing Calò)",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "member--michelangelo-la-barbera--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "michelangelo-la-barbera",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-michelangelo-la-barbera"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member of the provincial Commission",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "boss--calcedonio-di-pisa--noce-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "calcedonio-di-pisa",
+  "to": "noce-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-calcedonio-di-pisa"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1962-12-26",
+   "approx": false
+  },
+  "role": "Head",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--salvatore-scaglione--noce-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "salvatore-scaglione",
+  "to": "noce-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-salvatore-scaglione"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1982-11-30",
+   "approx": false
+  },
+  "role": "Boss",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--raffaele-ganci--noce-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "raffaele-ganci",
+  "to": "noce-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-raffaele-ganci",
+    "note": "Cites Paoli (2003), p. 54."
+   }
+  ],
+  "start": {
+   "date": "1983",
+   "approx": false
+  },
+  "end": {
+   "date": "1993-06-10",
+   "approx": false
+  },
+  "role": "Capomandamento",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "boss--antonino-matranga--resuttana-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "antonino-matranga",
+  "to": "resuttana-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-antonino-matranga"
+   },
+   {
+    "source": "wp-francesco-madonia",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1971",
+   "approx": false
+  },
+  "role": "Head",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--francesco-madonia--resuttana-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "francesco-madonia",
+  "to": "resuttana-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-francesco-madonia",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1971",
+   "approx": false
+  },
+  "end": {
+   "date": "2007-03-13",
+   "approx": false
+  },
+  "role": "Patriarch; capomandamento from 1978",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "boss--francesco-di-carlo--altofonte-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "francesco-di-carlo",
+  "to": "altofonte-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-carlo",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1975",
+   "approx": true
+  },
+  "end": {
+   "date": "1982",
+   "approx": false
+  },
+  "role": "Capofamiglia",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--gioacchino-la-barbera--altofonte-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "gioacchino-la-barbera",
+  "to": "altofonte-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-gioacchino-la-barbera",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1986",
+   "approx": false
+  },
+  "end": {
+   "date": "1993-03-23",
+   "approx": false
+  },
+  "role": "Regent after Bernardo Brusca's arrest",
+  "rank": "regent"
+ },
+ {
+  "id": "member--gioacchino-la-barbera--altofonte-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "gioacchino-la-barbera",
+  "to": "altofonte-family",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-gioacchino-la-barbera",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": false
+  },
+  "end": {
+   "date": "1986",
+   "approx": false
+  },
+  "role": "Initiated 1981",
+  "rank": "member"
+ },
+ {
+  "id": "member--francesco-di-carlo--altofonte-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "francesco-di-carlo",
+  "to": "altofonte-family",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-di-carlo",
+    "note": "Cites the Dell'Utri ruling of 11 December 2004."
+   }
+  ],
+  "start": {
+   "date": "1966",
+   "approx": false
+  },
+  "end": {
+   "date": "1975",
+   "approx": false
+  },
+  "role": "Initiated 1966",
+  "rank": "member"
+ },
+ {
+  "id": "boss--giuseppe-calderone--catania-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-calderone",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-giuseppe-calderone"
+   }
+  ],
+  "start": {
+   "date": "1960",
+   "approx": true
+  },
+  "end": {
+   "date": "1978-09-13",
+   "approx": false
+  },
+  "role": "Head",
+  "rank": "boss"
+ },
+ {
+  "id": "deputy--francesco-ferrera--catania-family",
+  "category": "hierarchy",
+  "type": "deputy",
+  "from": "francesco-ferrera",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-francesco-ferrera"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Considered number two to Santapaola",
+  "rank": "underboss"
+ },
+ {
+  "id": "member--aldo-ercolano--catania-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "aldo-ercolano",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-aldo-ercolano"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Santapaola's nephew and right-hand man",
+  "rank": "member"
+ },
+ {
+  "id": "member--eugenio-galea--catania-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "eugenio-galea",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-eugenio-galea"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "One of Santapaola's most trusted lieutenants",
+  "rank": "member"
+ },
+ {
+  "id": "boss--sebastiano-cannizzaro--catania-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "sebastiano-cannizzaro",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-sebastiano-cannizzaro"
+   }
+  ],
+  "start": {
+   "date": "1995",
+   "approx": true
+  },
+  "end": {
+   "date": "1996",
+   "approx": true
+  },
+  "role": "Led the family in the mid-1990s",
+  "rank": "regent"
+ },
+ {
+  "id": "boss--vincenzo-santapaola--catania-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "vincenzo-santapaola",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-vincenzo-santapaola"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2026-05-21",
+   "approx": false
+  },
+  "role": "Considered by the authorities the official head",
+  "rank": "boss"
+ },
+ {
+  "id": "member--vincenzo-aiello--catania-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "vincenzo-aiello",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-vincenzo-aiello"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Trusted confidant of Santapaola",
+  "rank": "member"
+ },
+ {
+  "id": "member--umberto-di-fazio--catania-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "umberto-di-fazio",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpen-umberto-di-fazio"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "High-ranking member",
+  "rank": "member"
+ },
+ {
+  "id": "member--santo-la-causa--catania-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "santo-la-causa",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpen-santo-la-causa"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "High-ranking member until 2009",
+  "rank": "member"
+ },
+ {
+  "id": "member--francesco-mangion--catania-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "francesco-mangion",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpen-francesco-mangion"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "High-ranking member",
+  "rank": "member"
+ },
+ {
+  "id": "member--giuseppe-mangion--catania-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giuseppe-mangion",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpen-giuseppe-mangion"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Senior member",
+  "rank": "member"
+ },
+ {
+  "id": "member--maurizio-zuccaro--catania-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "maurizio-zuccaro",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpen-maurizio-zuccaro"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member",
+  "rank": "member"
+ },
+ {
+  "id": "member--roberto-vacante--catania-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "roberto-vacante",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-roberto-vacante"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Financial strategist",
+  "rank": "member"
+ },
+ {
+  "id": "member--santo-mazzei--catania-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "santo-mazzei",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpen-santo-mazzei"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member; attempted to overthrow Santapaola",
+  "rank": "member"
+ },
+ {
+  "id": "member--giuseppe-pulvirenti--catania-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giuseppe-pulvirenti",
+  "to": "catania-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-giuseppe-pulvirenti"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member",
+  "rank": "member"
+ },
+ {
+  "id": "boss--calogero-lo-bue--corleone-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "calogero-lo-bue",
+  "to": "corleone-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-calogero-lo-bue"
+   }
+  ],
+  "start": {
+   "date": "1930",
+   "approx": false
+  },
+  "end": {
+   "date": "1945",
+   "approx": false
+  },
+  "role": "Head",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--rosario-lo-bue--corleone-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "rosario-lo-bue",
+  "to": "corleone-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-rosario-lo-bue"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "2015",
+   "approx": false
+  },
+  "role": "Considered head of the Corleonesi clan",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--procopio-di-maggio--cinisi",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "procopio-di-maggio",
+  "to": "cinisi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-procopio-di-maggio"
+   }
+  ],
+  "start": {
+   "date": "1981",
+   "approx": false
+  },
+  "end": null,
+  "role": "Capomandamento after Badalamenti's expulsion",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "boss--gregorio-agrigento--san-giuseppe-jato",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "gregorio-agrigento",
+  "to": "san-giuseppe-jato",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-gregorio-agrigento"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Boss of the San Giuseppe Jato group",
+  "rank": "boss"
+ },
+ {
+  "id": "boss--giuseppe-lucchese--brancaccio-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-lucchese",
+  "to": "brancaccio-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-filippo-graviano",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1990",
+   "approx": false
+  },
+  "role": "Boss until his arrest",
+  "rank": "capomandamento"
+ },
+ {
+  "id": "boss--gaspare-spatuzza--brancaccio-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "gaspare-spatuzza",
+  "to": "brancaccio-family",
+  "classification": "alleged",
+  "evidence": [
+   {
+    "source": "wp-spatuzza",
+    "note": "No footnote in the article."
+   }
+  ],
+  "start": {
+   "date": "1994",
+   "approx": false
+  },
+  "end": {
+   "date": "1997-07",
+   "approx": false
+  },
+  "role": "\"Apparently\" regent after the Graviano arrests",
+  "rank": "regent"
+ },
+ {
+  "id": "member--francesco-giuliano--brancaccio-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "francesco-giuliano",
+  "to": "brancaccio-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-francesco-giuliano"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member of the group of killers",
+  "rank": "soldier"
+ },
+ {
+  "id": "member--giuseppe-guttadauro--brancaccio-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giuseppe-guttadauro",
+  "to": "brancaccio-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-giuseppe-guttadauro"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member of the Roccella family, Brancaccio mandamento",
+  "rank": "member"
+ },
+ {
+  "id": "member--francesco-paolo-bontate--santa-maria-di-gesu",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "francesco-paolo-bontate",
+  "to": "santa-maria-di-gesu",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-francesco-paolo-bontate"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1974-02-25",
+   "approx": false
+  },
+  "role": "Leading figure",
+  "rank": "member"
+ },
+ {
+  "id": "member--salvatore-adelfio--santa-maria-di-gesu",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "salvatore-adelfio",
+  "to": "santa-maria-di-gesu",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-salvatore-adelfio"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Man of honour, Villagrazia-Santa Maria di Gesù",
+  "rank": "soldier"
+ },
+ {
+  "id": "member--salvatore-biondo--san-lorenzo-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "salvatore-biondo",
+  "to": "san-lorenzo-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpit-salvatore-biondo"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member",
+  "rank": "member"
+ },
+ {
+  "id": "member--gaspare-pulizzi--san-lorenzo-family",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "gaspare-pulizzi",
+  "to": "san-lorenzo-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wpen-gaspare-pulizzi"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "One of Lo Piccolo's right-hand men",
+  "rank": "member"
  }
 ]

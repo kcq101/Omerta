@@ -363,5 +363,62 @@
    }
   ],
   "research": "in-progress"
+ },
+ {
+  "id": "noce-family",
+  "name": "Noce family",
+  "nativeName": "Famiglia della Noce",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "noce",
+  "summary": "Family of the Noce district of Palermo. Its heads included Calcedonio Di Pisa, a member of the first Commission, Salvatore Scaglione, who disappeared in 1982, and Raffaele Ganci, who killed Scaglione and took over the mandamento for the Corleonesi.",
+  "evidence": [
+   {
+    "source": "wpit-calcedonio-di-pisa"
+   },
+   {
+    "source": "wp-raffaele-ganci"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "resuttana-family",
+  "name": "Resuttana family",
+  "nativeName": "Famiglia di Resuttana",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "resuttana",
+  "summary": "Family of the Resuttana district of Palermo, led by Antonino Matranga and then, from 1971, by Francesco Madonia, who joined the Commission in 1978 and backed the Corleonesi.",
+  "evidence": [
+   {
+    "source": "wp-francesco-madonia"
+   },
+   {
+    "source": "wpit-antonino-matranga"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "altofonte-family",
+  "name": "Altofonte family",
+  "nativeName": "Famiglia di Altofonte",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "altofonte",
+  "summary": "Family of Altofonte, near Palermo. Francesco Di Carlo became its head in the mid-1970s; Gioacchino La Barbera was its regent from 1986.",
+  "evidence": [
+   {
+    "source": "wp-di-carlo"
+   },
+   {
+    "source": "wp-gioacchino-la-barbera"
+   }
+  ],
+  "research": "in-progress"
  }
 ]

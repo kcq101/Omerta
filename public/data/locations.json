@@ -1369,5 +1369,29 @@
   "region": "sicily",
   "kind": "town",
   "coordsNote": "Coordinates from Wikidata; centre point for display only."
+ },
+ {
+  "id": "noce",
+  "name": "Noce",
+  "coords": [
+   13.3405,
+   38.1235
+  ],
+  "region": "sicily",
+  "kind": "district",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "within": "palermo"
+ },
+ {
+  "id": "resuttana",
+  "name": "Resuttana",
+  "coords": [
+   13.337,
+   38.156
+  ],
+  "region": "sicily",
+  "kind": "district",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "within": "palermo"
  }
 ]

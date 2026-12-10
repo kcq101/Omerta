@@ -3,6 +3,8 @@ import { useGraph } from '../data/store';
 import { Badge } from '../components/Evidence';
 import { EventList, RelationshipList } from '../components/bits';
 import { dateLo } from '../data/dates';
+import { OrgChart } from '../components/OrgChart';
+import { CosaNostraStructure } from '../components/Structure';
 
 const KIND: Record<string, string> = { organization: 'Organization', family: 'Family / mandamento', faction: 'Faction', body: 'Governing body', institution: 'Antimafia institution' };
 const STRUCTURE: Record<string, string> = {
@@ -65,10 +67,12 @@ export function OrgPage() {
       {o.evidence.length > 0 && <p style={{ marginTop: '.8rem' }}><Badge c="corroborated" short rec={{ title: o.name, evidence: o.evidence }} /> <span className="small muted">Sources for this description</span></p>}
       {o.seat && <p className="small">Associated place: <Link className="link" to={`/explore/place/${o.seat}`}>{g.loc.get(o.seat)?.name}</Link></p>}
 
+      {o.id === 'cosa-nostra' && <CosaNostraStructure />}
       {subs.length > 0 && <><div className="section-title"><h2>Units</h2></div>
         <div className="grid cols-3">{subs.map((s) => <Link key={s.id} to={`/organizations/${s.id}`} className="card"><div className="kicker">{KIND[s.kind]}</div><h3>{s.name}</h3><div className="small muted">{(g.peopleOfOrg.get(s.id)?.size ?? 0)} people</div></Link>)}</div></>}
 
-      {positions.length > 0 && <><div className="section-title"><h2>Documented positions</h2><span className="small muted">time-bounded, each with its own evidence</span></div>
+      {o.kind !== 'institution' && o.kind !== 'organization' && <OrgChart orgId={o.id} kind={o.kind} />}
+      {(o.kind === 'institution' || o.kind === 'organization') && positions.length > 0 && <><div className="section-title"><h2>Documented positions</h2><span className="small muted">time-bounded, each with its own evidence</span></div>
         <RelationshipList rels={positions} self={o.id} /></>}
       {succession.length > 0 && <><div className="section-title"><h2>Succession</h2></div>
         <table className="tbl"><tbody>{succession.map((r) => (
