@@ -491,6 +491,9 @@ table.tbl td { border-bottom: 1px solid var(--rule); padding: .6rem .5rem; verti
 .prof-dek { font-family: var(--serif); font-style: italic; font-size: 1.15rem; color: var(--ink-2); max-width: 62ch; margin: .2rem 0 1.2rem; }
 .prof-wrap { display: grid; grid-template-columns: 1fr; gap: 1.6rem; }
 @media (min-width: 980px) { .prof-wrap { grid-template-columns: 220px minmax(0, 1fr); } .prof-toc { position: sticky; top: 1rem; align-self: start; } }
+@media (min-width: 980px) { .prof-wrap.one { grid-template-columns: minmax(0, 1fr); } .prof-toc.inline { position: static; } }
+.prof-toc.inline ol { display: flex; flex-wrap: wrap; gap: .2rem 1.2rem; }
+.prof-toc.inline li { margin: 0; }
 .prof-toc ol { list-style: none; padding: 0; margin: .4rem 0 0; counter-reset: toc; }
 .prof-toc li { counter-increment: toc; margin: 0 0 .45rem; font-size: .92rem; line-height: 1.3; }
 .prof-toc li::before { content: counter(toc, upper-roman) '. '; color: var(--ink-3); font-variant-numeric: oldstyle-nums; }

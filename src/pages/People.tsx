@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { useGraph } from '../data/store';
 import { Portrait } from '../components/Portrait';
 import { Badge, useEvidence } from '../components/Evidence';
+import { OrgProfile } from '../components/Profile';
 import { FactList, RelationshipList, EventList, EntityLink } from '../components/bits';
 import { fmtDate, yearOf } from '../data/dates';
 import { CATEGORY_LABEL, CAT_LABEL } from '../data/labels';
@@ -118,6 +119,8 @@ export function PersonPage() {
             <div className="notice warn" style={{ margin: '1rem 0' }}><b>Conflicting or uncertain information</b>
               <ul style={{ margin: '.3rem 0 0', paddingLeft: '1.1rem' }}>{p.conflicts.map((c, i) => <li key={i}>{c}</li>)}</ul></div>
           )}
+
+          {g.bio.get(p.id) && <OrgProfile profile={g.bio.get(p.id)!} name={p.name} heading="Life story" sideToc={false} />}
 
           <div className="section-title"><h2>Chronology</h2><span className="small muted">{p.facts.length} entries</span></div>
           {p.facts.length ? <FactList facts={p.facts} title={p.name} /> : <p className="muted">No dated entries yet.</p>}

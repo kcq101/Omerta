@@ -4917,5 +4917,543 @@
     ]
    }
   ]
+ },
+ {
+  "person": "giovanni-falcone",
+  "dek": "The boy from the Kalsa who followed the money, made the Mafia stand trial, and was blown up on the motorway at Capaci.",
+  "updated": "2026-12-10",
+  "sections": [
+   {
+    "id": "youth",
+    "heading": "The Kalsa",
+    "paragraphs": [
+     {
+      "text": "Giovanni Falcone was born on 18 May 1939 in Palermo, into a middle-class family living near the old harbour quarter of the Kalsa. His father directed a provincial chemical laboratory; his parents prized hard work, courage and patriotism and, he said later, \"expected the maximum\" of him. The Mafia was present in the neighbourhood but quiet. He played ping-pong with a boy who became a notorious Mafia smuggler and killer, and football on Piazza Magione with {{paolo-borsellino|Paolo Borsellino}}, who was born nearby; both had classmates who became mafiosi. In those years Sicilians did not admit that the Mafia was a single organisation, and outsiders who said so were seen as attacking the south.",
+      "evidence": [
+       {
+        "source": "wp-falcone",
+        "note": "Cites refs [3], [5]–[8]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "He wanted to join the navy and spent a short time at the naval academy in Livorno, but his father thought him too independent for the armed forces and sent him to study law in Palermo. There he met Borsellino again. Falcone drifted from his parents' conservative Catholicism towards the left; Borsellino was religious and conservative. Neither joined a party, and their friendship outlasted their politics.",
+      "evidence": [
+       {
+        "source": "wp-falcone",
+        "note": "Cites refs [3], [6]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "money",
+    "heading": "Follow the money",
+    "paragraphs": [
+     {
+      "text": "Falcone became a judge in 1964 and, after posts in Trapani and Marsala and the bankruptcy court in Palermo, joined the Palermo investigating office in early 1980, in a year of funerals: {{cesare-terranova|Cesare Terranova}}, who was to head the office, and the police chief {{boris-giuliano|Boris Giuliano}} had been killed in 1979. When the prosecutor {{gaetano-costa-1916|Gaetano Costa}} was murdered in August 1980 for signing arrest warrants against the Spatola–Inzerillo–Gambino heroin network, Falcone was given bodyguards the next day.",
+      "evidence": [
+       {
+        "source": "wp-falcone",
+        "note": "Cites refs [7], [9]–[12]; the year he became a judge has no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "He took over the case with a method learned in bankruptcy work: he seized bank records and followed the money from the heroin deals, copying transactions by hand from bank printouts across the province because his office had no computers. He worked with foreign colleagues and, from the end of 1980, with the US Justice Department. The Spatola case ended in 74 convictions.",
+      "evidence": [
+       {
+        "source": "wp-falcone",
+        "note": "Cites refs [7], [13], [14]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "pool",
+    "heading": "The pool and the Maxi Trial",
+    "paragraphs": [
+     {
+      "text": "Falcone joined {{rocco-chinnici|Rocco Chinnici}}'s {{antimafia-pool|Antimafia Pool}}, whose members signed orders together so that no single magistrate carried the risk. After Chinnici was killed in 1983 {{antonino-caponnetto|Antonino Caponnetto}} led it. The breakthrough was {{tommaso-buscetta|Tommaso Buscetta}}, the first Sicilian boss to turn witness; after questioning him Falcone was convinced he was genuine, and Buscetta's description of a single organisation governed by a Commission became the \"Buscetta theorem\".",
+      "evidence": [
+       {
+        "source": "wp-falcone",
+        "note": "Cites refs [7], [16]–[18]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Falcone led the case that became the {{maxi-trial-opens|Maxi Trial}}, from February 1986 to December 1987. Of 475 defendants, 338 were {{maxi-trial-verdict|convicted}}, with sentences totalling 2,665 years and life for 19 leading bosses. In May 1986, in the middle of it, he married the magistrate {{francesca-morvillo|Francesca Morvillo}}. The Supreme Court upheld the convictions in January 1992.",
+      "evidence": [
+       {
+        "source": "wp-falcone",
+        "note": "Cites refs [7], [16], [17]."
+       }
+      ],
+      "classification": "judicial"
+     }
+    ]
+   },
+   {
+    "id": "isolation",
+    "heading": "Dynamite at the beach house",
+    "paragraphs": [
+     {
+      "text": "On 20 June 1989 a sack of dynamite was found near the beach house Falcone had rented at Addaura. He believed it was an inside job with officials involved; investigations later showed that a senior police official had warned a suspect of his arrest. He found it odd that Giulio Andreotti telephoned to congratulate him on his escape.",
+      "evidence": [
+       {
+        "source": "wp-falcone",
+        "note": "Cites refs [20]–[23]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "He was passed over to head the Palermo office, and his successor disputed the idea of a hierarchical Mafia. Falcone spoke of resigning, and rumours about his integrity troubled him. In March 1991 the justice minister offered him a post in Rome. His first act there was a decree that undid a ruling by the Supreme Court judge Corrado Carnevale, known as the \"sentence-killer\", and sent Mafia bosses straight back to prison. He then redesigned the prosecution system around district anti-mafia offices and a national office against organised crime.",
+      "evidence": [
+       {
+        "source": "wp-falcone",
+        "note": "Cites refs [19], [26], [27]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "capaci",
+    "heading": "Capaci",
+    "paragraphs": [
+     {
+      "text": "After {{murder-lima|Salvo Lima's murder}} in March 1992, the Mafia's leaders under {{salvatore-riina|Riina}} ordered Falcone's death and insisted it be a show of power in Sicily. Four hundred kilograms of explosives were packed into a culvert under the A29 motorway near {{capaci|Capaci}}. On 23 May 1992 {{giovanni-brusca|Giovanni Brusca}} set them off by remote control from a hillside. Falcone, Francesca Morvillo and the police officers {{rocco-dicillo|Rocco Dicillo}}, {{antonio-montinaro|Antonio Montinaro}} and {{vito-schifani|Vito Schifani}} were killed. The {{capaci-bombing|blast}} registered on earthquake monitors, and Riina reportedly toasted the news with champagne.",
+      "evidence": [
+       {
+        "source": "wp-falcone",
+        "note": "Cites refs [28]–[30]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Thousands came to the funeral at the church of San Domenico, broadcast live; regular television was suspended and parliament declared a day of mourning. Fifty-seven days later Borsellino was dead too. Palermo's airport now bears both their names.",
+      "evidence": [
+       {
+        "source": "wp-falcone",
+        "note": "Cites refs [15], [31], [36]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "person": "paolo-borsellino",
+  "dek": "Falcone's childhood friend and partner, who knew he was next, and was killed outside his mother's door fifty-seven days after Capaci.",
+  "updated": "2026-12-10",
+  "sections": [
+   {
+    "id": "youth",
+    "heading": "The pharmacy in the Kalsa",
+    "paragraphs": [
+     {
+      "text": "Paolo Borsellino was born on 19 January 1940 in the Kalsa district of Palermo, which was badly bombed during the Allied invasion of 1943. His father was a pharmacist, and his mother ran the pharmacy on Via della Vetriera next to the house where he was born. As boys he and {{giovanni-falcone|Giovanni Falcone}} played football on Piazza Magione; the Mafia was present but quiet, and both had classmates who became mafiosi. In 1956 the family had to leave the house, declared unsafe.",
+      "evidence": [
+       {
+        "source": "wp-borsellino",
+        "note": "Cites refs [1], [3], [4]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "At university he joined a right-wing student group linked to the neo-fascist MSI, while Falcone leaned left; neither joined a party, and the friendship held. He graduated in law in 1962 and, after his father's death, passed the magistrates' examination in 1963. He served in Enna, Mazara del Vallo and Monreale before returning to Palermo in 1975 to work with {{rocco-chinnici|Rocco Chinnici}} on Mafia cases.",
+      "evidence": [
+       {
+        "source": "wp-borsellino",
+        "note": "Cites refs [1], [4], [5]; the postings and the 1975 return have no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "basile",
+    "heading": "A target",
+    "paragraphs": [
+     {
+      "text": "In 1980 he helped arrest six mafiosi, among them {{leoluca-bagarella|Leoluca Bagarella}}, Riina's brother-in-law. That year his close collaborator, the Carabinieri captain {{emanuele-basile|Emanuele Basile}}, was murdered. Borsellino took the case and signed the arrest warrant for {{francesco-madonia|Francesco Madonia}}, which made him a target, and he was given police protection.",
+      "evidence": [
+       {
+        "source": "wp-borsellino",
+        "note": "Cites refs [7]–[9]; the Bagarella arrest has no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "He was a member of the {{antimafia-pool|Antimafia Pool}} with Falcone, Giuseppe Di Lello and Leonardo Guarnotta, sharing information so that no single magistrate would be the only target. Their work produced the {{maxi-trial-opens|Maxi Trial}} of 1986–87, which established in court that Cosa Nostra existed.",
+      "evidence": [
+       {
+        "source": "wp-borsellino",
+        "note": "Cites ref [3]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "marsala",
+    "heading": "Marsala",
+    "paragraphs": [
+     {
+      "text": "In 1986 Borsellino became chief prosecutor in Marsala, in the province of Trapani, covering western Sicily in coordination with Falcone in Palermo. When Caponnetto left the pool and Falcone was not chosen to succeed him, Borsellino led public protests.",
+      "evidence": [
+       {
+        "source": "wp-borsellino",
+        "note": "Cites refs [10], [11]; the coordination and the protests have no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "days",
+    "heading": "Fifty-seven days",
+    "paragraphs": [
+     {
+      "text": "On 21 May 1992 he gave his last video interview, to two French journalists, discussing possible links between Cosa Nostra and wealthy businessmen including Silvio Berlusconi; it was rarely broadcast. Two days later Falcone was killed at {{capaci-bombing|Capaci}}. At a public meeting on 25 June Borsellino said he had information that might explain Falcone's murder. He had unofficially asked a Carabinieri colonel to resume Falcone's inquiry into Mafia control of public works.",
+      "evidence": [
+       {
+        "source": "wp-borsellino",
+        "note": "Cites refs [15], [19]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "{{giovanni-brusca|Giovanni Brusca}} later claimed that Riina had told him about indirect negotiations with the government after Capaci; a former interior minister denied it and was sent to trial in 2012, and some prosecutors have theorised that Borsellino was killed because he learned of the talks. On 17 July 1992, in Rome, the pentito {{gaspare-mutolo|Gaspare Mutolo}} named two officials to him whom he found troubling; a telephone call from the interior minister interrupted the meeting.",
+      "evidence": [
+       {
+        "source": "wp-borsellino",
+        "note": "Cites refs [12]–[14], [17]. The negotiations are alleged and contested."
+       }
+      ],
+      "classification": "alleged"
+     }
+    ]
+   },
+   {
+    "id": "damelio",
+    "heading": "Via D'Amelio",
+    "paragraphs": [
+     {
+      "text": "On 19 July 1992 a car bomb {{via-damelio-bombing|exploded in via D'Amelio}}, outside his mother's house in Palermo. Borsellino was killed with five police officers: {{agostino-catalano|Agostino Catalano}}, {{walter-eddie-cosina|Walter Cosina}}, {{emanuela-loi|Emanuela Loi}}, the first Italian policewoman to die on duty, {{vincenzo-li-muli|Vincenzo Li Muli}} and {{claudio-traina|Claudio Traina}}. The driver survived because he was inside the armoured car. Dozens of mafiosi were later sentenced to life for the attack.",
+      "evidence": [
+       {
+        "source": "wp-borsellino",
+        "note": "Cites refs [18], [20]–[22]; the setting and the driver have no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "Borsellino is remembered as one of the most important magistrates killed by the Mafia. In 2006 Time named him and Falcone among the heroes of the previous sixty years. His sister Rita ran for president of Sicily that year and lost to {{salvatore-cuffaro|Salvatore Cuffaro}}, later convicted of aiding the Mafia. His words that Sicily \"will become most beautiful\" gave a political party its name.",
+      "evidence": [
+       {
+        "source": "wp-borsellino",
+        "note": "Cites refs [2], [23], [24]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "person": "salvatore-riina",
+  "dek": "The farm boy from Corleone who ruled Cosa Nostra by terror, waged war on the Italian state, and died in prison unrepentant.",
+  "updated": "2026-12-10",
+  "sections": [
+   {
+    "id": "youth",
+    "heading": "A bomb in the field",
+    "paragraphs": [
+     {
+      "text": "Salvatore Riina was born on 16 November 1930 in {{corleone|Corleone}} and grew up in a poor house in the countryside. In September 1943, during the Allied invasion of Sicily, his father Giovanni tried to open an unexploded American bomb to sell its powder and metal. It went off, killing him and Riina's seven-year-old brother Francesco and injuring another brother, Gaetano.",
+      "evidence": [
+       {
+        "source": "wp-riina",
+        "note": "Cites ref [2]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "At 19 Riina killed a man, Domenico Di Matteo, with a handgun during a fight, and was sentenced to twelve years. He came out in 1956 into the world of {{luciano-leggio|Luciano Leggio}}, who was challenging the old boss of Corleone, the doctor {{michele-navarra|Michele Navarra}}. In August 1958 Navarra was {{murder-navarra|machine-gunned}} on Leggio's orders; Riina, {{calogero-bagarella|Calogero Bagarella}} and {{bernardo-provenzano|Bernardo Provenzano}} were named as the gunmen. Together they began to build the power of the {{corleonesi|Corleonesi}}.",
+      "evidence": [
+       {
+        "source": "wp-riina",
+        "note": "Cites refs [3], [4]. The Riina article dates the Navarra killing to 6 August 1958; the Navarra article and the event record give 2 August."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "fugitive",
+    "heading": "Twenty-three years underground",
+    "paragraphs": [
+     {
+      "text": "In the early 1960s Leggio, Riina and Provenzano went into hiding. Tried in 1969 for murders committed earlier in the decade, Riina and Leggio were acquitted after jurors and witnesses were intimidated. Later that year Riina was charged with another murder and disappeared again, this time for 23 years. When Leggio was arrested in 1974, Riina became the effective head of the Corleonesi. That year he married {{antonietta-bagarella|Antonietta \"Ninetta\" Bagarella}}, sister of Calogero and {{leoluca-bagarella|Leoluca}}; the 'Ndrangheta boss {{domenico-tripodo|Domenico Tripodo}} was his compare d'anello, his trusted witness at the wedding. They had four children.",
+      "evidence": [
+       {
+        "source": "wp-riina",
+        "note": "Cites refs [5]–[7], [85]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "war",
+    "heading": "The war for Cosa Nostra",
+    "paragraphs": [
+     {
+      "text": "The Corleonesi's rivals were {{stefano-bontade|Stefano Bontade}}, {{salvatore-inzerillo|Salvatore Inzerillo}} and {{gaetano-badalamenti|Tano Badalamenti}}. The killing of Bontade and Inzerillo in 1981 opened the {{second-mafia-war|Second Mafia War}}, which by some counts cost up to a thousand lives. By its end the Corleonesi ruled the Mafia, and Riina went on to eliminate the allies who might one day challenge him. He was known as \"Totò 'u curtu\", the short one, \"la Belva\", the beast, and \"the boss of bosses\", and he advocated killing women and children, against the Mafia's own codes.",
+      "evidence": [
+       {
+        "source": "wp-riina",
+        "note": "Cites refs [1], [8]; the nicknames have no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "The war reached the state. The Communist leader {{pio-la-torre|Pio La Torre}}, whose anti-mafia law had stalled in parliament, was {{murder-la-torre|murdered}} on 30 April 1982. General {{carlo-alberto-dalla-chiesa|Carlo Alberto dalla Chiesa}}, sent to Palermo to crush the Mafia, was {{murder-dalla-chiesa|shot dead}} with his wife and escort on 3 September 1982; ten days later La Torre's law was passed. After {{tommaso-buscetta|Tommaso Buscetta}} began talking to the authorities, a bomb on the 904 express train on 23 December 1984, which the Riina article says he ordered, killed 17 people according to that article (16 in the article on {{giuseppe-calo|Pippo Calò}}, who was convicted of arranging it).",
+      "evidence": [
+       {
+        "source": "wp-riina",
+        "note": "Cites refs [18], [19], [28]."
+       },
+       {
+        "source": "wp-calo",
+        "note": "Cites ref [5] of the Calò article."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "state",
+    "heading": "Against the state",
+    "paragraphs": [
+     {
+      "text": "At the {{maxi-trial-verdict|Maxi Trial}} Riina was sentenced in his absence to life imprisonment. When the Supreme Court {{cassation-1992|upheld the convictions}} on 30 January 1992, Riina's council of bosses ordered the deaths of {{salvo-lima|Salvo Lima}} and {{giovanni-falcone|Giovanni Falcone}}. On 23 May 1992 Falcone, his wife {{francesca-morvillo|Francesca Morvillo}} and three police officers were killed at {{capaci-bombing|Capaci}}; on 19 July {{paolo-borsellino|Paolo Borsellino}} and five officers died in {{via-damelio-bombing|via D'Amelio}}. Both attacks were ordered by Riina, and he was later convicted for them.",
+      "evidence": [
+       {
+        "source": "wp-riina",
+        "note": "Cites refs [27], [29]–[35], [69]."
+       }
+      ],
+      "classification": "judicial"
+     },
+     {
+      "text": "The Palermo Mafia had long cultivated politicians such as {{vito-ciancimino|Vito Ciancimino}} and Lima. A pentito, {{baldassare-di-maggio|Baldassare Di Maggio}}, alleged that Riina greeted Giulio Andreotti with a \"kiss of honour\" in 1987; Andreotti called it lies and slander, and the courts rejected the testimony.",
+      "evidence": [
+       {
+        "source": "wp-riina",
+        "note": "Cites refs [9], [11], [12], [16]."
+       }
+      ],
+      "classification": "alleged"
+     }
+    ]
+   },
+   {
+    "id": "arrest",
+    "heading": "The roundabout on via Bernini",
+    "paragraphs": [
+     {
+      "text": "Di Maggio, afraid that Riina would kill him, was arrested in Novara on 8 January 1993 and began cooperating with the Carabinieri. He pointed them to a complex of villas on via Bernini in Palermo. At 8:55 on the morning of 15 January, a squad under Captain Sergio De Caprio, \"Captain Ultimo\", watched Di Maggio identify Riina leaving in a grey Citroën driven by {{salvatore-biondino|Salvatore Biondino}}, and {{arrest-riina|blocked the car}} at a roundabout. Riina had been a fugitive for 23 years.",
+      "evidence": [
+       {
+        "source": "wp-riina",
+        "note": "Cites refs [5], [40], [41]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "The Carabinieri stopped watching the villa six hours later, and when it was searched 18 days afterwards it had been emptied. {{giovanni-brusca|Giovanni Brusca}} later claimed that Provenzano had sold Riina in exchange for his archive of compromising papers. The officers denied it, and in 2006 a Palermo court acquitted the commanders of aiding the Mafia.",
+      "evidence": [
+       {
+        "source": "wp-riina",
+        "note": "Cites refs [44]–[47]."
+       }
+      ],
+      "classification": "alleged"
+     }
+    ]
+   },
+   {
+    "id": "prison",
+    "heading": "Twenty-six life sentences",
+    "paragraphs": [
+     {
+      "text": "Riina's arrest was followed by the {{bombings-1993|bombings of 1993}} in Florence, Milan and Rome, controlled mainly by his brother-in-law Leoluca Bagarella. Riina himself spent the rest of his life in strict isolation in maximum-security prisons, never repented, and accumulated 26 life sentences. His property was confiscated; his house in Corleone became a police station in 2015. His son {{giovanni-riina|Giovanni}} received a life sentence in 2001 for four murders, and another son, Giuseppe, fourteen years in 2004.",
+      "evidence": [
+       {
+        "source": "wp-riina",
+        "note": "Cites refs [42], [43], [56]–[58], [86]–[89]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "After heart surgery and repeated hospital stays, his lawyers asked in 2017 that he be allowed home on health grounds; the request was refused. He died on 17 November 2017, the day after his 87th birthday, in a medically induced coma in a Parma hospital, still regarded by prosecutors as the head of Cosa Nostra. The Church refused him a public funeral, and he was buried privately in Corleone. When Facebook fan groups praising him appeared in 2009, Rita Borsellino, the judge's sister, compared them to sites that \"laud Hitler or Nazism\".",
+      "evidence": [
+       {
+        "source": "wp-riina",
+        "note": "Cites refs [59]–[64], [90]–[92], [95]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "person": "bernardo-provenzano",
+  "dek": "\"The tractor\" who became \"the accountant\": forty-three years on the run, a boss who ran Cosa Nostra with handwritten notes and Bible verses.",
+  "updated": "2026-12-10",
+  "sections": [
+   {
+    "id": "youth",
+    "heading": "Corleone",
+    "paragraphs": [
+     {
+      "text": "Bernardo Provenzano was born on 31 January 1933 in {{corleone|Corleone}}, the third of seven children of farmers. In August 1958 he was one of the gunmen who backed {{luciano-leggio|Luciano Leggio}} in the {{murder-navarra|ambush of Michele Navarra}}, and over the next five years he helped hunt down Navarra's surviving men. An informant said he got the nickname \"Binnu u tratturi\", Bernie the tractor, because he \"mows people down\"; Leggio reportedly said he \"shoots like an angel but has the brains of a chicken\".",
+      "evidence": [
+       {
+        "source": "wp-provenzano",
+        "note": "Cites refs [2]–[6]; early cattle raiding has no footnote and is left out."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "fugitive",
+    "heading": "A fugitive from 1963",
+    "paragraphs": [
+     {
+      "text": "In September 1963, after a failed attempt to kill one of Navarra's men, Provenzano disappeared, fleeing a Mafia vendetta rather than the police; a warrant followed. He would not be seen by investigators again for 43 years. On 10 December 1969 he took part in the {{viale-lazio|Viale Lazio}} killing of {{michele-cavataio|Michele Cavataio}}; a later witness claimed he spoiled the ambush by firing too early.",
+      "evidence": [
+       {
+        "source": "wp-provenzano",
+        "note": "Cites refs [5], [7], [8]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "When Leggio was caught in 1974, {{salvatore-riina|Riina}} took charge and Provenzano became his second-in-command. Together they started the {{second-mafia-war|Second Mafia War}} in 1981 and built a Commission of capimandamento that took part in its decisions and murders. Provenzano also repeatedly used intimidation to protect the political career of {{vito-ciancimino|Vito Ciancimino}}. At the {{maxi-trial-verdict|Maxi Trial}} he received life in his absence.",
+      "evidence": [
+       {
+        "source": "wp-provenzano",
+        "note": "Cites refs [9]–[17]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "accountant",
+    "heading": "The accountant",
+    "paragraphs": [
+     {
+      "text": "After Riina's arrest in 1993, Provenzano and {{leoluca-bagarella|Leoluca Bagarella}} were supposed to share control, but they clashed: Bagarella wanted the slaughter to continue, Provenzano wanted it to stop. With Bagarella's arrest in 1995 Provenzano took control of the Corleonesi and of Cosa Nostra. He was now called \"il ragioniere\", the accountant, for his low-key way of running things compared with the men before him. He was nevertheless sentenced to life for the 1992 murders of {{giovanni-falcone|Falcone}} and {{paolo-borsellino|Borsellino}}.",
+      "evidence": [
+       {
+        "source": "wp-provenzano",
+        "note": "Cites refs [2], [3], [16], [18]–[20]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "pizzini",
+    "heading": "Pizzini and blessings",
+    "paragraphs": [
+     {
+      "text": "Provenzano distrusted telephones. He gave orders through pizzini, small handwritten notes passed hand to hand, many of them closing with a blessing such as \"May the Lord bless and protect you\"; the phrase \"with the will of God\" appears 43 times in those found so far. He underlined verses in his Bible, and one informant claimed he came to a 1992 summit dressed in a bishop's purple. The notes used a simple cipher that shifted each letter three places and turned it into a number. About 350 pizzini were found in his last hideout.",
+      "evidence": [
+       {
+        "source": "wp-provenzano",
+        "note": "Cites refs [3], [21]–[24]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "In October 2003 he was reportedly driven to France for prostate surgery at a private clinic near Marseille, travelling on papers in the name of a Sicilian baker; a local politician, {{francesco-campanella|Francesco Campanella}}, later admitted stamping the identity document.",
+      "evidence": [
+       {
+        "source": "wp-provenzano",
+        "note": "Cites refs [25]–[29]."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   },
+   {
+    "id": "arrest",
+    "heading": "The farmhouse",
+    "paragraphs": [
+     {
+      "text": "In January 2005 police arrested 46 of his helpers, but not him. He was {{arrest-provenzano|captured}} on 11 April 2006 in a farmhouse near Corleone, after investigators followed a delivery of clean laundry from his family. He had been a fugitive since 1963.",
+      "evidence": [
+       {
+        "source": "wp-provenzano",
+        "note": "Cites refs [31]–[37]."
+       }
+      ],
+      "classification": "corroborated"
+     },
+     {
+      "text": "In prison under the 41-bis regime he kept trying to send out pizzini and was put under special surveillance. He collected 20 life sentences. After bladder cancer was diagnosed he attempted suicide in 2012 with a plastic bag over his head and was stopped by a guard. He died in a Milan hospital on 13 July 2016, aged 83. The Church and the Palermo police chief refused a public funeral; his ashes were buried in the family tomb in Corleone. With his partner Saveria Benedetta Palazzolo, from a Mafia family of Cinisi, he had two sons; one became a tour guide talking about the history of the Mafia, the other took a doctorate in modern languages.",
+      "evidence": [
+       {
+        "source": "wp-provenzano",
+        "note": "Cites refs [38]–[41], [48], [49], [60]–[66]; the cancer diagnosis date has no footnote."
+       }
+      ],
+      "classification": "corroborated"
+     }
+    ]
+   }
+  ]
  }
 ]

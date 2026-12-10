@@ -31,16 +31,16 @@ function Para({ p, n, title }: { p: ProfileParagraph; n: number; title: string }
   );
 }
 
-export function OrgProfile({ profile, name }: { profile: ProfileT; name: string }) {
+export function OrgProfile({ profile, name, heading = 'Profile', sideToc = true }: { profile: ProfileT; name: string; heading?: string; sideToc?: boolean }) {
   const words = profile.sections.reduce((a, s) => a + s.paragraphs.reduce((b, p) => b + p.text.split(/\s+/).length, 0), 0);
   let n = 0;
   return (
     <section className="profile">
-      <div className="section-title"><h2>Profile</h2><span className="small muted">{words.toLocaleString()} words · about {Math.max(1, Math.round(words / 230))} min read · every paragraph sourced</span></div>
+      <div className="section-title"><h2>{heading}</h2><span className="small muted">{words.toLocaleString()} words · about {Math.max(1, Math.round(words / 230))} min read · every paragraph sourced</span></div>
       {profile.dek && <p className="prof-dek">{profile.dek}</p>}
-      <div className="prof-wrap">
+      <div className={sideToc ? 'prof-wrap' : 'prof-wrap one'}>
         {profile.sections.length > 2 && (
-          <nav className="prof-toc" aria-label="Contents">
+          <nav className={sideToc ? 'prof-toc' : 'prof-toc inline'} aria-label="Contents">
             <div className="kicker">Contents</div>
             <ol>{profile.sections.map((s) => <li key={s.id}><a href={`#prof-${s.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(`prof-${s.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}>{s.heading}</a></li>)}</ol>
           </nav>
@@ -52,7 +52,7 @@ export function OrgProfile({ profile, name }: { profile: ProfileT; name: string 
               {s.paragraphs.map((p, i) => { n += 1; return <Para key={i} p={p} n={n} title={`${name}: ${s.heading}`} />; })}
             </div>
           ))}
-          <p className="small muted prof-foot">Numbered markers open the sources behind each paragraph. Most of this profile rests on English Wikipedia articles and the books and newspapers they cite (Dickie, Gambetta, Lupo, Paoli, Jamieson, Stille and others); where a sentence in those articles had no footnote, the source note says so. Updated {profile.updated}.</p>
+          <p className="small muted prof-foot">Numbered markers open the sources behind each paragraph. Most of this text rests on English Wikipedia articles and the books, newspapers and court records they cite; where a sentence in those articles had no footnote, the source note says so. Updated {profile.updated}.</p>
         </div>
       </div>
     </section>

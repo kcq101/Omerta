@@ -3,7 +3,7 @@ import type { Dataset, Person, Organization, Location, HistEvent, Relationship, 
 
 export interface Graph extends Dataset {
   person: Map<string, Person>; org: Map<string, Organization>; loc: Map<string, Location>; event: Map<string, HistEvent>;
-  source: Map<string, Source>; casefile: Map<string, CaseFile>; profile: Map<string, Profile>; media: Media[]; mediaById: Map<string, Media>;
+  source: Map<string, Source>; casefile: Map<string, CaseFile>; profile: Map<string, Profile>; bio: Map<string, Profile>; media: Media[]; mediaById: Map<string, Media>;
   relsOf: Map<string, Relationship[]>; eventsOf: Map<string, HistEvent[]>; eventsAt: Map<string, HistEvent[]>;
   peopleOfOrg: Map<string, Set<string>>; citedBy: Map<string, { kind: string; id: string; label: string }[]>;
   name: (id: string) => string;
@@ -51,11 +51,12 @@ export function buildGraph(d: Dataset): Graph {
   for (const e of d.events) cite(e.evidence, 'event', e.id, e.title);
   for (const o of d.organizations) cite(o.evidence, 'org', o.id, o.name);
   for (const c of d.casefiles) c.sections.forEach((s) => cite(s.evidence, 'casefile', c.id, c.title));
-  const profile = new Map((d.profiles || []).map((p) => [p.org, p]));
+  const profile = new Map((d.profiles || []).filter((p) => p.org).map((p) => [p.org as string, p]));
+  const bio = new Map((d.profiles || []).filter((p) => p.person).map((p) => [p.person as string, p]));
   const name = (id: string) => person.get(id)?.name ?? org.get(id)?.name ?? loc.get(id)?.name ?? id;
   for (const r of d.relationships) cite(r.evidence, 'relationship', r.id, `${name(r.from)} — ${name(r.to)}`);
-  for (const p of d.profiles || []) p.sections.forEach((s) => s.paragraphs.forEach((x) => cite(x.evidence, 'org', p.org, `${name(p.org)} — profile`)));
-  return { ...d, person, org, loc, event, source, casefile, profile, mediaById, relsOf, eventsOf, eventsAt, peopleOfOrg, citedBy, name };
+  for (const p of d.profiles || []) p.sections.forEach((s) => s.paragraphs.forEach((x) => p.org ? cite(x.evidence, 'org', p.org, `${name(p.org)} — profile`) : cite(x.evidence, 'person', p.person as string, `${name(p.person as string)} — life story`)));
+  return { ...d, person, org, loc, event, source, casefile, profile, bio, mediaById, relsOf, eventsOf, eventsAt, peopleOfOrg, citedBy, name };
 }
 
 export const GraphContext = createContext<Graph | null>(null);

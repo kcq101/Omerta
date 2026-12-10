@@ -14,7 +14,18 @@ def save_profile(org, dek, sections, updated='2026-12-10'):
     path = '/home/user/omerta/public/data/profiles.json'
     try: L = json.load(open(path))
     except Exception: L = []
-    L = [x for x in L if x['org'] != org] + [{'org': org, 'dek': dek, 'updated': updated, 'sections': sections}]
+    L = [x for x in L if x.get('org') != org] + [{'org': org, 'dek': dek, 'updated': updated, 'sections': sections}]
     json.dump(L, open(path, 'w'), ensure_ascii=False, indent=1)
     w = sum(len(p['text'].split()) for s in sections for p in s['paragraphs'])
     print(org, 'profile:', len(sections), 'sections,', w, 'words')
+
+def save_bio(person, dek, sections, updated='2026-12-10'):
+    """Life story for a person page; same shape as an org profile, keyed by person."""
+    ds.save()
+    path = '/home/user/omerta/public/data/profiles.json'
+    try: L = json.load(open(path))
+    except Exception: L = []
+    L = [x for x in L if x.get('person') != person] + [{'person': person, 'dek': dek, 'updated': updated, 'sections': sections}]
+    json.dump(L, open(path, 'w'), ensure_ascii=False, indent=1)
+    w = sum(len(p['text'].split()) for s in sections for p in s['paragraphs'])
+    print(person, 'life story:', len(sections), 'sections,', w, 'words')
