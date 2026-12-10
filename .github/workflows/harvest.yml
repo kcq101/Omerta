@@ -10,6 +10,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node scripts/harvest-wikidata.mjs
+      - run: node scripts/harvest-categories.mjs
       - name: Publish to the harvest branch (review only; never merged automatically)
         run: |
           git config user.name "omerta-bot"; git config user.email "actions@users.noreply.github.com"

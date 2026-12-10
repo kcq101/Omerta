@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useGraph } from '../data/store';
 import { Portrait } from '../components/Portrait';
@@ -18,6 +18,10 @@ export function People() {
       .sort((a, b) => sort === 'born' ? (a.born?.date ?? '9999').localeCompare(b.born?.date ?? '9999') : a.name.split(' ').slice(-1)[0].localeCompare(b.name.split(' ').slice(-1)[0]));
   }, [g, q, cat, org, sort, photo]);
   const cats = [...new Set(g.people.map((p) => p.category))];
+  const [page, setPage] = useState(0);
+  const dossiers = list.filter((p) => p.research.status !== 'index-card');
+  const cards = list.filter((p) => p.research.status === 'index-card');
+  useEffect(() => setPage(0), [q, cat, org, sort, photo]);
   return (
     <div className="page wide">
       <div className="page-head"><div className="kicker">The dossier archive</div>
@@ -29,10 +33,10 @@ export function People() {
         <select className="field" value={org} onChange={(e) => setOrg(e.target.value)}><option value="all">All affiliations</option>{g.organizations.filter((o) => g.peopleOfOrg.has(o.id)).map((o) => <option key={o.id} value={o.id}>{o.name}</option>)}</select>
         <select className="field" value={sort} onChange={(e) => setSort(e.target.value)}><option value="name">Sort: surname</option><option value="born">Sort: birth</option></select>
         <button className={`chip ${photo ? 'on' : ''}`} onClick={() => setPhoto(!photo)}>With photograph ({g.people.filter((x) => x.image).length})</button>
-        <span className="small muted">{list.length} records</span>
+        <span className="small muted">{dossiers.length} dossiers{cards.length ? ` · ${cards.length} index cards` : ''}</span>
       </div>
       <div className="mugs">
-        {list.map((p) => (
+        {dossiers.map((p) => (
           <Link key={p.id} to={`/people/${p.id}`} className="mug">
             <Portrait p={p} />
             <div className="n">{p.name}</div>
@@ -41,9 +45,22 @@ export function People() {
           </Link>
         ))}
       </div>
+      {cards.length > 0 && <>
+        <div className="section-title"><h2>Index cards</h2><span className="small muted">{cards.length} brief records: name, family, dates and at least one source</span></div>
+        <table className="tbl index-cards"><thead><tr><th>Name</th><th>Role</th><th>Life</th></tr></thead>
+          <tbody>{cards.slice(page * PAGE, page * PAGE + PAGE).map((p) => (
+            <tr key={p.id}><td><Link className="link" to={`/people/${p.id}`}>{p.name}</Link></td><td className="small">{p.role}</td><td className="mono small">{p.born?.date ? yearOf(p.born.date) : '?'} – {p.died?.date ? yearOf(p.died.date) : p.died ? '?' : ''}</td></tr>
+          ))}</tbody></table>
+        {cards.length > PAGE && <div className="toolbar" style={{ borderBottom: 0 }}>
+          <button className="chip" disabled={page === 0} onClick={() => setPage(page - 1)}>← Previous</button>
+          <span className="small muted">Page {page + 1} of {Math.ceil(cards.length / PAGE)}</span>
+          <button className="chip" disabled={(page + 1) * PAGE >= cards.length} onClick={() => setPage(page + 1)}>Next →</button>
+        </div>}
+      </>}
     </div>
   );
 }
+const PAGE = 50;
 
 const CATS: RelCategory[] = ['family', 'hierarchy', 'association', 'succession'];
 
@@ -77,7 +94,7 @@ export function PersonPage() {
               <dt>Category</dt><dd>{CATEGORY_LABEL[p.category] ?? p.category}</dd>
               {p.orgs.length > 0 && <><dt>Affiliations</dt><dd>{p.orgs.map((o, i) => <span key={o}>{i ? ', ' : ''}<EntityLink id={o} /></span>)}</dd></>}
             </dl>
-            <div className="stamp">{p.research.status === 'tertiary-index' ? 'Primary sources pending' : 'Reviewed'}</div>
+            <div className="stamp">{p.research.status === 'index-card' ? 'Index card · brief record' : p.research.status === 'tertiary-index' ? 'Primary sources pending' : 'Reviewed'}</div>
           </div>
           <p style={{ marginTop: '1rem' }}><Link className="link small" to={`/network?focus=${p.id}`}>Open in relationship graph →</Link></p>
         </div>
