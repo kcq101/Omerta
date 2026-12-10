@@ -93,3 +93,6 @@ Broad search for Genovese, Castellano, Gotti, Magaddino and Salvatore Catalano. 
 
 ## Batch 12 (2026-12-10)
 Broad search for the 15 new Sicilian dossiers without photos (waves 10–15) found nothing usable: a pistol image on it.wikipedia, and a tomb and cathedral for a namesake of Pietro Tagliavia. The American wave 4 found public-domain photos of Joseph Profaci (New York World-Telegram, 1959), Albert Anastasia (NYPD photograph) and Frank Costello (Kefauver Committee, 1951). News pass: Domenico Rancadore added as fair use (International Business Times UK). Rejected: a modern mug shot of a younger man and a Carabinieri general on Di Maggio articles, and a photo of Giovanni Falcone on a Naimo article.
+
+## Batch 13 (2026-12-10)
+Broad search for six southern dossiers (Erminia Giuliano, Lo Russo, Panaro, Sebastiano Pelle, Giuseppe Barbaro, Rocco Morabito b. 1960) found only a photograph by a namesake photographer (rejected); the news pass on Panaro and Erminia Giuliano returned no usable image. Added public-domain NYPD photographs of Carmine Galante (1943) and Joseph Colombo (1970).

@@ -3222,5 +3222,31 @@
   "commonsPage": "https://www.ibtimes.co.uk/mafia-boss-domenico-rancadore-bail-london-uxbridge-498118",
   "focus": "50% 30%",
   "rights": "fair-use"
+ },
+ {
+  "id": "img-carmine-galante",
+  "person": "carmine-galante",
+  "url": "media/carmine-galante.jpg",
+  "source": "photo-carmine-galante",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "credit": "New York Police Department",
+  "caption": "Carmine Galante, New York Police Department photograph, 1943",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Carmine_Galante.jpg",
+  "focus": "50% 25%",
+  "rights": "free"
+ },
+ {
+  "id": "img-joseph-colombo",
+  "person": "joseph-colombo",
+  "url": "media/joseph-colombo.jpg",
+  "source": "photo-joseph-colombo",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "credit": "New York City Police Department",
+  "caption": "Joseph Colombo, New York Police Department photograph, 6 March 1970",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Josephcolombo.jpg",
+  "focus": "50% 25%",
+  "rights": "free"
  }
 ]

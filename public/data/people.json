@@ -34846,7 +34846,7 @@
   "id": "carmine-galante",
   "name": "Carmine Galante",
   "category": "mafia",
-  "image": null,
+  "image": "img-carmine-galante",
   "born": {
    "date": "1910-02-21",
    "place": "new-york",
@@ -34946,7 +34946,7 @@
   "id": "joseph-colombo",
   "name": "Joseph Colombo",
   "category": "mafia",
-  "image": null,
+  "image": "img-joseph-colombo",
   "born": {
    "date": "1923-06-16",
    "place": "new-york",
