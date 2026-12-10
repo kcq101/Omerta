@@ -84,3 +84,6 @@ For full dossiers without any Wikimedia image, hand-picked news articles about e
 
 ## Batch 9 — American figures (2026-12-10)
 Broad search for the six American Connection dossiers (Wikidata items resolved from English Wikipedia titles). All six had the Wikidata/lead image of the right person: Luciano (NYPD mug shot 1931, public domain), Maranzano (public domain, author unknown), Bonanno (US federal mug shot, front view cropped), Carlo Gambino (NYPD, 1930s), John Gambino (US federal mug shot 1992) and Frank Cali (fair use; New York Times photo used on English Wikipedia).
+
+## Batch 10 (2026-12-10)
+Broad search for 11 new people (Pizza Connection defendants, wave 9). Only Mario Prestifilippo had a photo of the right person (police photograph; recent CC upload, used as fair use). Rejected: museum objects and paintings matched by surname (Lamberti), castles in Ticino (Catalano).

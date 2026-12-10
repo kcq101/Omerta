@@ -3105,5 +3105,18 @@
   "commonsPage": "https://commons.wikimedia.org/wiki/File:Carlo_Gambino.jpg",
   "focus": "50% 30%",
   "rights": "free"
+ },
+ {
+  "id": "img-mario-prestifilippo",
+  "person": "mario-prestifilippo",
+  "url": "media/mario-prestifilippo.jpg",
+  "source": "photo-mario-prestifilippo",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "Italian police",
+  "caption": "Police photograph, 1980s (dated 22 January 1981 on the file page)",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Mario_Prestifilippo.png",
+  "focus": "50% 30%",
+  "rights": "fair-use"
  }
 ]
