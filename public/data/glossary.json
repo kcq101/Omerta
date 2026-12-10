@@ -1,0 +1,96 @@
+[
+ {
+  "term": "Omertà",
+  "def": "The code of silence: a refusal to cooperate with the authorities or to give evidence. The title of this atlas refers to it, and to the cooperating witnesses who broke it.",
+  "evidence": []
+ },
+ {
+  "term": "Cosa Nostra",
+  "def": "'Our thing'. The name used by Sicilian members for their organisation, which court proceedings after 1984 described as a unitary body of families.",
+  "evidence": [
+   {
+    "source": "wp-commission"
+   }
+  ]
+ },
+ {
+  "term": "Famiglia / Cosca",
+  "def": "The basic territorial unit of Cosa Nostra, usually tied to a town or a city district.",
+  "evidence": [
+   {
+    "source": "wp-commission",
+    "locator": "Structure"
+   }
+  ]
+ },
+ {
+  "term": "Mandamento",
+  "def": "A district grouping (typically three) contiguous families. Its representative, the capo mandamento, sits on the provincial Commission.",
+  "evidence": [
+   {
+    "source": "wp-commission",
+    "locator": "Structure"
+   }
+  ]
+ },
+ {
+  "term": "Commissione (Cupola)",
+  "def": "The collegial body of mandamento representatives. It was first formed around 1958, dissolved in 1963, revived in 1970 and fully reconstituted in 1974. Its existence was established in court at the Maxi Trial.",
+  "evidence": [
+   {
+    "source": "wp-commission"
+   }
+  ]
+ },
+ {
+  "term": "Corleonesi",
+  "def": "The alliance of families led from Corleone, distinct from the Corleone family itself, that dominated Cosa Nostra from the 1980s.",
+  "evidence": [
+   {
+    "source": "wp-corleonesi"
+   }
+  ]
+ },
+ {
+  "term": "Pentito / collaboratore di giustizia",
+  "def": "A former member who cooperates with the authorities. 'Pentito' (repentant) is the popular term; 'collaboratore di giustizia' is the legal one. Their statements are recorded in OMERTÀ as attributed testimony unless a court has relied on them.",
+  "evidence": [
+   {
+    "source": "cda-palermo-1995",
+    "locator": "p. 59"
+   }
+  ]
+ },
+ {
+  "term": "Lupara bianca",
+  "def": "A killing in which the body is never found.",
+  "evidence": [
+   {
+    "source": "wp-second-war"
+   }
+  ]
+ },
+ {
+  "term": "Pizzino",
+  "def": "A small handwritten note. Provenzano used pizzini, some written in a simple substitution code, to communicate while he was a fugitive.",
+  "evidence": [
+   {
+    "source": "wp-provenzano"
+   }
+  ]
+ },
+ {
+  "term": "Maxiprocesso",
+  "def": "The 'Maxi Trial' of 1986–87 in Palermo, with 475 defendants.",
+  "evidence": [
+   {
+    "source": "wp-maxi-trial"
+   }
+  ]
+ },
+ {
+  "term": "Camorra · 'Ndrangheta · Sacra Corona Unita",
+  "def": "The other principal Italian criminal organisations, in Campania, Calabria and Puglia. Each has its own structure and terminology, and none should be read as a copy of Cosa Nostra. Their research is scheduled for Phase 4.",
+  "evidence": []
+ }
+]

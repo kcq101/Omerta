@@ -1,0 +1,322 @@
+[
+ {
+  "id": "corleone",
+  "title": "Corleone: from the doctor to the Corleonesi",
+  "dek": "How a hill town's Mafia family produced the faction that came to dominate Cosa Nostra.",
+  "people": [
+   "michele-navarra",
+   "luciano-leggio",
+   "salvatore-riina",
+   "bernardo-provenzano",
+   "calogero-bagarella",
+   "leoluca-bagarella",
+   "placido-rizzotto"
+  ],
+  "events": [
+   "murder-rizzotto",
+   "murder-navarra",
+   "viale-lazio",
+   "arrest-leggio-1974",
+   "second-mafia-war",
+   "arrest-riina",
+   "arrest-provenzano"
+  ],
+  "locations": [
+   "corleone",
+   "rocca-busambra",
+   "palermo"
+  ],
+  "orgs": [
+   "corleone-family",
+   "corleonesi"
+  ],
+  "sections": [
+   {
+    "heading": "A physician at the top",
+    "body": "In 1943 Michele Navarra, a doctor who had graduated in medicine at Palermo in 1929, succeeded Calogero Lo Bue as head of the Corleone Mafia family. From 1946 he also ran the town's hospital. Among the young men who started out under him was Luciano Leggio, who moved from cattle rustling to estate guard to leaseholder.",
+    "evidence": [
+     {
+      "source": "wp-navarra",
+      "note": "Cites Hess, Servadio, Dickie, and Schneider & Schneider."
+     }
+    ]
+   },
+   {
+    "heading": "Rizzotto",
+    "body": "On 10 March 1948 the socialist trade unionist Placido Rizzotto was kidnapped and murdered. Leggio was identified as the killer and was twice acquitted for lack of evidence. A young shepherd who witnessed the crime died the next day after an injection, and the press blamed Navarra. Rizzotto's remains were found at Rocca Busambra in 2009 and identified by DNA in 2012.",
+    "evidence": [
+     {
+      "source": "wp-rizzotto"
+     },
+     {
+      "source": "wp-navarra"
+     }
+    ],
+    "note": "The witness's age is given as 11 in one source and 12 in another."
+   },
+   {
+    "heading": "1958: the succession by gunfire",
+    "body": "Navarra and Leggio fell out, and in June 1958 Navarra tried to have Leggio killed. On 2 August 1958 Navarra was shot dead on a country road along with Dr Giovanni Russo, and Leggio took over the family. A BBC profile names Salvatore Riina, Calogero Bagarella and Bernardo Provenzano as the gunmen. Other accounts describe Riina and Provenzano only as suspects, so OMERTÀ records their participation as alleged.",
+    "evidence": [
+     {
+      "source": "wp-navarra"
+     },
+     {
+      "source": "wp-leggio"
+     },
+     {
+      "source": "wp-riina"
+     },
+     {
+      "source": "wp-provenzano"
+     }
+    ]
+   },
+   {
+    "heading": "From family to faction",
+    "body": "Leggio survived a series of trials, including acquittals at Catanzaro (1968) and Bari (1969). He was arrested in Milan on 16 May 1974 and sentenced to life in 1975. Riina then ran the Corleonesi, with Provenzano as his second-in-command. The Corleonesi were an alliance of families centred on Corleone but extending well beyond it. In 1969 Corleone men took part in the Viale Lazio massacre, a killing that Buscetta and Gaetano Grado said all the major families had sanctioned.",
+    "evidence": [
+     {
+      "source": "wp-leggio"
+     },
+     {
+      "source": "wp-riina"
+     },
+     {
+      "source": "wp-provenzano"
+     },
+     {
+      "source": "wp-corleonesi"
+     },
+     {
+      "source": "wp-viale-lazio"
+     }
+    ]
+   },
+   {
+    "heading": "Victory, and the long hunt",
+    "body": "The Corleonesi won the Second Mafia War of 1981–83. Riina was arrested in Palermo on 15 January 1993 after about 23 years as a fugitive, and Provenzano near Corleone on 11 April 2006, after more than 40 years. Who led after Riina's arrest is disputed. Leoluca Bagarella is described as taking command, Provenzano as Riina's formal successor, and prosecutors still regarded Riina as head when he died in 2017. OMERTÀ shows these competing accounts side by side.",
+    "evidence": [
+     {
+      "source": "wp-second-war"
+     },
+     {
+      "source": "wp-riina"
+     },
+     {
+      "source": "wp-provenzano"
+     },
+     {
+      "source": "wp-bagarella"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "buscetta",
+  "title": "Tommaso Buscetta and the breaking of omertà",
+  "dek": "A Palermo mafioso's decision to talk, and what the courts made of it.",
+  "people": [
+   "tommaso-buscetta",
+   "giovanni-falcone",
+   "giuseppe-calo",
+   "stefano-bontade",
+   "salvatore-contorno",
+   "gaetano-badalamenti"
+  ],
+  "events": [
+   "palermo-meetings-1957",
+   "disappearance-buscetta-sons",
+   "arrest-buscetta-1983",
+   "buscetta-cooperation",
+   "contorno-cooperation",
+   "pizza-connection-trial",
+   "maxi-trial-verdict",
+   "cassation-1992"
+  ],
+  "locations": [
+   "palermo",
+   "sao-paulo",
+   "new-york"
+  ],
+  "orgs": [
+   "porta-nuova",
+   "commission"
+  ],
+  "sections": [
+   {
+    "heading": "A man of two worlds",
+    "body": "Buscetta was born in Palermo on 13 July 1928, the youngest of 17 children of a glazier. He belonged to the Porta Nuova mandamento and spent long periods in Argentina, Brazil, the United States and elsewhere. He was arrested for cigarette smuggling in 1958 and 1959, convicted in absentia in 1968 of two murders linked to the Ciaculli massacre, and arrested in Brazil in 1972 and extradited to Italy.",
+    "evidence": [
+     {
+      "source": "wp-buscetta",
+      "note": "Cites The New York Times obituary (2000), Antimafia Commission documents (VI Legislatura) and Cedilot & Noel."
+     }
+    ]
+   },
+   {
+    "heading": "The war comes home",
+    "body": "During the Second Mafia War, Buscetta's allies, including Stefano Bontade, were killed. On 11 September 1982 his sons Benedetto and Antonio disappeared. Salvatore Cancemi later confessed to strangling them. Buscetta's brother, son-in-law, brother-in-law and four nephews were also killed.",
+    "evidence": [
+     {
+      "source": "wp-buscetta"
+     },
+     {
+      "source": "wp-second-war"
+     }
+    ],
+    "note": "Cancemi's confession is attributed testimony."
+   },
+   {
+    "heading": "16 July 1984",
+    "body": "Buscetta was arrested in São Paulo on 23 October 1983 and extradited to Italy on 28 June 1984. In its 1995 judgment, the Corte d'Assise of Palermo records the date his cooperation began: 'Il 16 luglio 1984 ha iniziato a collaborare con la giustizia Tommaso Buscetta.' Over 45 days he described to Giovanni Falcone how Cosa Nostra was organised, with families, mandamenti and a Commission. Salvatore Contorno followed in October 1984.",
+    "evidence": [
+     {
+      "source": "cda-palermo-1995",
+      "locator": "p. 59"
+     },
+     {
+      "source": "wp-buscetta"
+     },
+     {
+      "source": "wp-contorno"
+     }
+    ]
+   },
+   {
+    "heading": "Tested in court",
+    "body": "Buscetta testified in New York in the Pizza Connection case, which ended on 2 March 1987 with the conviction of all but one of the remaining 19 defendants, including Gaetano Badalamenti. In Palermo, his evidence underpinned the Maxi Trial, which convicted 338 of 475 defendants on 16 December 1987. On 30 January 1992 the Court of Cassation confirmed the convictions and assessed the reliability of his statements. The 1995 Palermo judgment calls that Cassation ruling the best starting point for evaluating such trials.",
+    "evidence": [
+     {
+      "source": "fbi-pizza-connection"
+     },
+     {
+      "source": "wp-maxi-trial"
+     },
+     {
+      "source": "cda-palermo-1995",
+      "locator": "pp. 34, 59"
+     }
+    ]
+   },
+   {
+    "heading": "Limits of the record",
+    "body": "Some of Buscetta's later statements, such as his 1992 claims about the political contacts of Cosa Nostra, are recorded in OMERTÀ as attributed testimony, not established fact. Giulio Andreotti was acquitted in 1999 of commissioning the murder of Mino Pecorelli.",
+    "evidence": [
+     {
+      "source": "wp-buscetta"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maxi-trial",
+  "title": "The Maxi Trial and the price paid",
+  "dek": "Palermo's Antimafia Pool, the trial of 475 defendants, and the bombings of 1992.",
+  "people": [
+   "rocco-chinnici",
+   "antonino-caponnetto",
+   "giovanni-falcone",
+   "paolo-borsellino",
+   "francesca-morvillo",
+   "michele-greco",
+   "salvatore-riina",
+   "giovanni-brusca",
+   "matteo-messina-denaro"
+  ],
+  "events": [
+   "murder-dalla-chiesa",
+   "murder-chinnici",
+   "maxi-trial-indictment",
+   "maxi-trial-opens",
+   "maxi-trial-verdict",
+   "maxi-trial-appeal",
+   "cassation-1992",
+   "capaci-bombing",
+   "via-damelio-bombing",
+   "arrest-riina"
+  ],
+  "locations": [
+   "palermo",
+   "capaci",
+   "via-damelio",
+   "caltanissetta"
+  ],
+  "orgs": [
+   "antimafia-pool",
+   "cosa-nostra"
+  ],
+  "sections": [
+   {
+    "heading": "The Pool",
+    "body": "Rocco Chinnici, head of the Palermo Office of Instruction from November 1979, created a group of investigating magistrates who would share the Mafia cases: Giovanni Falcone, Paolo Borsellino, Giuseppe Di Lello and Leonardo Guarnotta. Chinnici was killed by a car bomb on 29 July 1983, and Antonino Caponnetto took over the Pool.",
+    "evidence": [
+     {
+      "source": "wp-chinnici"
+     },
+     {
+      "source": "wp-falcone"
+     },
+     {
+      "source": "wp-borsellino"
+     }
+    ]
+   },
+   {
+    "heading": "From indictment to verdict",
+    "body": "The indictments were issued on 8 November 1985. The trial opened on 10 February 1986 in a bunker courtroom beside the Ucciardone prison, with Judge Alfonso Giordano presiding over 475 defendants, 119 of them absent. On 16 December 1987 the court convicted 338 defendants, imposed 19 life sentences and handed down 2,665 years of imprisonment in total. On appeal, on 10 December 1990, dozens were acquitted.",
+    "evidence": [
+     {
+      "source": "wp-maxi-trial"
+     }
+    ]
+   },
+   {
+    "heading": "30 January 1992",
+    "body": "The Court of Cassation, with Arnaldo Valente presiding in place of Corrado Carnevale, confirmed the convictions and annulled most of the appeal acquittals (sentenza n. 80). The ruling upheld the model of Cosa Nostra as a unitary organisation directed by a Commission.",
+    "evidence": [
+     {
+      "source": "wp-maxi-trial"
+     },
+     {
+      "source": "cda-palermo-1995",
+      "locator": "p. 34"
+     }
+    ]
+   },
+   {
+    "heading": "Capaci and Via D'Amelio",
+    "body": "On 23 May 1992 about 400 kg of explosives under the A29 motorway near Capaci killed Falcone, his wife Francesca Morvillo and officers Vito Schifani, Rocco Dicillo and Antonio Montinaro. Giovanni Brusca, who pressed the remote control, later admitted it in court. On 19 July 1992 a car bomb in Via D'Amelio killed Borsellino and five officers of his escort: Agostino Catalano, Emanuela Loi, Vincenzo Li Muli, Walter Eddie Cosina and Claudio Traina.",
+    "evidence": [
+     {
+      "source": "wp-capaci"
+     },
+     {
+      "source": "wp-via-damelio"
+     },
+     {
+      "source": "wp-giovanni-brusca"
+     }
+    ]
+   },
+   {
+    "heading": "Judgments, and an unfinished question",
+    "body": "The Corte d'Assise of Caltanissetta convicted Riina, Provenzano and many others for Capaci in 1997, and Matteo Messina Denaro was convicted as an instigator in 2020. Vincenzo Scarantino, whose statements had been used in the early Via D'Amelio trials, later said that investigators had pressured him. After Gaspare Spatuzza confessed in 2008 to stealing the car used in the bombing, the case was reopened. OMERTÀ has not yet consulted those later judgments, so this part of the story is marked as under research.",
+    "evidence": [
+     {
+      "source": "wp-capaci"
+     },
+     {
+      "source": "wp-messina-denaro"
+     },
+     {
+      "source": "wp-via-damelio"
+     }
+    ],
+    "note": "Under research: the outcome of the reopened Via D'Amelio proceedings."
+   }
+  ]
+ }
+]

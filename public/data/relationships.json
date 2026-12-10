@@ -1,0 +1,1542 @@
+[
+ {
+  "id": "spouse--salvatore-riina--antonietta-bagarella",
+  "category": "family",
+  "type": "spouse",
+  "from": "salvatore-riina",
+  "to": "antonietta-bagarella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-riina",
+    "locator": "Infobox"
+   },
+   {
+    "source": "wp-bagarella"
+   }
+  ],
+  "start": {
+   "date": "1974",
+   "approx": false
+  },
+  "end": {
+   "date": "2017-11-17",
+   "approx": false
+  },
+  "notes": "Riina's death in 2017 ends the marriage; no separation is recorded."
+ },
+ {
+  "id": "sibling--leoluca-bagarella--calogero-bagarella",
+  "category": "family",
+  "type": "sibling",
+  "from": "leoluca-bagarella",
+  "to": "calogero-bagarella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-bagarella",
+    "note": "Calogero is described as his elder brother."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "sibling--leoluca-bagarella--antonietta-bagarella",
+  "category": "family",
+  "type": "sibling",
+  "from": "leoluca-bagarella",
+  "to": "antonietta-bagarella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-bagarella"
+   },
+   {
+    "source": "wp-riina"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "The Bagarella article names her 'Antonia'."
+ },
+ {
+  "id": "sibling--calogero-bagarella--antonietta-bagarella",
+  "category": "family",
+  "type": "sibling",
+  "from": "calogero-bagarella",
+  "to": "antonietta-bagarella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-bagarella"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Inferred from both being named as Leoluca Bagarella's siblings in the same source."
+ },
+ {
+  "id": "in-law--salvatore-riina--leoluca-bagarella",
+  "category": "family",
+  "type": "in-law",
+  "from": "salvatore-riina",
+  "to": "leoluca-bagarella",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-riina",
+    "locator": "Infobox"
+   },
+   {
+    "source": "wp-bagarella"
+   }
+  ],
+  "start": {
+   "date": "1974",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Brother-in-law by marriage."
+ },
+ {
+  "id": "parent--bernardo-brusca--giovanni-brusca",
+  "category": "family",
+  "type": "parent",
+  "from": "bernardo-brusca",
+  "to": "giovanni-brusca",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giovanni-brusca",
+    "note": "Cites Corriere della Sera, 7 Oct 2019."
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "parent--francesco-messina-denaro--matteo-messina-denaro",
+  "category": "family",
+  "type": "parent",
+  "from": "francesco-messina-denaro",
+  "to": "matteo-messina-denaro",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-messina-denaro"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "parent--santino-di-matteo--giuseppe-di-matteo",
+  "category": "family",
+  "type": "parent",
+  "from": "santino-di-matteo",
+  "to": "giuseppe-di-matteo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-matteo"
+   }
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "id": "cousin--michele-greco--salvatore-greco-ciaschiteddu",
+  "category": "family",
+  "type": "cousin",
+  "from": "michele-greco",
+  "to": "salvatore-greco-ciaschiteddu",
+  "classification": "alleged",
+  "evidence": [
+   {
+    "source": "wp-michele-greco",
+    "note": "States they were cousins."
+   },
+   {
+    "source": "wp-ciaschiteddu",
+    "note": "Does not state this relationship."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Single-source claim; to be verified."
+ },
+ {
+  "id": "spouse--giovanni-falcone--francesca-morvillo",
+  "category": "family",
+  "type": "spouse",
+  "from": "giovanni-falcone",
+  "to": "francesca-morvillo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-falcone"
+   }
+  ],
+  "start": {
+   "date": "1986-05",
+   "approx": false
+  },
+  "end": {
+   "date": "1992-05-23",
+   "approx": false
+  }
+ },
+ {
+  "id": "boss--michele-navarra--corleone-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "michele-navarra",
+  "to": "corleone-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-navarra",
+    "note": "Cites Hess, pp. 63–65."
+   }
+  ],
+  "start": {
+   "date": "1943",
+   "approx": false
+  },
+  "end": {
+   "date": "1958-08-02",
+   "approx": false
+  },
+  "role": "Head"
+ },
+ {
+  "id": "boss--luciano-leggio--corleone-family",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "luciano-leggio",
+  "to": "corleone-family",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-navarra"
+   },
+   {
+    "source": "wp-leggio"
+   }
+  ],
+  "start": {
+   "date": "1958-08",
+   "approx": false
+  },
+  "end": {
+   "date": "1974-05-16",
+   "approx": false
+  },
+  "role": "Head",
+  "notes": "End date marks his capture. Riina was effective head of the Corleonesi from then on; whether Leggio kept a formal title from prison is not established."
+ },
+ {
+  "id": "boss--salvatore-riina--corleonesi",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "salvatore-riina",
+  "to": "corleonesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-riina",
+    "note": "Cites L'Unione Sarda, 16 May 2018."
+   },
+   {
+    "source": "wp-corleonesi"
+   }
+  ],
+  "start": {
+   "date": "1974",
+   "approx": false
+  },
+  "end": null,
+  "role": "Effective head",
+  "dispute": "The end of his leadership is disputed. Some sources treat his 15 January 1993 arrest as the end, with Bagarella or Provenzano taking over. At his death in 2017, prosecutors Franco Roberti and Alfonso Sabella still considered him head of Cosa Nostra."
+ },
+ {
+  "id": "deputy--bernardo-provenzano--corleonesi",
+  "category": "hierarchy",
+  "type": "deputy",
+  "from": "bernardo-provenzano",
+  "to": "corleonesi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-provenzano",
+    "note": "Cites BBC profile (2006) and Time Europe (2004)."
+   }
+  ],
+  "start": {
+   "date": "1974",
+   "approx": false
+  },
+  "end": {
+   "date": "1993-01-15",
+   "approx": true
+  },
+  "role": "Second-in-command",
+  "notes": "End date set at Riina's arrest; not stated explicitly in the source."
+ },
+ {
+  "id": "boss--leoluca-bagarella--corleonesi",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "leoluca-bagarella",
+  "to": "corleonesi",
+  "classification": "alleged",
+  "evidence": [
+   {
+    "source": "wp-bagarella"
+   },
+   {
+    "source": "wp-corleonesi"
+   }
+  ],
+  "start": {
+   "date": "1993",
+   "approx": false
+  },
+  "end": {
+   "date": "1995-06-24",
+   "approx": false
+  },
+  "role": "Head (believed)",
+  "notes": "Described as 'believed to have taken over'. Provenzano is also described as co-running the mandamento with Bagarella from 1993, per Giovanni Brusca."
+ },
+ {
+  "id": "boss--bernardo-provenzano--cosa-nostra",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "bernardo-provenzano",
+  "to": "cosa-nostra",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-provenzano",
+    "note": "Cites the Lari hearing, Parliamentary Antimafia Commission, 26 Mar 2012 (not yet consulted)."
+   }
+  ],
+  "start": {
+   "date": "1995",
+   "approx": false
+  },
+  "end": {
+   "date": "2006-04-11",
+   "approx": false
+  },
+  "role": "Leading figure"
+ },
+ {
+  "id": "secretary--salvatore-greco-ciaschiteddu--commission",
+  "category": "hierarchy",
+  "type": "secretary",
+  "from": "salvatore-greco-ciaschiteddu",
+  "to": "commission",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-commission"
+   },
+   {
+    "source": "wp-ciaschiteddu"
+   }
+  ],
+  "start": {
+   "date": "1958",
+   "approx": true
+  },
+  "end": {
+   "date": "1963-06-30",
+   "approx": false
+  },
+  "role": "First secretary",
+  "notes": "Based on Buscetta's account. The Commission was dissolved after the Ciaculli massacre."
+ },
+ {
+  "id": "triumvir--gaetano-badalamenti",
+  "category": "hierarchy",
+  "type": "leadership-body",
+  "from": "gaetano-badalamenti",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-commission"
+   },
+   {
+    "source": "wp-badalamenti",
+    "note": "Cites Dickie, pp. 337–38."
+   }
+  ],
+  "start": {
+   "date": "1970",
+   "approx": false
+  },
+  "end": {
+   "date": "1974",
+   "approx": false
+  },
+  "role": "Triumvir",
+  "notes": "Riina substituted for Leggio."
+ },
+ {
+  "id": "triumvir--stefano-bontade",
+  "category": "hierarchy",
+  "type": "leadership-body",
+  "from": "stefano-bontade",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-commission"
+   },
+   {
+    "source": "wp-badalamenti",
+    "note": "Cites Dickie, pp. 337–38."
+   }
+  ],
+  "start": {
+   "date": "1970",
+   "approx": false
+  },
+  "end": {
+   "date": "1974",
+   "approx": false
+  },
+  "role": "Triumvir",
+  "notes": "Riina substituted for Leggio."
+ },
+ {
+  "id": "triumvir--luciano-leggio",
+  "category": "hierarchy",
+  "type": "leadership-body",
+  "from": "luciano-leggio",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-commission"
+   },
+   {
+    "source": "wp-badalamenti",
+    "note": "Cites Dickie, pp. 337–38."
+   }
+  ],
+  "start": {
+   "date": "1970",
+   "approx": false
+  },
+  "end": {
+   "date": "1974",
+   "approx": false
+  },
+  "role": "Triumvir",
+  "notes": "Riina substituted for Leggio."
+ },
+ {
+  "id": "head--gaetano-badalamenti--commission",
+  "category": "hierarchy",
+  "type": "head",
+  "from": "gaetano-badalamenti",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-badalamenti"
+   },
+   {
+    "source": "wp-commission"
+   }
+  ],
+  "start": {
+   "date": "1974",
+   "approx": false
+  },
+  "end": {
+   "date": "1978",
+   "approx": false
+  },
+  "role": "Head",
+  "dispute": "Expulsion dated 1978 in most sources consulted, and 1977 in the Corleonesi article."
+ },
+ {
+  "id": "head--michele-greco--commission",
+  "category": "hierarchy",
+  "type": "head",
+  "from": "michele-greco",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-michele-greco"
+   },
+   {
+    "source": "wp-commission"
+   }
+  ],
+  "start": {
+   "date": "1978",
+   "approx": false
+  },
+  "end": {
+   "date": "1986-02-20",
+   "approx": true
+  },
+  "role": "Head",
+  "notes": "The end date is not established in the sources consulted. He was arrested on 20 Feb 1986."
+ },
+ {
+  "id": "boss--stefano-bontade--santa-maria-di-gesu",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "stefano-bontade",
+  "to": "santa-maria-di-gesu",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-bontade",
+    "note": "Cites Paoli, p. 43."
+   }
+  ],
+  "start": {
+   "date": "1964",
+   "approx": false
+  },
+  "end": {
+   "date": "1981-04-23",
+   "approx": false
+  },
+  "role": "Head"
+ },
+ {
+  "id": "member--salvatore-contorno--santa-maria-di-gesu",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "salvatore-contorno",
+  "to": "santa-maria-di-gesu",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-contorno"
+   }
+  ],
+  "start": {
+   "date": "1975",
+   "approx": false
+  },
+  "end": {
+   "date": "1984-10",
+   "approx": false
+  },
+  "role": "Member",
+  "notes": "The end date is not established. He began cooperating in October 1984."
+ },
+ {
+  "id": "boss--salvatore-inzerillo--passo-di-rigano",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "salvatore-inzerillo",
+  "to": "passo-di-rigano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-inzerillo"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1981-05-11",
+   "approx": false
+  },
+  "role": "Head",
+  "notes": "Start date not established."
+ },
+ {
+  "id": "member--salvatore-inzerillo--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "salvatore-inzerillo",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-inzerillo"
+   }
+  ],
+  "start": {
+   "date": "1978",
+   "approx": false
+  },
+  "end": {
+   "date": "1981-05-11",
+   "approx": false
+  },
+  "role": "Commission member"
+ },
+ {
+  "id": "boss--giuseppe-calo--porta-nuova",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "giuseppe-calo",
+  "to": "porta-nuova",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-calo"
+   }
+  ],
+  "start": {
+   "date": "1962",
+   "approx": true
+  },
+  "end": null,
+  "role": "Head",
+  "notes": "The end date is not established. He was arrested in March 1985."
+ },
+ {
+  "id": "member--giuseppe-calo--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giuseppe-calo",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-calo"
+   },
+   {
+    "source": "wp-commission"
+   }
+  ],
+  "start": {
+   "date": "1974",
+   "approx": false
+  },
+  "end": null,
+  "role": "Capo mandamento, Porta Nuova"
+ },
+ {
+  "id": "member--tommaso-buscetta--porta-nuova",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "tommaso-buscetta",
+  "to": "porta-nuova",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-buscetta"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1984-07-16",
+   "approx": false
+  },
+  "role": "Member of the Porta Nuova mandamento",
+  "notes": "Dates of membership not established. He began cooperating with justice on 16 July 1984."
+ },
+ {
+  "id": "boss--gaetano-badalamenti--cinisi",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "gaetano-badalamenti",
+  "to": "cinisi",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-badalamenti"
+   }
+  ],
+  "start": {
+   "date": "1963",
+   "approx": false
+  },
+  "end": null,
+  "role": "Head",
+  "notes": "Later replaced by his cousin Antonio Badalamenti; the year is not stated."
+ },
+ {
+  "id": "boss--michele-greco--ciaculli-greco",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "michele-greco",
+  "to": "ciaculli-greco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-michele-greco"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Head of the Croceverde Giardini mandamento",
+  "notes": "Start date not established."
+ },
+ {
+  "id": "boss--salvatore-greco-ciaschiteddu--ciaculli-greco",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "salvatore-greco-ciaschiteddu",
+  "to": "ciaculli-greco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-ciaschiteddu"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1963",
+   "approx": true
+  },
+  "role": "Clan head",
+  "notes": "He fled to Venezuela after 1963."
+ },
+ {
+  "id": "member--bernardo-brusca--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "bernardo-brusca",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-commission",
+    "note": "1982 list, citing Padovani & Falcone (1992)."
+   }
+  ],
+  "start": {
+   "date": "1982",
+   "approx": true
+  },
+  "end": null,
+  "role": "Capo mandamento, San Giuseppe Jato"
+ },
+ {
+  "id": "boss--bernardo-brusca--san-giuseppe-jato",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "bernardo-brusca",
+  "to": "san-giuseppe-jato",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-commission"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Capo mandamento"
+ },
+ {
+  "id": "member--giovanni-brusca--san-giuseppe-jato",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giovanni-brusca",
+  "to": "san-giuseppe-jato",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-giovanni-brusca"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1996-05-20",
+   "approx": false
+  },
+  "role": "Member"
+ },
+ {
+  "id": "member--salvatore-riina--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "salvatore-riina",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-commission",
+    "note": "1982 list."
+   }
+  ],
+  "start": {
+   "date": "1982",
+   "approx": true
+  },
+  "end": null,
+  "role": "Representative, Corleone"
+ },
+ {
+  "id": "member--bernardo-provenzano--commission",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "bernardo-provenzano",
+  "to": "commission",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-commission",
+    "note": "1982 list."
+   }
+  ],
+  "start": {
+   "date": "1982",
+   "approx": true
+  },
+  "end": null,
+  "role": "Representative, Corleone"
+ },
+ {
+  "id": "boss--francesco-messina-denaro--castelvetrano",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "francesco-messina-denaro",
+  "to": "castelvetrano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-messina-denaro"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1998-11",
+   "approx": false
+  },
+  "role": "Capo mandamento"
+ },
+ {
+  "id": "boss--matteo-messina-denaro--castelvetrano",
+  "category": "hierarchy",
+  "type": "boss",
+  "from": "matteo-messina-denaro",
+  "to": "castelvetrano",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-messina-denaro",
+    "note": "Cites the Antimafia Commission final report (2006)."
+   }
+  ],
+  "start": {
+   "date": "2001",
+   "approx": false
+  },
+  "end": {
+   "date": "2023-01-16",
+   "approx": false
+  },
+  "role": "Leader, province of Trapani"
+ },
+ {
+  "id": "member--giuseppe-greco-scarpuzzedda--ciaculli-greco",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giuseppe-greco-scarpuzzedda",
+  "to": "ciaculli-greco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-commission",
+    "note": "Listed as 'Pino Greco: Ciaculli' in the 1982 list."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member"
+ },
+ {
+  "id": "head--antonino-caponnetto--antimafia-pool",
+  "category": "hierarchy",
+  "type": "head",
+  "from": "antonino-caponnetto",
+  "to": "antimafia-pool",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-falcone"
+   },
+   {
+    "source": "wp-maxi-trial"
+   }
+  ],
+  "start": {
+   "date": "1983-07",
+   "approx": false
+  },
+  "end": null,
+  "role": "Head"
+ },
+ {
+  "id": "founder--rocco-chinnici--antimafia-pool",
+  "category": "hierarchy",
+  "type": "founder",
+  "from": "rocco-chinnici",
+  "to": "antimafia-pool",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-chinnici"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1983-07-29",
+   "approx": false
+  },
+  "role": "Founder"
+ },
+ {
+  "id": "member--giovanni-falcone--antimafia-pool",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "giovanni-falcone",
+  "to": "antimafia-pool",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-borsellino"
+   },
+   {
+    "source": "wp-falcone"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member"
+ },
+ {
+  "id": "member--paolo-borsellino--antimafia-pool",
+  "category": "hierarchy",
+  "type": "member",
+  "from": "paolo-borsellino",
+  "to": "antimafia-pool",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-borsellino"
+   },
+   {
+    "source": "wp-falcone"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "role": "Member"
+ },
+ {
+  "id": "rival--michele-navarra--luciano-leggio",
+  "category": "association",
+  "type": "rival",
+  "from": "michele-navarra",
+  "to": "luciano-leggio",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-navarra",
+    "note": "Cites Hess, pp. 63–65."
+   }
+  ],
+  "start": {
+   "date": "1958",
+   "approx": false
+  },
+  "end": {
+   "date": "1958-08-02",
+   "approx": false
+  },
+  "notes": "Former mentor and protégé. They clashed over a dam on the Belice river, and Navarra tried to have Leggio killed in June 1958."
+ },
+ {
+  "id": "mentor--navarra--leggio",
+  "category": "association",
+  "type": "mentor",
+  "from": "michele-navarra",
+  "to": "luciano-leggio",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-navarra",
+    "note": "Cites Schneider & Schneider, pp. 59–60."
+   },
+   {
+    "source": "wp-leggio"
+   }
+  ],
+  "start": {
+   "date": "1945",
+   "approx": true
+  },
+  "end": {
+   "date": "1958",
+   "approx": false
+  },
+  "notes": "Leggio started under Navarra's tutelage."
+ },
+ {
+  "id": "associate--luciano-leggio--salvatore-riina",
+  "category": "association",
+  "type": "associate",
+  "from": "luciano-leggio",
+  "to": "salvatore-riina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-leggio"
+   }
+  ],
+  "start": {
+   "date": "1949",
+   "approx": true
+  },
+  "end": null,
+  "notes": "They met in prison in the late 1940s and became accomplices after Riina's release."
+ },
+ {
+  "id": "associate--luciano-leggio--bernardo-provenzano",
+  "category": "association",
+  "type": "associate",
+  "from": "luciano-leggio",
+  "to": "bernardo-provenzano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-leggio"
+   },
+   {
+    "source": "wp-provenzano"
+   }
+  ],
+  "start": {
+   "date": "1958",
+   "approx": true
+  },
+  "end": null
+ },
+ {
+  "id": "associate--salvatore-riina--bernardo-provenzano",
+  "category": "association",
+  "type": "associate",
+  "from": "salvatore-riina",
+  "to": "bernardo-provenzano",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-provenzano"
+   }
+  ],
+  "start": {
+   "date": "1958",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Long-time partners in the Corleonesi leadership."
+ },
+ {
+  "id": "ally--stefano-bontade--salvatore-inzerillo",
+  "category": "association",
+  "type": "ally",
+  "from": "stefano-bontade",
+  "to": "salvatore-inzerillo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-bontade",
+    "note": "Cites Dickie, pp. 373–75."
+   },
+   {
+    "source": "wp-inzerillo"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1981-04-23",
+   "approx": false
+  },
+  "notes": "Allied against the Corleonesi."
+ },
+ {
+  "id": "ally--stefano-bontade--gaetano-badalamenti",
+  "category": "association",
+  "type": "ally",
+  "from": "stefano-bontade",
+  "to": "gaetano-badalamenti",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-bontade",
+    "note": "Cites Dickie, pp. 373–75."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1981-04-23",
+   "approx": false
+  },
+  "notes": "Co-led a coalition against the Corleonesi."
+ },
+ {
+  "id": "ally--salvatore-inzerillo--gaetano-badalamenti",
+  "category": "association",
+  "type": "ally",
+  "from": "salvatore-inzerillo",
+  "to": "gaetano-badalamenti",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-inzerillo"
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1981-05-11",
+   "approx": false
+  }
+ },
+ {
+  "id": "associate--stefano-bontade--tommaso-buscetta",
+  "category": "association",
+  "type": "associate",
+  "from": "stefano-bontade",
+  "to": "tommaso-buscetta",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-bontade",
+    "note": "Cites Stille, pp. 108–09."
+   }
+  ],
+  "start": null,
+  "end": {
+   "date": "1981-04-23",
+   "approx": false
+  },
+  "notes": "Described as close friends."
+ },
+ {
+  "id": "associate--giuseppe-calo--tommaso-buscetta",
+  "category": "association",
+  "type": "associate",
+  "from": "giuseppe-calo",
+  "to": "tommaso-buscetta",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-calo",
+    "note": "Describes Calò as Buscetta's 'former best friend'."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Dates not established."
+ },
+ {
+  "id": "rival--salvatore-riina--stefano-bontade",
+  "category": "association",
+  "type": "rival",
+  "from": "salvatore-riina",
+  "to": "stefano-bontade",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-second-war"
+   },
+   {
+    "source": "wp-bontade"
+   }
+  ],
+  "start": {
+   "date": "1978",
+   "approx": true
+  },
+  "end": {
+   "date": "1981-04-23",
+   "approx": false
+  },
+  "notes": "Opposing factions inside Cosa Nostra, ending in the Second Mafia War."
+ },
+ {
+  "id": "rival--salvatore-riina--salvatore-inzerillo",
+  "category": "association",
+  "type": "rival",
+  "from": "salvatore-riina",
+  "to": "salvatore-inzerillo",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-second-war"
+   },
+   {
+    "source": "wp-inzerillo"
+   }
+  ],
+  "start": {
+   "date": "1978",
+   "approx": true
+  },
+  "end": {
+   "date": "1981-05-11",
+   "approx": false
+  }
+ },
+ {
+  "id": "rival--salvatore-riina--gaetano-badalamenti",
+  "category": "association",
+  "type": "rival",
+  "from": "salvatore-riina",
+  "to": "gaetano-badalamenti",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-corleonesi",
+    "note": "States that Riina had Badalamenti expelled from the Commission."
+   }
+  ],
+  "start": {
+   "date": "1977",
+   "approx": true
+  },
+  "end": null
+ },
+ {
+  "id": "ally--salvatore-riina--michele-greco",
+  "category": "association",
+  "type": "ally",
+  "from": "salvatore-riina",
+  "to": "michele-greco",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-michele-greco",
+    "note": "Buscetta's description, via Stille."
+   }
+  ],
+  "start": {
+   "date": "1978",
+   "approx": true
+  },
+  "end": null,
+  "notes": "Buscetta described Greco as Riina's 'puppet'."
+ },
+ {
+  "id": "cooperation--buscetta",
+  "category": "association",
+  "type": "betrayal",
+  "from": "tommaso-buscetta",
+  "to": "cosa-nostra",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "cda-palermo-1995",
+    "locator": "p. 59"
+   }
+  ],
+  "start": {
+   "date": "1984-07-16",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Began cooperating with Italian justice."
+ },
+ {
+  "id": "cooperation--contorno",
+  "category": "association",
+  "type": "betrayal",
+  "from": "salvatore-contorno",
+  "to": "cosa-nostra",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-contorno"
+   }
+  ],
+  "start": {
+   "date": "1984-10",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Began cooperating with the prosecution."
+ },
+ {
+  "id": "cooperation--brusca",
+  "category": "association",
+  "type": "betrayal",
+  "from": "giovanni-brusca",
+  "to": "cosa-nostra",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-giovanni-brusca"
+   }
+  ],
+  "start": {
+   "date": "1996",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Began cooperating after his arrest."
+ },
+ {
+  "id": "cooperation--santino-di-matteo",
+  "category": "association",
+  "type": "betrayal",
+  "from": "santino-di-matteo",
+  "to": "cosa-nostra",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-di-matteo"
+   }
+  ],
+  "start": {
+   "date": "1993",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Cooperated after his arrest on 4 June 1993."
+ },
+ {
+  "id": "investigated--giovanni-falcone--tommaso-buscetta",
+  "category": "association",
+  "type": "investigated",
+  "from": "giovanni-falcone",
+  "to": "tommaso-buscetta",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-falcone"
+   },
+   {
+    "source": "wp-maxi-trial"
+   }
+  ],
+  "start": {
+   "date": "1984",
+   "approx": false
+  },
+  "end": null,
+  "notes": "Falcone interviewed Buscetta over 45 days."
+ },
+ {
+  "id": "co-conspirator--giovanni-brusca--leoluca-bagarella",
+  "category": "association",
+  "type": "co-conspirator",
+  "from": "giovanni-brusca",
+  "to": "leoluca-bagarella",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-di-matteo"
+   }
+  ],
+  "start": {
+   "date": "1993-11-23",
+   "approx": false
+  },
+  "end": {
+   "date": "1996-01-11",
+   "approx": false
+  },
+  "notes": "Jointly ordered the kidnapping of Giuseppe Di Matteo."
+ },
+ {
+  "id": "colleague--giovanni-falcone--paolo-borsellino",
+  "category": "association",
+  "type": "colleague",
+  "from": "giovanni-falcone",
+  "to": "paolo-borsellino",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-borsellino",
+    "note": "Cites Stille, pp. 22–27."
+   }
+  ],
+  "start": null,
+  "end": null,
+  "notes": "Childhood acquaintances from the same Palermo neighbourhood, later colleagues in the Antimafia Pool."
+ },
+ {
+  "id": "succeeded--michele-navarra--luciano-leggio--corleone-family",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "michele-navarra",
+  "to": "luciano-leggio",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-navarra"
+   },
+   {
+    "source": "wp-leggio"
+   }
+  ],
+  "start": {
+   "date": "1958-08",
+   "approx": false
+  },
+  "end": null,
+  "org": "corleone-family"
+ },
+ {
+  "id": "succeeded--luciano-leggio--salvatore-riina--corleonesi",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "luciano-leggio",
+  "to": "salvatore-riina",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-riina"
+   },
+   {
+    "source": "wp-navarra",
+    "note": "Cites BBC, 2006."
+   }
+  ],
+  "start": {
+   "date": "1974",
+   "approx": false
+  },
+  "end": null,
+  "org": "corleonesi",
+  "notes": "Effective leadership after Leggio's capture."
+ },
+ {
+  "id": "succeeded--salvatore-riina--leoluca-bagarella--corleonesi",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "salvatore-riina",
+  "to": "leoluca-bagarella",
+  "classification": "alleged",
+  "evidence": [
+   {
+    "source": "wp-bagarella"
+   },
+   {
+    "source": "wp-corleonesi"
+   }
+  ],
+  "start": {
+   "date": "1993",
+   "approx": false
+  },
+  "end": null,
+  "org": "corleonesi",
+  "dispute": "Competing accounts: Bagarella is described as having taken command after Riina's arrest, while Follain calls Provenzano Riina's formal successor. Prosecutors considered Riina head until his death."
+ },
+ {
+  "id": "succeeded--salvatore-riina--bernardo-provenzano--corleonesi",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "salvatore-riina",
+  "to": "bernardo-provenzano",
+  "classification": "alleged",
+  "evidence": [
+   {
+    "source": "wp-riina",
+    "note": "Cites Follain, Vendetta (2012), pp. 230–231."
+   }
+  ],
+  "start": {
+   "date": "1993",
+   "approx": true
+  },
+  "end": null,
+  "org": "corleonesi",
+  "dispute": "See the competing record for Bagarella."
+ },
+ {
+  "id": "succeeded--leoluca-bagarella--bernardo-provenzano--corleonesi",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "leoluca-bagarella",
+  "to": "bernardo-provenzano",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-provenzano",
+    "note": "Cites the Lari hearing (2012)."
+   }
+  ],
+  "start": {
+   "date": "1995",
+   "approx": false
+  },
+  "end": null,
+  "org": "corleonesi"
+ },
+ {
+  "id": "succeeded--gaetano-badalamenti--michele-greco--commission",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "gaetano-badalamenti",
+  "to": "michele-greco",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-michele-greco"
+   },
+   {
+    "source": "wp-badalamenti"
+   }
+  ],
+  "start": {
+   "date": "1978",
+   "approx": false
+  },
+  "end": null,
+  "org": "commission"
+ },
+ {
+  "id": "succeeded--bernardo-provenzano--matteo-messina-denaro--cosa-nostra",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "bernardo-provenzano",
+  "to": "matteo-messina-denaro",
+  "classification": "alleged",
+  "evidence": [
+   {
+    "source": "wp-messina-denaro",
+    "note": "Cites The Guardian, 13 Apr 2006."
+   }
+  ],
+  "start": {
+   "date": "2006",
+   "approx": false
+  },
+  "end": null,
+  "org": "cosa-nostra",
+  "dispute": "Often named as successor, and allegedly nominated in a pizzino. The Provenzano article reports that Salvatore Lo Piccolo was also considered a likely heir (prosecutor Antonio Ingroia, 2006)."
+ },
+ {
+  "id": "succeeded--rocco-chinnici--antonino-caponnetto--antimafia-pool",
+  "category": "succession",
+  "type": "succeeded",
+  "from": "rocco-chinnici",
+  "to": "antonino-caponnetto",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-falcone"
+   },
+   {
+    "source": "wp-maxi-trial"
+   }
+  ],
+  "start": {
+   "date": "1983-07",
+   "approx": false
+  },
+  "end": null,
+  "org": "antimafia-pool"
+ }
+]

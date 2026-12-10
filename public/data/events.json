@@ -1,0 +1,1200 @@
+[
+ {
+  "id": "murder-rizzotto",
+  "title": "Murder of Placido Rizzotto",
+  "date": "1948-03-10",
+  "location": "corleone",
+  "type": "murder",
+  "summary": "Trade unionist Placido Rizzotto was kidnapped and murdered in Corleone. Luciano Leggio was identified as the killer but was acquitted twice for lack of evidence. A young shepherd who witnessed the crime, Giuseppe Letizia, died the next day after an injection, and the press blamed Michele Navarra. Rizzotto's remains were identified in 2012.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-rizzotto"
+   },
+   {
+    "source": "wp-navarra"
+   }
+  ],
+  "participants": [
+   {
+    "person": "placido-rizzotto",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "luciano-leggio",
+    "role": "identified as killer; acquitted twice",
+    "classification": "alleged",
+    "note": "Judicial outcome: acquittal for lack of evidence."
+   },
+   {
+    "person": "michele-navarra",
+    "role": "blamed in press for the witness's death; arrested, not convicted",
+    "classification": "alleged"
+   }
+  ],
+  "orgs": [
+   "corleone-family"
+  ]
+ },
+ {
+  "id": "palermo-meetings-1957",
+  "title": "Palermo meetings of October 1957",
+  "date": "1957-10-12",
+  "location": "palermo",
+  "type": "meeting",
+  "summary": "According to Tommaso Buscetta, a series of meetings in Palermo between 12 and 16 October 1957, at the Hotel delle Palme and the Spanò restaurant, led to the creation of the first Commission. The source reports that Joseph Bonanno and Lucky Luciano suggested the model.",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-commission",
+    "locator": "Formation"
+   }
+  ],
+  "participants": [
+   {
+    "person": "tommaso-buscetta",
+    "role": "attendee (by his own account)",
+    "classification": "testimony"
+   },
+   {
+    "person": "salvatore-greco-ciaschiteddu",
+    "role": "attendee",
+    "classification": "testimony",
+    "evidence": [
+     {
+      "source": "wp-ciaschiteddu"
+     }
+    ]
+   }
+  ],
+  "orgs": [
+   "commission"
+  ],
+  "endDate": "1957-10-16",
+  "notes": "The American participants are not yet entered as person records. They will be researched in the American Connection phase."
+ },
+ {
+  "id": "murder-navarra",
+  "title": "Murder of Michele Navarra",
+  "date": "1958-08-02",
+  "location": "corleone",
+  "type": "murder",
+  "summary": "The head of the Corleone family, Michele Navarra, and Dr Giovanni Russo were shot dead on a country road. The killing followed Navarra's failed attempt on Luciano Leggio in June 1958, and Leggio succeeded him.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-navarra"
+   },
+   {
+    "source": "wp-leggio"
+   }
+  ],
+  "participants": [
+   {
+    "person": "michele-navarra",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "luciano-leggio",
+    "role": "ordered the killing",
+    "classification": "corroborated"
+   },
+   {
+    "person": "salvatore-riina",
+    "role": "named as gunman",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-riina"
+     }
+    ],
+    "note": "The BBC states it; other sources describe him only as a suspect."
+   },
+   {
+    "person": "bernardo-provenzano",
+    "role": "named as participant",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-provenzano"
+     },
+     {
+      "source": "wp-leggio"
+     }
+    ]
+   },
+   {
+    "person": "calogero-bagarella",
+    "role": "named as gunman",
+    "classification": "alleged",
+    "evidence": [
+     {
+      "source": "wp-riina"
+     }
+    ]
+   }
+  ],
+  "orgs": [
+   "corleone-family"
+  ]
+ },
+ {
+  "id": "ciaculli-massacre",
+  "title": "Ciaculli massacre",
+  "date": "1963-06-30",
+  "location": "ciaculli",
+  "type": "massacre",
+  "summary": "A car bomb near Salvatore 'Ciaschiteddu' Greco's house in Ciaculli exploded as police and military officers tried to defuse it, killing seven: Carabinieri Mario Malausa, Silvio Corrao, Calogero Vaccaro, Eugenio Altomare and Mario Farbelli, and soldiers Pasquale Nuccio and Giorgio Ciacci. It was the climax of the First Mafia War (68 victims, 1961–63). About 1,200 mafiosi were arrested in the following ten weeks and the Commission was dissolved.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-ciaculli"
+   }
+  ],
+  "participants": [
+   {
+    "person": "salvatore-greco-ciaschiteddu",
+    "role": "reported intended target",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "commission"
+  ],
+  "notes": "Responsibility: Pietro Torretta was first suspected. Michele Cavataio was later held responsible, including in Buscetta's account (attributed testimony)."
+ },
+ {
+  "id": "arrest-leggio-1964",
+  "title": "Leggio arrested in Corleone",
+  "date": "1964-05-14",
+  "location": "corleone",
+  "type": "arrest",
+  "summary": "Luciano Leggio was arrested in Corleone.",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-leggio"
+   }
+  ],
+  "participants": [
+   {
+    "person": "luciano-leggio",
+    "role": "arrested",
+    "classification": "official"
+   }
+  ],
+  "orgs": []
+ },
+ {
+  "id": "viale-lazio",
+  "title": "Viale Lazio massacre",
+  "date": "1969-12-10",
+  "location": "viale-lazio",
+  "type": "massacre",
+  "summary": "A hit squad attacked an office on Viale Lazio, Palermo, killing Michele Cavataio and four others, including the attacker Calogero Bagarella. Buscetta and Grado said the mixed composition of the squad (men from Corleone, Santa Maria di Gesù and Riesi) showed that the major families had sanctioned the killing collectively. A 1972 trial found no evidence tying the 24 defendants to the massacre. In April 2009, Riina and Provenzano were sentenced to life for it.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-viale-lazio"
+   }
+  ],
+  "participants": [
+   {
+    "person": "bernardo-provenzano",
+    "role": "member of hit squad",
+    "classification": "judicial",
+    "note": "Life sentence, April 2009."
+   },
+   {
+    "person": "salvatore-riina",
+    "role": "accused of ordering it; directed from a car",
+    "classification": "judicial",
+    "note": "Life sentence, April 2009."
+   },
+   {
+    "person": "calogero-bagarella",
+    "role": "member of hit squad; killed",
+    "classification": "corroborated"
+   },
+   {
+    "person": "salvatore-greco-ciaschiteddu",
+    "role": "instigated the decision (Zürich meeting)",
+    "classification": "testimony"
+   }
+  ],
+  "orgs": [
+   "corleone-family",
+   "santa-maria-di-gesu"
+  ],
+  "finding": "Life sentences for Riina and Provenzano (April 2009; court not yet identified)."
+ },
+ {
+  "id": "arrest-leggio-1974",
+  "title": "Leggio arrested in Milan",
+  "date": "1974-05-16",
+  "location": "milan",
+  "type": "arrest",
+  "summary": "Luciano Leggio was arrested in Milan. Riina then became the effective head of the Corleonesi.",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-leggio"
+   },
+   {
+    "source": "wp-riina"
+   }
+  ],
+  "participants": [
+   {
+    "person": "luciano-leggio",
+    "role": "arrested",
+    "classification": "official"
+   }
+  ],
+  "orgs": []
+ },
+ {
+  "id": "expulsion-badalamenti",
+  "title": "Badalamenti expelled from the Commission",
+  "date": "1978",
+  "location": "palermo",
+  "type": "organizational",
+  "summary": "Gaetano Badalamenti was expelled from the Commission and replaced as its head by Michele Greco, who was allied with the Corleonesi.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-badalamenti"
+   },
+   {
+    "source": "wp-michele-greco"
+   },
+   {
+    "source": "wp-corleonesi",
+    "note": "Gives 1977."
+   }
+  ],
+  "participants": [
+   {
+    "person": "gaetano-badalamenti",
+    "role": "expelled",
+    "classification": "corroborated"
+   },
+   {
+    "person": "michele-greco",
+    "role": "became head of the Commission",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "commission"
+  ],
+  "notes": "The date is disputed between 1977 and 1978."
+ },
+ {
+  "id": "murder-bontade",
+  "title": "Murder of Stefano Bontade",
+  "date": "1981-04-23",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "Stefano Bontade was shot dead at a red light in Palermo on his 42nd birthday. The killing, attributed to the Corleonesi, began the Second Mafia War.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-bontade"
+   },
+   {
+    "source": "wp-second-war"
+   }
+  ],
+  "participants": [
+   {
+    "person": "stefano-bontade",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "giuseppe-greco-scarpuzzedda",
+    "role": "named as gunman",
+    "classification": "alleged"
+   }
+  ],
+  "orgs": [
+   "santa-maria-di-gesu",
+   "corleonesi"
+  ]
+ },
+ {
+  "id": "murder-inzerillo",
+  "title": "Murder of Salvatore Inzerillo",
+  "date": "1981-05-11",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "Salvatore Inzerillo was shot dead in Palermo about three weeks after Bontade. His son Giuseppe, his brother Santo and, in New Jersey in January 1982, his brother Pietro were killed in the following months.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-inzerillo"
+   },
+   {
+    "source": "wp-second-war"
+   }
+  ],
+  "participants": [
+   {
+    "person": "salvatore-inzerillo",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "giuseppe-greco-scarpuzzedda",
+    "role": "named among the gunmen",
+    "classification": "alleged"
+   }
+  ],
+  "orgs": [
+   "passo-di-rigano",
+   "corleonesi"
+  ]
+ },
+ {
+  "id": "second-mafia-war",
+  "title": "Second Mafia War",
+  "date": "1981",
+  "location": "palermo",
+  "type": "war",
+  "summary": "The Corleonesi and their allies destroyed the faction led by Bontade and Inzerillo. Estimates in the consulted source range from at least 400 Mafia killings in Palermo (1981–84) to about 1,000 deaths overall, including at least 160 'lupara bianca' disappearances.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-second-war"
+   }
+  ],
+  "participants": [
+   {
+    "person": "salvatore-riina",
+    "role": "leader of the winning faction",
+    "classification": "corroborated"
+   },
+   {
+    "person": "bernardo-provenzano",
+    "role": "leader of the winning faction",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "corleonesi",
+   "santa-maria-di-gesu",
+   "passo-di-rigano"
+  ],
+  "endDate": "1983",
+  "notes": "Casualty estimates vary widely and are not precise counts."
+ },
+ {
+  "id": "disappearance-buscetta-sons",
+  "title": "Disappearance of Buscetta's sons",
+  "date": "1982-09-11",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "Benedetto and Antonio Buscetta, Tommaso Buscetta's sons from his first marriage, disappeared and were never found. In 1993, Salvatore Cancemi confessed in court to strangling them. Buscetta's brother, son-in-law, brother-in-law and four nephews were also killed during this period.",
+  "classification": "testimony",
+  "evidence": [
+   {
+    "source": "wp-buscetta"
+   },
+   {
+    "source": "wp-second-war"
+   }
+  ],
+  "participants": [
+   {
+    "person": "tommaso-buscetta",
+    "role": "father of the victims",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [],
+  "notes": "The confession is attributed testimony (Salvatore Cancemi, 1993, cited via Dickie, Cosa Nostra, pp. 416–17)."
+ },
+ {
+  "id": "murder-dalla-chiesa",
+  "title": "Murder of General dalla Chiesa",
+  "date": "1982-09-03",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "The Prefect of Palermo, General Carlo Alberto dalla Chiesa, and his wife Emanuela Setti Carraro were shot dead. Their escort, Domenico Russo, died of his wounds on 15 September. Pino Greco received a life sentence in absentia at the Maxi Trial. Antonino Madonia and Giuseppe Lucchese were sentenced after their arrests, and Riina, Provenzano, Calò, Bernardo Brusca and others were later sentenced to life in absentia.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-dalla-chiesa"
+   }
+  ],
+  "participants": [
+   {
+    "person": "carlo-alberto-dalla-chiesa",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "giuseppe-greco-scarpuzzedda",
+    "role": "convicted",
+    "classification": "judicial"
+   },
+   {
+    "person": "salvatore-riina",
+    "role": "convicted",
+    "classification": "judicial"
+   },
+   {
+    "person": "bernardo-provenzano",
+    "role": "convicted",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-calo",
+    "role": "convicted",
+    "classification": "judicial"
+   },
+   {
+    "person": "bernardo-brusca",
+    "role": "convicted",
+    "classification": "judicial"
+   }
+  ],
+  "orgs": [],
+  "finding": "Multiple convictions; dates and courts not stated in the consulted source."
+ },
+ {
+  "id": "murder-chinnici",
+  "title": "Murder of Rocco Chinnici",
+  "date": "1983-07-29",
+  "location": "palermo",
+  "type": "murder",
+  "summary": "A car bomb killed Judge Rocco Chinnici, his bodyguards Mario Trapassi and Salvatore Bartolotta, and the porter Stefano Li Sacchi outside his home. In 2002, Provenzano, Riina, Calò and others were sentenced in absentia to life for ordering the murder.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-chinnici"
+   }
+  ],
+  "participants": [
+   {
+    "person": "rocco-chinnici",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "salvatore-riina",
+    "role": "convicted of ordering",
+    "classification": "judicial"
+   },
+   {
+    "person": "bernardo-provenzano",
+    "role": "convicted of ordering",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-calo",
+    "role": "convicted of ordering",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-greco-scarpuzzedda",
+    "role": "reported to have set off the bomb",
+    "classification": "alleged"
+   },
+   {
+    "person": "michele-greco",
+    "role": "reported to have given instructions",
+    "classification": "alleged"
+   }
+  ],
+  "orgs": [],
+  "finding": "Life sentences (2002; court not stated in the consulted source)."
+ },
+ {
+  "id": "arrest-buscetta-1983",
+  "title": "Buscetta arrested in São Paulo",
+  "date": "1983-10-23",
+  "location": "sao-paulo",
+  "type": "arrest",
+  "summary": "Tommaso Buscetta was arrested in São Paulo, Brazil. He was extradited to Italy on 28 June 1984.",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-buscetta"
+   }
+  ],
+  "participants": [
+   {
+    "person": "tommaso-buscetta",
+    "role": "arrested",
+    "classification": "official"
+   }
+  ],
+  "orgs": []
+ },
+ {
+  "id": "arrest-badalamenti",
+  "title": "Badalamenti arrested in Madrid",
+  "date": "1984-04-08",
+  "location": "madrid",
+  "type": "arrest",
+  "summary": "Gaetano Badalamenti and Pietro Alfano were arrested in Madrid. Spanish authorities acted on information from the FBI, and a coordinated FBI round-up of nearly 30 people followed the next day.",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "fbi-pizza-connection",
+    "quote": "On April 8, Badalamenti and Alfano ventured out onto the streets of Madrid and were quickly taken into custody."
+   }
+  ],
+  "participants": [
+   {
+    "person": "gaetano-badalamenti",
+    "role": "arrested",
+    "classification": "official"
+   }
+  ],
+  "orgs": []
+ },
+ {
+  "id": "buscetta-cooperation",
+  "title": "Buscetta begins cooperating",
+  "date": "1984-07-16",
+  "location": "rome",
+  "type": "cooperation",
+  "summary": "Tommaso Buscetta began cooperating with Italian justice. Over 45 days he described the structure of Cosa Nostra and its Commission to Giovanni Falcone. This account, later called the 'Buscetta theorem', underpinned the Maxi Trial.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "cda-palermo-1995",
+    "locator": "p. 59",
+    "quote": "Il 16 luglio 1984 ha iniziato a collaborare con la giustizia Tommaso Buscetta."
+   },
+   {
+    "source": "wp-buscetta"
+   },
+   {
+    "source": "wp-maxi-trial"
+   }
+  ],
+  "participants": [
+   {
+    "person": "tommaso-buscetta",
+    "role": "cooperating witness",
+    "classification": "judicial"
+   },
+   {
+    "person": "giovanni-falcone",
+    "role": "interviewing magistrate",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "antimafia-pool"
+  ],
+  "finding": "The start date of the cooperation is stated by the Corte d'Assise di Palermo (sentenza n. 9/95, p. 59).",
+  "notes": "The location is shown as Rome provisionally; the consulted sources do not state where the first interviews took place."
+ },
+ {
+  "id": "contorno-cooperation",
+  "title": "Contorno begins cooperating",
+  "date": "1984-10",
+  "location": "palermo",
+  "type": "cooperation",
+  "summary": "Salvatore Contorno began cooperating with prosecutors. A week later, 127 arrest warrants were issued.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-contorno"
+   },
+   {
+    "source": "wp-maxi-trial"
+   }
+  ],
+  "participants": [
+   {
+    "person": "salvatore-contorno",
+    "role": "cooperating witness",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "antimafia-pool"
+  ],
+  "notes": "Location not stated in the sources; shown at Palermo provisionally."
+ },
+ {
+  "id": "arrest-calo",
+  "title": "Calò arrested near Rieti",
+  "date": "1985-03-30",
+  "location": "rome",
+  "type": "arrest",
+  "summary": "Giuseppe Calò was arrested at a villa in Poggio San Lorenzo (province of Rieti), together with Antonio Rotolo.",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-calo"
+   }
+  ],
+  "participants": [
+   {
+    "person": "giuseppe-calo",
+    "role": "arrested",
+    "classification": "official"
+   }
+  ],
+  "orgs": [],
+  "notes": "Shown at Rome on the map as the nearest mapped location."
+ },
+ {
+  "id": "pizza-connection-trial",
+  "title": "Pizza Connection trial opens",
+  "date": "1985-10-24",
+  "location": "new-york",
+  "type": "trial",
+  "summary": "The Pizza Connection trial began in New York with 22 defendants, all born in Sicily. The FBI estimates that $1.6 billion worth of heroin was shipped to the US through the network.",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "fbi-pizza-connection",
+    "quote": "The trial began on October 24, 1985, with 22 total defendants, all Sicilian-born men."
+   }
+  ],
+  "participants": [
+   {
+    "person": "gaetano-badalamenti",
+    "role": "defendant",
+    "classification": "official"
+   },
+   {
+    "person": "tommaso-buscetta",
+    "role": "prosecution witness",
+    "classification": "corroborated",
+    "evidence": [
+     {
+      "source": "wp-buscetta"
+     }
+    ]
+   }
+  ],
+  "orgs": []
+ },
+ {
+  "id": "pizza-connection-verdict",
+  "title": "Pizza Connection verdict",
+  "date": "1987-03-02",
+  "location": "new-york",
+  "type": "verdict",
+  "summary": "The jury convicted all but one of the 19 remaining defendants. Gaetano Badalamenti was sentenced on 22 June 1987 to 45 years.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "fbi-pizza-connection",
+    "quote": "All but one of the final 19 defendants were convicted"
+   },
+   {
+    "source": "wp-badalamenti"
+   }
+  ],
+  "participants": [
+   {
+    "person": "gaetano-badalamenti",
+    "role": "convicted",
+    "classification": "judicial"
+   }
+  ],
+  "orgs": [],
+  "finding": "Jury verdict, US District Court (Southern District of New York), 2 March 1987."
+ },
+ {
+  "id": "maxi-trial-indictment",
+  "title": "Maxi Trial indictments issued",
+  "date": "1985-11-08",
+  "location": "palermo",
+  "type": "legal",
+  "summary": "The Antimafia Pool, led by Antonino Caponnetto, issued the indictments that sent 476 defendants to trial.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-maxi-trial"
+   }
+  ],
+  "participants": [
+   {
+    "person": "antonino-caponnetto",
+    "role": "head of the Antimafia Pool",
+    "classification": "corroborated"
+   },
+   {
+    "person": "giovanni-falcone",
+    "role": "member of the pool",
+    "classification": "corroborated"
+   },
+   {
+    "person": "paolo-borsellino",
+    "role": "member of the pool",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [
+   "antimafia-pool"
+  ]
+ },
+ {
+  "id": "maxi-trial-opens",
+  "title": "Maxi Trial opens",
+  "date": "1986-02-10",
+  "location": "palermo",
+  "type": "trial",
+  "summary": "The Maxi Trial opened in a purpose-built bunker courtroom next to the Ucciardone prison in Palermo. Judge Alfonso Giordano presided, and 475 defendants were tried, 119 of them in absentia.",
+  "classification": "corroborated",
+  "evidence": [
+   {
+    "source": "wp-maxi-trial"
+   }
+  ],
+  "participants": [],
+  "orgs": [
+   "cosa-nostra",
+   "antimafia-pool"
+  ]
+ },
+ {
+  "id": "arrest-michele-greco",
+  "title": "Michele Greco arrested",
+  "date": "1986-02-20",
+  "location": null,
+  "type": "arrest",
+  "summary": "Michele Greco was arrested ten days after the Maxi Trial opened.",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-michele-greco"
+   }
+  ],
+  "participants": [
+   {
+    "person": "michele-greco",
+    "role": "arrested",
+    "classification": "official"
+   }
+  ],
+  "orgs": [],
+  "notes": "Place not stated in the consulted source."
+ },
+ {
+  "id": "maxi-trial-verdict",
+  "title": "Maxi Trial verdict",
+  "date": "1987-12-16",
+  "location": "palermo",
+  "type": "verdict",
+  "summary": "The Corte d'Assise of Palermo convicted 338 of 475 defendants. It imposed 19 life sentences and 2,665 years of imprisonment in total. Michele Greco, and in absentia Riina and Provenzano, received life. Calò received 23 years and Contorno 6 years. Leggio was acquitted of four murders.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-maxi-trial",
+    "note": "Cites The New York Times, '338 Guilty in Sicily in a Mafia Trial; 19 Get Life Terms', 17 Dec 1987."
+   }
+  ],
+  "participants": [
+   {
+    "person": "michele-greco",
+    "role": "sentenced to life",
+    "classification": "judicial"
+   },
+   {
+    "person": "salvatore-riina",
+    "role": "sentenced to life in absentia",
+    "classification": "judicial"
+   },
+   {
+    "person": "bernardo-provenzano",
+    "role": "sentenced to life in absentia",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-calo",
+    "role": "sentenced to 23 years",
+    "classification": "judicial"
+   },
+   {
+    "person": "salvatore-contorno",
+    "role": "sentenced to 6 years",
+    "classification": "judicial"
+   },
+   {
+    "person": "luciano-leggio",
+    "role": "acquitted of four murders",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-greco-scarpuzzedda",
+    "role": "sentenced to life in absentia",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-dalla-chiesa"
+     }
+    ]
+   }
+  ],
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "finding": "First-instance judgment, Corte d'Assise di Palermo, 16 December 1987."
+ },
+ {
+  "id": "maxi-trial-appeal",
+  "title": "Maxi Trial appeal",
+  "date": "1990-12-10",
+  "location": "palermo",
+  "type": "verdict",
+  "summary": "The appeal court acquitted dozens of defendants after an appeal that lasted more than three years.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-maxi-trial"
+   }
+  ],
+  "participants": [],
+  "orgs": [],
+  "finding": "Appeal judgment (Corte d'Assise d'Appello di Palermo), 10 December 1990."
+ },
+ {
+  "id": "cassation-1992",
+  "title": "Court of Cassation confirms the Maxi Trial",
+  "date": "1992-01-30",
+  "location": "rome",
+  "type": "verdict",
+  "summary": "The Court of Cassation (sentenza n. 80) confirmed the Maxi Trial convictions and annulled most of the appeal acquittals. Judge Arnaldo Valente presided in place of Corrado Carnevale. The judgment upheld the unitary model of Cosa Nostra described by Buscetta.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "cda-palermo-1995",
+    "locator": "pp. 34, 59",
+    "note": "Refers to Cassation 'sentenza n° 80 del 30.1.1992' in the c.d. maxi-processo (Abbate Giovanni ed altri) and calls it the best starting point for the issues of such trials."
+   },
+   {
+    "source": "wp-maxi-trial"
+   },
+   {
+    "source": "wp-commission"
+   }
+  ],
+  "participants": [],
+  "orgs": [
+   "cosa-nostra"
+  ],
+  "finding": "Corte di Cassazione, Sezione I penale, sentenza n. 80, 30 January 1992 (the section is per the Wikipedia summary)."
+ },
+ {
+  "id": "capaci-bombing",
+  "title": "Capaci bombing",
+  "date": "1992-05-23",
+  "location": "capaci",
+  "type": "massacre",
+  "summary": "About 400 kg of explosives placed in a drainage tunnel under the A29 motorway were detonated at 17:58. The blast killed Giovanni Falcone, Francesca Morvillo and police officers Vito Schifani, Rocco Dicillo and Antonio Montinaro. Four escort officers survived; their names are to be verified against the judgment. Giovanni Brusca triggered the bomb by remote control.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-capaci"
+   },
+   {
+    "source": "wp-giovanni-brusca"
+   }
+  ],
+  "participants": [
+   {
+    "person": "giovanni-falcone",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "francesca-morvillo",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "giovanni-brusca",
+    "role": "detonated the bomb; 26 years",
+    "classification": "judicial"
+   },
+   {
+    "person": "salvatore-riina",
+    "role": "convicted (life)",
+    "classification": "judicial"
+   },
+   {
+    "person": "bernardo-provenzano",
+    "role": "convicted (life)",
+    "classification": "judicial"
+   },
+   {
+    "person": "matteo-messina-denaro",
+    "role": "convicted as instigator (life, 2020)",
+    "classification": "judicial"
+   }
+  ],
+  "orgs": [
+   "corleonesi"
+  ],
+  "finding": "Corte d'Assise di Caltanissetta, 1997 (life sentences; appeal 2000). Messina Denaro: Corte d'Assise, 20 Oct 2020, confirmed 18 Jul 2023.",
+  "notes": "The survivors' names are left out until verified, because the Wikipedia lead lists them without a citation. The article and its cited headline differ on the number of 1997 life sentences (22 named vs '24 ergastoli')."
+ },
+ {
+  "id": "via-damelio-bombing",
+  "title": "Via D'Amelio bombing",
+  "date": "1992-07-19",
+  "location": "via-damelio",
+  "type": "massacre",
+  "summary": "A Fiat 126 loaded with about 100 kg of explosive blew up in Via D'Amelio, Palermo, at 16:58. It killed Paolo Borsellino and five escort officers: Agostino Catalano, Emanuela Loi, Vincenzo Li Muli, Walter Eddie Cosina and Claudio Traina. Antonino Vullo survived. Several trials followed. Riina was sentenced to life in the second trial (1999), and Provenzano and Calò in the third (2002). In 2008, Gaspare Spatuzza admitted stealing the car. Vincenzo Scarantino, whose earlier statements had been used in court, then said that investigators had pressured him, and the case was reopened.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-via-damelio"
+   },
+   {
+    "source": "wp-borsellino"
+   }
+  ],
+  "participants": [
+   {
+    "person": "paolo-borsellino",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "salvatore-riina",
+    "role": "convicted (life, second trial)",
+    "classification": "judicial"
+   },
+   {
+    "person": "bernardo-provenzano",
+    "role": "convicted (life, third trial)",
+    "classification": "judicial"
+   },
+   {
+    "person": "giuseppe-calo",
+    "role": "convicted (life, third trial)",
+    "classification": "judicial"
+   },
+   {
+    "person": "matteo-messina-denaro",
+    "role": "convicted as instigator (life, 2020)",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-messina-denaro"
+     }
+    ]
+   }
+  ],
+  "orgs": [
+   "corleonesi"
+  ],
+  "finding": "Multiple trials (1996, 1999, 2002, and a reopened trial). The outcome of the reopened proceedings has not yet been researched.",
+  "notes": "Disputed: the investigation was misdirected through Scarantino's false statements. The consulted source records the claim and a police investigation but no court finding on it. To be researched from the judgments."
+ },
+ {
+  "id": "arrest-riina",
+  "title": "Riina arrested in Palermo",
+  "date": "1993-01-15",
+  "location": "palermo",
+  "type": "arrest",
+  "summary": "Salvatore Riina was arrested in Palermo by the Carabinieri special operations squad under Captain Sergio De Caprio, after Balduccio Di Maggio identified him. His driver Salvatore Biondino was also arrested.",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-riina"
+   }
+  ],
+  "participants": [
+   {
+    "person": "salvatore-riina",
+    "role": "arrested",
+    "classification": "official"
+   }
+  ],
+  "orgs": [
+   "corleonesi"
+  ],
+  "notes": "Giovanni Brusca gave a differing account of the circumstances (disputed)."
+ },
+ {
+  "id": "kidnapping-di-matteo",
+  "title": "Kidnapping of Giuseppe Di Matteo",
+  "date": "1993-11-23",
+  "location": null,
+  "type": "kidnapping",
+  "summary": "Giuseppe Di Matteo, son of the cooperating witness Santino Di Matteo, was kidnapped on the orders of Giovanni Brusca and Leoluca Bagarella. According to Gaspare Spatuzza, the kidnappers posed as police officers.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-di-matteo"
+   }
+  ],
+  "participants": [
+   {
+    "person": "giuseppe-di-matteo",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "giovanni-brusca",
+    "role": "ordered",
+    "classification": "judicial"
+   },
+   {
+    "person": "leoluca-bagarella",
+    "role": "ordered",
+    "classification": "judicial"
+   },
+   {
+    "person": "santino-di-matteo",
+    "role": "father; cooperating witness",
+    "classification": "corroborated"
+   }
+  ],
+  "orgs": [],
+  "finding": "See the murder record (1999–2016 convictions)."
+ },
+ {
+  "id": "arrest-bagarella",
+  "title": "Bagarella arrested",
+  "date": "1995-06-24",
+  "location": "palermo",
+  "type": "arrest",
+  "summary": "Leoluca Bagarella was arrested after four years as a fugitive.",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-bagarella"
+   }
+  ],
+  "participants": [
+   {
+    "person": "leoluca-bagarella",
+    "role": "arrested",
+    "classification": "official"
+   }
+  ],
+  "orgs": [],
+  "notes": "Place shown at Palermo provisionally; not stated in the consulted extract."
+ },
+ {
+  "id": "murder-di-matteo",
+  "title": "Murder of Giuseppe Di Matteo",
+  "date": "1996-01-11",
+  "location": null,
+  "type": "murder",
+  "summary": "Giuseppe Di Matteo was strangled after 779 days in captivity, on Giovanni Brusca's orders, and his body was dissolved in acid. In 1999 the Corte d'Assise of Palermo sentenced Brusca to 30 years. Later trials, from 2006 to 2016, convicted others, including Matteo Messina Denaro and Giuseppe Graviano in 2012.",
+  "classification": "judicial",
+  "evidence": [
+   {
+    "source": "wp-di-matteo"
+   },
+   {
+    "source": "wp-giovanni-brusca"
+   }
+  ],
+  "participants": [
+   {
+    "person": "giuseppe-di-matteo",
+    "role": "victim",
+    "classification": "corroborated"
+   },
+   {
+    "person": "giovanni-brusca",
+    "role": "ordered (30 years)",
+    "classification": "judicial"
+   },
+   {
+    "person": "leoluca-bagarella",
+    "role": "convicted (life, confirmed 2002)",
+    "classification": "judicial",
+    "evidence": [
+     {
+      "source": "wp-bagarella"
+     }
+    ]
+   },
+   {
+    "person": "matteo-messina-denaro",
+    "role": "convicted (life, 2012)",
+    "classification": "judicial"
+   }
+  ],
+  "orgs": [],
+  "finding": "Corte d'Assise di Palermo (1999) and later judgments."
+ },
+ {
+  "id": "arrest-brusca",
+  "title": "Brusca arrested near Agrigento",
+  "date": "1996-05-20",
+  "location": "agrigento",
+  "type": "arrest",
+  "summary": "Giovanni Brusca was arrested at a small house near Agrigento. He began cooperating with the authorities afterwards.",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-giovanni-brusca"
+   }
+  ],
+  "participants": [
+   {
+    "person": "giovanni-brusca",
+    "role": "arrested",
+    "classification": "official"
+   }
+  ],
+  "orgs": []
+ },
+ {
+  "id": "arrest-provenzano",
+  "title": "Provenzano arrested near Corleone",
+  "date": "2006-04-11",
+  "location": "corleone",
+  "type": "arrest",
+  "summary": "Bernardo Provenzano was arrested at a farmhouse near Corleone after police followed a laundry delivery. He had been a fugitive since 1963.",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-provenzano"
+   }
+  ],
+  "participants": [
+   {
+    "person": "bernardo-provenzano",
+    "role": "arrested",
+    "classification": "official"
+   }
+  ],
+  "orgs": [
+   "corleonesi"
+  ]
+ },
+ {
+  "id": "arrest-messina-denaro",
+  "title": "Messina Denaro arrested in Palermo",
+  "date": "2023-01-16",
+  "location": "palermo",
+  "type": "arrest",
+  "summary": "Matteo Messina Denaro was arrested at a private clinic in Palermo, where he was receiving treatment under a false name.",
+  "classification": "official",
+  "evidence": [
+   {
+    "source": "wp-messina-denaro"
+   }
+  ],
+  "participants": [
+   {
+    "person": "matteo-messina-denaro",
+    "role": "arrested",
+    "classification": "official"
+   }
+  ],
+  "orgs": []
+ }
+]

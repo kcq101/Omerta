@@ -1,0 +1,310 @@
+[
+ {
+  "id": "palermo",
+  "name": "Palermo",
+  "coords": [
+   13.3615,
+   38.1157
+  ],
+  "region": "sicily",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "corleone",
+  "name": "Corleone",
+  "coords": [
+   13.3008,
+   37.8125
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "ciaculli",
+  "name": "Ciaculli",
+  "coords": [
+   13.406,
+   38.087
+  ],
+  "region": "sicily",
+  "kind": "district",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "note": "Outlying district of Palermo.",
+  "within": "palermo"
+ },
+ {
+  "id": "viale-lazio",
+  "name": "Viale Lazio",
+  "coords": [
+   13.342,
+   38.14
+  ],
+  "region": "sicily",
+  "kind": "street",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "note": "Street in Palermo; point is approximate.",
+  "within": "palermo"
+ },
+ {
+  "id": "via-damelio",
+  "name": "Via D'Amelio",
+  "coords": [
+   13.333,
+   38.129
+  ],
+  "region": "sicily",
+  "kind": "street",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "note": "Street in Palermo; point is approximate.",
+  "within": "palermo"
+ },
+ {
+  "id": "cinisi",
+  "name": "Cinisi",
+  "coords": [
+   13.105,
+   38.1636
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "san-giuseppe-jato",
+  "name": "San Giuseppe Jato",
+  "coords": [
+   13.1878,
+   37.9725
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "castelvetrano",
+  "name": "Castelvetrano",
+  "coords": [
+   12.7911,
+   37.6786
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "capaci",
+  "name": "Capaci",
+  "coords": [
+   13.2389,
+   38.1717
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "note": "The 1992 bombing took place on the A29 motorway near the Capaci junction."
+ },
+ {
+  "id": "misilmeri",
+  "name": "Misilmeri",
+  "coords": [
+   13.45,
+   38.0333
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "rocca-busambra",
+  "name": "Rocca Busambra",
+  "coords": [
+   13.404,
+   37.853
+  ],
+  "region": "sicily",
+  "kind": "landmark",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "note": "Mountain near Corleone."
+ },
+ {
+  "id": "altofonte",
+  "name": "Altofonte",
+  "coords": [
+   13.296,
+   38.044
+  ],
+  "region": "sicily",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "trapani",
+  "name": "Trapani",
+  "coords": [
+   12.5365,
+   38.0176
+  ],
+  "region": "sicily",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "caltanissetta",
+  "name": "Caltanissetta",
+  "coords": [
+   14.0629,
+   37.4901
+  ],
+  "region": "sicily",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "agrigento",
+  "name": "Agrigento",
+  "coords": [
+   13.5765,
+   37.3111
+  ],
+  "region": "sicily",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "rome",
+  "name": "Rome",
+  "coords": [
+   12.4964,
+   41.9028
+  ],
+  "region": "lazio",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "nativeName": "Roma"
+ },
+ {
+  "id": "milan",
+  "name": "Milan",
+  "coords": [
+   9.19,
+   45.4642
+  ],
+  "region": "lombardy",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "nativeName": "Milano"
+ },
+ {
+  "id": "parma",
+  "name": "Parma",
+  "coords": [
+   10.3279,
+   44.8015
+  ],
+  "region": "emilia-romagna",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "nuoro",
+  "name": "Nuoro",
+  "coords": [
+   9.329,
+   40.321
+  ],
+  "region": "sardinia",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "saluzzo",
+  "name": "Saluzzo",
+  "coords": [
+   7.493,
+   44.645
+  ],
+  "region": "piedmont",
+  "kind": "town",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "madrid",
+  "name": "Madrid",
+  "coords": [
+   -3.7038,
+   40.4168
+  ],
+  "region": "international",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "sao-paulo",
+  "name": "São Paulo",
+  "coords": [
+   -46.6333,
+   -23.5505
+  ],
+  "region": "international",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "caracas",
+  "name": "Caracas",
+  "coords": [
+   -66.9036,
+   10.4806
+  ],
+  "region": "international",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "new-york",
+  "name": "New York",
+  "coords": [
+   -74.006,
+   40.7128
+  ],
+  "region": "international",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "naples",
+  "name": "Naples",
+  "coords": [
+   14.2681,
+   40.8518
+  ],
+  "region": "campania",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary.",
+  "nativeName": "Napoli"
+ },
+ {
+  "id": "reggio-calabria",
+  "name": "Reggio Calabria",
+  "coords": [
+   15.6473,
+   38.1113
+  ],
+  "region": "calabria",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ },
+ {
+  "id": "lecce",
+  "name": "Lecce",
+  "coords": [
+   18.175,
+   40.3515
+  ],
+  "region": "apulia",
+  "kind": "city",
+  "coordsNote": "Approximate centre point for display; not a historical boundary."
+ }
+]

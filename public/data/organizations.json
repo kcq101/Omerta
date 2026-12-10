@@ -1,0 +1,266 @@
+[
+ {
+  "id": "cosa-nostra",
+  "name": "Cosa Nostra",
+  "nativeName": "Cosa Nostra",
+  "kind": "organization",
+  "region": "sicily",
+  "seat": "palermo",
+  "color": "#8e2a2a",
+  "structure": "pyramidal-commission",
+  "structureNote": "Families (cosche) grouped into mandamenti; mandamento representatives sat on a provincial Commission. Per the Wikipedia summary of Buscetta's testimony, the Commission decided by consensus and acted as a consultation body, not a central government. The unitary model (the 'Buscetta theorem') was upheld by the Court of Cassation on 30 January 1992.",
+  "summary": "The Sicilian Mafia. This first research phase covers Palermo province, Corleone and Trapani province from the late 1940s to 2023.",
+  "evidence": [
+   {
+    "source": "wp-commission",
+    "locator": "Structure; Recognition by the Supreme Court"
+   },
+   {
+    "source": "cda-palermo-1995",
+    "locator": "p. 34",
+    "note": "Refers to the Cassation ruling of 30 January 1992 in the c.d. maxi-processo (Abbate Giovanni ed altri)."
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "commission",
+  "name": "Sicilian Mafia Commission",
+  "nativeName": "Commissione (Cupola)",
+  "kind": "body",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "palermo",
+  "summary": "Collegial body of mandamento representatives. According to Buscetta's testimony, it grew out of meetings in Palermo in October 1957 and first formed around 1958. It was dissolved after the Ciaculli massacre in 1963, revived in 1970 under a triumvirate, and fully reconstituted in 1974.",
+  "evidence": [
+   {
+    "source": "wp-commission",
+    "locator": "Formation; Secretary/head over time"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "corleone-family",
+  "name": "Corleone family",
+  "nativeName": "Famiglia di Corleone",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "corleone",
+  "summary": "The Mafia family of the town of Corleone. Michele Navarra headed it from 1943 until he was killed in 1958, after which Luciano Leggio led it.",
+  "evidence": [
+   {
+    "source": "wp-navarra"
+   },
+   {
+    "source": "wp-leggio"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "corleonesi",
+  "name": "Corleonesi",
+  "nativeName": "Corleonesi",
+  "kind": "faction",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "corleone",
+  "summary": "An alliance of Mafia families inside Cosa Nostra, centred on the Corleone family but not limited to it. It won the Second Mafia War (1981–83) and dominated the organisation from the 1980s.",
+  "structureNote": "The source distinguishes the Corleonesi alliance from the Corleone family itself. Pentito Leonardo Messina described it as a kind of parallel Cosa Nostra (attributed testimony).",
+  "evidence": [
+   {
+    "source": "wp-corleonesi",
+    "locator": "Definition"
+   },
+   {
+    "source": "wp-second-war",
+    "locator": "Consequences"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "santa-maria-di-gesu",
+  "name": "Santa Maria di Gesù family",
+  "nativeName": "Famiglia di Santa Maria di Gesù",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "palermo",
+  "summary": "Palermo family led by Stefano Bontade from 1964 until his murder in 1981.",
+  "evidence": [
+   {
+    "source": "wp-bontade"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "passo-di-rigano",
+  "name": "Passo di Rigano family",
+  "nativeName": "Famiglia di Passo di Rigano",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "palermo",
+  "summary": "Palermo family associated with the Inzerillo, Di Maggio and Spatola families. Salvatore Inzerillo was its boss until 1981.",
+  "evidence": [
+   {
+    "source": "wp-inzerillo"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "ciaculli-greco",
+  "name": "Greco clan of Ciaculli and Croceverde Giardini",
+  "nativeName": "Greco di Ciaculli",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "ciaculli",
+  "summary": "Greco kin group that ruled Ciaculli and Croceverde Giardini. Its members included Salvatore 'Ciaschiteddu' Greco and Michele Greco.",
+  "evidence": [
+   {
+    "source": "wp-michele-greco"
+   },
+   {
+    "source": "wp-ciaschiteddu"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "porta-nuova",
+  "name": "Porta Nuova family",
+  "nativeName": "Famiglia di Porta Nuova",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "palermo",
+  "summary": "Palermo family and mandamento. Giuseppe Calò headed it from about 1962–63. Tommaso Buscetta belonged to the Porta Nuova mandamento.",
+  "evidence": [
+   {
+    "source": "wp-calo"
+   },
+   {
+    "source": "wp-buscetta"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "cinisi",
+  "name": "Cinisi family",
+  "nativeName": "Famiglia di Cinisi",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "cinisi",
+  "summary": "Family of the town of Cinisi, west of Palermo. Gaetano Badalamenti led it from 1963.",
+  "evidence": [
+   {
+    "source": "wp-badalamenti"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "san-giuseppe-jato",
+  "name": "San Giuseppe Jato family",
+  "nativeName": "Famiglia di San Giuseppe Jato",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "san-giuseppe-jato",
+  "summary": "Family and mandamento associated with Bernardo Brusca and his son Giovanni Brusca.",
+  "evidence": [
+   {
+    "source": "wp-giovanni-brusca"
+   },
+   {
+    "source": "wp-commission",
+    "locator": "Membership, early 1980s"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "castelvetrano",
+  "name": "Castelvetrano mandamento",
+  "nativeName": "Mandamento di Castelvetrano",
+  "kind": "family",
+  "parent": "cosa-nostra",
+  "region": "sicily",
+  "seat": "castelvetrano",
+  "summary": "Mandamento in the province of Trapani. Francesco Messina Denaro was its capo mandamento, and his son Matteo later led the province.",
+  "evidence": [
+   {
+    "source": "wp-messina-denaro"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "antimafia-pool",
+  "name": "Antimafia Pool of Palermo",
+  "nativeName": "Pool antimafia",
+  "kind": "institution",
+  "region": "sicily",
+  "seat": "palermo",
+  "summary": "A group of investigating magistrates at the Palermo court, created by Rocco Chinnici and led after his murder in July 1983 by Antonino Caponnetto. Its members included Giovanni Falcone, Paolo Borsellino, Giuseppe Di Lello and Leonardo Guarnotta.",
+  "evidence": [
+   {
+    "source": "wp-chinnici"
+   },
+   {
+    "source": "wp-falcone"
+   },
+   {
+    "source": "wp-borsellino"
+   }
+  ],
+  "research": "in-progress"
+ },
+ {
+  "id": "camorra",
+  "name": "Camorra",
+  "nativeName": "Camorra",
+  "kind": "organization",
+  "region": "campania",
+  "seat": "naples",
+  "color": "#6d5a2f",
+  "structure": "decentralised-clans",
+  "summary": "Not yet researched. This organisation is scheduled for Phase 4. No people, relationships or events have been entered.",
+  "evidence": [],
+  "research": "not-started"
+ },
+ {
+  "id": "ndrangheta",
+  "name": "'Ndrangheta",
+  "nativeName": "'Ndrangheta",
+  "kind": "organization",
+  "region": "calabria",
+  "seat": "reggio-calabria",
+  "color": "#3f5a4a",
+  "structure": "kinship-locali",
+  "summary": "Not yet researched. This organisation is scheduled for Phase 4. No people, relationships or events have been entered.",
+  "evidence": [],
+  "research": "not-started"
+ },
+ {
+  "id": "sacra-corona-unita",
+  "name": "Sacra Corona Unita",
+  "nativeName": "Sacra Corona Unita",
+  "kind": "organization",
+  "region": "apulia",
+  "seat": "lecce",
+  "color": "#4a4f6d",
+  "structure": "unresearched",
+  "summary": "Not yet researched. This organisation is scheduled for Phase 4. No people, relationships or events have been entered.",
+  "evidence": [],
+  "research": "not-started"
+ }
+]
