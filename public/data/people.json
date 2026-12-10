@@ -8226,7 +8226,7 @@
     "finding": "Extradition refused."
    }
   ],
-  "image": null,
+  "image": "img-domenico-rancadore",
   "research": {
    "status": "tertiary-index",
    "gaps": [
@@ -34202,7 +34202,7 @@
   "id": "joseph-profaci",
   "name": "Joseph Profaci",
   "category": "mafia",
-  "image": null,
+  "image": "img-joseph-profaci",
   "born": {
    "date": "1897-10-02",
    "place": "villabate",
@@ -34323,7 +34323,7 @@
   "id": "albert-anastasia",
   "name": "Albert Anastasia",
   "category": "mafia",
-  "image": null,
+  "image": "img-albert-anastasia",
   "born": {
    "date": "1902-09-26",
    "place": null,
@@ -34441,7 +34441,7 @@
   "id": "frank-costello",
   "name": "Frank Costello",
   "category": "mafia",
-  "image": null,
+  "image": "img-frank-costello",
   "born": {
    "date": "1891-01-26",
    "place": null,

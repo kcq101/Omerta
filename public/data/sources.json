@@ -11346,5 +11346,57 @@
   "access": "accessed",
   "retrieved": "2026-12-10",
   "notes": "Encyclopedia article used as a research index. Facts taken from it are attributed to the references it cites; those underlying references have not yet been consulted directly."
+ },
+ {
+  "id": "photo-joseph-profaci",
+  "title": "File:Joseph Profaci NYWTS.jpg — Wikimedia Commons",
+  "kind": "image",
+  "tier": "secondary",
+  "author": "Walter Albertin, World Telegram staff photographer",
+  "url": "https://commons.wikimedia.org/wiki/File:Joseph_Profaci_NYWTS.jpg",
+  "publisher": "Wikimedia Commons",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Status recorded on the file page: Public domain. Description: \"Joseph Profaci, New York Mafia boss, at Crime Comm. hearing\". Credit on file page: Library of Congress. New York World-Telegram &amp; Sun Collection. http://hdl.loc.gov/loc.pnp/cph.3c23542.  The identification of the sitter rests on the file page and its use on the person's Wikipedia article, not on an independent archival check."
+ },
+ {
+  "id": "photo-albert-anastasia",
+  "title": "File:Mobster_Albert_Anastasia.jpg — Wikimedia Commons",
+  "kind": "image",
+  "tier": "secondary",
+  "author": "ニューヨーク市警察 New York Police Department",
+  "url": "https://commons.wikimedia.org/wiki/File:Mobster_Albert_Anastasia.jpg",
+  "publisher": "Wikimedia Commons",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Status recorded on the file page: Public domain. Description: \"1930年代に逮捕された時に警察で撮影されたもの。Mugshot of Albert Anastasia.\". Credit on file page: http://www.geocities.com/murdersrus/Anastasia.html アルバート・アナスタシアについての参照元。画像は写真よりスキャン。.  The identification of the sitter rests on the file page and its use on the person's Wikipedia article, not on an independent archival check."
+ },
+ {
+  "id": "photo-frank-costello",
+  "title": "File:Frank Costello - Kefauver Committee (cropped).jpg — Wikimedia Commons",
+  "kind": "image",
+  "tier": "secondary",
+  "author": "Al Aumuller, World Telegram staff photographer",
+  "url": "https://commons.wikimedia.org/wiki/File:Frank_Costello_-_Kefauver_Committee_(cropped).jpg",
+  "publisher": "Wikimedia Commons",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Status recorded on the file page: Public domain. Description: \"Frank Costello, American mobster, testifying before the Kefauver Committee investigating organized crime\". Credit on file page: Library of Congress. New York World-Telegram &amp; Sun Collection. http://hdl.loc.gov/loc.pnp/cph.3c20716.  The identification of the sitter rests on the file page and its use on the person's Wikipedia article, not on an independent archival check."
+ },
+ {
+  "id": "photo-domenico-rancadore",
+  "title": "Lead photo of \"London Mafia Boss Domenico Rancadore's Clan 'Spread Terror In Sicily'\"",
+  "kind": "image",
+  "tier": "secondary",
+  "author": "International Business Times UK",
+  "url": "https://www.ibtimes.co.uk/mafia-boss-domenico-rancadore-bail-london-uxbridge-498118",
+  "publisher": "International Business Times UK",
+  "language": "en",
+  "access": "accessed",
+  "retrieved": "2026-12-10",
+  "notes": "Lead image of the article (10 August 2013), used as a small low-resolution copy for identification (fair use). The identification rests on the article."
  }
 ]

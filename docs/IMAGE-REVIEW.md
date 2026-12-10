@@ -90,3 +90,6 @@ Broad search for 11 new people (Pizza Connection defendants, wave 9). Only Mario
 
 ## Batch 11 — American wave 3 (2026-12-10)
 Broad search for Genovese, Castellano, Gotti, Magaddino and Salvatore Catalano. Added 4: Magaddino and Genovese (New York World-Telegram & Sun collection, Library of Congress, public domain), Castellano (government trial exhibit mug shot; the Commons page links a New York Daily News article as its source, so the public-domain status rests on its being a US government record), Gotti (FBI booking photo, 1990). Rejected: castles in Ticino photographed by a namesake (Catalano), the Sparks Steak House entrance (scene, not a person), a mug shot of Peter Magaddino (different person) and a 1921 group photo.
+
+## Batch 12 (2026-12-10)
+Broad search for the 15 new Sicilian dossiers without photos (waves 10–15) found nothing usable: a pistol image on it.wikipedia, and a tomb and cathedral for a namesake of Pietro Tagliavia. The American wave 4 found public-domain photos of Joseph Profaci (New York World-Telegram, 1959), Albert Anastasia (NYPD photograph) and Frank Costello (Kefauver Committee, 1951). News pass: Domenico Rancadore added as fair use (International Business Times UK). Rejected: a modern mug shot of a younger man and a Carabinieri general on Di Maggio articles, and a photo of Giovanni Falcone on a Naimo article.

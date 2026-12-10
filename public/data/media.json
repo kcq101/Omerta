@@ -3170,5 +3170,57 @@
   "commonsPage": "https://commons.wikimedia.org/wiki/File:John_Gotti_FBI_booking_(cropped)_2.jpg",
   "focus": "50% 20%",
   "rights": "free"
+ },
+ {
+  "id": "img-joseph-profaci",
+  "person": "joseph-profaci",
+  "url": "media/joseph-profaci.jpg",
+  "source": "photo-joseph-profaci",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "credit": "Walter Albertin, World Telegram staff photographer",
+  "caption": "Joseph Profaci, 1959 (New York World-Telegram)",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Joseph_Profaci_NYWTS.jpg",
+  "focus": "35% 30%",
+  "rights": "free"
+ },
+ {
+  "id": "img-albert-anastasia",
+  "person": "albert-anastasia",
+  "url": "media/albert-anastasia.jpg",
+  "source": "photo-albert-anastasia",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "credit": "ニューヨーク市警察 New York Police Department",
+  "caption": "Albert Anastasia, New York Police Department photograph, 1930s",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Mobster_Albert_Anastasia.jpg",
+  "focus": "50% 30%",
+  "rights": "free"
+ },
+ {
+  "id": "img-frank-costello",
+  "person": "frank-costello",
+  "url": "media/frank-costello.jpg",
+  "source": "photo-frank-costello",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "credit": "Al Aumuller, World Telegram staff photographer",
+  "caption": "Frank Costello before the Kefauver Committee, 1951",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Frank_Costello_-_Kefauver_Committee_(cropped).jpg",
+  "focus": "50% 30%",
+  "rights": "free"
+ },
+ {
+  "id": "img-domenico-rancadore",
+  "person": "domenico-rancadore",
+  "url": "media/domenico-rancadore.jpg",
+  "source": "photo-domenico-rancadore",
+  "license": "Fair use (low-resolution, for identification)",
+  "licenseUrl": null,
+  "credit": "International Business Times UK",
+  "caption": "Domenico Rancadore, as published by International Business Times UK, 2013",
+  "commonsPage": "https://www.ibtimes.co.uk/mafia-boss-domenico-rancadore-bail-london-uxbridge-498118",
+  "focus": "50% 30%",
+  "rights": "fair-use"
  }
 ]
