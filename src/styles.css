@@ -401,3 +401,8 @@ table.tbl td { border-bottom: 1px solid var(--rule); padding: .6rem .5rem; verti
 .credits li { break-inside: avoid; display: flex; gap: .7rem; padding: .5rem 0; border-bottom: 1px solid var(--rule); font-family: var(--sans); font-size: .8rem; color: var(--ink-2); }
 .credits li b { font-family: var(--display); font-weight: 500; font-size: 1rem; color: var(--ink); display: block; }
 .credits a { color: var(--burgundy); border-bottom: 1px solid rgba(129,61,59,.3); }
+.mast-right { gap: .5rem; align-items: center; }
+.sound-btn { display: inline-flex; align-items: center; gap: .4rem; font-family: var(--sans); font-size: .78rem; color: var(--ink-3); border: 1px solid var(--rule); padding: .38rem .6rem; background: transparent; }
+.sound-btn:hover { color: var(--ink); border-color: var(--ink); }
+.sound-btn.on { color: var(--burgundy); border-color: rgba(129,61,59,.45); }
+@media (max-width: 900px) { .sound-btn { padding: .45rem .55rem; } .sound-btn .lbl { display: none; } }
